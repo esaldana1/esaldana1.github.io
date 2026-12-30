@@ -5,7 +5,7 @@
   const raiz = document.querySelector('[data-participar]'); if (!raiz) return;
   const APP = document.querySelector('meta[name="aplicativo"]').content;
   let yo = {}; try { yo = JSON.parse(localStorage.getItem('curso-ingreso')) || {}; } catch (e) {}
-  const quien = yo.correo; if (!quien) return;                                       // acceso.js muestra el ingreso
+  const quien = yo.correo; if (!quien || yo.visita) return;                                       // acceso.js muestra el ingreso
   const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'], MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'setiembre', 'octubre', 'noviembre', 'diciembre'];
   const fecha = f => { const [a, m, d] = f.split('-').map(Number); return `${DIAS[new Date(a, m - 1, d).getDay()]} ${d} de ${MESES[m - 1]}`; };
   const dec = v => String(v).replace('.', ','), reloj = s => Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');

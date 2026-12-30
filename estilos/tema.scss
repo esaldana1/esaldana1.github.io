@@ -172,6 +172,10 @@ main a.uri { overflow-wrap: anywhere; }
 .ingreso input { flex: 1 1 260px; min-width: 0; padding: 10px 12px; border: 1px solid #7F9497; border-radius: 6px; font: inherit; }
 .ingreso button { background: #0C343D; color: #fff; border: 0; border-radius: 6px; padding: 10px 22px; font: inherit; font-weight: 600; cursor: pointer; } .ingreso button:hover { background: #0B6477; } .ingreso button:disabled { opacity: .6; }
 .ingreso .aviso-ingreso { margin: 12px 0 0; color: #9C3F1D; font-weight: 600; min-height: 1.4em; }
+.visita main, .visita #quarto-margin-sidebar { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; } .visita .code-copy-button, .visita a[download] { display: none !important; }
+.visita-no main > *:not(#title-block-header):not(.quien):not(.solo), .visita-no #quarto-margin-sidebar { display: none !important; }
+.solo { background: #F1F4F4; border-radius: 8px; padding: 18px 22px; max-width: 620px; }
+@media print { .visita body { display: none !important; } }
 .quien { font-size: .88em; color: #4A5A5C; margin: 0 0 14px; }
 .quien button { background: none; border: 0; padding: 0; color: #0B6477; text-decoration: underline; cursor: pointer; font: inherit; }
 
