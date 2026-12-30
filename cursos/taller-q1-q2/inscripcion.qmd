@@ -1,0 +1,12 @@
+---
+title: "Mi ficha"
+toc: false
+---
+
+Complete su tema de tesis antes del lunes 4 de enero. Con él el docente prepara la retroalimentación de su manuscrito. Si algo cambia, vuelva a enviarla.
+
+```{=html}
+<div data-participar="ficha"></div>
+<script src="../../estilos/participar.js"></script>
+```
+

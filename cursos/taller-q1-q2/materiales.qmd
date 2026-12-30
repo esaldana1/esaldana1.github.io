@@ -1,12 +1,10 @@
 ---
 title: "Materiales"
 toc: true
-include-in-header:
-  text: '<meta name="robots" content="noindex">'
 ---
 
 ```{=html}
-<div id="carpeta" class="aviso" data-url="{{< var materiales >}}">Las presentaciones y las plantillas están en la carpeta del curso, solo para los participantes. El enlace se activa al empezar el taller.</div>
+<div id="carpeta" class="aviso" data-url="{{< var materiales >}}">Las presentaciones y las plantillas están en la carpeta del curso, solo para los participantes. El docente publicará el enlace antes de la primera sesión.</div>
 <script>{const c=document.getElementById('carpeta'),u=c.dataset.url.trim();if(/^https:\/\//.test(u)){c.className='acciones';c.innerHTML='';const a=document.createElement('a');a.href=u;a.className='boton';a.textContent='Abrir la carpeta del curso';c.append(a);}}</script>
 ```
 

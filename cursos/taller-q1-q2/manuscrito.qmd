@@ -2,8 +2,6 @@
 title: "Plantilla del manuscrito"
 toc: false
 page-layout: full
-include-in-header:
-  text: '<meta name="robots" content="noindex">'
 ---
 
 Escriba su artículo por secciones, en el orden en que conviene redactarlo: se empieza por Materiales y métodos. Junto a cada espacio están las recomendaciones del docente. El texto se guarda solo en este navegador; descargue una copia si va a cambiar de computadora.
@@ -18,9 +16,7 @@ Escriba su artículo por secciones, en el orden en que conviene redactarlo: se e
 <h2>Descargar o entregar</h2>
 <p><button type="button" id="m-word" class="m-boton claro">Descargar en Word</button> <button type="button" id="m-todo" class="m-boton claro">Descargar el manuscrito completo</button> <button type="button" id="m-copia" class="m-boton claro">Guardar una copia</button> <label class="m-boton claro">Abrir una copia<input type="file" id="m-abrir" accept=".json"></label></p>
 <div class="m-persona">
-<label>DNI<input type="text" id="m-dni" inputmode="numeric" maxlength="8" autocomplete="off"></label>
-<label>Apellidos y nombres<input type="text" id="m-nombre" maxlength="120" autocomplete="name"></label>
-<label>Correo<input type="email" id="m-correo" maxlength="120" autocomplete="email"></label>
+<label>Correo institucional<input type="email" id="m-correo" maxlength="120" autocomplete="email"></label>
 </div>
 <p><button type="submit" id="m-entregar" class="m-boton">Entregar</button> <span id="m-aviso">Se envía en Word al docente. Puede entregar de nuevo: se guarda otra versión.</span></p>
 <p id="m-estado" role="status"></p>

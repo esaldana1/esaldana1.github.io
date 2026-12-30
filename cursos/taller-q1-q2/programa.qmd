@@ -1,8 +1,6 @@
 ---
 title: "Programa"
 toc: true
-include-in-header:
-  text: '<meta name="robots" content="noindex">'
 ---
 
 ## Objetivo
@@ -29,14 +27,16 @@ La redacción empieza por Materiales y métodos, porque es lo que el investigado
 
 ## Evaluación
 
-| Criterio | Peso |
-|---|---|
-| Asistencia y participación activa | 20 % |
-| Productos de los talleres 1 a 7 y trabajos autónomos | 30 % |
-| Presentación del trabajo final | 20 % |
-| Trabajo final: manuscrito, cover letter y respuesta a revisores | 30 % |
+| Componente | Peso | Cómo se obtiene |
+|---|---|---|
+| Trabajo | 80 % | Rúbrica de 100 puntos: manuscrito, documentos de envío, avances y exposición |
+| Cuestionarios | 20 % | Promedio de los cuatro repasos y el examen de salida |
 
-La ponderación es una propuesta y rige cuando el Programa la valide. Para aprobar se necesita asistir al menos a 4 de las 5 sesiones. Los cuestionarios no llevan nota: sirven para repasar y para registrar la asistencia.
+: {tbl-colwidths="[20,12,68]"}
+
+La nota va de 0 a 20. El examen de entrada es diagnóstico y no suma. Un cuestionario sin responder vale 0. Para aprobar se necesita, además, asistir al menos a 4 de las 5 sesiones. La ponderación rige cuando el Programa la valide.
+
+Vea la [rúbrica completa](evaluacion.qmd).
 
 ## Uso de inteligencia artificial
 

@@ -1,0 +1,317 @@
+---
+title: "Sílabo"
+description: "Revisión y Edición de Artículos Científicos en Inglés con Cuartiles Q1 y Q2"
+toc: true
+toc-depth: 2
+body-classes: leccion
+---
+
+## Datos generales
+
+| Dato | Detalle |
+|---|---|
+| Entidad ejecutora | Universidad Nacional del Santa (UNS), Escuela de Posgrado |
+| Proyecto | Programa Doctoral en Ingeniería Agroindustrial, Mención Transformación Avanzada de Granos y Tubérculos Andinos |
+| Participantes | Hasta 23 estudiantes y/o profesionales de la Segunda Promoción del Programa Doctoral |
+| Modalidad | Mixta: presencial con apoyo de medios virtuales. Enfoque teórico-práctico con 9 talleres aplicados en 5 sesiones presenciales (30 horas académicas); los medios virtuales se usan para los materiales, los cuestionarios y las entregas |
+| Duración | 5 sesiones de 6 horas académicas cada una (30 horas académicas), una por día. La Sesión 2, dedicada a la redacción de cada sección del manuscrito, es adicional. |
+| Fechas | Del lunes 04/01/2027 al viernes 08/01/2027. Sesión 1, lunes 04; Sesión 2 (adicional), martes 05; Sesión 3, miércoles 06; Sesión 4, jueves 07; Sesión 5, viernes 08. Todas presenciales |
+| Horario | 08:30 a 13:30 h (6 horas académicas de 45 minutos, con un receso de 30 minutos, de 15 en la Sesión 4). Entre sesiones, los participantes desarrollan trabajo autónomo |
+| Lugar | Escuela de Posgrado UNS, Campus I, Av. Universitaria s/n, Nuevo Chimbote, Áncash |
+| Medios virtuales de apoyo | Página web del curso (https://esaldana1.github.io/cursos/taller-q1-q2), con lecciones, asistencia, preguntas y entrega de trabajos. Se ingresa con el correo institucional |
+| Texto base | McClements, D. J., McClements, J., & Farrell McClements, I. (2024). How to be a successful scientist: A guide for graduate students, postdocs, and professors. Springer. Los capítulos se indican en cada sesión |
+
+: {tbl-colwidths="[24,76]"}
+
+## Sumilla
+
+El curso taller es de naturaleza teórico-práctica y tiene como propósito fortalecer las competencias de los doctorandos en la revisión, corrección, edición y preparación de artículos científicos redactados en inglés para su envío a revistas indexadas en los cuartiles Q1 y Q2. Comprende cinco unidades temáticas: (1) estructura y estándares de los artículos científicos, método científico y selección de la revista objetivo; (2) redacción de cada sección del manuscrito; (3) redacción científica en inglés con precisión, claridad y estilo, y revisión asistida con herramientas e IA; (4) revisión técnica, de datos, de figuras y de impacto; y (5) simulación de envío, presentación de trabajos finales y proyección profesional. El texto base es How to be a successful scientist (McClements, McClements y Farrell McClements, 2024), cuyos trece capítulos se distribuyen entre las sesiones. Cada participante trabaja de forma progresiva sobre un manuscrito propio, real o en desarrollo, que se revisa y mejora en nueve talleres a lo largo de las cinco sesiones.
+
+## Objetivos
+
+### Objetivo general
+
+Fortalecer las competencias de los doctorandos para revisar, editar y preparar artículos científicos en inglés con los estándares de calidad exigidos por revistas indexadas en los cuartiles Q1 y Q2, hasta la simulación de su envío.
+
+### Objetivos específicos
+
+- Organizar la tesis en artículos, justificar el diseño experimental del primer artículo, reconocer la estructura IMRaD y los estándares editoriales, y seleccionar una revista objetivo coherente con el alcance del manuscrito (Sesión 1).
+- Redactar los Materiales y métodos, los Resultados, la Discusión, la Introducción y las Conclusiones del manuscrito propio con un artículo Q1 como modelo (Sesión 2).
+- Aplicar criterios de precisión, claridad, cohesión y estilo en la redacción científica en inglés y revisar el manuscrito con herramientas digitales e IA generativa, con uso ético (Sesión 3).
+- Mejorar el título, el resumen, las palabras clave y la declaración de novedad, reportar los datos con la estadística adecuada, elaborar figuras propias desde el boceto a mano hasta BioRender o SiliCoDraw y aplicar la retroalimentación individual y de pares (Sesión 4).
+- Simular el proceso de envío y de respuesta a revisores en una revista Q1 o Q2, presentar el manuscrito mejorado ante el grupo y planificar su difusión (Sesión 5).
+
+## Metodología
+
+El curso se desarrolla de forma presencial, con apoyo de medios virtuales y con un enfoque teórico-práctico basado en exposiciones dialogadas, análisis de casos de artículos publicados en revistas Q1 y Q2, revisión de manuscritos de los participantes, ejercicios aplicados y retroalimentación individual y entre pares. El curso se dicta en cinco sesiones de 6 horas académicas, una por día, del lunes 04/01/2027 al viernes 08/01/2027, que incluyen una sesión adicional de redacción el martes 05/01/2027. Cada sesión combina bloques de enseñanza, ejemplo y ejercicio con bloques de taller; en las Sesiones 4 y 5 los bloques de taller se unen para la retroalimentación individual y la presentación de los trabajos finales. Los contenidos se apoyan en el libro base de McClements et al. (2024), cuyos capítulos se indican en cada sesión.
+
+- **Talleres.** Son nueve (uno en la Sesión 1 y dos en cada una de las demás) y en ellos cada participante aplica los contenidos a su propio manuscrito. Cada taller cierra con un producto verificable.
+- **Evaluación formativa.** La Sesión 1 empieza con un examen de entrada de 15 preguntas sobre los contenidos de todo el curso; las Sesiones 2 a 5 empiezan con un cuestionario de repaso de 5 preguntas sobre la sesión anterior, cuyas respuestas se comentan de inmediato; y la Sesión 5 cierra con un examen de salida que repite las preguntas del examen de entrada para estimar el avance de cada participante y del grupo. Los cuestionarios se abren en la página web del curso después de marcar la asistencia, solo los de la sesión del día. Cada participante recibe las preguntas y sus alternativas en orden aleatorio y, apenas envía sus respuestas, ve sus aciertos y, en los repasos y el examen de salida, la respuesta correcta con su explicación. El examen de entrada es diagnóstico; los demás forman el 20 % de la nota.
+- **Desarrollo de las sesiones.** Las cinco sesiones son presenciales. Las Sesiones 1, 2 y 3 cubren la base teórica, la redacción de cada sección y la revisión del inglés: los bloques teóricos se dictan en plenaria con proyección y los talleres se desarrollan en grupos de trabajo sobre documentos compartidos, con el consultor rotando entre grupos. El consultor prepara la ficha individual de retroalimentación a partir del borrador enviado el 03/01/2027 y de las secciones entregadas el 05/01/2027. La Sesión 4 se dedica a la revisión técnica, de datos y de figuras, y a la retroalimentación individual de cada participante. La Sesión 5 cierra el curso con la simulación de envío y la presentación de los trabajos finales. Los materiales se publican en la página web del curso. Entre sesiones, los participantes aplican lo trabajado y entregan por ese medio, en las fechas indicadas abajo, el avance de su manuscrito (trabajos autónomos), que el consultor revisa y comenta al inicio de la sesión siguiente. El trabajo autónomo no forma parte de las 30 horas académicas lectivas.
+- **Ajustes.** El desarrollo temático es referencial y podrá ajustarse según las necesidades académicas del programa.
+
+## Calendario de sesiones y talleres
+
+| Sesión | Fecha y horario | Unidad temática | Talleres | Horas acad. |
+|---|---|---|---|---|
+| Sesión 1 | Lun 04/01/2027, 08:30 a 13:30 h. Presencial | Estructura, estándares, método científico y revista objetivo | Taller 1. Selección de la revista objetivo con Scopus, SJR, SciVal y JCR | 6 |
+| Sesión 2 (adicional) | Mar 05/01/2027, 08:30 a 13:30 h. Presencial | Redacción de cada sección del manuscrito | Taller 2. Materiales y métodos, Resultados y Discusión / Taller 3. Introducción y Conclusiones | 6 |
+| Sesión 3 | Mié 06/01/2027, 08:30 a 13:30 h. Presencial | Redacción científica en inglés y revisión asistida con herramientas | Taller 4. Clínica de errores frecuentes y reescritura de la Introducción y la Discusión / Taller 5. Revisión asistida con herramientas digitales e IA, con uso ético | 6 |
+| Sesión 4 | Jue 07/01/2027, 08:30 a 13:30 h. Presencial | Revisión técnica, datos, figuras y retroalimentación individual | Taller 6. Título, resumen, figuras y declaración de novedad / Taller 7. Clínica de retroalimentación individual y revisión por pares con checklist | 6 |
+| Sesión 5 | Vie 08/01/2027, 08:30 a 13:30 h. Presencial | Simulación de envío, trabajos finales y proyección profesional | Taller 8. Cover letter, simulación de envío y respuesta a revisores / Taller 9. Presentación de trabajos finales con retroalimentación | 6 |
+| Total |  |  |  | 30 |
+
+## Desarrollo detallado por sesión
+
+Todas las sesiones son presenciales, en la Escuela de Posgrado UNS, y duran 6 horas académicas.
+
+### Sesión 1: Estructura, estándares, método científico y revista objetivo
+
+| Aspecto | Detalle |
+|---|---|
+| Fecha y horario | Lunes 4 de enero de 2027, 08:30 a 13:30 h |
+| Objetivo | Organizar la tesis en artículos, justificar el diseño experimental del primer artículo, reconocer la estructura IMRaD y los estándares editoriales, y seleccionar una revista objetivo coherente con el alcance del manuscrito. |
+| Contenidos | Formato IMRaD, tipos de artículos y orden de redacción<br>Integridad científica, retractaciones y conducta responsable<br>Habilidades del investigador y gestión del tiempo (matriz de Eisenhower)<br>Método científico: tipos de aporte y enfoques de caja negra, gris y blanca<br>La tesis por artículos, la revisión sistemática como punto de partida, el mapa bibliométrico con VOSviewer y cómo escribir una revisión<br>Enfoque centrado en el manuscrito y diseño experimental: repeticiones verdaderas y bloques<br>Guías de autores de revistas indexadas (Elsevier, Springer, Wiley, etc.)<br>Selección de la revista objetivo: alcance, cuartil, métricas (factor de impacto, JCI, CiteScore, SJR y SNIP), acceso abierto y revistas depredadoras |
+| Talleres | Taller 1. Selección de la revista objetivo con Scopus, SJR, SciVal y JCR |
+| Producto de la sesión | Mapa de la tesis en artículos, ficha y diseño experimental del primer artículo, ficha de revista objetivo (tres candidatas y primera opción justificada) y esquema IMRaD del manuscrito propio. |
+| Actividad previa | Enviar por la página web del curso, hasta el domingo 03/01/2027, 20:00 h, el borrador del manuscrito (completo o en desarrollo) en formato editable, para el diagnóstico inicial. Asistir a la sesión con laptop. |
+| Lecturas del libro base | McClements et al. (2024), cap. 1 (pp. 1–18), cap. 2 (pp. 19–48), cap. 3 (pp. 49–63) y cap. 7 (pp. 153–158); cap. 6, pp. 145–147 (artículos de revisión); cap. 10, pp. 217–219 (la tesis). |
+
+: {tbl-colwidths="[24,76]"}
+
+**Distribución horaria**
+
+| Hora | Bloque | Actividades y contenidos | Estrategia |
+|---|---|---|---|
+| 08:30 – 08:45 | Examen de entrada | Cuestionario diagnóstico de 15 preguntas sobre los contenidos de todo el curso, en la página web del curso. | Cuestionario en línea, individual |
+| 08:45 – 10:00 | Bloque 1. Teórico y aplicación | Presentación del curso, del sílabo y del diagnóstico. Habilidades del investigador y gestión del tiempo. Integridad, tipos de artículos, método científico y tesis por artículos. | Exposición dialogada en plenaria y encuesta diagnóstica en línea |
+| 10:00 – 10:30 | Receso |  |  |
+| 10:30 – 11:45 | Bloque 2. Diseño experimental | Enfoque centrado en el manuscrito, repetición verdadera, bloques y declaración del diseño. Actividades 1.1 a 1.3. | Ejemplos con granos andinos y actividad individual |
+| 11:45 – 13:30 | Bloque 3. Taller 1 | Guías de autores de Elsevier, Springer y Wiley. Selección de la revista con Scopus, SJR, SciVal y JCR: alcance, cuartil, factor de impacto, acceso abierto, APC y revistas depredadoras. Actividades 1.4 a 1.7. | Taller aplicado al manuscrito propio con proyección en aula |
+
+### Sesión 2 (adicional): Redacción de cada sección del manuscrito
+
+| Aspecto | Detalle |
+|---|---|
+| Fecha y horario | Martes 5 de enero de 2027, 08:30 a 13:30 h |
+| Objetivo | Redactar los Materiales y métodos, los Resultados, la Discusión, la Introducción y las Conclusiones del manuscrito propio con un artículo Q1 como modelo. |
+| Contenidos | Pregunta que responde cada sección, orden de redacción y organización de datos y archivos<br>Materiales y métodos reproducibles: reactivos, equipos, repeticiones, diseño y estadística; del cuaderno de laboratorio al texto<br>Resultados: jerarquía, tablas y figuras según la naturaleza de los datos, y leyendas autosuficientes<br>Discusión: hallazgo, mecanismo, evidencia y comparación; niveles de explicación con microestructura y modelos<br>Introducción: funciones, partes, siete elementos, tipos de brecha e hipótesis; citas, referencias, estilos, gestores e IA<br>Conclusiones: propósito, hallazgos, contexto, investigación futura y relevancia |
+| Talleres | Taller 2. Materiales y métodos, Resultados y Discusión<br>Taller 3. Introducción y Conclusiones |
+| Producto de la sesión | Materiales y métodos, Resultados, Discusión, Introducción y Conclusiones del manuscrito propio, entregadas por separado en la página web del curso. |
+| Actividad previa | Trabajo autónomo 1: enviar por la página web del curso, hasta el lunes 04/01/2027, 21:00 h, el mapa de la tesis, la ficha y el diseño del primer artículo, la ficha de la revista objetivo y el borrador actual del manuscrito. |
+| Lecturas del libro base | McClements et al. (2024), cap. 4 (pp. 65–80) y cap. 6 (pp. 115–145); cap. 5, pp. 106–112 (interpretación y gráficos). |
+
+: {tbl-colwidths="[24,76]"}
+
+**Distribución horaria**
+
+| Hora | Bloque | Actividades y contenidos | Estrategia |
+|---|---|---|---|
+| 08:30 – 08:40 | Repaso | Cuestionario de 5 preguntas sobre la Sesión 1 y comentario de las respuestas. | Cuestionario en línea y plenaria |
+| 08:40 – 08:50 | Apertura | Artículo base de la sesión, pregunta de cada sección, orden de redacción y organización de datos y archivos. | Exposición dialogada en plenaria |
+| 08:50 – 10:00 | Taller 2, parte 1 | Materiales y métodos: del laboratorio al texto, puntos de control y lista de verificación. Actividades 2.1 a 2.3. | Enseñanza, ejemplo, ejercicio en vivo, modelo del docente y redacción |
+| 10:00 – 10:30 | Receso |  |  |
+| 10:30 – 11:40 | Taller 2, parte 2 | Resultados y Discusión, con un artículo que une microestructura, modelo y mecanismo. Actividad 2.4. | Enseñanza, ejemplo, ejercicio en vivo, modelo del docente y redacción |
+| 11:40 – 13:00 | Taller 3 | Introducción: ejemplos, rompecabezas, citas y referencias. Conclusiones. Actividades 2.5 y 2.6. | Enseñanza, ejemplo, ejercicio en vivo, modelo del docente y redacción |
+| 13:00 – 13:30 | Cierre | Entregables por sección y plan de escritura. | Plenaria |
+
+### Sesión 3: Redacción científica en inglés y revisión asistida con herramientas
+
+| Aspecto | Detalle |
+|---|---|
+| Fecha y horario | Miércoles 6 de enero de 2027, 08:30 a 13:30 h |
+| Objetivo | Aplicar criterios de precisión, claridad, cohesión y estilo en la redacción científica en inglés y revisar el manuscrito con herramientas digitales e IA generativa, con uso ético. |
+| Contenidos | Estructura lógica de los párrafos científicos<br>Lenguaje académico: verbos, tiempos verbales y voz pasiva/activa según la sección<br>Errores comunes de traducción y cómo evitarlos: falsos cognados, calcos, artículos y preposiciones<br>Uso de conectores, cohesión y coherencia en inglés científico; narrativa Y, Pero, Por lo tanto<br>Herramientas para autoevaluación y corrección del manuscrito (Grammarly, Writefull, ChatGPT, etc.): modelo de cinco pasos, verificación y declaración<br>Técnicas para mejorar la fluidez y reducir repeticiones: concisión, frases de relleno y nominalizaciones<br>Paráfrasis, plagio y autoplagio |
+| Talleres | Taller 4. Clínica de errores frecuentes y reescritura de la Introducción y la Discusión<br>Taller 5. Revisión asistida con herramientas digitales e IA, con uso ético |
+| Producto de la sesión | Introducción y Discusión reescritas, registro personal de errores frecuentes y manuscrito completo revisado con herramientas de apoyo. |
+| Actividad previa | Trabajo autónomo 2: entregar por la página web del curso las cinco secciones redactadas en la Sesión 2, hasta el martes 05/01/2027, 22:00 h. |
+| Lecturas del libro base | McClements et al. (2024), cap. 6, pp. 147–151 (consejos de redacción, voz, plagio e IA); Lingard et al. (2023) y la guía europea de uso responsable de la IA en investigación (2026). |
+
+: {tbl-colwidths="[24,76]"}
+
+**Distribución horaria**
+
+| Hora | Bloque | Actividades y contenidos | Estrategia |
+|---|---|---|---|
+| 08:30 – 08:45 | Repaso | Cuestionario de 5 preguntas sobre la Sesión 2 y comentario de las respuestas. | Cuestionario en línea y plenaria |
+| 08:45 – 10:00 | Bloque 1. Claridad y estilo | Glosario, lector de la revista, párrafo, conectores, cohesión y coherencia, concisión, nominalizaciones, tiempos verbales y voz. Ejercicios 1 y 2, actividades 3.1 a 3.3. | Exposición en plenaria con ejemplos de artículos Q1 |
+| 10:00 – 10:30 | Receso |  |  |
+| 10:30 – 12:00 | Bloque 2. Taller 4 | Falsos cognados y errores de hispanohablantes, movimientos de la Introducción, narrativa, paráfrasis y Discusión. Ejercicio 3, actividades 3.4 a 3.7. | Reescritura y revisión entre pares en grupos de trabajo |
+| 12:00 – 13:30 | Bloque 3. Taller 5 | Herramientas e IA generativa: modelo de cinco pasos, verificación, riesgos, privacidad y declaración según las políticas editoriales. Actividades 3.8 y 3.9. | Demostración y ejercicios aplicados con proyección en aula |
+
+### Sesión 4: Revisión técnica, datos, figuras y retroalimentación individual
+
+| Aspecto | Detalle |
+|---|---|
+| Fecha y horario | Jueves 7 de enero de 2027, 08:30 a 13:30 h |
+| Objetivo | Mejorar el título, el resumen, las palabras clave y la declaración de novedad, reportar los datos con la estadística adecuada, elaborar figuras propias desde el boceto a mano hasta BioRender o SiliCoDraw y aplicar la retroalimentación individual y de pares. |
+| Contenidos | Mejora de títulos, resúmenes, highlights y palabras clave<br>Evaluación del nivel de novedad y aportes frente al estado del arte<br>Análisis y presentación de datos: repeticiones, DE, EE, IC, CV, fuentes y propagación de errores, cifras significativas, ANOVA, correlación, regresión, modelos y análisis multivariado<br>Figuras y resumen gráfico: tipo de gráfico y color accesible; proceso en tres etapas, con la idea dibujada a mano, la crítica del boceto con IA y la figura final en BioRender o en SiliCoDraw, una alternativa gratuita; comparación de ambas con la IA; criterios para distinguir una figura burda de una cuidada, y declaración del uso de IA<br>Corrección de manuscritos reales o en desarrollo por los participantes<br>Aplicación de checklist de calidad y revisión por pares |
+| Talleres | Taller 6. Título, resumen, figuras y declaración de novedad<br>Taller 7. Clínica de retroalimentación individual y revisión por pares con checklist |
+| Producto de la sesión | Ficha individual de retroalimentación del consultor, plan de corrección, checklist de calidad aplicado por un par, y título, resumen, highlights, palabras clave, boceto del resumen gráfico corregido y declaración de novedad mejorados. |
+| Actividad previa | Trabajo autónomo 3: enviar por la página web del curso, hasta el miércoles 06/01/2027, 21:00 h, el manuscrito completo con las mejoras de las Sesiones 2 y 3. |
+| Lecturas del libro base | McClements et al. (2024), cap. 5 (pp. 81–114), cap. 6 (pp. 121–128) y cap. 7 (pp. 158–160). |
+
+: {tbl-colwidths="[24,76]"}
+
+**Distribución horaria**
+
+| Hora | Bloque | Actividades y contenidos | Estrategia |
+|---|---|---|---|
+| 08:30 – 08:45 | Repaso | Cuestionario de 5 preguntas sobre la Sesión 3 y comentario de las respuestas. | Cuestionario en línea y comentario en aula |
+| 08:45 – 10:00 | Bloque 1. Título, resumen y novedad | Hallazgos comunes de la revisión de los manuscritos. Título, resumen en cinco movimientos, highlights, palabras clave y novedad. Ejercicios 1 y 2, actividades 4.1 y 4.2. | Exposición dialogada con ejemplos de los propios manuscritos |
+| 10:00 – 10:15 | Receso |  |  |
+| 10:15 – 11:15 | Bloque 2. Datos y figuras | Estadística y presentación de datos, tipos de gráfico, y figuras del boceto a mano a BioRender o SiliCoDraw con apoyo de IA. Ejercicios 3 y 4, actividad 4.3. | Exposición con ejemplos de artículos Q1 |
+| 11:15 – 13:30 | Bloque 3. Talleres 6 y 7 | Clínica de retroalimentación: reunión individual de unos 7 minutos con cada participante, en el orden publicado. En paralelo, el resto trabaja en las actividades 4.4 a 4.7 y aplica el checklist de calidad al manuscrito de un compañero. | Asesoría individual y trabajo simultáneo en pares |
+
+### Sesión 5: Simulación de envío, trabajos finales y proyección profesional
+
+| Aspecto | Detalle |
+|---|---|
+| Fecha y horario | Viernes 8 de enero de 2027, 08:30 a 13:30 h |
+| Objetivo | Simular el proceso de envío y de respuesta a revisores en una revista Q1 o Q2, presentar el manuscrito mejorado ante el grupo y planificar su difusión. |
+| Contenidos | Preparación de carta de presentación (cover letter), declaraciones, autoría (criterios del ICMJE y CRediT), firma científica, afiliación y revisores sugeridos<br>Disponibilidad de datos, plataformas de envío, simulación del envío a una revista Q1 o Q2 y gestión de revisiones: respuesta a revisores y versión corregida<br>Presentación y defensa del manuscrito mejorado: narrativa, diseño de diapositivas y respuesta a preguntas<br>Después de la aceptación: pruebas de imprenta, difusión, congresos, póster y networking<br>Del artículo a la propuesta de financiamiento y al currículum |
+| Talleres | Taller 8. Cover letter, simulación de envío y respuesta a revisores<br>Taller 9. Presentación de trabajos finales con retroalimentación |
+| Producto de la sesión | Lista de verificación previa al envío, cover letter, declaraciones, carta de respuesta a revisores simulada, presentación del manuscrito mejorado y plan de envío. |
+| Actividad previa | Trabajo autónomo 4: enviar por la página web del curso, hasta el jueves 07/01/2027, 21:00 h, el manuscrito con el plan de corrección aplicado, el resumen gráfico, el borrador de la cover letter y una presentación de 5 minutos (máximo 4 diapositivas). |
+| Lecturas del libro base | McClements et al. (2024), cap. 7 (pp. 153–171), cap. 8 (pp. 173–192), cap. 9 (pp. 193–216), cap. 10 (p. 234), cap. 11 (pp. 239–261), cap. 12 (pp. 263–276) y cap. 13 (pp. 277–279). |
+
+: {tbl-colwidths="[24,76]"}
+
+**Distribución horaria**
+
+| Hora | Bloque | Actividades y contenidos | Estrategia |
+|---|---|---|---|
+| 08:30 – 08:45 | Repaso | Cuestionario de 5 preguntas sobre la Sesión 4 y comentario de las respuestas. | Cuestionario en línea y plenaria |
+| 08:45 – 10:00 | Bloque 1. Taller 8 | Proceso editorial y decisiones. Verificación previa al envío, cover letter, autoría y declaraciones, revisores sugeridos y respuesta a revisores. Actividades 5.1 a 5.4. | Simulación con proyección en aula |
+| 10:00 – 10:30 | Receso |  |  |
+| 10:30 – 12:45 | Bloque 2. Taller 9 | Presentación de cada participante (5 minutos) con 2 minutos de retroalimentación, evaluación de pares y plan de envío. Actividades 5.5 a 5.7. | Exposiciones en plenaria con rúbrica |
+| 12:45 – 13:30 | Cierre | Difusión del artículo, congresos, póster, networking, del artículo al proyecto y al currículum, y diez consejos. Examen de salida (las mismas 15 preguntas del examen de entrada), encuesta de satisfacción y cierre del curso. | Exposición dialogada en plenaria |
+
+## Trabajo autónomo entre sesiones
+
+Las entregas se realizan en la página web del curso, a la que se ingresa con el correo institucional. El trabajo autónomo se desarrolla entre sesiones y el consultor comenta los hallazgos principales en la sesión siguiente. Antes de cada sesión se recomienda leer los capítulos del libro base.
+
+| Actividad | Descripción | Fecha límite | Se revisa en |
+|---|---|---|---|
+| Diagnóstico inicial | Envío del borrador del manuscrito (completo o en desarrollo) en formato editable. | Domingo 03/01/2027, 20:00 h | Sesión 1 |
+| Trabajo autónomo 1 | Mapa de la tesis y ficha del primer artículo, diseño experimental, ficha de la revista objetivo y borrador actual del manuscrito (actividades 1.1 a 1.7). Plantilla P1. | Lunes 04/01/2027, 21:00 h | Sesión 2 |
+| Trabajo autónomo 2 | Cinco secciones redactadas, cada una en un archivo o desde la plantilla en línea: Materiales y métodos, Resultados, Discusión, Introducción y Conclusiones. Plantilla P2. | Martes 05/01/2027, 22:00 h | Sesión 3 |
+| Trabajo autónomo 3 | Manuscrito completo con la Introducción y la Discusión reescritas y revisado con herramientas e IA, con el registro de errores y la declaración de uso de IA. Es la versión que se trabaja en la reunión individual. Plantillas P2 y P3. | Miércoles 06/01/2027, 21:00 h | Sesión 4 (ficha individual) |
+| Trabajo autónomo 4 | Manuscrito con el plan de corrección aplicado, resumen gráfico final con la foto de su boceto, borrador de cover letter y presentación de 5 minutos (máximo 4 diapositivas). Plantillas P4, P5, P7 y P8. | Jueves 07/01/2027, 21:00 h | Sesión 5 |
+| Trabajo final | Manuscrito final editado, checklist de calidad, cover letter y carta de respuesta a revisores simulada. Plantillas P2, P5, P6 y P7. | Domingo 10/01/2027, 20:00 h | Evaluación final |
+
+## Evaluación y certificación
+
+La nota va de 0 a 20 y tiene dos componentes: el trabajo y los cuestionarios que se responden al marcar la asistencia. La asistencia mínima es requisito de aprobación.
+
+| Componente | Instrumento | Peso |
+|---|---|---|
+| Trabajo: manuscrito final, documentos de envío, avances y exposición | Rúbrica de 100 puntos (tabla siguiente) | 80 % |
+| Cuestionarios: cuatro repasos y examen de salida | Promedio de los aciertos, de 0 a 100. El examen de entrada es diagnóstico y no suma | 20 % |
+
+: {tbl-colwidths="[42,46,12]"}
+
+Rúbrica del trabajo. Niveles: Logrado 100 %, En proceso 60 %, Inicial 30 %, No presentado 0 %. Puntaje de cada criterio = puntos × nivel. Nota = (80 × trabajo + 20 × cuestionarios) ÷ 500.
+
+| Criterio | Qué se espera (nivel Logrado) | Puntos |
+|---|---|---|
+| Avances y mejora del manuscrito | Entregó los trabajos 1 a 4 a tiempo y el manuscrito final muestra los cambios pedidos en la ficha individual. | 10 |
+| Título, resumen y novedad | Título claro; resumen con los cinco movimientos y al menos dos datos; la novedad está sustentada con literatura. | 10 |
+| Introducción | Contexto con cifras, antecedentes agrupados por hallazgo, brecha precisa, objetivo medible e hipótesis contrastable. | 10 |
+| Materiales y métodos | Otro laboratorio podría repetir el estudio: materiales, equipos, condiciones, métodos citados, unidad experimental, repeticiones y estadística. | 15 |
+| Resultados, tablas y figuras | Hallazgos en orden, con datos y estadística correcta; cada figura comunica una idea, tiene unidades, n, tipo de barra y leyenda completa. | 15 |
+| Discusión y conclusiones | Explica el mecanismo con prudencia, compara con literatura reciente, declara limitaciones y responde al objetivo sin exagerar. | 15 |
+| Inglés, estilo y normas de la revista | Texto claro y conciso, tiempos verbales correctos, citas completas y verificadas, formato de la guía y uso de IA declarado. | 10 |
+| Documentos de envío | Cover letter dirigida al editor con aporte y pertinencia, checklist completo y respuesta a los revisores con evidencia y ubicación de cada cambio. | 10 |
+| Exposición final | Presenta brecha, aporte y cambios en 5 minutos, con diapositivas claras, y responde las preguntas con evidencia. | 5 |
+
+: {tbl-colwidths="[27,62,11]"}
+
+- **Requisito de aprobación.** Asistencia mínima del 75 % (al menos 4 de las 5 sesiones).
+- **Control de asistencia.** Registro firmado en cada una de las cinco sesiones. Cada participante marca además su asistencia en la página web del curso, con su correo institucional y el código que se da en clase; en ese momento se abren las preguntas del día.
+- **Cuestionarios.** Los cuatro repasos y el examen de salida forman el 20 % de la nota; cuenta el primer envío y uno sin responder vale 0. La diferencia entre el examen de salida y el de entrada se informa como indicador de aprendizaje del grupo.
+- **Certificación.** La entidad otorgará constancia o certificado a los participantes que cumplan los requisitos establecidos.
+
+## Materiales y recursos
+
+- Presentaciones por sesión (diapositivas editables), con la fuente y las páginas del libro base en cada diapositiva que lo usa.
+- **Libro base.** McClements et al. (2024), How to be a successful scientist (Springer), con lecturas por sesión y la correspondencia de la tabla siguiente.
+- Guía de trabajo y ejercicios para cada uno de los 9 talleres.
+- Selección de artículos modelo publicados en revistas Q1 y Q2 del área.
+- Guías de autores de revistas objetivo (Elsevier, Springer, Wiley, entre otras).
+- **Plantillas para los trabajos.** P1 Planificación del artículo y revista objetivo; P2 Manuscrito en inglés; P3 Revisión del inglés y uso de IA; P4 Título, resumen, figuras y resumen gráfico; P5 Cover letter, declaraciones y plan de envío; P6 Respuesta a revisores; P7 Checklist de calidad, revisión por pares y plan de corrección; P8 Presentación de 5 minutos.
+- **Herramientas digitales.** Scopus, SJR, SciVal, Journal Citation Reports, VOSviewer, repositorios de datos (Mendeley Data, Zenodo), gestores de referencias (Mendeley, Zotero o EndNote), Grammarly, Writefull, asistentes de IA, BioRender y SiliCoDraw.
+- **Página web del curso.** Lecciones por sesión, asistencia, cuestionarios formativos, plantilla del manuscrito y entrega de trabajos con su rúbrica.
+- Aula con proyector, computadora e internet; se recomienda que cada participante asista con laptop.
+- Documentos compartidos para la edición colaborativa (Google Docs o Word en línea).
+
+Correspondencia del libro base con las sesiones del curso:
+
+| Capítulo | Dónde se trabaja en el curso | Sesión | Páginas |
+|---|---|---|---|
+| 1. Inicio del doctorado | Autoevaluación de habilidades, gestión del tiempo con la matriz de Eisenhower y diez consejos | 1 y 5 | pp. 1–18 |
+| 2. El método científico | Método, pioneros, tipos de aporte, enfoques de caja negra, gris y blanca; niveles de explicación en la Discusión | 1 y 2 | pp. 19–48 |
+| 3. Planificación centrada en el manuscrito | Por qué publicar, índice h, ficha del artículo (tabla 3.1), tipos de publicación, citas y retrasos | 1 | pp. 49–63 |
+| 4. Práctica de investigación | Cinco pasos del estudio, POE, cuaderno de laboratorio, respaldo, experimentos preliminares y puntos de control | 2 | pp. 65–80 |
+| 5. Análisis de datos | Repeticiones, DE, EE, IC, CV, ANOVA, fuentes y propagación de errores, prueba Q, cifras significativas, regresión, modelos, correlación y tipos de gráfico | 4 y 2 | pp. 81–114 |
+| 6. Redacción del manuscrito | Organización de datos, orden de redacción, cada sección, citas y gestores, artículos de revisión, estilo, concisión, voz, narrativa y plagio | 2, 3 y 4 | pp. 115–152 |
+| 7. Envío y revisión | Revista, factor de impacto, acceso abierto y revistas depredadoras; envío, cover letter, resumen gráfico, CRediT, revisores, respuesta, pruebas y difusión | 1, 4 y 5 | pp. 153–171 |
+| 8. Congresos y networking | Resumen para congreso, modalidad de presentación y presentación de 30 segundos | 5 | pp. 173–192 |
+| 9. Charlas y pósteres | Narrativa Y, Pero, Por lo tanto; curva de atención, diseño de diapositivas y póster | 5 y 3 | pp. 193–216 |
+| 10. La tesis | Tesis por artículos y respuesta a preguntas | 1 y 5 | pp. 217–237 |
+| 11. Financiamiento | Del artículo a la propuesta de financiamiento | 5 | pp. 239–261 |
+| 12. Currículum | Secciones del currículum académico | 5 | pp. 263–276 |
+| 13. Consejos finales | Diez consejos para ser un investigador exitoso | 5 | pp. 277–279 |
+
+## Referencias bibliográficas
+
+American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7.ª ed.). <https://doi.org/10.1037/0000165-000>
+
+Cargill, M., & O’Connor, P. (2021). Writing scientific research articles: Strategy and steps (3rd ed.). Wiley-Blackwell.
+
+Carlsson, A. D. (2026). *SiliCoDraw* [Programa de computadora]. GitHub. <https://github.com/Alex-D-C/SiliCoDraw>
+
+Committee on Publication Ethics (COPE). (2023). Authorship and AI tools: COPE position statement. <https://publicationethics.org>
+
+Condezo Hoyos, L. A. (2026). *Redacción de artículos científicos para revistas de alto impacto* [Presentación de curso]. Genially. <https://view.genially.com/6b00793dc095d2dd5b97d403>
+
+Cumming, G., Fidler, F., & Vaux, D. L. (2007). Error bars in experimental biology. *Journal of Cell Biology, 177*(1), 7–11. <https://doi.org/10.1083/jcb.200611141>
+
+Day, R. A. (2005). *Cómo escribir y publicar trabajos científicos* (3.ª ed.). Organización Panamericana de la Salud.
+
+European Commission, ERA Forum. (2026). *Living guidelines on the responsible use of generative AI in research* (4.ª versión, 15 de octubre de 2026). <https://research-and-innovation.ec.europa.eu/document/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en>
+
+Gastel, B., & Day, R. A. (2022). How to write and publish a scientific paper (9th ed.). Cambridge University Press.
+
+Glasman-Deal, H. (2020). Science research writing for native and non-native speakers of English (2nd ed.). World Scientific.
+
+Granato, D., Calado, V. M. A., & Jarvis, B. (2014). Observations on the use of statistical methods in Food Science and Technology. *Food Research International, 55*, 137–149. <https://doi.org/10.1016/j.foodres.2013.10.024>
+
+International Committee of Medical Journal Editors. (2026). *Defining the role of authors and contributors*. <https://www.icmje.org/recommendations/>
+
+Lingard, L., Chandritilake, M., de Heer, M., Klasen, J., Maulina, F., Olmos-Vega, F., & St-Onge, C. (2023). Will ChatGPT's free language editing service level the playing field in science communication? Insights from a collaborative project with non-native English scholars. *Perspectives on Medical Education, 12*(1), 565–574. <https://doi.org/10.5334/pme.1246>
+
+McClements, D. J., McClements, J., & Farrell McClements, I. (2024). *How to be a successful scientist: A guide for graduate students, postdocs, and professors*. Springer. <https://doi.org/10.1007/978-3-031-51402-9>
+
+Miano, A. C., da Costa Pereira, J., Miatelo, B., & Augusto, P. E. D. (2017). Ultrasound assisted acidification of model foods: Kinetics and impact on structure and viscoelastic properties. *Food Research International, 100*(Pt 1), 468–476. <https://doi.org/10.1016/j.foodres.2017.07.045>
+
+Nunes, C. A., Alvarenga, V. O., de Souza Sant'Ana, A., Santos, J. S., & Granato, D. (2015). The use of statistical software in food science and technology: Advantages, limitations and misuses. *Food Research International, 75*, 270–280. <https://doi.org/10.1016/j.foodres.2015.06.011>
+
+Renard, C. M. G. C. (2021). Good practices for data presentation in LWT-Food Science and Technology. *LWT, 139*, 110578. <https://doi.org/10.1016/j.lwt.2020.110578>
+
+Selani, M. M., Shirado, G. A. N., Margiotta, G. B., Saldaña, E., Spada, F. P., Piedade, S. M. S., Contreras-Castillo, C. J., & Canniatti-Brazaca, S. G. (2016). Effects of pineapple byproduct and canola oil as fat replacers on physicochemical and sensory qualities of low-fat beef burger. *Meat Science, 112*, 69–76.
+
+Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students: Essential tasks and skills (3rd ed.). University of Michigan Press.
+
+van Eck, N. J., & Waltman, L. (2010). Software survey: VOSviewer, a computer program for bibliometric mapping. *Scientometrics, 84*(2), 523–538. <https://doi.org/10.1007/s11192-009-0146-3>
+
+Wallwork, A. (2016). English for writing research papers (2nd ed.). Springer.
+
+Weissgerber, T. L., Milic, N. M., Winham, S. J., & Garovic, V. D. (2015). Beyond bar and line graphs: Time for a new data presentation paradigm. *PLoS Biology, 13*(4), e1002128. <https://doi.org/10.1371/journal.pbio.1002128>
+
+Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. *Scientific Data, 3*(1), 160018. <https://doi.org/10.1038/sdata.2016.18>
+
+
+```{=html}
+<script src="../../estilos/lecciones.js"></script>
+```

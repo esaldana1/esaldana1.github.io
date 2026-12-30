@@ -1,13 +1,12 @@
 ---
 title: "Valoración de la sesión"
 toc: false
-include-in-header:
-  text: '<meta name="robots" content="noindex">'
 ---
 
-Complétela al cierre. Si hoy no respondió las preguntas del día, este formulario también registra su asistencia.
+Complétela al cierre de cada sesión, en dos minutos. Si hoy no pudo marcar su asistencia al inicio, aquí también queda registrada.
 
 ```{=html}
-<div class="aplicativo" data-url="{{< var aplicativo >}}" data-pagina="asistencia" data-titulo="Valoración de la sesión"></div>
-<script src="../../estilos/aplicativo.js"></script>
+<div data-participar="valoracion"></div>
+<script src="../../estilos/participar.js"></script>
 ```
+

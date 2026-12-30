@@ -1,0 +1,51 @@
+---
+title: "Evaluación"
+description: "Trabajo, 80 %. Cuestionarios, 20 %."
+toc: true
+body-classes: leccion
+---
+
+## Cómo se calcula la nota
+
+| Componente | Peso | Cómo se obtiene |
+|---|---|---|
+| Trabajo | 80 % | Rúbrica de 100 puntos, abajo |
+| Cuestionarios | 20 % | Promedio de los cuatro repasos y el examen de salida, de 0 a 100 |
+
+: {tbl-colwidths="[20,12,68]"}
+
+**Nota (0 a 20) = (80 × trabajo + 20 × cuestionarios) ÷ 500**
+
+Por ejemplo, con 85 en el trabajo y 70 en los cuestionarios, la nota es (80 × 85 + 20 × 70) ÷ 500 = 16,4.
+
+- El examen de entrada es diagnóstico: no suma.
+- Un cuestionario sin responder vale 0. Cuenta el primer envío.
+- Requisito para aprobar: asistir al menos a 4 de las 5 sesiones.
+
+## Rúbrica del trabajo
+
+Cada criterio se califica en uno de cuatro niveles. Puntaje = puntos del criterio × nivel alcanzado.
+
+| Criterio | Logrado, 100 % | En proceso, 60 % | Inicial, 30 % |
+|---|---|---|---|
+| **Avances y mejora del manuscrito**<br>10 puntos | Entregó los trabajos 1 a 4 a tiempo y el manuscrito final muestra los cambios pedidos en la ficha individual. | Entregó la mayoría de los avances o aplicó solo parte de los cambios. | Entregó pocos avances y casi no aplicó cambios. |
+| **Título, resumen y novedad**<br>10 puntos | Título claro; resumen con los cinco movimientos y al menos dos datos; la novedad está sustentada con literatura. | Falta un movimiento, los datos son escasos o la novedad se afirma sin sustento. | Título genérico, resumen sin datos y novedad ausente. |
+| **Introducción**<br>10 puntos | Contexto con cifras, antecedentes agrupados por hallazgo, brecha precisa, objetivo medible e hipótesis contrastable. | La brecha o el objetivo son imprecisos, o los antecedentes se listan autor por autor. | No se identifica la brecha o el objetivo no corresponde al estudio. |
+| **Materiales y métodos**<br>15 puntos | Otro laboratorio podría repetir el estudio: materiales, equipos, condiciones, métodos citados, unidad experimental, repeticiones y estadística. | Faltan algunas condiciones o el diseño no está declarado por completo. | No permite repetir el estudio o confunde repeticiones con mediciones repetidas. |
+| **Resultados, tablas y figuras**<br>15 puntos | Hallazgos en orden, con datos y estadística correcta; cada figura comunica una idea, tiene unidades, n, tipo de barra y leyenda completa. | Hallazgos claros, pero hay datos repetidos, leyendas incompletas o un tipo de gráfico inadecuado. | Describe tablas sin destacar hallazgos o la estadística es incorrecta. |
+| **Discusión y conclusiones**<br>15 puntos | Explica el mecanismo con prudencia, compara con literatura reciente, declara limitaciones y responde al objetivo sin exagerar. | Compara sin explicar el porqué, o las conclusiones repiten resultados. | Repite los resultados, sin explicación ni comparación. |
+| **Inglés, estilo y normas de la revista**<br>10 puntos | Texto claro y conciso, tiempos verbales correctos, citas completas y verificadas, formato de la guía y uso de IA declarado. | Errores que no impiden entender, o incumple algunos puntos de la guía. | Errores que impiden entender, citas sin verificar o uso de IA sin declarar. |
+| **Documentos de envío**<br>10 puntos | Cover letter dirigida al editor con aporte y pertinencia, checklist completo y respuesta a los revisores con evidencia y ubicación de cada cambio. | Falta un documento o las respuestas no indican dónde está el cambio. | Documentos genéricos o la mayoría ausentes. |
+| **Exposición final**<br>5 puntos | Presenta brecha, aporte y cambios en 5 minutos, con diapositivas claras, y responde las preguntas con evidencia. | Mensaje poco claro o se excede en el tiempo. | No comunica el aporte del estudio. |
+
+: {tbl-colwidths="[19,31,27,23]"}
+
+No presentado: 0 %.
+
+## Qué se entrega
+
+El [trabajo final](trabajos.qmd#final): manuscrito, checklist de calidad, cover letter y respuesta a revisores, hasta el domingo 10 de enero, 20:00 h. La exposición es el viernes 8 de enero. Los trabajos 1 a 4 reciben comentarios con su propia rúbrica y cuentan en el criterio de avances.
+
+```{=html}
+<script src="../../estilos/lecciones.js"></script>
+```

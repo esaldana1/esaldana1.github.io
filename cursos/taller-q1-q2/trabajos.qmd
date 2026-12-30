@@ -1,13 +1,185 @@
 ---
 title: "Cargar trabajos"
-toc: false
-include-in-header:
-  text: '<meta name="robots" content="noindex">'
+toc: true
 ---
 
-Suba un archivo de hasta 20 MB. Puede volver a entregar: se guarda como una versión nueva y se califica la última recibida dentro del plazo.
+Suba un archivo de hasta 20 MB. Puede volver a entregar: se guarda como una versión nueva y se califica la última recibida dentro del plazo. Las secciones del Trabajo 2 también se pueden escribir y entregar desde la [plantilla del manuscrito](manuscrito.qmd).
 
 ```{=html}
-<div class="aplicativo" data-url="{{< var aplicativo >}}" data-pagina="entregas" data-titulo="Cargar trabajos"></div>
-<script src="../../estilos/aplicativo.js"></script>
+<script type="application/json" id="datos-trabajos">[{"id": "DIAG", "titulo": "Diagnóstico: borrador del manuscrito", "limite": "2027-01-03T20:00:00-05:00", "cuando": "domingo 3 de enero, 20:00 h", "formatos": ["docx", "doc", "pdf"]}, {"id": "TA1", "titulo": "Trabajo 1: tesis, diseño y revista objetivo", "limite": "2027-01-04T21:00:00-05:00", "cuando": "lunes 4 de enero, 21:00 h", "formatos": ["docx", "pdf", "pptx", "xlsx", "zip"]}, {"id": "TA2-MYM", "titulo": "Trabajo 2: Materiales y métodos", "limite": "2027-01-05T22:00:00-05:00", "cuando": "martes 5 de enero, 22:00 h", "formatos": ["docx", "pdf"]}, {"id": "TA2-RES", "titulo": "Trabajo 2: Resultados", "limite": "2027-01-05T22:00:00-05:00", "cuando": "martes 5 de enero, 22:00 h", "formatos": ["docx", "pdf", "pptx", "xlsx"]}, {"id": "TA2-DIS", "titulo": "Trabajo 2: Discusión", "limite": "2027-01-05T22:00:00-05:00", "cuando": "martes 5 de enero, 22:00 h", "formatos": ["docx", "pdf"]}, {"id": "TA2-INT", "titulo": "Trabajo 2: Introducción", "limite": "2027-01-05T22:00:00-05:00", "cuando": "martes 5 de enero, 22:00 h", "formatos": ["docx", "pdf"]}, {"id": "TA2-CON", "titulo": "Trabajo 2: Conclusiones", "limite": "2027-01-05T22:00:00-05:00", "cuando": "martes 5 de enero, 22:00 h", "formatos": ["docx", "pdf"]}, {"id": "TA3", "titulo": "Trabajo 3: manuscrito revisado en inglés", "limite": "2027-01-06T21:00:00-05:00", "cuando": "miércoles 6 de enero, 21:00 h", "formatos": ["docx", "pdf", "zip"]}, {"id": "TA4", "titulo": "Trabajo 4: versión mejorada y presentación", "limite": "2027-01-07T21:00:00-05:00", "cuando": "jueves 7 de enero, 21:00 h", "formatos": ["docx", "pdf", "pptx", "png", "zip"]}, {"id": "FINAL", "titulo": "Trabajo final", "limite": "2027-01-10T20:00:00-05:00", "cuando": "domingo 10 de enero, 20:00 h", "formatos": ["docx", "pdf", "zip"]}]</script>
+<div data-participar="trabajos"></div>
+<script src="../../estilos/participar.js"></script>
 ```
+
+## Trabajos y fechas
+
+| Trabajo | Fecha límite | Formato |
+|---|---|---|
+| [Diagnóstico: borrador del manuscrito](#diag) | domingo 3 de enero, 20:00 h | docx, doc, pdf |
+| [Trabajo 1: tesis, diseño y revista objetivo](#ta1) | lunes 4 de enero, 21:00 h | docx, pdf, pptx, xlsx, zip |
+| [Trabajo 2: Materiales y métodos](#ta2-mym) | martes 5 de enero, 22:00 h | docx, pdf |
+| [Trabajo 2: Resultados](#ta2-res) | martes 5 de enero, 22:00 h | docx, pdf, pptx, xlsx |
+| [Trabajo 2: Discusión](#ta2-dis) | martes 5 de enero, 22:00 h | docx, pdf |
+| [Trabajo 2: Introducción](#ta2-int) | martes 5 de enero, 22:00 h | docx, pdf |
+| [Trabajo 2: Conclusiones](#ta2-con) | martes 5 de enero, 22:00 h | docx, pdf |
+| [Trabajo 3: manuscrito revisado en inglés](#ta3) | miércoles 6 de enero, 21:00 h | docx, pdf, zip |
+| [Trabajo 4: versión mejorada y presentación](#ta4) | jueves 7 de enero, 21:00 h | docx, pdf, pptx, png, zip |
+| [Trabajo final](#final) | domingo 10 de enero, 20:00 h | docx, pdf, zip |
+
+: {tbl-colwidths="[50,28,22]"}
+
+## Rúbricas
+
+Cada criterio se valora en cuatro niveles: Logrado 100 %, En proceso 60 %, Inicial 30 %, No presentado 0 %. El puntaje es el peso por el nivel alcanzado.
+
+### Diagnóstico: borrador del manuscrito {#diag}
+
+Borrador del manuscrito, completo o en desarrollo, en formato editable. No se califica: sirve para el diagnóstico inicial con la rúbrica validada de habilidades de investigación.
+
+**Fecha límite:** domingo 3 de enero, 20:00 h.
+
+No se califica: sirve para el diagnóstico inicial.
+
+### Trabajo 1: tesis, diseño y revista objetivo {#ta1}
+
+Mapa de la tesis y ficha del primer artículo, diseño experimental, ficha de la revista objetivo y borrador actual del manuscrito (actividades 1.1 a 1.7). Puede subir un archivo comprimido o un documento único.
+
+**Fecha límite:** lunes 4 de enero, 21:00 h.
+
+| Criterio | Qué se espera | Peso |
+|---|---|---|
+| Mapa de la tesis | Cada objetivo específico corresponde a un artículo, con su tipo y su orden de publicación. | 20 % |
+| Ficha del primer artículo | Título, objetivo, relevancia, novedad, hipótesis contrastable y 3 a 5 subsecciones con figuras bocetadas. | 30 % |
+| Diseño experimental | Unidad experimental, repeticiones verdaderas, bloques justificados y croquis aleatorizado. | 25 % |
+| Revista objetivo | Tres candidatas con alcance, cuartil, tiempos y APC; primera opción justificada y verificada. | 25 % |
+
+: {tbl-colwidths="[25,63,12]"}
+
+### Trabajo 2: Materiales y métodos {#ta2-mym}
+
+Materiales y métodos reproducibles: elaboración, análisis, diseño experimental y estadística (actividades 2.2 y 2.3).
+
+**Fecha límite:** martes 5 de enero, 22:00 h.
+
+| Criterio | Qué se espera | Peso |
+|---|---|---|
+| Materiales | Cada material con proveedor, ciudad, país y pureza o código. | 20 % |
+| Procedimientos | Pasos en orden, con cantidades, condiciones, tiempos y equipos (modelo y fabricante). | 30 % |
+| Métodos de análisis | Cada análisis con su método citado, indicando cuándo se realizó. | 20 % |
+| Diseño y estadística | Repeticiones, diseño, pruebas estadísticas, nivel de significancia y programa. | 20 % |
+| Redacción | Pasado, párrafos continuos, unidades del SI y terminología uniforme. | 10 % |
+
+: {tbl-colwidths="[25,63,12]"}
+
+### Trabajo 2: Resultados {#ta2-res}
+
+Al menos dos subsecciones de Resultados con sus tablas o figuras (actividad 2.4).
+
+**Fecha límite:** martes 5 de enero, 22:00 h.
+
+| Criterio | Qué se espera | Peso |
+|---|---|---|
+| Jerarquía | Cada subsección empieza por el hallazgo principal y sigue el orden de los objetivos. | 25 % |
+| Tablas y figuras | El tipo de tabla o gráfico corresponde a la naturaleza del dato, sin duplicar información. | 25 % |
+| Leyendas | Se entienden solas: indican n, tipo de barra de error y significado de las letras. | 20 % |
+| Estadística | Media ± DE o IC, letras o valores p correctos y cifras significativas adecuadas. | 20 % |
+| Redacción | Directa, en pasado, y remite a cada tabla o figura en presente. | 10 % |
+
+: {tbl-colwidths="[25,63,12]"}
+
+### Trabajo 2: Discusión {#ta2-dis}
+
+Un párrafo de Discusión por resultado: hallazgo, explicación, comparación e implicación (actividad 2.4).
+
+**Fecha límite:** martes 5 de enero, 22:00 h.
+
+| Criterio | Qué se espera | Peso |
+|---|---|---|
+| Estructura del párrafo | Cada párrafo inicia con el hallazgo en una oración temática. | 20 % |
+| Explicación | Mecanismo físico, químico o biológico apoyado en evidencia propia o citada. | 30 % |
+| Comparación | Contrasta con estudios previos y explica coincidencias y diferencias. | 25 % |
+| Implicaciones y limitaciones | Declara la relevancia práctica y las limitaciones del estudio. | 15 % |
+| Lenguaje prudente | La certeza de cada afirmación corresponde a la evidencia. | 10 % |
+
+: {tbl-colwidths="[25,63,12]"}
+
+### Trabajo 2: Introducción {#ta2-int}
+
+Introducción del manuscrito con sus partes, la brecha, el objetivo y la hipótesis (actividad 2.5).
+
+**Fecha límite:** martes 5 de enero, 22:00 h.
+
+| Criterio | Qué se espera | Peso |
+|---|---|---|
+| Realidad problemática | Contexto amplio con datos y citas que justifican la importancia del tema. | 20 % |
+| Marco teórico y antecedentes | Avanza de lo general a lo específico y resume lo que encontraron los estudios previos. | 20 % |
+| Brecha | Vacío de conocimiento preciso y verificable, que se deriva de los antecedentes. | 20 % |
+| Objetivo e hipótesis | El objetivo responde a la brecha y la hipótesis puede rechazarse con los datos. | 25 % |
+| Citas y referencias | Citas pertinentes, actuales y equilibradas, en el estilo de la revista. | 15 % |
+
+: {tbl-colwidths="[25,63,12]"}
+
+### Trabajo 2: Conclusiones {#ta2-con}
+
+Conclusiones: objetivo, detalles resaltantes y aplicación práctica (actividad 2.6).
+
+**Fecha límite:** martes 5 de enero, 22:00 h.
+
+| Criterio | Qué se espera | Peso |
+|---|---|---|
+| Respuesta al objetivo | Responde directamente al objetivo y a la hipótesis. | 35 % |
+| Hallazgos resaltantes | Uno o dos detalles relevantes, sin repetir las cifras de Resultados. | 25 % |
+| Aplicación práctica | Indica para qué sirve el hallazgo y a quién beneficia. | 25 % |
+| Investigación futura | Señala una limitación o la investigación que falta. | 15 % |
+
+: {tbl-colwidths="[25,63,12]"}
+
+### Trabajo 3: manuscrito revisado en inglés {#ta3}
+
+Manuscrito completo con la Introducción y la Discusión reescritas, registro de errores, tabla de cambios de la IA y declaración de uso de IA (actividades 3.4 y 3.9).
+
+**Fecha límite:** miércoles 6 de enero, 21:00 h.
+
+| Criterio | Qué se espera | Peso |
+|---|---|---|
+| Introducción y Discusión reescritas | Brecha y objetivo con movimientos retóricos; Discusión con hallazgo, explicación y comparación. | 30 % |
+| Corrección del inglés | Se corrigen los errores del registro personal: tiempos, artículos, preposiciones y falsos cognados. | 25 % |
+| Revisión con IA documentada | Tabla de cambios aceptados y rechazados, con la verificación de cada uno. | 25 % |
+| Declaración de uso de IA | Redactada según la política de la revista objetivo. | 20 % |
+
+: {tbl-colwidths="[25,63,12]"}
+
+### Trabajo 4: versión mejorada y presentación {#ta4}
+
+Manuscrito con el plan de corrección aplicado, resumen gráfico, borrador de cover letter y presentación de 5 minutos (máximo 4 diapositivas).
+
+**Fecha límite:** jueves 7 de enero, 21:00 h.
+
+| Criterio | Qué se espera | Peso |
+|---|---|---|
+| Plan de corrección aplicado | Atiende las observaciones de la ficha individual y del revisor par. | 30 % |
+| Resumen gráfico | Muestra el hallazgo central, es distinto de las figuras y cumple el formato de la revista. | 20 % |
+| Borrador de cover letter | Dirigida al editor, con aporte, ajuste al alcance y declaraciones. | 25 % |
+| Presentación de 5 minutos | Máximo 4 diapositivas: revista, brecha y aporte, cambios realizados y próximos pasos. | 25 % |
+
+: {tbl-colwidths="[25,63,12]"}
+
+### Trabajo final {#final}
+
+Manuscrito final editado según la guía de la revista, checklist de calidad, cover letter y carta de respuesta a revisores simulada. Con la exposición y los avances, forma el 80 % de la nota.
+
+**Fecha límite:** domingo 10 de enero, 20:00 h.
+
+| Criterio | Qué se espera | Peso |
+|---|---|---|
+| Avances y mejora del manuscrito | Entregó los trabajos 1 a 4 a tiempo y el manuscrito final muestra los cambios pedidos en la ficha individual. | 10 % |
+| Título, resumen y novedad | Título claro; resumen con los cinco movimientos y al menos dos datos; la novedad está sustentada con literatura. | 10 % |
+| Introducción | Contexto con cifras, antecedentes agrupados por hallazgo, brecha precisa, objetivo medible e hipótesis contrastable. | 10 % |
+| Materiales y métodos | Otro laboratorio podría repetir el estudio: materiales, equipos, condiciones, métodos citados, unidad experimental, repeticiones y estadística. | 15 % |
+| Resultados, tablas y figuras | Hallazgos en orden, con datos y estadística correcta; cada figura comunica una idea, tiene unidades, n, tipo de barra y leyenda completa. | 15 % |
+| Discusión y conclusiones | Explica el mecanismo con prudencia, compara con literatura reciente, declara limitaciones y responde al objetivo sin exagerar. | 15 % |
+| Inglés, estilo y normas de la revista | Texto claro y conciso, tiempos verbales correctos, citas completas y verificadas, formato de la guía y uso de IA declarado. | 10 % |
+| Documentos de envío | Cover letter dirigida al editor con aporte y pertinencia, checklist completo y respuesta a los revisores con evidencia y ubicación de cada cambio. | 10 % |
+| Exposición final | Presenta brecha, aporte y cambios en 5 minutos, con diapositivas claras, y responde las preguntas con evidencia. | 5 % |
+
+: {tbl-colwidths="[25,63,12]"}
