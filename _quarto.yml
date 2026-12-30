@@ -75,6 +75,7 @@ website:
             - cursos/taller-q1-q2/inscripcion.qmd
             - cursos/taller-q1-q2/asistencia.qmd
             - cursos/taller-q1-q2/trabajos.qmd
+            - cursos/taller-q1-q2/revisar.qmd
             - cursos/taller-q1-q2/manuscrito.qmd
             - cursos/taller-q1-q2/materiales.qmd
             - cursos/taller-q1-q2/valoracion.qmd
