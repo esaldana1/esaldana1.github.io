@@ -1,9 +1,13 @@
 ---
 title: "Sesión 1. Estructura, método científico y revista objetivo"
 description: "Lunes 4 de enero de 2027, de 08:30 a 13:30 h"
-toc: false
-include-in-header:
-  text: '<meta name="robots" content="noindex">'
+toc: true
+toc-depth: 2
+html-math-method: mathml
+body-classes: leccion
+execute:
+  echo: true
+  warning: false
 ---
 
 Organizar la tesis en artículos, justificar el diseño experimental del primero y elegir una revista adecuada para el manuscrito.
@@ -14,37 +18,206 @@ Organizar la tesis en artículos, justificar el diseño experimental del primero
 
 ## Antes de venir
 
-Suba el borrador de su manuscrito, completo o en desarrollo. Traiga su laptop.
+Complete [su ficha](../inscripcion.qmd) y suba el borrador de su manuscrito, completo o en desarrollo, hasta el domingo 3 de enero, 20:00 h. Traiga su laptop.
 
-## Qué se trabaja
+## Qué se lleva
 
-- Formato IMRaD, tipos de artículo y orden de redacción
-- Integridad científica y conducta responsable
-- Habilidades del investigador y gestión del tiempo
-- Método científico y tipos de aporte
-- Tesis por artículos, revisión sistemática y mapa bibliométrico
-- Diseño experimental: repeticiones verdaderas y bloques
-- Guías de autores de Elsevier, Springer y Wiley
-- Alcance, cuartil, métricas, acceso abierto y revistas depredadoras
+Mapa de la tesis, ficha y diseño del primer artículo, ficha de la revista objetivo y esquema del manuscrito.
 
-## Horario
+**Entrega:** Trabajo 1, hasta el lunes 4 de enero, 21:00 h.
 
+::: {.callout-note collapse="true" title="Horario de la sesión"}
 | Hora | Actividad |
 |---|---|
-| 08:30 | Examen de entrada, sin nota |
+| 08:30 | Examen de entrada, diagnóstico |
 | 08:45 | Presentación, integridad, método científico y tesis por artículos |
 | 10:00 | Receso |
 | 10:30 | Diseño experimental del primer artículo |
 | 11:45 | Taller 1. Selección de la revista objetivo con Scopus, SJR, SciVal y JCR |
 
 : {tbl-colwidths="[15,85]"}
+:::
 
-## Qué se lleva
+## 1.1 Por qué se rechazan y se retractan los artículos
 
-Mapa de la tesis, ficha y diseño del primer artículo, ficha de la revista objetivo y esquema del manuscrito.
+Un manuscrito compite por espacio y por la confianza del editor. En un análisis de 898 informes de rechazo, las causas más frecuentes del rechazo editorial fueron la falta de novedad y no ajustarse al alcance de la revista (Menon et al., 2022). Los revisores, en cambio, señalaron diseños inadecuados, métodos mal descritos y mala redacción. Las dos primeras causas se previenen antes de experimentar; las demás, con lo que se trabaja en este curso.
 
-**Entrega:** Trabajo 1, hasta el martes 5 de enero, 20:00 h.
+La confianza también se pierde después de publicar. En 2023 se retractaron más de 10 000 artículos, un récord (Van Noorden, 2023). La mayoría de las retractaciones no se debe a errores honestos.
 
-## Lecturas
+![Causas de 2047 retractaciones indexadas en PubMed. Datos de Fang et al. (2012); «Otras» se calculó por diferencia.](figuras/retractaciones.png){fig-alt="Barras: fraude 43,4 %, error 21,3 %, publicación duplicada 14,2 %, plagio 9,8 %, otras 11,3 %. La mala conducta suma 67,4 %"}
+
+Cuatro reglas evitan casi todos esos casos:
+
+- **Datos.** Nada se fabrica, se falsifica ni se omite para ajustar el resultado.
+- **Texto.** Toda idea ajena se parafrasea y se cita.
+- **Publicación.** Un mismo estudio no se publica dos veces.
+- **Autoría.** Firma solo quien hizo un aporte sustantivo.
+
+## 1.2 Tipos de artículo y orden de redacción
+
+| Tipo | Qué reporta | Extensión habitual |
+|---|---|---|
+| Artículo original | Un estudio experimental u observacional terminado | Hasta unas 6000 palabras |
+| Comunicación corta | Un solo hallazgo, novedoso y de interés inmediato | Hasta unas 3000 palabras |
+| Revisión narrativa | Un tema amplio, sin justificar cómo se eligieron los estudios | Más de 10 000 palabras |
+| Revisión sistemática | Un tema con búsqueda y criterios explícitos y reproducibles | Más de 10 000 palabras |
+| Metaanálisis | Un efecto global, combinando resultados cuantitativos | Variable |
+
+La extensión exacta la fija la guía de cada revista.
+
+El artículo original tiene forma de reloj de arena: se abre en lo general, se estrecha en lo que usted hizo y vuelve a abrirse en lo que significa. **Se lee de arriba abajo, pero no se escribe en ese orden.**
+
+![Forma del artículo y orden recomendado para escribirlo. Adaptado de McClements et al. (2024) y del taller de autores de D. Granato.](figuras/reloj.png){fig-alt="Reloj de arena con las secciones del artículo y, al lado, el orden de escritura: primero Métodos, luego Resultados, Discusión, Introducción y Conclusiones"}
+
+::: {.callout-tip collapse="true" title="Ejercicio. ¿Qué tipo de artículo corresponde?"}
+Olivia encontró que germinar cañihua por 48 h bajó las saponinas por debajo del umbral de amargor. Es un hallazgo puntual, novedoso y salió de un solo experimento.
+
+**Respuesta.** Una comunicación corta. Un original necesitaría más respuestas medidas o un mecanismo; una revisión no corresponde, porque hay datos propios.
+:::
+
+## 1.3 Del método científico al artículo
+
+Cada etapa de la investigación termina en una sección. Sirve verlo en un caso real: Santana et al. (2026) buscaron reducir la sal de hamburguesas de res.
+
+| Etapa | Dónde se escribe | En el caso |
+|---|---|---|
+| Pregunta | Introducción, último párrafo | ¿Sal micronizada y extracto de levadura permiten bajar 50 % la sal sin perder aceptación? |
+| Literatura | Introducción | Funciones de la sal, límites del KCl y dos estrategias prometedoras |
+| Hipótesis | Introducción | La combinación mantiene la percepción salada |
+| Experimento | Métodos | Cinco formulaciones, dos lotes en días distintos como bloques, 115 consumidores |
+| Análisis | Métodos | ANOVA con Tukey, modelo mixto para aceptación, Q de Cochran para CATA |
+| Resultado | Resultados | Entre 650 y 706 mg de sodio/100 g, frente a 1073 en el control; aceptación sin diferencias |
+| Contraste | Discusión | La sal micronizada sola no bastó; hizo falta el extracto |
+
+Observe que el resultado no confirma todo: también dice qué no funcionó, y de ahí sale la siguiente pregunta.
+
+### Tres maneras de explicar un sistema
+
+Una revista Q1 rara vez acepta un estudio que se queda en «A subió cuando aumentó B». La pregunta del revisor es por qué.
+
+![Tres enfoques aplicados a la dureza de una galleta. Ejemplos ilustrativos, a partir de McClements et al. (2024), cap. 2.](figuras/cajas.png){fig-alt="Caja negra con un signo de interrogación, caja gris con gránulos y fibras de la masa, y caja blanca con una curva ajustada"}
+
+- **Caja negra.** Relaciona entradas y salidas: correlación, superficie de respuesta o IA. Predice, pero no explica.
+- **Caja gris.** Interpreta la tendencia con principios físicos, químicos o biológicos y muestra evidencia.
+- **Caja blanca.** Describe el sistema con un modelo cuyos parámetros tienen significado.
+
+## 1.4 La tesis por artículos
+
+Cada objetivo específico se convierte en un artículo publicable. El primero suele ser la **revisión sistemática**, porque define la brecha que justifica los experimentos.
+
+En la revisión del grupo (Saldaña et al., 2027), 802 registros de Scopus terminaron en 476 estudios sobre granos andinos en alimentos. Al ordenarlos aparecieron dos vacíos: solo 13 incluían cañihua y solo 4 usaron métodos sensoriales dinámicos. El artículo siguiente estudió justamente galletas con cañihua y percepción dinámica (Estalla et al., 2026). Así se enlazan los capítulos.
+
+::: {.callout-note collapse="true" title="Cómo hacer un mapa bibliométrico en cinco pasos"}
+1. Busque en Scopus con su cadena, por ejemplo `TITLE-ABS-KEY((quinoa OR cañihua) AND (cookie* OR biscuit*))`.
+2. Exporte en CSV con resumen, palabras clave y referencias.
+3. Cree en VOSviewer el mapa de coocurrencia de palabras clave.
+4. Una sinónimos: *germinated* y *sprouted* son lo mismo.
+5. Los nodos aislados son pistas, no pruebas. Lea los artículos antes de afirmar que hay un vacío.
+:::
+
+::: {.actividad}
+**Actividad 1.1. Mapa de la tesis.** 15 min, individual. Escriba su objetivo general, asigne un artículo a cada objetivo específico, indique su tipo y marque qué datos ya tiene.
+:::
+
+## 1.5 Diseño experimental del primer artículo
+
+> Una buena redacción no compensa un diseño deficiente.
+
+Conviene **imaginar el artículo antes de entrar al laboratorio**: dibuje las figuras que espera, elija la revista y haga solo los experimentos que esas figuras exigen.
+
+### Repetición verdadera
+
+Es el error que más rechazos evitables produce. Medir tres veces la misma masa no da tres repeticiones: da una, medida con cuidado.
+
+![Repetición verdadera y medición repetida.](figuras/repeticion.png){fig-alt="A la izquierda, una masa con tres lecturas, n igual a 1. A la derecha, tres masas de días distintos, n igual a 3"}
+
+Si un día trabaja con tres masas y mide cada galleta por triplicado, primero promedie las lecturas de cada masa; su n sigue siendo 3.
+
+### Bloques y azar
+
+Cuando no puede hacerlo todo el mismo día, el día se convierte en **bloque**: cada uno incluye todos los tratamientos y el orden se sortea. Así la diferencia entre días no se confunde con el efecto de la harina.
+
+![Diseño en bloques completos al azar con cuatro niveles de cañihua y tres días de horneado.](figuras/bloques.png){fig-alt="Tres hornos, uno por día, con cuatro bandejas cada uno en orden distinto"}
+
+El sorteo se hace en R en una línea y se guarda con su semilla:
+
+```{r}
+#| label: sorteo
+set.seed(2027)
+niveles <- c("0 %", "10 %", "20 %", "30 %")
+data.frame(orden = 1:4, replicate(3, sample(niveles))) |>
+  setNames(c("Orden", "Lunes", "Martes", "Miércoles")) |>
+  knitr::kable()
+```
+
+| Si hay… | Use |
+|---|---|
+| Unidades homogéneas, sin fuente de variación conocida | Diseño completamente al azar (DCA) |
+| Una fuente de variación: día, lote de grano, consumidor | Bloques completos al azar (DBCA) |
+| Dos fuentes: día y evaluador | Cuadrado latino (DCL) |
+| Dos o más factores de interés | Esquema factorial, dentro de cualquiera de los anteriores |
+
+::: {.callout-tip collapse="true" title="Ejercicio. ¿Cuál es el n?"}
+Una tesista extrae fenoles de tres lotes de quinua. De cada extracto lee tres alícuotas en el espectrofotómetro.
+
+**Respuesta.** n = 3, los lotes. Las nueve lecturas estiman el error de la reacción y de la lectura, no la variación entre lotes. Hurlbert (1984) llamó pseudorrepetición a tratarlas como independientes.
+:::
+
+::: {.actividad}
+**Actividades 1.2 y 1.3. Ficha y diseño del primer artículo.** 50 min. Escriba título tentativo, novedad e hipótesis; defina factores, control, unidad experimental, repeticiones y bloque; dibuje el croquis sorteado.
+:::
+
+## 1.6 Elegir la revista antes de escribir
+
+La revista define la extensión, el estilo, el tipo de estadística y hasta qué estudios acepta. *Food Research International*, por ejemplo, rechaza los que solo buscan la mejor formulación, sin explicar el mecanismo.
+
+### Qué significa Q1
+
+![Cuartiles de una categoría con 120 revistas. Datos ilustrativos.](figuras/cuartiles.png){fig-alt="Barras descendentes de impacto divididas en cuatro grupos iguales, de Q1 a Q4"}
+
+| Métrica | Base | Ventana | Cuidado |
+|---|---|---|---|
+| Factor de impacto (JIF) | Web of Science | 2 años | No compara áreas distintas |
+| Journal Citation Indicator | Web of Science | 3 años | Normalizado: 1,0 es el promedio |
+| CiteScore | Scopus | 4 años | Incluye más tipos de documento |
+| SJR | Scopus | 3 años | Pondera el prestigio de quien cita; lo usa el Concytec |
+| SNIP | Scopus | 3 años | Corrige por los hábitos de citación del área |
+
+### Cinco filtros, en orden
+
+1. **Alcance.** ¿Publica estudios como el suyo? Lea *aims and scope* y dos artículos recientes.
+2. **Tipo y extensión.** ¿Acepta su formato?
+3. **Indexación y cuartil.** Verifíquelos en Scopus y en SCImago, en la categoría que exige su programa.
+4. **Costo y tiempo.** APC, opción por suscripción y días hasta la primera decisión.
+5. **Confianza.** Comité con afiliaciones reales y revisión por pares seria.
+
+Un atajo útil: exporte las referencias de su borrador, agrúpelas por revista y cuente. Las que usted más cita suelen ser las que leerán su trabajo. En el artículo de *Pleurotus* del grupo, la más citada fue *Meat Science*, y allí se publicó.
+
+::: {.callout-warning title="Señales de una revista depredadora"}
+Invitaciones no solicitadas con descuentos, promesa de publicar en pocos días, comité sin afiliaciones verificables e indexación que no aparece en Scopus ni en Web of Science (Grudniewicz et al., 2019).
+:::
+
+::: {.actividad}
+**Actividades 1.4 a 1.7. Ficha de la revista.** 70 min. Elija tres candidatas, registre cuartil, categoría, tiempo y APC, ordénelas y justifique la primera en dos líneas.
+:::
+
+## 1.7 Referencias
+
+- Estalla, A., et al. (2026). *Food Research International, 239*, 119573. <https://doi.org/10.1016/j.foodres.2026.119573>
+- Fang, F. C., Steen, R. G., y Casadevall, A. (2012). *PNAS, 109*(42), 17028–17033. <https://doi.org/10.1073/pnas.1212247109>
+- Grudniewicz, A., et al. (2019). *Nature, 576*, 210–212. <https://doi.org/10.1038/d41586-019-03759-y>
+- Hurlbert, S. H. (1984). *Ecological Monographs, 54*(2), 187–211. <https://doi.org/10.2307/1942661>
+- McClements, D. J., McClements, J., y Farrell McClements, I. (2024). *How to be a Successful Scientist*. Springer. <https://doi.org/10.1007/978-3-031-51402-9>
+- Menon, V., et al. (2022). *Indian Journal of Psychological Medicine, 44*(1), 59–65. <https://doi.org/10.1177/0253717620965845>
+- Saldaña, E., Eduardo, K., y Salvador-Reyes, R. (2027). *Trends in Food Science & Technology, 179*, 106172. <https://doi.org/10.1016/j.tifs.2026.106172>
+- Santana, L. P., et al. (2026). *Meat Science, 235*, 110061. <https://doi.org/10.1016/j.meatsci.2026.110061>
+- Van Noorden, R. (2023). *Nature, 624*, 479–481. <https://doi.org/10.1038/d41586-023-03974-8>
+
+
+```{=html}
+<script src="../../../estilos/lecciones.js"></script>
+```
+
+## Lectura base
 
 McClements, D. J., McClements, J. y Farrell McClements, I. (2024). *How to be a Successful Scientist*. Springer. Capítulos 1, 2 y 3; capítulo 6, pp. 145 a 147; capítulo 7, pp. 153 a 158; capítulo 10, pp. 217 a 219.

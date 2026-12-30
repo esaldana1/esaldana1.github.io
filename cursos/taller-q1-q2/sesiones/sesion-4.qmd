@@ -1,9 +1,13 @@
 ---
 title: "Sesión 4. Revisión técnica, datos, figuras y retroalimentación"
-description: "Martes 12 de enero de 2027, de 08:30 a 13:30 h"
-toc: false
-include-in-header:
-  text: '<meta name="robots" content="noindex">'
+description: "Jueves 7 de enero de 2027, de 08:30 a 13:30 h"
+toc: true
+toc-depth: 2
+html-math-method: mathml
+body-classes: leccion
+execute:
+  echo: true
+  warning: false
 ---
 
 Mejorar el título, el resumen y la novedad, presentar los datos con la estadística adecuada y elaborar figuras propias.
@@ -14,19 +18,15 @@ Mejorar el título, el resumen y la novedad, presentar los datos con la estadís
 
 ## Antes de venir
 
-Entregue el Trabajo 3, el manuscrito completo revisado, hasta el sábado 9 de enero, 20:00 h.
+Entregue el Trabajo 3, el manuscrito completo revisado, hasta el miércoles 6 de enero, 21:00 h.
 
-## Qué se trabaja
+## Qué se lleva
 
-- Título, resumen, highlights y palabras clave
-- Novedad frente al estado del arte
-- Repeticiones, error, intervalos, ANOVA, correlación y modelos
-- Elección del gráfico y color accesible
-- Figuras: boceto a mano, crítica con IA y versión final en BioRender o SiliCoDraw
-- Checklist de calidad y revisión por pares
+Plan de corrección, checklist aplicado por un par, y título, resumen, boceto del resumen gráfico y declaración de novedad mejorados.
 
-## Horario
+**Entrega:** Trabajo 4, hasta el jueves 7 de enero, 21:00 h.
 
+::: {.callout-note collapse="true" title="Horario de la sesión"}
 | Hora | Actividad |
 |---|---|
 | 08:30 | Repaso de la Sesión 3 |
@@ -36,13 +36,247 @@ Entregue el Trabajo 3, el manuscrito completo revisado, hasta el sábado 9 de en
 | 11:15 | Talleres 6 y 7. Clínica individual y revisión por pares |
 
 : {tbl-colwidths="[15,85]"}
+:::
 
-## Qué se lleva
+## 4.1 El título
 
-Plan de corrección, checklist aplicado por un par, y título, resumen, boceto del resumen gráfico y declaración de novedad mejorados.
+Es lo primero que se lee y, muchas veces, lo único. Las revistas con títulos más cortos reciben más citas por artículo (Letchford et al., 2015); una explicación posible es que se entienden mejor.
 
-**Entrega:** Trabajo 4, hasta el miércoles 13 de enero, 20:00 h.
+| En lugar de | Escriba |
+|---|---|
+| *Effect of ultrasound power on the germination capacity of quinoa (*Chenopodium quinoa*) seeds from the Otuzco district* | *Ultrasound accelerates the germination of quinoa seeds* |
 
-## Lecturas
+La segunda versión dice el hallazgo en siete palabras. La procedencia del grano va en Métodos.
+
+**Para revisar el suyo:** entre 10 y 14 palabras como guía, el término de más peso al inicio, el material y el método que lo distinguen, sin siglas poco conocidas y sin prometer más de lo que muestran los datos.
+
+| Tipo | Cuándo usarlo |
+|---|---|
+| Descriptivo | Hay varios resultados y ninguno domina |
+| Conclusivo | El hallazgo es claro y está bien respaldado |
+| Con dos puntos | Conviene separar el tema general del caso estudiado |
+
+::: {.actividad}
+**Actividad 4.1. Tres versiones del título.** 15 min. Escriba uno descriptivo, uno conclusivo y uno con dos puntos. Cuente palabras, elija uno y explique por qué.
+:::
+
+## 4.2 El resumen en cinco movimientos
+
+Una o dos oraciones para cada uno: **contexto, objetivo, métodos, resultados con datos e importancia**. Debe entenderse sin leer el artículo.
+
+::: {.callout-tip collapse="true" title="Ejercicio. Ordene el resumen (texto ficticio)"}
+A. *Germinated kañiwa increased hardness from 32 to 48 N, while liking remained above 6.5 up to 20% replacement.*
+B. *Kañiwa is an Andean grain rich in protein and iron, but its use in bakery products remains limited.*
+C. *Up to 20% of wheat flour can therefore be replaced, offering a nutritious use for an underexploited grain.*
+D. *Cookies were produced in a randomized complete block design with three batches; texture and liking (n = 100) were assessed.*
+E. *This study evaluated the effect of replacing wheat flour with germinated kañiwa flour (0–30%) on cookie quality.*
+
+**Respuesta.** B, E, D, A, C.
+:::
+
+### Los resultados llevan números
+
+| En lugar de | Escriba |
+|---|---|
+| *The reformulated cookies showed higher antioxidant activity and were darker than the control.* | *Total phenolic content rose from 1.03 to 3.96 mg GAE/g, and lightness decreased from 61.4 to 35.2.* |
+
+Los datos son de Estalla et al. (2026). Con la segunda versión, otro investigador ya puede comparar sus resultados.
+
+::: {.actividad}
+**Actividad 4.2. Su resumen.** 25 min. Escriba una oración por movimiento, con dos datos como mínimo, y ajuste al límite de su revista en la [plantilla](../manuscrito.qmd#resumen).
+:::
+
+## 4.3 Highlights, palabras clave y novedad
+
+- **Highlights.** De 3 a 5 viñetas, cada una con una idea y un verbo. En Elsevier, 85 caracteres como máximo, espacios incluidos.
+- **Palabras clave.** No repita el título. Cubra cinco preguntas: qué material, qué proceso, qué propiedad, qué producto y con qué sinónimo lo buscan otros.
+- **Novedad.** Busque en Scopus y Web of Science antes de afirmarla y escríbala con prudencia: *To our knowledge, no study has…* en lugar de *for the first time*.
+
+## 4.4 ¿Cuánto vale su *n*?
+
+Antes de la prueba estadística viene una pregunta más simple: **cuántas unidades independientes tiene**. Se explicó en la [sesión 1](sesion-1.qmd#repetición-verdadera): tres lecturas de una misma masa son n = 1.
+
+### Exactitud no es precisión
+
+![Cuatro situaciones al medir la misma muestra. Adaptado de McClements et al. (2024), cap. 5.](figuras/exactitud.png){fig-alt="Cuatro dianas con puntos: agrupados en el centro, dispersos alrededor del centro, agrupados lejos del centro y dispersos lejos del centro"}
+
+Repetir reduce el error aleatorio. **No corrige una balanza mal calibrada.**
+
+### Cuántas repeticiones
+
+$$n = \left(\frac{z \cdot \sigma}{E}\right)^2$$
+
+donde *E* es la precisión que busca. Para medir proteína con ±0,3 g/100 g, 95 % de confianza y una desviación de 0,4 g/100 g, resulta n = (1,96 × 0,4 / 0,3)², cerca de 7. Con una desviación de 0,2 bastarían 2, pero use tres repeticiones verdaderas como mínimo.
+
+## 4.5 Mostrar los datos
+
+### Las barras esconden
+
+Estos cuatro grupos tienen la misma media. La barra los muestra iguales; los datos no lo son.
+
+![Datos simulados, a partir del argumento de Weissgerber et al. (2015). Barras de error: error estándar.](figuras/barras_ocultan.png){fig-alt="A la izquierda, cuatro barras de altura 50. A la derecha, los puntos de cada grupo: homogéneo, dos grupos separados, un valor extremo y muy disperso"}
+
+Con muestras pequeñas, dibuje cada punto y la media.
+
+### Qué significa la barra de error
+
+![La misma dispersión con tres tamaños de muestra. Datos simulados con desviación estándar de 4 N.](figuras/de_ee_ic.png){fig-alt="Tres paneles con n de 3, 10 y 30. La desviación estándar no cambia; el error estándar y el intervalo de confianza se acortan"}
+
+- **DE:** cuánto varían los datos. No se encoge al medir más.
+- **EE:** cuán bien se conoce la media. Es DE/√n.
+- **IC 95 %:** rango compatible con la media verdadera. Con n = 3 es muy ancho, cerca de cuatro veces el EE a cada lado.
+
+La leyenda debe decir cuál usó y el valor de n (Cumming et al., 2007). Sin eso, la barra no se puede interpretar.
+
+### Cuántos decimales
+
+La desviación manda: redondéela a dos cifras significativas y deje la media con los mismos decimales.
+
+| Como suele reportarse | Como debe reportarse |
+|---|---|
+| 5342,20 ± 32,91 | 5342 ± 33 |
+| 0,002910 ± 0,000567 | 0,00291 ± 0,00057 |
+
+Algunos editores piden incluso una sola cifra (Renard, 2021). Siga la guía de su revista.
+
+### Qué gráfico elegir
+
+| Lo que tiene | Lo que conviene |
+|---|---|
+| 12 formulaciones y seis variables de composición | Tabla |
+| Fenoles de cuatro formulaciones, n = 3 | Puntos individuales con la media |
+| Humedad durante 30 días | Gráfico x–y, con el tiempo a escala real |
+| Cambio porcentual frente al control | Barras divergentes |
+
+## 4.6 Comparar tratamientos
+
+### Elegir la prueba
+
+| Situación | Dos muestras | Tres o más |
+|---|---|---|
+| Residuos normales y varianzas iguales | *t* de Student | ANOVA y Tukey |
+| Residuos normales y varianzas distintas | *t* de Welch | ANOVA de Welch |
+| Sin normalidad | Mann–Whitney o Wilcoxon | Kruskal–Wallis o Friedman |
+
+Decida la prueba **antes** de ver los resultados y úsela en todo el estudio.
+
+### Un ejemplo completo en R
+
+Dureza de galletas con cuatro niveles de cañihua en tres días de horneado. Los datos son simulados.
+
+```{r}
+#| label: datos-anova
+set.seed(7)
+d <- expand.grid(nivel = factor(c(0, 10, 20, 30)), dia = factor(1:3))
+d$dureza <- c(32, 35, 41, 48)[d$nivel] + c(-1.5, 0, 1.5)[d$dia] + rnorm(12, 0, 1.4)
+
+m <- aov(dureza ~ nivel + dia, data = d)
+summary(m)
+```
+
+El día entra como bloque: su variación se separa del error y la comparación entre niveles gana precisión. Ahora, qué niveles difieren:
+
+```{r}
+#| label: tukey
+round(TukeyHSD(m, "nivel")$nivel, 3)
+```
+
+Lea la última columna, `p adj`. Cuando es menor de 0,05, esos dos niveles difieren.
+
+```{r}
+#| label: fig-dureza
+#| fig-cap: "Dureza por nivel de cañihua. Cada línea une las masas de un mismo día (n = 3). Datos simulados."
+#| fig-alt: "Tres líneas casi paralelas que suben de cerca de 32 a 48 N al aumentar la cañihua, y una línea gruesa con la media"
+#| fig-width: 7
+#| fig-height: 3.8
+library(ggplot2)
+ggplot(d, aes(as.numeric(as.character(nivel)), dureza)) +
+  geom_line(aes(group = dia), colour = "#BFD5D9", linewidth = 0.9) +
+  geom_point(aes(shape = dia), colour = "#0B6477", size = 3) +
+  stat_summary(fun = mean, geom = "line", colour = "#B4532A", linewidth = 1.2) +
+  labs(x = "Harina de cañihua (%)", y = "Dureza (N)", shape = "Día") +
+  theme_classic(base_size = 14)
+```
+
+### Informar el resultado
+
+| En lugar de | Escriba |
+|---|---|
+| La germinación aumentó la dureza (p < 0,05). | La germinación aumentó la dureza de 32 a 36 N (p = 0,032), una diferencia menor que la que distingue un consumidor. |
+
+El ejemplo es ilustrativo. Una diferencia puede ser significativa y no importar en la práctica; diga las dos cosas.
+
+::: {.callout-tip collapse="true" title="Ejercicio. ¿Qué está mal?"}
+1. Se midió 14 veces un parámetro distinto con p < 0,05 y se destaca el único significativo.
+2. Dos grupos con medias de 23,2 y 34,4 y p = 0,16 se describen como «un aumento».
+3. Una figura tiene barras de error sin explicación.
+
+**Respuesta.** 1: con 14 pruebas, la probabilidad de hallar al menos una significativa por azar es cercana a 1 en 2. 2: no se demostró una diferencia; dígalo así. 3: falta indicar DE, EE o IC, y n.
+:::
+
+## 4.7 Relacionar variables
+
+![Tres relaciones con coeficientes parecidos. Datos simulados, a partir del argumento de Renard (2021).](figuras/correlacion.png){fig-alt="Tres diagramas de dispersión con r cercano a 0,98: dos grupos separados, relación lineal y relación curva. Solo el segundo justifica una correlación lineal"}
+
+Los tres coeficientes son altos; solo uno describe una relación lineal. **Grafique antes de calcular.**
+
+- **Pearson**, si la relación es lineal y ambas variables son normales. **Spearman**, si no lo son, si la muestra es pequeña o si los datos son ordinales.
+- Informe el coeficiente, su valor p, el n y si usó medias o repeticiones.
+- Correlación no es causa: escriba «se asocia con».
+- En regresión, R² no basta. Revise residuos, falta de ajuste y significancia de los parámetros.
+
+### Muchas variables a la vez
+
+El **PCA explora**; no clasifica ni prueba causas. Escriba «las muestras se agruparon», no «el PCA clasificó las muestras». Para clasificar existen métodos supervisados, como LDA o PLS-DA, que exigen validación (Granato et al., 2018).
+
+### Datos sensoriales
+
+Cada consumidor evalúa todas las muestras, en orden balanceado, y entra como bloque en el análisis. Los atributos CATA son frecuencias: se comparan con la Q de Cochran, no con ANOVA (Meyners et al., 2013).
+
+## 4.8 Hacer la figura
+
+1. **Mensaje.** Una oración que la figura debe demostrar.
+2. **Boceto a mano.** Dibuje qué va dónde.
+3. **Crítica.** Muéstrelo a un compañero o a una IA y pregunte qué entendió, qué sobra y qué falta.
+4. **Versión final.** Datos en R, Python o Prism; esquemas en BioRender, SiliCoDraw o Inkscape.
+5. **Leyenda.** Qué se ve, n, qué son las barras, la prueba y las siglas.
+
+::: {.callout-warning title="IA e imágenes"}
+Un esquema explicativo puede hacerse con ayuda de IA si la revista lo permite y se declara. Las micrografías, los geles y las fotografías de muestras nunca se generan ni se modifican con IA. Lea la política de su revista: varias no aceptan imágenes generadas.
+:::
+
+::: {.actividad}
+**Actividad 4.3. Resumen gráfico.** Dibuje en una hoja el hallazgo central con tres elementos como máximo. Si un compañero lo explica sin ayuda, funciona.
+:::
+
+## 4.9 Convertir los comentarios en cambios
+
+En la clínica recibirá observaciones sobre su manuscrito. Páselas a una tabla: **comentario, sección, qué haré, quién y para cuándo**. Empiece por lo que cambia las conclusiones y deje el estilo para el final.
+
+Al revisar a un compañero, escriba qué aporta el trabajo, una fortaleza y las mejoras concretas. «Mejorar la discusión» no ayuda; «agregar el mecanismo del endurecimiento, con dos citas» sí.
+
+::: {.actividad}
+**Actividades 4.4 a 4.7. Clínica y revisión por pares.** Reunión individual de 7 minutos, plan de corrección y checklist del manuscrito de un compañero.
+:::
+
+## 4.10 Referencias
+
+- Cumming, G., Fidler, F., y Vaux, D. L. (2007). *Journal of Cell Biology, 177*, 7–11. <https://doi.org/10.1083/jcb.200611141>
+- Estalla, A., et al. (2026). *Food Research International, 239*, 119573. <https://doi.org/10.1016/j.foodres.2026.119573>
+- Granato, D., Calado, V. M. A., y Jarvis, B. (2014). *Food Research International, 55*, 137–149. <https://doi.org/10.1016/j.foodres.2013.10.024>
+- Granato, D., et al. (2018). *Trends in Food Science & Technology, 72*, 83–90. <https://doi.org/10.1016/j.tifs.2017.12.006>
+- Letchford, A., Moat, H. S., y Preis, T. (2015). *Royal Society Open Science, 2*, 150266. <https://doi.org/10.1098/rsos.150266>
+- McClements, D. J., McClements, J., y Farrell McClements, I. (2024). *How to be a Successful Scientist*, caps. 5 y 6. Springer. <https://doi.org/10.1007/978-3-031-51402-9>
+- Meyners, M., Castura, J. C., y Carr, B. T. (2013). *Food Quality and Preference, 30*, 309–319. <https://doi.org/10.1016/j.foodqual.2013.06.010>
+- Nunes, C. A., et al. (2015). *Food Research International, 75*, 270–280. <https://doi.org/10.1016/j.foodres.2015.06.011>
+- Renard, C. M. G. C. (2021). *LWT, 139*, 110578. <https://doi.org/10.1016/j.lwt.2020.110578>
+- Weissgerber, T. L., et al. (2015). *PLoS Biology, 13*, e1002128. <https://doi.org/10.1371/journal.pbio.1002128>
+
+
+```{=html}
+<script src="../../../estilos/lecciones.js"></script>
+```
+
+## Lectura base
 
 McClements, D. J., McClements, J. y Farrell McClements, I. (2024). *How to be a Successful Scientist*. Springer. Capítulo 5; capítulo 6, pp. 121 a 128; capítulo 7, pp. 158 a 160.

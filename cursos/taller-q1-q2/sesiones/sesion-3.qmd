@@ -1,9 +1,13 @@
 ---
 title: "Sesión 3. Redacción en inglés y revisión con herramientas"
-description: "Viernes 8 de enero de 2027, de 08:30 a 13:30 h"
-toc: false
-include-in-header:
-  text: '<meta name="robots" content="noindex">'
+description: "Miércoles 6 de enero de 2027, de 08:30 a 13:30 h"
+toc: true
+toc-depth: 2
+html-math-method: mathml
+body-classes: leccion
+execute:
+  echo: true
+  warning: false
 ---
 
 Escribir con precisión, claridad y cohesión en inglés, y revisar el manuscrito con herramientas digitales e IA de forma ética.
@@ -14,20 +18,15 @@ Escribir con precisión, claridad y cohesión en inglés, y revisar el manuscrit
 
 ## Antes de venir
 
-Entregue las cinco secciones del Trabajo 2 entre el miércoles 6 y el jueves 7 de enero.
+Entregue las cinco secciones del Trabajo 2 hasta el martes 5 de enero, 22:00 h.
 
-## Qué se trabaja
+## Qué se lleva
 
-- Estructura lógica del párrafo científico
-- Verbos, tiempos verbales y voz según la sección
-- Falsos cognados, calcos, artículos y preposiciones
-- Conectores, cohesión y coherencia
-- Concisión: frases de relleno y nominalizaciones
-- Paráfrasis, plagio y autoplagio
-- Grammarly, Writefull e IA generativa: verificación y declaración
+Introducción y Discusión reescritas, registro personal de errores y manuscrito revisado.
 
-## Horario
+**Entrega:** Trabajo 3, hasta el miércoles 6 de enero, 21:00 h.
 
+::: {.callout-note collapse="true" title="Horario de la sesión"}
 | Hora | Actividad |
 |---|---|
 | 08:30 | Repaso de la Sesión 2 |
@@ -37,13 +36,181 @@ Entregue las cinco secciones del Trabajo 2 entre el miércoles 6 y el jueves 7 d
 | 12:00 | Taller 5. Revisión asistida con herramientas e IA |
 
 : {tbl-colwidths="[15,85]"}
+:::
 
-## Qué se lleva
+## 3.1 Escribir para que se entienda
 
-Introducción y Discusión reescritas, registro personal de errores y manuscrito revisado.
+La legibilidad de los resúmenes científicos cayó de forma sostenida entre 1881 y 2015, sobre todo por el uso creciente de jerga (Plavén-Sigray et al., 2017). Escribir claro es una ventaja.
 
-**Entrega:** Trabajo 3, hasta el sábado 9 de enero, 20:00 h.
+### Un párrafo, una idea
 
-## Lecturas
+La primera oración dice de qué trata, las siguientes lo desarrollan y la última enlaza con lo que sigue. **Prueba rápida:** lea solo la primera oración de cada párrafo. Si se entiende el argumento, la estructura funciona.
+
+### Lo conocido primero, lo nuevo al final
+
+> *Germination increased **soluble fibre**. **This fibre** competed with starch for **water**. The lower **water** availability limited dough expansion.*
+
+Cada oración empieza donde terminó la anterior. Dos cuidados más: *this* va siempre con un sustantivo (*this increase*, no solo *this*) y cada concepto tiene un único nombre. Si empezó con *hardness*, no lo cambie por *firmness*.
+
+### Conectores según la relación
+
+| Relación | Conector | Cuidado |
+|---|---|---|
+| Adición | *Moreover, In addition* | No abra todas las oraciones con uno |
+| Contraste | *However, whereas* | *However* lleva punto antes y coma después |
+| Causa | *because, due to* | *because* + oración; *due to* + sustantivo |
+| Consecuencia | *therefore, thus* | Solo si la conclusión se deduce del dato |
+
+::: {.callout-tip collapse="true" title="Ejercicio. Elija el conector"}
+1. *The flour was darker. ____, consumers accepted the bread.*
+2. *Protein solubility rose ____ germination activated proteases.*
+3. *Volume decreased ____ gluten dilution.*
+
+**Respuesta.** 1: *However*, contraste. 2: *because*, sigue una oración. 3: *due to*, sigue un sustantivo.
+:::
+
+## 3.2 Decir lo mismo con menos
+
+![El mismo dato en tres versiones.](figuras/concision.png){fig-alt="Tres versiones de una oración con 27, 15 y 9 palabras, cada una con una barra proporcional"}
+
+| En lugar de | Escriba |
+|---|---|
+| *It is important to note that X increased* | *X increased* |
+| *in order to evaluate* | *to evaluate* |
+| *due to the fact that* | *because* |
+| *carried out the determination of moisture* | *determined moisture* |
+| *caused a reduction in hardness* | *reduced hardness* |
+
+El último par muestra una **nominalización**: un verbo escondido dentro de un sustantivo. Búsquelas con Ctrl + F: palabras en *-tion* seguidas de *of*.
+
+::: {.actividad}
+**Actividades 3.1 y 3.2. Dividir y limpiar.** 22 min. Marque en su Introducción las oraciones de más de 30 palabras, divida las tres más largas y elimine al menos cinco expresiones de relleno.
+:::
+
+## 3.3 Tiempos verbales y voz
+
+![Tiempo verbal según la sección. Adaptado de McClements et al. (2024), cap. 6.](figuras/tiempos.png){fig-alt="Matriz de secciones y tiempos verbales con un ejemplo en cada casilla"}
+
+En Resultados conviven dos tiempos: lo que usted encontró va en pasado; lo que la figura muestra, en presente, porque la figura está ahí.
+
+La voz pasiva es natural en Métodos, donde importa el proceso: *The samples were analysed by HPLC.* En el resto, la activa suele ser más corta: *Germination improves digestibility.*
+
+::: {.actividad}
+**Actividad 3.3. Revisión de verbos.** 12 min. Resalte cada verbo principal de Métodos y Resultados y corrija los que no corresponden.
+:::
+
+## 3.4 Errores frecuentes de quienes hablamos español
+
+### Falsos cognados
+
+| En inglés | Parece | Significa | Lo que usted quiere decir |
+|---|---|---|---|
+| *actual* | actual | real | *current* |
+| *realize* | realizar | darse cuenta | *carry out, perform* |
+| *elaboration* | elaboración | desarrollo de una idea | *preparation, production* |
+| *assist* | asistir | ayudar | *attend* |
+
+*We realized a sensory test* dice «nos dimos cuenta de una prueba sensorial».
+
+### Estructura y preposiciones
+
+| Error | Correcto | Por qué |
+|---|---|---|
+| *The quinoa is a pseudocereal* | *Quinoa is a pseudocereal* | Sin artículo cuando se habla en general |
+| *depending of the variety* | *depending on the variety* | *depend* siempre rige *on* |
+| *This allows to obtain flours* | *This allows flours to be obtained* | *allow* necesita un objeto |
+| *in base to AOAC methods* | *according to AOAC methods* | Calco del español |
+| *more high values* | *higher values* | Comparativo de adjetivo corto |
+
+::: {.actividad}
+**Actividad 3.4. Registro personal de errores.** 15 min. Lea una página suya, anote cinco errores con su regla y búsquelos en todo el manuscrito. Este registro le servirá en cada artículo.
+:::
+
+## 3.5 Reescribir la Introducción y la Discusión
+
+El cierre de la Introducción tiene tres movimientos (Swales y Feak, 2012).
+
+![Los tres movimientos del cierre de la Introducción. Ejemplo de elaboración propia.](figuras/tres_movimientos.png){fig-alt="Territorio, vacío con borde punteado y ocupación, cada uno con una oración de ejemplo en inglés"}
+
+Es también la estructura de cualquier buena historia: **Y** los granos andinos tienen buena proteína; **pero** la galleta se endurece y gusta menos; **por lo tanto**, este estudio busca el nivel que equilibra nutrición y aceptación. Evite el «y, y, y»: una lista de datos sin tensión aburre al lector y al revisor.
+
+### Parafrasear sin plagiar
+
+1. Lea hasta entender la idea.
+2. **Cierre la fuente.**
+3. Escríbala con su propia estructura.
+4. Vuelva a abrirla y compare datos y matices.
+5. Cite siempre.
+
+Cambiar palabras por sinónimos y dejar la misma estructura sigue siendo plagio. Copiar párrafos de un artículo propio ya publicado es autoplagio.
+
+::: {.actividad}
+**Actividades 3.5 a 3.7. Brecha, paráfrasis y Discusión.** 55 min. Reescriba el cierre de su Introducción, parafrasee dos antecedentes y transforme un párrafo descriptivo de la Discusión en uno que explique y compare.
+:::
+
+## 3.6 Corregir el inglés con herramientas e IA
+
+| Herramienta | Útil para | Limitación |
+|---|---|---|
+| Grammarly | Gramática y puntuación | No conoce la terminología del área |
+| Writefull | Lenguaje académico | Sugiere cambios de estilo innecesarios |
+| Traductores | Desatascar un párrafo | Calcan la estructura del español |
+| IA generativa | Reescribir y explicar | Puede alterar el sentido o inventar datos y referencias |
+
+La evidencia pide prudencia. Lingard et al. (2023) revisaron cómo ChatGPT editó 17 párrafos: muchos cambios fueron sinónimos sin beneficio, los problemas mayores quedaron sin corregir y, cuando se le pidió explicar una oración, declaró solo 2 de sus 10 cambios.
+
+> Use la IA como **editora supervisada de un texto que usted escribió**, nunca como autora.
+
+### Cinco pasos
+
+1. **Escriba usted** y trabaje párrafo por párrafo, sin datos inéditos sensibles.
+2. **Dé contexto:** la guía de su revista y un artículo modelo, del que toma estructuras, no oraciones.
+3. **Pida con precisión.**
+4. **Verifique** cada cambio con «Comparar documentos» de Word: acéptelo o rechácelo.
+5. **Declare** la herramienta y su uso.
+
+```text
+Act as a language editor for a food science manuscript.
+Correct grammar, word choice and clarity. Focus on errors typical
+of Spanish speakers. Follow the attached journal guide.
+Do not change data, units, citations or the degree of certainty.
+Return: 1) the corrected paragraph; 2) a table with every change
+and its reason; 3) any sentence whose meaning is unclear to you.
+
+[párrafo]
+```
+
+::: {.callout-tip collapse="true" title="Ejemplo resuelto. Antes y después"}
+**Borrador.** *The germinated quinoa flour realized an increase of the fiber content in 20%, this is due to that during germination the enzymes are activated. In base to this results, the actual cookies may be an excellent alternative.*
+
+**Después de verificar.** *Germinated quinoa flour increased fiber content by 20%, probably because enzymes are activated during germination. These cookies may therefore be a suitable alternative.*
+
+**Qué se corrigió.** Artículo genérico, dos falsos cognados (*realized*, *actual*), dos calcos (*due to that*, *in base to*), concordancia (*this results*) y una afirmación exagerada (*excellent*).
+:::
+
+### Qué no debe hacer con la IA
+
+Inventar o alterar datos y referencias, crear micrografías o geles, subir manuscritos ajenos que revisa y firmarla como autora: no puede responder por el trabajo (Thorp, 2023; COPE, 2023).
+
+::: {.actividad}
+**Actividades 3.8 y 3.9. Edición asistida y declaración.** 45 min. Corrija un párrafo con los cinco pasos, registre los cambios aceptados y rechazados, y redacte su declaración según la política de su revista.
+:::
+
+## 3.7 Referencias
+
+- COPE Council. (2023). *Authorship and AI tools*. <https://publicationethics.org>
+- Gopen, G. D., y Swan, J. A. (1990). The science of scientific writing. *American Scientist, 78*(6), 550–558.
+- Lingard, L., et al. (2023). *Perspectives on Medical Education, 12*(1), 565–574. <https://doi.org/10.5334/pme.1246>
+- McClements, D. J., McClements, J., y Farrell McClements, I. (2024). *How to be a Successful Scientist*, cap. 6. Springer. <https://doi.org/10.1007/978-3-031-51402-9>
+- Plavén-Sigray, P., et al. (2017). *eLife, 6*, e27725. <https://doi.org/10.7554/eLife.27725>
+- Swales, J. M., y Feak, C. B. (2012). *Academic writing for graduate students* (3.ª ed.). University of Michigan Press.
+- Thorp, H. H. (2023). *Science, 379*(6630), 313. <https://doi.org/10.1126/science.adg7879>
+
+
+```{=html}
+<script src="../../../estilos/lecciones.js"></script>
+```
+
+## Lectura base
 
 McClements, D. J., McClements, J. y Farrell McClements, I. (2024). *How to be a Successful Scientist*. Springer. Capítulo 6, pp. 147 a 151.

@@ -1,9 +1,13 @@
 ---
 title: "Sesión 2. Redacción de cada sección del manuscrito"
-description: "Miércoles 6 de enero de 2027, de 08:30 a 13:30 h"
-toc: false
-include-in-header:
-  text: '<meta name="robots" content="noindex">'
+description: "Martes 5 de enero de 2027, de 08:30 a 13:30 h"
+toc: true
+toc-depth: 2
+html-math-method: mathml
+body-classes: leccion
+execute:
+  echo: true
+  warning: false
 ---
 
 Escribir el manuscrito propio empezando por Materiales y métodos, con un artículo Q1 como modelo.
@@ -14,20 +18,15 @@ Escribir el manuscrito propio empezando por Materiales y métodos, con un artíc
 
 ## Antes de venir
 
-Entregue el Trabajo 1 hasta el martes 5 de enero, 20:00 h. Abra la [plantilla del manuscrito](../manuscrito.qmd) y tenga a mano su cuaderno de laboratorio.
+Entregue el Trabajo 1 hasta el lunes 4 de enero, 21:00 h. Abra la [plantilla del manuscrito](../manuscrito.qmd) y tenga a mano su cuaderno de laboratorio.
 
-## Qué se trabaja
+## Qué se lleva
 
-- Qué pregunta responde cada sección y en qué orden se escribe
-- Materiales y métodos: del cuaderno de laboratorio al texto
-- Resultados: jerarquía, tablas, figuras y leyendas
-- Discusión: hallazgo, mecanismo, evidencia y comparación
-- Introducción: problema, antecedentes, brecha, objetivo e hipótesis
-- Citas, referencias y gestores bibliográficos
-- Conclusiones: respuesta al objetivo, aplicación e investigación futura
+Cinco secciones escritas, cada una entregada por separado.
 
-## Horario
+**Entrega:** Trabajo 2, cinco secciones, hasta el martes 5 de enero, 22:00 h.
 
+::: {.callout-note collapse="true" title="Horario de la sesión"}
 | Hora | Actividad |
 |---|---|
 | 08:30 | Repaso de la Sesión 1 |
@@ -39,13 +38,179 @@ Entregue el Trabajo 1 hasta el martes 5 de enero, 20:00 h. Abra la [plantilla de
 | 13:00 | Entregables y plan de escritura |
 
 : {tbl-colwidths="[15,85]"}
+:::
 
-## Qué se lleva
+## 2.1 Qué responde cada sección
 
-Cinco secciones escritas, cada una entregada por separado.
+| Sección | Pregunta | Tiempo verbal en inglés |
+|---|---|---|
+| Materiales y métodos | ¿Cómo se hizo, para poder repetirlo? | Pasado |
+| Resultados | ¿Qué se encontró? | Pasado |
+| Discusión | ¿Qué significa frente a lo publicado? | Presente |
+| Introducción | ¿Por qué era necesario el estudio? | Presente y presente perfecto |
+| Conclusiones | ¿Qué aporta y qué falta? | Presente |
 
-**Entrega:** Trabajo 2, por secciones, entre el miércoles 6 y el jueves 7 de enero.
+Hoy se escribe en ese orden. Métodos va primero porque describe lo que usted ya hizo y no exige interpretar nada: en una mañana tiene páginas escritas.
 
-## Lecturas
+Antes de empezar, ordene sus archivos: una carpeta por artículo, una hoja de Excel por figura con nombre claro (`Fig 1 dureza-germinación`) y versiones con sus iniciales.
+
+::: {.actividad}
+**Actividad 2.1. Esqueleto.** 20 min. Abra la [plantilla del manuscrito](../manuscrito.qmd), escriba las subsecciones de Métodos y su par en Resultados, y reserve el lugar de cada figura.
+:::
+
+## 2.2 Materiales y métodos
+
+### La receta que no salió
+
+Manuel le pide a Nanci una receta de plátanos fritos. Ella le dice que corte los plátanos, ponga azúcar y los fría. A Manuel no le salen igual. ¿Qué faltó? El tamaño de los plátanos, la cantidad de azúcar, la temperatura del aceite y el tiempo.
+
+Con un artículo pasa lo mismo. Si faltan cantidades, condiciones o equipos, nadie puede repetir el estudio.
+
+### Tres partes
+
+1. **Materia prima y elaboración.** De dónde vino cada material y cómo se hizo el producto, paso a paso.
+2. **Análisis.** Una subsección por análisis, con equipo, condiciones, momento de la medición y método citado.
+3. **Diseño y estadística.** Unidad experimental, bloques, repeticiones, pruebas, nivel de significancia y programa.
+
+### Anatomía de una buena oración de Métodos
+
+![Cada tramo responde a una pregunta que haría quien quiera repetir el estudio. Ejemplo de elaboración propia.](figuras/metodo_anotado.png){fig-alt="Párrafo en inglés con tramos coloreados: material y variedad, pasos con temperatura y tiempo, equipo y fabricante, punto final y método citado"}
+
+### De lo vago a lo medible
+
+| Impide repetir | Permite repetir |
+|---|---|
+| Se secó durante la noche. | Se secó a 50 °C por 16 h, hasta 10 % de humedad. |
+| Se centrifugó a alta velocidad. | Se centrifugó a 10 000 × *g* por 15 min a 4 °C. |
+| Se mezcló bien la masa. | Se mezcló a 60 rpm por 5 min en una amasadora de 5 L. |
+| NaOH, Sigma. | NaOH (≥ 98 %, grado reactivo; Sigma-Aldrich, St. Louis, MO, EE. UU.). |
+
+### Cinco reglas
+
+- Párrafos, no listas de materiales como en la tesis.
+- Pasado y sin primera persona: *Samples were milled…*
+- Si el método está publicado, **cite a quien lo creó** y declare solo sus cambios. La escala hedónica de nueve puntos es de Peryam y Pilgrim (1957), no del último artículo que la usó.
+- Unidades del Sistema Internacional: 10 L, 50 g, 7,6 cm.
+- Fuerza centrífuga en × *g*, no en rpm: depende del rotor.
+
+::: {.callout-tip collapse="true" title="Ejercicio. Corrija estas frases"}
+1. *Nosotros molimos 20 kg de quinua usando un molino.*
+2. *Se encuestaron 120 consumidores de cinco distritos de Moquegua.*
+3. *Se colocaron 10 litros de agua y 50 gr de quinua.*
+
+**Respuesta.** 1: quite la primera persona y agregue modelo, fabricante y tamaño de partícula. 2: correcta. 3: escriba 10 L y 50 g.
+:::
+
+::: {.actividad}
+**Actividades 2.2 y 2.3. Sus Métodos.** 60 min. Pase cinco pasos de su cuaderno a oraciones en pasado y complete la sección en la [plantilla](../manuscrito.qmd#metodos).
+:::
+
+## 2.3 Resultados
+
+### Primero la figura
+
+Una idea por figura. Boceto a mano, tipo de gráfico según el dato, leyenda que se entienda sola y, al final, el texto que la interpreta.
+
+![Partes de una figura lista para enviar.](figuras/figura_anatomia.png){fig-alt="Gráfico de dureza por nivel de cañihua con puntos individuales, media con barra de error, letras de Tukey y leyenda completa"}
+
+- **Tabla**, si otros reutilizarán los valores exactos. **Figura**, si importa la tendencia. Nunca los mismos datos en ambas.
+- Categorías independientes, como variedades: puntos o barras separadas. Variable continua, como tiempo o nivel: gráfico x–y.
+- En la tabla, el título va arriba, con qué se midió, unidad y estadístico; las siglas y las letras se explican al pie.
+
+### El texto: directo y con estadística prudente
+
+| En lugar de | Escriba |
+|---|---|
+| Como resultado se obtuvo que, entre el tiempo y el nivel de cañihua, este último tuvo el efecto más fuerte. | El nivel de cañihua tuvo mayor efecto sobre la dureza que el tiempo de horneado. |
+| Afectó significativamente, debido a que el F calculado fue mayor que el tabulado. | Afectó la dureza (p < 0,05). |
+
+La prueba respalda el hallazgo; no es el hallazgo. Y una diferencia no significativa también se informa.
+
+### Cinco pasos por subsección
+
+**Propósito**, qué se buscaba; **enfoque**, cómo se midió; **dato**, qué tendencia hay; **interpretación**, por qué ocurrió; **relevancia**, qué implica.
+
+::: {.callout-tip collapse="true" title="Ejercicio. Ordene la subsección"}
+A. *El aumento se atribuye a la fibra y la proteína, que compiten por el agua.* B. *Se evaluó la dureza para saber si la cañihua germinada modifica la textura.* C. *Este nivel de dureza podría reducir la aceptación en niños.* D. *La dureza subió de 32 N a 48 N con 30 % de sustitución (p < 0,05).* E. *Se midió por análisis de perfil de textura a las 24 h.*
+
+**Respuesta.** B, E, D, A, C: propósito, enfoque, dato, interpretación y relevancia.
+:::
+
+## 2.4 Discusión
+
+Discutir es explicar y comparar, no repetir la tabla. Un párrafo sólido tiene cuatro movimientos.
+
+![Un párrafo de Discusión y la función de cada tramo. Citas y datos ficticios, con fines didácticos.](figuras/discusion_anotada.png){fig-alt="Párrafo en inglés con cuatro tramos coloreados: hallazgo, mecanismo, comparación e implicación"}
+
+Una plantilla para empezar:
+
+> [Respuesta] aumentó de A a B (Tabla n), probablemente porque [mecanismo], lo que se observa en [evidencia propia: micrografía, espectro, perfil]. Esto concuerda con [o difiere de] Autor (año), que encontró [hallazgo], quizá por [diferencia entre los estudios].
+
+Miano et al. (2017) muestran cómo se hace en el nivel más exigente: midieron la rigidez del melón, la ajustaron a un modelo y usaron micrografías para explicar cada parámetro. El líquido que entró al tejido lo volvió más rígido. El ultrasonido, en cambio, redujo el módulo E₁: la cavitación rompió los espacios intercelulares y lo ablandó. Número, modelo e imagen cuentan la misma historia.
+
+Si el mecanismo no se demostró, use *may*, *could* o *likely*. Cierre la sección con las limitaciones y el estudio que las resolvería.
+
+::: {.actividad}
+**Actividad 2.4. Una subsección completa.** 70 min. Elija su resultado más sólido, prepare la figura y escriba los cinco pasos con dos comparaciones en la [plantilla](../manuscrito.qmd#resultados).
+:::
+
+## 2.5 Introducción
+
+Ahora que sabe qué encontró, puede decir por qué hacía falta. La Introducción va de lo general a lo específico en cuatro partes:
+
+1. **Realidad problemática.** Uno o dos párrafos con cifras y fuente.
+2. **Marco teórico.** Los antecedentes, de dos a cinco párrafos. Agrupe los estudios por lo que encontraron, no por autor.
+3. **Justificación.** La brecha: qué falta, con precisión, y por qué importa.
+4. **Objetivo e hipótesis.** Con un verbo medible y una predicción que sus datos puedan rechazar.
+
+### Tipos de brecha
+
+| Tipo | Cómo se escribe |
+|---|---|
+| Nadie lo estudió | *No study has examined how germination time affects cañihua cookies.* |
+| Los estudios no coinciden | *Some studies reported harder cookies, whereas others found no change.* |
+| Hay explicación, pero sin datos | *The proposed mechanism has not been tested experimentally.* |
+
+«Hay pocos estudios» no es una brecha: diga qué falta y en qué material.
+
+### Citar bien
+
+- **Parentética**, si importa la idea: *…its low price (Hoogenkamp, 1997).*
+- **Narrativa**, si importa el autor: *Hoogenkamp (1997) reported…*
+- Al final de la idea, sin cortar la frase.
+- Con Mendeley, Zotero o EndNote. Cambiar 60 referencias de APA a Vancouver toma segundos con un gestor y horas a mano.
+- No le pida referencias a la IA: las inventa con facilidad. Compruebe cada DOI.
+
+::: {.actividad}
+**Actividad 2.5. Su Introducción.** 30 min en clase y el resto en casa, en la [plantilla](../manuscrito.qmd#introduccion). Escriba primero la brecha y el objetivo; después, los antecedentes que llevan a ellos.
+:::
+
+## 2.6 Conclusiones
+
+Un solo párrafo, sin citas ni cifras repetidas: responde al objetivo, destaca uno o dos hallazgos, dice para qué sirven y señala lo que falta.
+
+| Débil | Mejor |
+|---|---|
+| Se determinó la dureza, el color y los fenoles de las galletas. | La harina de cañihua germinada mejora la composición de la galleta sin afectar su aceptación hasta el 20 % de sustitución. |
+
+::: {.actividad}
+**Actividad 2.6. Sus Conclusiones.** 15 min. Copie cada objetivo y respóndalo con una oración en la [plantilla](../manuscrito.qmd#conclusiones).
+:::
+
+## 2.7 Referencias
+
+- Day, R. A. (2005). *Cómo escribir y publicar trabajos científicos* (3.ª ed.). Organización Panamericana de la Salud.
+- McClements, D. J., McClements, J., y Farrell McClements, I. (2024). *How to be a Successful Scientist*, caps. 4 a 6. Springer. <https://doi.org/10.1007/978-3-031-51402-9>
+- Miano, A. C., et al. (2017). *Food Research International, 100*, 468–476. <https://doi.org/10.1016/j.foodres.2017.07.045>
+- Peryam, D. R., y Pilgrim, F. J. (1957). *Food Technology, 11*, 9–14.
+- Renard, C. M. G. C. (2021). *LWT, 139*, 110578. <https://doi.org/10.1016/j.lwt.2020.110578>
+- Selani, M. M., et al. (2016). Artículo base de la sesión. *Meat Science, 115*, 9–15. <https://doi.org/10.1016/j.meatsci.2016.01.002>
+
+
+```{=html}
+<script src="../../../estilos/lecciones.js"></script>
+```
+
+## Lectura base
 
 McClements, D. J., McClements, J. y Farrell McClements, I. (2024). *How to be a Successful Scientist*. Springer. Capítulos 4 y 6, pp. 115 a 145; capítulo 5, pp. 106 a 112.
