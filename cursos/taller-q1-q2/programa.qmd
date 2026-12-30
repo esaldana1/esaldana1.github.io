@@ -1,0 +1,43 @@
+---
+title: "Programa"
+toc: true
+include-in-header:
+  text: '<meta name="robots" content="noindex">'
+---
+
+## Objetivo
+
+Que cada doctorando revise, edite y prepare un artículo en inglés con el nivel que piden las revistas Q1 y Q2, hasta simular su envío.
+
+## Cómo se trabaja
+
+Cada tema sigue la misma secuencia: explicación breve, ejemplo de un artículo publicado, ejercicio en clase y aplicación al manuscrito propio. Los nueve talleres terminan con un producto que se entrega y se comenta en la sesión siguiente.
+
+La redacción empieza por Materiales y métodos, porque es lo que el investigador ya conoce. Siguen Resultados, Discusión, Introducción y Conclusiones; el título y el resumen se escriben al final.
+
+## Sesiones y talleres
+
+| Sesión | Tema | Talleres |
+|---|---|---|
+| [1](sesiones/sesion-1.qmd) | Estructura, método científico y revista objetivo | 1. Selección de la revista objetivo |
+| [2](sesiones/sesion-2.qmd) | Redacción de cada sección del manuscrito | 2. Materiales y métodos, Resultados y Discusión. 3. Introducción y Conclusiones |
+| [3](sesiones/sesion-3.qmd) | Redacción en inglés y revisión con herramientas | 4. Clínica de errores y reescritura. 5. Revisión con herramientas e IA |
+| [4](sesiones/sesion-4.qmd) | Revisión técnica, datos, figuras y retroalimentación | 6. Título, resumen, figuras y novedad. 7. Retroalimentación y revisión por pares |
+| [5](sesiones/sesion-5.qmd) | Simulación de envío y trabajos finales | 8. Simulación de envío y respuesta a revisores. 9. Trabajos finales |
+
+: {tbl-colwidths="[10,40,50]"}
+
+## Evaluación
+
+| Criterio | Peso |
+|---|---|
+| Asistencia y participación activa | 20 % |
+| Productos de los talleres 1 a 7 y trabajos autónomos | 30 % |
+| Presentación del trabajo final | 20 % |
+| Trabajo final: manuscrito, cover letter y respuesta a revisores | 30 % |
+
+La ponderación es una propuesta y rige cuando el Programa la valide. Para aprobar se necesita asistir al menos a 4 de las 5 sesiones. Los cuestionarios no llevan nota: sirven para repasar y para registrar la asistencia.
+
+## Uso de inteligencia artificial
+
+Puede usarla para revisar claridad, gramática y estructura. Verifique todo lo que proponga, no suba datos confidenciales y declare la herramienta y su uso en el manuscrito.

@@ -1,0 +1,13 @@
+---
+title: "Cargar trabajos"
+toc: false
+include-in-header:
+  text: '<meta name="robots" content="noindex">'
+---
+
+Suba un archivo de hasta 20 MB. Puede volver a entregar: se guarda como una versión nueva y se califica la última recibida dentro del plazo.
+
+```{=html}
+<div class="aplicativo" data-url="{{< var aplicativo >}}" data-pagina="entregas" data-titulo="Cargar trabajos"></div>
+<script src="../../estilos/aplicativo.js"></script>
+```

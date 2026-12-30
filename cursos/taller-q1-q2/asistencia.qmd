@@ -1,0 +1,13 @@
+---
+title: "Asistencia y preguntas"
+toc: false
+include-in-header:
+  text: '<meta name="robots" content="noindex">'
+---
+
+Responda las preguntas del día con el código que el docente escribe en la pizarra. Al enviarlas queda registrada su asistencia y ve en qué se equivocó. Solo se reciben el día de la sesión, de 08:00 a 14:00 h.
+
+```{=html}
+<div class="aplicativo" data-url="{{< var aplicativo >}}" data-pagina="cuestionario" data-titulo="Asistencia y preguntas"></div>
+<script src="../../estilos/aplicativo.js"></script>
+```

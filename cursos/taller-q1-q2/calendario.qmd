@@ -1,0 +1,35 @@
+---
+title: "Calendario"
+toc: false
+include-in-header:
+  text: '<meta name="robots" content="noindex">'
+---
+
+[Agregar a mi calendario](calendario.ics){.boton download="calendario.ics"}
+
+## Sesiones
+
+| Sesión | Fecha | Hora |
+|---|---|---|
+| [1. Estructura, método científico y revista objetivo](sesiones/sesion-1.qmd) | lunes 4 de enero | 08:30 a 13:30 h |
+| [2. Redacción de cada sección del manuscrito](sesiones/sesion-2.qmd) | miércoles 6 de enero | 08:30 a 13:30 h |
+| [3. Redacción en inglés y revisión con herramientas](sesiones/sesion-3.qmd) | viernes 8 de enero | 08:30 a 13:30 h |
+| [4. Revisión técnica, datos, figuras y retroalimentación](sesiones/sesion-4.qmd) | martes 12 de enero | 08:30 a 13:30 h |
+| [5. Simulación de envío y trabajos finales](sesiones/sesion-5.qmd) | jueves 14 de enero | 08:30 a 13:30 h |
+
+## Entregas
+
+| Trabajo | Fecha límite |
+|---|---|
+| Borrador del manuscrito para el diagnóstico | miércoles 30 de diciembre, 23:59 h |
+| Trabajo 1: tesis, diseño y revista objetivo | martes 5 de enero, 20:00 h |
+| Trabajo 2: Materiales y métodos | miércoles 6 de enero, 20:00 h |
+| Trabajo 2: Resultados | jueves 7 de enero, 10:00 h |
+| Trabajo 2: Discusión | jueves 7 de enero, 14:00 h |
+| Trabajo 2: Introducción | jueves 7 de enero, 18:00 h |
+| Trabajo 2: Conclusiones | jueves 7 de enero, 21:00 h |
+| Trabajo 3: manuscrito revisado en inglés | sábado 9 de enero, 20:00 h |
+| Trabajo 4: manuscrito corregido, resumen gráfico, cover letter y presentación | miércoles 13 de enero, 20:00 h |
+| Trabajo final | jueves 14 de enero, 20:00 h |
+
+[Cargar un trabajo](trabajos.qmd)

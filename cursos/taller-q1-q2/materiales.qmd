@@ -1,0 +1,40 @@
+---
+title: "Materiales"
+toc: true
+include-in-header:
+  text: '<meta name="robots" content="noindex">'
+---
+
+```{=html}
+<div id="carpeta" class="aviso" data-url="{{< var materiales >}}">Las presentaciones y las plantillas están en la carpeta del curso, solo para los participantes. El enlace se activa al empezar el taller.</div>
+<script>{const c=document.getElementById('carpeta'),u=c.dataset.url.trim();if(/^https:\/\//.test(u)){c.className='acciones';c.innerHTML='';const a=document.createElement('a');a.href=u;a.className='boton';a.textContent='Abrir la carpeta del curso';c.append(a);}}</script>
+```
+
+## Sesión 1 {#sesion-1}
+
+Estructura, método científico y revista objetivo: presentación, plantilla P1 (planificación del artículo y revista objetivo) y sílabo.
+
+## Sesión 2 {#sesion-2}
+
+Redacción de cada sección del manuscrito: presentación y plantilla P2 (manuscrito en inglés). También puede escribir en la [plantilla en línea](manuscrito.qmd).
+
+## Sesión 3 {#sesion-3}
+
+Redacción en inglés y revisión con herramientas: presentación y plantilla P3 (revisión del inglés y uso de IA).
+
+## Sesión 4 {#sesion-4}
+
+Revisión técnica, datos, figuras y retroalimentación: presentación y plantillas P4 (título, resumen y figuras) y P7 (checklist y revisión por pares).
+
+## Sesión 5 {#sesion-5}
+
+Simulación de envío y trabajos finales: presentación y plantillas P5 (cover letter y envío), P6 (respuesta a revisores) y P8 (presentación final).
+
+## Herramientas
+
+- Revistas y métricas: [Scopus](https://www.scopus.com/sources), [SCImago Journal Rank](https://www.scimagojr.com)
+- Referencias: [Zotero](https://www.zotero.org), [Mendeley](https://www.mendeley.com)
+- Mapas bibliométricos: [VOSviewer](https://www.vosviewer.com)
+- Figuras: [SiliCoDraw](https://silicodraw.com), gratuito, y [BioRender](https://www.biorender.com)
+- Datos: [Zenodo](https://zenodo.org), [Mendeley Data](https://data.mendeley.com)
+- Buenas prácticas: [COPE](https://publicationethics.org), [ICMJE](https://www.icmje.org), [CRediT](https://credit.niso.org)

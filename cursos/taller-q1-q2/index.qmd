@@ -1,0 +1,54 @@
+---
+title: "Revisión y edición de artículos científicos en inglés"
+subtitle: "Curso taller para publicar en revistas Q1 y Q2"
+description: "Cinco sesiones para llevar un manuscrito propio hasta la simulación de su envío. Del 4 al 14 de enero de 2027."
+order: 2
+categories: [Redacción científica, Participantes]
+include-in-header:
+  text: '<meta name="robots" content="noindex">'
+toc: false
+---
+
+```{=html}
+<p id="proximo" class="proximo" hidden></p>
+```
+
+:::: {.ficha}
+::: {}
+### Docente
+Dr. Erick Saldaña<br>[esaldanav@unam.edu.pe](mailto:esaldanav@unam.edu.pe)
+:::
+::: {}
+### Dónde y cuándo
+4, 6, 8, 12 y 14 de enero de 2027<br>08:30 a 13:30 h, presencial<br>Escuela de Posgrado UNS, Nuevo Chimbote
+:::
+::: {}
+### Para quién
+Doctorandos en Ingeniería Agroindustrial, Universidad Nacional del Santa
+:::
+::::
+
+::: {.accesos}
+[**Asistencia y preguntas**<br>Al inicio de cada sesión, con el código que da el docente.](asistencia.qmd)
+[**Plantilla del manuscrito**<br>Escriba cada sección con las recomendaciones al lado.](manuscrito.qmd)
+[**Cargar trabajos**<br>Elija el trabajo, vea su rúbrica y suba el archivo.](trabajos.qmd)
+[**Materiales**<br>Presentaciones y plantillas de cada sesión.](materiales.qmd)
+:::
+
+## Sesiones
+
+| Sesión | Fecha | Preguntas | Archivos |
+|---|---|---|---|
+| [1. Estructura, método científico y revista objetivo](sesiones/sesion-1.qmd) | lunes 4 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-1) |
+| [2. Redacción de cada sección del manuscrito](sesiones/sesion-2.qmd) | miércoles 6 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-2) |
+| [3. Redacción en inglés y revisión con herramientas](sesiones/sesion-3.qmd) | viernes 8 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-3) |
+| [4. Revisión técnica, datos, figuras y retroalimentación](sesiones/sesion-4.qmd) | martes 12 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-4) |
+| [5. Simulación de envío y trabajos finales](sesiones/sesion-5.qmd) | jueves 14 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-5) |
+
+: {tbl-colwidths="[52,22,13,13]"}
+
+Revise también el [programa](programa.qmd), el [calendario de entregas](calendario.qmd) y, al terminar cada clase, la [valoración de la sesión](valoracion.qmd).
+
+```{=html}
+<script src="../../estilos/proximo.js"></script>
+```
