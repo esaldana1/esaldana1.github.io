@@ -1,0 +1,12 @@
+---
+title: "Cursos"
+description: "Material abierto para aprender a su ritmo. Cada curso tiene su propio menú, con las lecciones en orden."
+toc: false
+listing:
+  contents: "*/index.qmd"
+  type: default
+  fields: [title, description, categories]
+  sort: "order"
+  sort-ui: false
+  filter-ui: false
+---
