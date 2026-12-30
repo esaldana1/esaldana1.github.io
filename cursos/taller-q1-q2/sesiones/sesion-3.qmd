@@ -38,173 +38,515 @@ Introducción y Discusión reescritas, registro personal de errores y manuscrito
 : {tbl-colwidths="[15,85]"}
 :::
 
-## 3.1 Escribir para que se entienda
+## 3.1 Seguimiento y vocabulario
 
-La legibilidad de los resúmenes científicos cayó de forma sostenida entre 1881 y 2015, sobre todo por el uso creciente de jerga (Plavén-Sigray et al., 2017). Escribir claro es una ventaja.
+Las secciones que entregó se revisan con la misma rúbrica del [diagnóstico](sesion-1.qmd). Compare sus puntajes con los del primer día y anote qué criterio subió menos: ahí conviene poner más atención hoy.
 
-### Un párrafo, una idea
+### Términos sobre el idioma
 
-La primera oración dice de qué trata, las siguientes lo desarrollan y la última enlaza con lo que sigue. **Prueba rápida:** lea solo la primera oración de cada párrafo. Si se entiende el argumento, la estructura funciona.
+| Término | Qué significa | Ejemplo |
+|---|---|---|
+| Cognado | Se escribe parecido y significa lo mismo | *protein*, proteína; *analysis*, análisis |
+| Falso cognado | Se parece a una palabra española, pero significa otra cosa | *actual* significa «real»; para «actual» use *current* |
+| Calco | Traducción literal de una estructura del español | *in base to*, de «en base a»; lo correcto es *based on* |
+| Preposición regida | La que un verbo o adjetivo exige siempre | *depend on, rich in, consist of* |
+| Sustantivo incontable | No tiene plural ni admite *a/an* | *information, evidence, research* |
+| Artículo genérico | En inglés no se usa *the* para hablar de algo en general | *Quinoa is a pseudocereal* |
+| Registro | Nivel de formalidad | *a lot of* → *considerable*; *get* → *obtain* |
 
-### Lo conocido primero, lo nuevo al final
+### Términos sobre el estilo
+
+| Término | Qué significa | Ejemplo |
+|---|---|---|
+| Frase de relleno | Palabras que no agregan información | *It is important to note that X increased* → *X increased* |
+| Nominalización | Un verbo convertido en sustantivo abstracto | *carried out the determination of moisture* → *determined moisture* |
+| Voz activa y pasiva | El sujeto hace la acción o la recibe | *We baked the cookies / The cookies were baked* |
+| Atenuación (*hedging*) | Palabras que ajustan la certeza a la evidencia | *may, suggest, likely, appear to* |
+| Oración temática | La primera del párrafo; anuncia su idea | *Germination increased protein digestibility.* |
+| Movimiento retórico | La función que cumple un bloque de texto | *However, little is known about…* señala el vacío |
+
+## 3.2 Escribir para que se entienda
+
+Plavén-Sigray et al. (2017) analizaron 709 577 resúmenes de 123 revistas publicados entre 1881 y 2015. La legibilidad bajó de forma sostenida, y la causa principal fue el uso creciente de jerga. Un texto claro destaca entre muchos que no lo son.
+
+### Quién lee su revista
+
+Una revista especializada admite términos técnicos sin definir. Una revista amplia necesita contexto y definiciones. El error habitual es suponer que todos conocen sus siglas y sus métodos.
+
+### El párrafo
+
+Un párrafo desarrolla una idea. La primera oración dice de qué trata, las siguientes dan el dato y la razón, y la última conecta con lo que sigue (Gopen y Swan, 1990).
+
+::: {.ejemplo}
+[Germination increased protein digestibility.]{.m1} [It rose from 72 to 81% after 48 h, probably because proteases hydrolyse storage proteins and antinutritional factors decrease.]{.m2} [This change may improve the nutritional value of cañihua cookies.]{.m3}
+
+[Oración temática]{.m1}, [desarrollo]{.m2} y [cierre]{.m3}. Datos ficticios.
+:::
+
+Para comprobarlo en su manuscrito, lea solo la primera oración de cada párrafo de la Discusión. El argumento debería entenderse.
+
+### Cohesión
+
+**Lo conocido primero, lo nuevo al final.** Cada oración empieza donde terminó la anterior:
 
 > *Germination increased **soluble fibre**. **This fibre** competed with starch for **water**. The lower **water** availability limited dough expansion.*
 
-Cada oración empieza donde terminó la anterior. Dos cuidados más: *this* va siempre con un sustantivo (*this increase*, no solo *this*) y cada concepto tiene un único nombre. Si empezó con *hardness*, no lo cambie por *firmness*.
+**«This» siempre con un sustantivo.** *Hardness increased by 12%. This increase was related to lower expansion.* Si escribe solo *This was related…*, el lector tiene que adivinar.
+
+**Un solo término por concepto.** Si empezó con *hardness*, no lo cambie por *firmness* o *texture*, que significan otra cosa. En un texto literario se evita repetir; en uno científico se repite el término.
+
+**Cada idea, una vez.** Si la tabla ya da el valor, el texto da la tendencia.
 
 ### Conectores según la relación
 
-| Relación | Conector | Cuidado |
-|---|---|---|
-| Adición | *Moreover, In addition* | No abra todas las oraciones con uno |
-| Contraste | *However, whereas* | *However* lleva punto antes y coma después |
-| Causa | *because, due to* | *because* + oración; *due to* + sustantivo |
-| Consecuencia | *therefore, thus* | Solo si la conclusión se deduce del dato |
+| Relación | Conectores | Ejemplo | Cuidado |
+|---|---|---|---|
+| Adición | *Moreover, In addition* | *Free phenolics increased. Moreover, soluble fibre rose.* | No abra cada oración con uno |
+| Contraste | *However, whereas, in contrast* | *Hardness increased, whereas colour remained stable.* | *However*: punto antes, coma después |
+| Causa | *because, due to* | *Expansion decreased because fibre competed for water.* | *because* + oración; *due to* + sustantivo |
+| Consecuencia | *therefore, thus* | *The dough was stiffer; therefore, it expanded less.* | Solo si los datos lo sostienen |
+| Concesión | *Although, despite* | *Although hardness increased, acceptance did not change.* | No combine *although* con *but* |
+| Precisión | *Specifically, for example* | *Texture changed. Specifically, hardness increased by 12%.* | La segunda idea detalla la primera |
 
-::: {.callout-tip collapse="true" title="Ejercicio. Elija el conector"}
+Borre el conector y vuelva a leer. Si la relación se entiende igual, no lo necesita.
+
+::: {.callout-tip collapse="true" title="Ejercicio 1. Elija el conector y justifique"}
 1. *The flour was darker. ____, consumers accepted the bread.*
 2. *Protein solubility rose ____ germination activated proteases.*
-3. *Volume decreased ____ gluten dilution.*
+3. *____ the drying time was short, moisture was below 10%.*
+4. *Fibre retained more water; ____, the crumb was softer.*
+5. *Volume decreased ____ gluten dilution.*
 
-**Respuesta.** 1: *However*, contraste. 2: *because*, sigue una oración. 3: *due to*, sigue un sustantivo.
+**Respuesta.** 1: *However*, contraste. 2: *because*, sigue una oración. 3: *Although*, concesión. 4: *therefore*, consecuencia. 5: *due to*, sigue un sustantivo.
 :::
 
-## 3.2 Decir lo mismo con menos
+## 3.3 Decir lo mismo con menos
 
-![El mismo dato en tres versiones.](figuras/concision.png){fig-alt="Tres versiones de una oración con 27, 15 y 9 palabras, cada una con una barra proporcional"}
+### Oraciones largas
 
-| En lugar de | Escriba |
+| Original, 37 palabras en una oración | Corregida |
 |---|---|
-| *It is important to note that X increased* | *X increased* |
-| *in order to evaluate* | *to evaluate* |
-| *due to the fact that* | *because* |
-| *carried out the determination of moisture* | *determined moisture* |
-| *caused a reduction in hardness* | *reduced hardness* |
+| *Quinoa flour, which was obtained from seeds that had been germinated for 48 h at 25 °C and then dried at 50 °C, was incorporated into cookies at different levels, and it was found that hardness decreased.* | *Quinoa seeds were germinated for 48 h at 25 °C and dried at 50 °C. The flour was added to cookies at three levels. Hardness decreased as the flour level increased.* |
 
-El último par muestra una **nominalización**: un verbo escondido dentro de un sustantivo. Búsquelas con Ctrl + F: palabras en *-tion* seguidas de *of*.
+La original deja el resultado al final, después de cuatro datos de procedimiento. La nueva usa tres oraciones con una idea cada una.
 
-::: {.actividad}
-**Actividades 3.1 y 3.2. Dividir y limpiar.** 22 min. Marque en su Introducción las oraciones de más de 30 palabras, divida las tres más largas y elimine al menos cinco expresiones de relleno.
+::: {.callout-note collapse="true" title="Modelo del docente: dividir la primera oración de un artículo publicado"}
+La Introducción de Coaguila-Gonza et al. (2027) empieza con una oración de 49 palabras que une la importancia de la carne, los factores de su calidad y lo que ocurre en la digestión. Se puede dividir así:
+
+*Meat products are central to the protein supply of many populations. Their quality depends on oxidative stability and technological properties. It also depends on how protein structure, nutrient bioaccessibility and flavor generation interact during processing and digestion.*
+
+Quedan tres oraciones de 11, 9 y 17 palabras. También los artículos publicados se pueden mejorar.
 :::
 
-## 3.3 Tiempos verbales y voz
+### Tres versiones del mismo dato
 
-![Tiempo verbal según la sección. Adaptado de McClements et al. (2024), cap. 6.](figuras/tiempos.png){fig-alt="Matriz de secciones y tiempos verbales con un ejemplo en cada casilla"}
+| Palabras | Versión |
+|---|---|
+| 27 | *We carried out a literature search and were pleased to find a study reporting that the digestibility of quinoa protein depends on the germination time and temperature.* |
+| 15 | *The digestibility of quinoa protein has been reported to depend on germination time and temperature.* |
+| 9 | *Quinoa protein digestibility depends on germination time and temperature.* |
 
-En Resultados conviven dos tiempos: lo que usted encontró va en pasado; lo que la figura muestra, en presente, porque la figura está ahí.
+La primera cuenta cómo se encontró el dato. La tercera da el dato, y con su cita al final basta.
 
-La voz pasiva es natural en Métodos, donde importa el proceso: *The samples were analysed by HPLC.* En el resto, la activa suele ser más corta: *Germination improves digestibility.*
+### Relleno y nominalizaciones
 
-::: {.actividad}
-**Actividad 3.3. Revisión de verbos.** 12 min. Resalte cada verbo principal de Métodos y Resultados y corrija los que no corresponden.
+| En lugar de | Escriba | Por qué |
+|---|---|---|
+| *It is important to note that X increased* | *X increased* | La frase inicial no agrega nada |
+| *In order to evaluate* | *To evaluate* | *To* ya expresa propósito |
+| *Due to the fact that* | *Because* | Una palabra reemplaza a cinco |
+| *carried out the determination of moisture* | *determined moisture* | El verbo sustituye al sustantivo |
+| *caused a reduction in hardness* | *reduced hardness* | La acción queda en el verbo |
+| *A total of four formulations were carried out in order to investigate…* | *Four formulations were investigated…* | Se quitan tres rellenos |
+
+Las nominalizaciones se encuentran con Ctrl + F: busque palabras en *-tion* seguidas de *of*.
+
+::: {.callout-tip collapse="true" title="Ejercicio 2. Reduzca sin perder información"}
+*A literature search was carried out, and it was found that several studies have reported that the protein content of cañihua depends on the variety and the growing conditions.* (29 palabras)
+
+**Una solución.** *The protein content of cañihua depends on variety and growing conditions (Author et al., 2024).* Quedan 15. La cita ya indica que hay estudios previos.
 :::
 
-## 3.4 Errores frecuentes de quienes hablamos español
+::: {.actividad}
+**Actividad 3.1. Dividir oraciones.** 12 min. Marque en su Introducción las oraciones de más de 30 palabras, elija las tres más largas y divida cada una. Ninguna debe pasar de 25 palabras ni perder un dato.
+:::
+
+::: {.actividad}
+**Actividad 3.2. Limpiar.** 10 min. Busque *it is important, in order to, due to the fact, a total of* y *carried out*, reemplácelos por la forma directa y convierta tres nominalizaciones en verbos. Registre al menos cinco cambios.
+:::
+
+## 3.4 Tiempos verbales y voz
+
+| Situación | Tiempo | Ejemplo |
+|---|---|---|
+| Conocimiento establecido | Presente | *Quinoa contains all essential amino acids.* |
+| Estudios previos | Presente perfecto | *Previous studies have reported…* |
+| Sus métodos y resultados | Pasado | *Cookies were baked at 180 °C. Hardness decreased by 20%.* |
+| Figuras y tablas | Presente | *Figure 2 shows…* |
+| Interpretación y conclusiones | Presente | *This suggests that…* |
+
+En Resultados conviven dos tiempos. Lo que usted encontró va en pasado; lo que la figura muestra va en presente, porque la figura está ahí. En el artículo de *Pleurotus* se ve la diferencia: *Lightness, redness and yellowness remained stable across treatments* y, al remitir a la tabla, *as shown in Table 2*.
+
+| Sección | Voz recomendada | Ejemplo |
+|---|---|---|
+| Materiales y métodos | Pasiva: importa el proceso, no quién lo hizo | *The samples were analyzed by HPLC.* |
+| Introducción | Activa, cuando sea posible | *Germination improves protein digestibility.* |
+| Resultados y discusión | Activa: más directa y breve | *We found a significant increase in hardness.* |
+| Conclusiones | Activa | *This study shows that…* |
+
+::: {.callout-tip collapse="true" title="Ejercicio 3. Elija el tiempo verbal"}
+1. *Cookies (are / were) baked at 180 °C for 12 min.*
+2. *Table 2 (shows / showed) the proximate composition.*
+3. *Cañihua (is / was) rich in dietary fibre.*
+4. *Liking (decreases / decreased) at 15% grape peel.*
+
+**Respuesta.** 1: *were*, es un método ya realizado. 2: *shows*, la tabla está en el artículo. 3: *is*, es un hecho establecido. 4: *decreased*, es un resultado del estudio.
+:::
+
+::: {.actividad}
+**Actividad 3.3. Revisión de verbos.** 12 min. Resalte cada verbo principal de Métodos y corrija los que no estén en pasado. En Resultados, separe lo que encontró de las referencias a figuras y pase a voz activa cuando acorte la frase.
+:::
+
+## 3.5 Taller 4: errores frecuentes de quienes hablamos español
 
 ### Falsos cognados
 
-| En inglés | Parece | Significa | Lo que usted quiere decir |
+| En inglés | Parece | Significa | Escriba en su lugar |
 |---|---|---|---|
-| *actual* | actual | real | *current* |
+| *actual* | actual | real, efectivo | *current, present* |
 | *realize* | realizar | darse cuenta | *carry out, perform* |
 | *elaboration* | elaboración | desarrollo de una idea | *preparation, production* |
-| *assist* | asistir | ayudar | *attend* |
+| *sensible* | sensible | sensato | *sensitive* |
+| *assist* | asistir a un evento | ayudar | *attend* |
+| *eventually* | eventualmente | finalmente | *possibly, occasionally* |
+| *contrast* (una hipótesis) | contrastar | comparar diferencias | *test* |
 
 *We realized a sensory test* dice «nos dimos cuenta de una prueba sensorial».
 
-### Estructura y preposiciones
+### Estructura, preposiciones y artículos
 
 | Error | Correcto | Por qué |
 |---|---|---|
 | *The quinoa is a pseudocereal* | *Quinoa is a pseudocereal* | Sin artículo cuando se habla en general |
-| *depending of the variety* | *depending on the variety* | *depend* siempre rige *on* |
+| *to realize an analysis* | *to carry out an analysis* | Falso cognado |
+| *depending of the variety* | *depending on the variety* | *depend* exige *on* |
 | *This allows to obtain flours* | *This allows flours to be obtained* | *allow* necesita un objeto |
-| *in base to AOAC methods* | *according to AOAC methods* | Calco del español |
-| *more high values* | *higher values* | Comparativo de adjetivo corto |
+| *elaboration of bread* | *bread making* | Falso cognado |
+| *rich of proteins* | *rich in protein* | Preposición, y sustantivo incontable |
+| *It was realized an analysis* | *An analysis was performed* | El sujeto va antes del verbo |
+| *in base to AOAC methods* | *according to AOAC methods* | Calco |
 
-::: {.actividad}
-**Actividad 3.4. Registro personal de errores.** 15 min. Lea una página suya, anote cinco errores con su regla y búsquelos en todo el manuscrito. Este registro le servirá en cada artículo.
+::: {.callout-tip collapse="true" title="Ejercicio 4. Corrija estas frases"}
+1. *The actual results demonstrate a high content of fibre.*
+2. *Samples were analyzed in base to AOAC methods.*
+3. *The data shows more high values.*
+
+**Respuesta.** 1: *The current results show a high fiber content.* 2: *…according to AOAC methods.* 3: *The data show higher values*, porque *data* es plural y el comparativo de *high* es *higher*. Use una sola variante del inglés: *fiber* con *analyzed*, o *fibre* con *analysed*.
 :::
 
-## 3.5 Reescribir la Introducción y la Discusión
+::: {.actividad}
+**Actividad 3.4. Registro personal de errores.** 15 min. Lea una página de su Discusión y marque artículos, preposiciones, falsos cognados, calcos y conectores. Anote cinco errores con su corrección y su regla, y búsquelos en todo el manuscrito. Guarde la lista: le servirá en cada artículo.
+:::
 
-El cierre de la Introducción tiene tres movimientos (Swales y Feak, 2012).
+## 3.6 Reescribir la Introducción y la Discusión
 
-![Los tres movimientos del cierre de la Introducción. Ejemplo de elaboración propia.](figuras/tres_movimientos.png){fig-alt="Territorio, vacío con borde punteado y ocupación, cada uno con una oración de ejemplo en inglés"}
+### El cierre de la Introducción
 
-Es también la estructura de cualquier buena historia: **Y** los granos andinos tienen buena proteína; **pero** la galleta se endurece y gusta menos; **por lo tanto**, este estudio busca el nivel que equilibra nutrición y aceptación. Evite el «y, y, y»: una lista de datos sin tensión aburre al lector y al revisor.
+Swales y Feak (2012) describen tres movimientos:
+
+| Movimiento | Ejemplo |
+|---|---|
+| Establecer el territorio | *Cañihua flour is increasingly used in bakery products because of its protein and fibre (Author, 2024).* |
+| Señalar el vacío | *However, how germination time affects the texture of cañihua cookies remains unknown.* |
+| Ocupar el vacío | *This study aimed to evaluate the effect of germination for 0, 24 and 48 h on hardness and consumer liking.* |
+
+McClements et al. (2024) lo resumen en tres palabras: **y**, **pero**, **por lo tanto**. La demanda de alimentos nutritivos crece **y** los granos andinos tienen buena proteína; **pero** la germinación endurece las galletas y reduce su aceptación; **por lo tanto**, este estudio busca el nivel que equilibra ambas cosas. Una Introducción que solo acumula antecedentes, sin llegar al «pero», no explica para qué se hizo el estudio.
+
+::: {.callout-note collapse="true" title="Modelo del docente: el cierre del artículo de Pleurotus"}
+- **Territorio.** Estudios previos demostraron el efecto antioxidante de los extractos en carne cruda y congelada (con su cita).
+- **Vacío.** Esos procesos se habían examinado por separado y su relación *remain poorly understood*.
+- **Objetivo.** *…to evaluate the effect of P. ostreatus cap and stipe extracts…*, con un verbo medible.
+- **Hipótesis.** Se espera un efecto mayor del extracto de sombrero.
+:::
+
+::: {.actividad}
+**Actividad 3.5. Su brecha y su objetivo.** 20 min. Reescriba el último párrafo de su Introducción: una oración de territorio con una cita reciente, una o dos que nombren el vacío y el objetivo con un verbo medible (*evaluate, determine, compare*). Un lector debe poder decir en una frase qué no se sabía y qué hizo usted.
+:::
 
 ### Parafrasear sin plagiar
 
-1. Lea hasta entender la idea.
-2. **Cierre la fuente.**
+1. Lea hasta comprender la idea.
+2. Cierre la fuente.
 3. Escríbala con su propia estructura.
 4. Vuelva a abrirla y compare datos y matices.
-5. Cite siempre.
+5. Cite, aunque esté parafraseada.
 
-Cambiar palabras por sinónimos y dejar la misma estructura sigue siendo plagio. Copiar párrafos de un artículo propio ya publicado es autoplagio.
+| | |
+|---|---|
+| **Fuente** | *Germination for 48 h significantly increased the total phenolic content of cañihua flour compared with the ungerminated sample.* |
+| **Sinónimos: sigue siendo plagio** | *Sprouting for 48 h markedly raised the total phenolic content of cañihua flour relative to the non-germinated sample.* |
+| **Paráfrasis** | *Cañihua flour contained more phenolics after two days of germination (Author, 2024).* |
+
+En la segunda se cambiaron las palabras, pero la oración es la misma. En la tercera cambia la estructura, el dato se conserva y está la cita.
+
+### Plagio, autoplagio e IA
+
+**Plagio** es presentar como propio el trabajo de otro. Las revistas usan Turnitin o iThenticate. Por encima de 20 a 30 % de coincidencia, el artículo suele rechazarse, y si ya se publicó, puede retractarse.
+
+**Autoplagio** es repetir párrafos de un artículo propio ya publicado. Ocurre mucho en Métodos. Reescriba o resuma, y cite: «según lo descrito por Autor (2023)».
+
+Con **IA generativa** la responsabilidad no cambia: usted responde por la exactitud y por la redacción.
 
 ::: {.actividad}
-**Actividades 3.5 a 3.7. Brecha, paráfrasis y Discusión.** 55 min. Reescriba el cierre de su Introducción, parafrasee dos antecedentes y transforme un párrafo descriptivo de la Discusión en uno que explique y compare.
+**Actividad 3.6. Dos paráfrasis.** 15 min. Elija dos estudios clave de su Introducción, lea cada resumen, ciérrelo, escriba la idea con su estructura, compare con la fuente e inserte la cita con su gestor.
 :::
 
-## 3.6 Corregir el inglés con herramientas e IA
+### El párrafo de Discusión
+
+Cada párrafo responde cuatro preguntas: ¿qué encontré?, ¿por qué ocurrió?, ¿concuerda con otros?, ¿qué implica?
+
+En Estalla et al. (2026), por ejemplo, el **hallazgo** es que la cáscara de uva al 15 % aumentó la dureza entre 30 y 70 % y oscureció las galletas. El **mecanismo**: el aumento de fibra y de fenoles se asoció con una matriz horneada más resistente. La **implicancia**: hay un compromiso entre los compuestos bioactivos y la aceptación.
+
+::: {.callout-note collapse="true" title="Modelo del docente: un párrafo reescrito (texto ilustrativo con datos publicados)"}
+*The cap extract nearly doubled the umami amino acid fraction (18.1 vs 9.7 mg/100 g). This effect may be related to the antioxidant protection of proteins during cooking.* Luego se compara con el efecto de los mismos extractos en carne cruda y congelada, y se cierra: *P. ostreatus extracts could replace synthetic antioxidants in beef burger reformulation.*
+
+Note los verbos *may* y *could*: el mecanismo no se demostró de forma directa.
+:::
+
+::: {.actividad}
+**Actividad 3.7. Su Discusión.** 20 min. Elija el párrafo que más repite los resultados. Escriba el hallazgo con su dato, explique el mecanismo con *may, could* o *likely*, compare con dos estudios y cierre con la implicancia.
+:::
+
+## 3.7 Taller 5: corregir el inglés con herramientas e IA
+
+### Conceptos básicos
+
+| Término | Qué significa |
+|---|---|
+| IA generativa | Produce texto o imágenes nuevas a partir de una instrucción: ChatGPT, Claude, Gemini, Copilot |
+| Modelo de lenguaje | Sistema entrenado con mucho texto que predice la palabra siguiente; por eso puede sonar correcto y estar equivocado |
+| Indicación (*prompt*) | Lo que usted escribe para pedir la tarea |
+| Contexto | Los documentos que acompañan a la indicación: guía de autores, artículo modelo, reglas de estilo |
+| *Skill* | Carpeta con instrucciones y archivos que la IA carga cuando la tarea lo requiere |
+| Alucinación | Una respuesta falsa dicha con seguridad, como una referencia que no existe |
+| Herramienta privada | Versión que no guarda su texto ni lo usa para entrenar |
+
+### Para qué sirve cada herramienta
 
 | Herramienta | Útil para | Limitación |
 |---|---|---|
 | Grammarly | Gramática y puntuación | No conoce la terminología del área |
-| Writefull | Lenguaje académico | Sugiere cambios de estilo innecesarios |
-| Traductores | Desatascar un párrafo | Calcan la estructura del español |
+| Writefull | Lenguaje académico | Propone cambios de estilo innecesarios |
+| Traductores | Desatascar un párrafo difícil | Calcan la estructura del español |
 | IA generativa | Reescribir y explicar | Puede alterar el sentido o inventar datos y referencias |
 
-La evidencia pide prudencia. Lingard et al. (2023) revisaron cómo ChatGPT editó 17 párrafos: muchos cambios fueron sinónimos sin beneficio, los problemas mayores quedaron sin corregir y, cuando se le pidió explicar una oración, declaró solo 2 de sus 10 cambios.
+### Qué se sabe hasta ahora
 
-> Use la IA como **editora supervisada de un texto que usted escribió**, nunca como autora.
+- **Cambia de más.** Lingard et al. (2023) revisaron cómo ChatGPT editó 17 párrafos. Muchos cambios fueron sinónimos sin beneficio (*growing* por *increasingly prevalent*) y tiempos verbales que ya estaban bien. Los problemas mayores quedaron sin corregir. Donde sí ayudó fue en reordenar algunas oraciones.
+- **Informa de menos.** Cuando se le pidió explicar una oración, declaró solo 2 de sus 10 cambios.
+- **Conviene para editar, no para generar.** Hwang et al. (2023) recomiendan usarla sobre un texto propio, verificar todo y no ingresar datos sensibles.
+- **Inventa referencias.** Con IA sola, hasta el 70 % resultaron inexactas (Kacena et al., 2024). Una auditoría de 2,5 millones de artículos biomédicos ya encontró citas fabricadas en la literatura publicada (Topaz et al., 2026).
+- **Los detectores fallan con nosotros.** Suelen clasificar como IA el inglés de quienes no son nativos (Liang et al., 2023).
 
-### Cinco pasos
+La IA sirve para editar un texto que usted escribió. No la use como autora.
 
-1. **Escriba usted** y trabaje párrafo por párrafo, sin datos inéditos sensibles.
-2. **Dé contexto:** la guía de su revista y un artículo modelo, del que toma estructuras, no oraciones.
-3. **Pida con precisión.**
-4. **Verifique** cada cambio con «Comparar documentos» de Word: acéptelo o rechácelo.
-5. **Declare** la herramienta y su uso.
+### Cuánto riesgo tiene cada uso
+
+| Modo | Para qué | Riesgo |
+|---|---|---|
+| Generar | Proponer redacción, estructura o ideas | Inventar |
+| Transformar | Editar, traducir o resumir | Distorsionar el sentido |
+| Recuperar | Localizar información | Omitir lo importante |
+| Evaluar | Criticar frente a una rúbrica | Juzgar con sesgo |
+
+El riesgo es **bajo** cuando apoya la expresión: gramática, claridad, formato. Es **moderado** cuando coescribe: esquemas, borradores, respuestas a revisores. Es **alto** cuando se le delega el juicio: elegir conclusiones, interpretar hallazgos o seleccionar evidencia (Staiman y Reda, 2026).
+
+| Puede usarla para | No debe usarla para |
+|---|---|
+| Resumir literatura y detectar vacíos, que luego verifica | Escribir partes sustantivas sin su aporte |
+| Organizar la estructura del manuscrito | Fabricar o alterar datos, resultados o referencias |
+| Mejorar el lenguaje y la claridad | Crear o modificar micrografías, geles o fotografías de muestras |
+| Hacer gráficos a partir de sus propios datos, con un método reproducible | Hacer el resumen gráfico con una IA de uso general |
+
+### Los cinco pasos del curso
+
+**Paso 1. Escribir y delimitar.** Usted escribe el texto. Trabaje por sección y por párrafo, sin datos inéditos sensibles.
+
+**Paso 2. Dar contexto.** Sin contexto, la IA corrige con un estilo genérico. Dele tres fuentes:
+
+- *Las reglas de estilo.* Una idea por oración, sin relleno, verbos en lugar de nominalizaciones y tiempos verbales por sección (McClements et al., 2024, cap. 6).
+- *La guía de su revista.* Conviértala en instrucciones. Para *Food Chemistry*, por ejemplo: *Use American English consistently; keep the abstract under 150 words; each highlight must have 85 characters or fewer; use SI units.*
+- *Un artículo modelo.* Muy citado, de su tema, de su revista y de un grupo de habla inglesa. En el curso se usa Alvarez-Jubete et al. (2010), sobre quinua y amaranto germinados. Para encontrar el suyo, busque el tema en Scopus, ordene por citas, filtre por revista y revise las afiliaciones.
+
+Del artículo modelo se toman estructuras, no oraciones:
+
+| Función | Plantilla |
+|---|---|
+| Presentar el interés | *[X] has attracted much interest in recent years.* |
+| Antecedente de un proceso | *[Process] has been reported as a means of increasing [compound].* |
+| Señalar el vacío | *To date, no studies have examined [Y] in [Z].* |
+| Anunciar objetivos | *The objectives of this study were to (1)…, (2)… and (3)…* |
+
+::: {.callout-note collapse="true" title="Cómo guardar ese contexto en un skill"}
+Un *skill* es una carpeta con un archivo `SKILL.md` y sus referencias. Así no repite las reglas en cada conversación. Este es un ejemplo para corregir inglés:
+
+```text
+---
+name: edicion-ingles-alimentos
+description: Corrige el inglés de manuscritos de ciencia de alimentos
+  escritos por hispanohablantes, antes del envío.
+---
+## Reglas
+1. Conserva el sentido científico, los datos, las unidades, las citas
+   y el grado de certeza.
+2. Una idea por oración, sin relleno, verbos en lugar de nominalizaciones.
+3. Aplica la guía de la revista (references/guia-revista.md).
+4. Usa references/articulo-modelo.md como modelo de fraseología:
+   imita estructuras, nunca copies oraciones.
+5. Corrige primero falsos cognados, calcos, preposiciones y artículos;
+   no cambies sinónimos si el original es correcto.
+6. Entrega una tabla: original | corrección | tipo de error | motivo.
+```
+
+La regla 1 protege el contenido. Las reglas 2 a 4 dan el contexto. La 5 evita los sinónimos innecesarios. La 6 obliga a mostrar cada cambio. Si su herramienta no admite *skills*, pegue las reglas como instrucciones fijas: Proyectos en Claude, GPT personalizados en ChatGPT o Gems en Gemini.
+:::
+
+**Paso 3. Pedir con precisión.** Una buena indicación define rol, objetivo, público, terminología propia, contexto, restricciones, nivel de crítica y formato de salida.
 
 ```text
 Act as a language editor for a food science manuscript.
-Correct grammar, word choice and clarity. Focus on errors typical
-of Spanish speakers. Follow the attached journal guide.
+Improve grammar, word choice and clarity without changing the meaning.
+Readers are food scientists and journal reviewers.
+Keep my terms, such as germinated quinoa flour.
+Follow the attached journal guide and the phrasing of the model paper.
+Focus on errors typical of Spanish speakers.
 Do not change data, units, citations or the degree of certainty.
-Return: 1) the corrected paragraph; 2) a table with every change
-and its reason; 3) any sentence whose meaning is unclear to you.
+Return a table: original | revised | error type | reason.
 
-[párrafo]
+Here is one paragraph of my Discussion: [párrafo]
 ```
 
-::: {.callout-tip collapse="true" title="Ejemplo resuelto. Antes y después"}
-**Borrador.** *The germinated quinoa flour realized an increase of the fiber content in 20%, this is due to that during germination the enzymes are activated. In base to this results, the actual cookies may be an excellent alternative.*
+La primera respuesta rara vez es la final. Pida ajustes.
 
-**Después de verificar.** *Germinated quinoa flour increased fiber content by 20%, probably because enzymes are activated during germination. These cookies may therefore be a suitable alternative.*
+**Paso 4. Verificar.** Decida cambio por cambio. En este ejemplo, tres de seis propuestas debían rechazarse:
 
-**Qué se corrigió.** Artículo genérico, dos falsos cognados (*realized*, *actual*), dos calcos (*due to that*, *in base to*), concordancia (*this results*) y una afirmación exagerada (*excellent*).
+| Original | Propuesta de la IA | Decisión |
+|---|---|---|
+| *realized an increase of… in 20%* | *increased… by 20%* | Aceptar: falso cognado |
+| *, this is due to that…* | *. This increase is probably due to…* | Aceptar: calco y oraciones unidas con coma |
+| *the actual cookies* | *the cookies developed in this study* | Aceptar: falso cognado |
+| *may be an excellent alternative* | *are an excellent alternative* | Rechazar: los datos solo permiten *may* |
+| *germinated quinoa flour* | *sprouted quinoa flour* | Rechazar: debe coincidir con Métodos |
+| *fiber* | *fibre* | Rechazar: la revista usa una sola variante |
+
+No hace falta ser hablante nativo para verificar:
+
+- Use Revisar > Comparar en Word. Verá todos los cambios, también los que la IA no informó.
+- Revise que datos, unidades, nombres científicos y citas sean idénticos.
+- Cuide que *may, suggest* o *likely* no se vuelvan *prove* o *demonstrate*.
+- Use el mismo término que en Materiales y métodos.
+- Si duda de una frase, búsquela entre comillas en Google Académico. Si no aparece en artículos publicados, no la use.
+
+::: {.callout-tip collapse="true" title="El párrafo completo, antes y después (datos ficticios)"}
+**Borrador.** *The germinated quinoa flour realized an increase of the fiber content in 20%, this is due to that during germination the enzymes are activated (Author et al., 2024). In base to this results, the actual cookies may be an excellent alternative for the elaboration of functional foods.*
+
+**Versión final.** *Germinated quinoa flour increased the fiber content by 20%. This increase is probably due to enzyme activation during germination (Author et al., 2024). Based on these results, the cookies developed in this study may be an excellent alternative for functional food development.*
+
+Se conservaron el dato, la cita, el término *germinated* y la atenuación *may*.
 :::
 
-### Qué no debe hacer con la IA
+**Paso 5. Declarar.** La declaración dice qué herramienta usó, para qué y quién responde. En Elsevier la revisión básica de gramática y ortografía no se declara; los cambios sustantivos sí. El modelo de su política (2026) es:
 
-Inventar o alterar datos y referencias, crear micrografías o geles, subir manuscritos ajenos que revisa y firmarla como autora: no puede responder por el trabajo (Thorp, 2023; COPE, 2023).
+> *During the preparation of this work, the authors used [herramienta] in order to improve the language and readability of the manuscript. After using this tool, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article.*
+
+La IA no puede figurar como autora, porque no asume responsabilidad por el trabajo (Thorp, 2023; COPE, 2023).
 
 ::: {.actividad}
-**Actividades 3.8 y 3.9. Edición asistida y declaración.** 45 min. Corrija un párrafo con los cinco pasos, registre los cambios aceptados y rechazados, y redacte su declaración según la política de su revista.
+**Actividad 3.8. Corrija un párrafo.** 35 min. Descargue la guía de su revista y elija un artículo modelo. Escriba la indicación, compare en Word y decida cada cambio. La tabla debe registrar al menos diez decisiones con su motivo; ningún dato debe cambiar.
 :::
 
-## 3.7 Referencias
+::: {.actividad}
+**Actividad 3.9. Su declaración.** 10 min. Busque la política de IA en la guía de su revista, identifique dónde va la declaración y escriba qué usó, para qué y cómo lo verificó.
+:::
 
+### Pedirle que critique, no que escriba
+
+| Técnica | Para qué | Indicación |
+|---|---|---|
+| Esquema inverso | Unir cada afirmación con su evidencia | *Make a reverse outline of this Discussion: one line per paragraph with its claim and its evidence.* |
+| Supuestos ocultos | Detectar saltos lógicos | *List the unstated assumptions in this paragraph.* |
+| Contraargumentos | Probar la explicación | *Give two alternative explanations for the increase in fiber and the data that would rule them out.* |
+| Revisor escéptico | Anticipar objeciones | *Act as a skeptical reviewer for Food Chemistry and list the three weakest points of this manuscript.* |
+
+El trabajo es un ciclo: sus ideas primero, una tarea acotada, comparar con lo que quería decir, cuestionar, verificar y reescribir con su voz.
+
+### Proteja sus datos
+
+Antes de subir su texto, pregúntese si la herramienta guarda el manuscrito, si puede usarlo para entrenar, si le permite publicar lo editado, si puede hacer la tarea sin los datos sensibles y si su institución la aprobó. Prefiera versiones institucionales. Para datos inéditos, considere modelos abiertos que se ejecutan en su propia computadora. Si es revisor, nunca suba el manuscrito de otro autor.
+
+### IA en las figuras
+
+| Tipo de imagen | ¿Se puede usar IA? | Dónde se declara |
+|---|---|---|
+| Esquema explicativo, diagrama de flujo | Sí | Leyenda y declaración de IA |
+| Gráfico de datos | Sí, si sale de sus datos con un método reproducible | Métodos y leyenda |
+| IA como parte del método | Sí | Métodos: herramienta, versión y desarrollador |
+| Micrografía, gel, fotografía de la muestra | No; ni crearla ni modificarla | No aplica |
+| Resumen gráfico | Con una herramienta de ilustración científica, no con una IA general | Leyenda |
+
+Es la política de Elsevier (2026); revise la de su revista. La integridad de las imágenes es un problema antiguo: en 20 621 artículos de 40 revistas, el 3,8 % tenía figuras con duplicación inapropiada, y al menos la mitad sugería manipulación deliberada (Bik et al., 2016). No recorte, duplique ni retoque imágenes de resultados.
+
+### Lo que recomienda Europa
+
+La guía de la Comisión Europea (2026) parte de cuatro principios: pensar si la IA es la herramienta correcta, recordar que la responsabilidad es del investigador, proteger la confidencialidad y declarar con transparencia. Corregir ortografía o formato no suele exigir declaración; usarla para la revisión de literatura, las hipótesis o la interpretación, sí. En caso de duda, declare.
+
+### Lista final antes de enviar
+
+- [ ] Usé la IA solo como apoyo; no escribió contenido sustantivo por mí.
+- [ ] Revisé cada resultado de la IA que incluí.
+- [ ] Leí los términos de uso antes de subir algo.
+- [ ] Leí cada fuente que cito y confirmé que respalda mi afirmación.
+- [ ] No usé IA para crear ni modificar imágenes primarias.
+- [ ] Todo gráfico hecho con IA sale de mis propios datos.
+- [ ] Declaré el uso de IA.
+
+### Para seguir aprendiendo
+
+- *Using Generative AI in Manuscript Preparation* y *AI for Academic Writing*, de Elsevier Researcher Academy. Gratuitos.
+- *Living guidelines on the responsible use of generative AI in research*, de la Comisión Europea, 4.ª versión.
+- *Prompt Engineering for ChatGPT*, de Vanderbilt University en Coursera. Gratuito como oyente.
+
+## 3.8 Trabajo autónomo 3
+
+Entregue el manuscrito completo en [Cargar trabajos](../trabajos.qmd), con la Introducción y la Discusión reescritas, revisado con herramientas, junto con su registro de errores y la declaración de uso de IA. El plazo vence hoy, miércoles 6 de enero, a las 21:00 h. Es la versión que se trabaja en su reunión individual de mañana.
+
+| Criterio | Qué se espera | Peso |
+|---|---|---|
+| Introducción y Discusión reescritas | Brecha y objetivo con movimientos retóricos; Discusión con hallazgo, explicación y comparación | 30 % |
+| Corrección del inglés | Se corrigen los errores del registro personal | 25 % |
+| Revisión con IA documentada | Tabla de cambios aceptados y rechazados, con su verificación | 25 % |
+| Declaración de uso de IA | Redactada según la política de la revista objetivo | 20 % |
+
+## 3.9 Referencias
+
+- Alvarez-Jubete, L., et al. (2010). *Food Chemistry, 119*, 770–778. <https://doi.org/10.1016/j.foodchem.2009.07.032>
+- Bik, E. M., Casadevall, A., y Fang, F. C. (2016). *mBio, 7*(3), e00809-16. <https://doi.org/10.1128/mBio.00809-16>
+- Coaguila-Gonza, M., et al. (2027). *Meat Science, 243*, 110244. <https://doi.org/10.1016/j.meatsci.2026.110244>
 - COPE Council. (2023). *Authorship and AI tools*. <https://publicationethics.org>
-- Gopen, G. D., y Swan, J. A. (1990). The science of scientific writing. *American Scientist, 78*(6), 550–558.
+- Elsevier. (2026). *Generative AI policies for journals*.
+- Estalla, A., et al. (2026). *Food Research International, 239*, 119573. <https://doi.org/10.1016/j.foodres.2026.119573>
+- European Commission, ERA Forum. (2026). *Living guidelines on the responsible use of generative AI in research* (4.ª versión).
+- Gopen, G. D., y Swan, J. A. (1990). *American Scientist, 78*(6), 550–558.
+- Hwang, S. I., et al. (2023). *Korean Journal of Radiology, 24*, 952–959. <https://doi.org/10.3348/kjr.2023.0773>
+- Kacena, M. A., Plotkin, L. I., y Fehrenbacher, J. C. (2024). *Current Osteoporosis Reports, 22*, 115–121. <https://doi.org/10.1007/s11914-023-00852-0>
+- Liang, W., et al. (2023). *Patterns, 4*, 100779. <https://doi.org/10.1016/j.patter.2023.100779>
 - Lingard, L., et al. (2023). *Perspectives on Medical Education, 12*(1), 565–574. <https://doi.org/10.5334/pme.1246>
 - McClements, D. J., McClements, J., y Farrell McClements, I. (2024). *How to be a Successful Scientist*, cap. 6. Springer. <https://doi.org/10.1007/978-3-031-51402-9>
 - Plavén-Sigray, P., et al. (2017). *eLife, 6*, e27725. <https://doi.org/10.7554/eLife.27725>
+- Staiman, A., y Reda, A. (2026). *AI for Academic Writing*. Elsevier Researcher Academy.
 - Swales, J. M., y Feak, C. B. (2012). *Academic writing for graduate students* (3.ª ed.). University of Michigan Press.
 - Thorp, H. H. (2023). *Science, 379*(6630), 313. <https://doi.org/10.1126/science.adg7879>
+- Topaz, M., et al. (2026). *The Lancet, 407*, 1779–1781. <https://doi.org/10.1016/S0140-6736(26)00603-3>
 
 
 ```{=html}

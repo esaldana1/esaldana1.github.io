@@ -38,106 +38,346 @@ Mapa de la tesis, ficha y diseño del primer artículo, ficha de la revista obje
 : {tbl-colwidths="[15,85]"}
 :::
 
-## 1.1 Por qué se rechazan y se retractan los artículos
+## 1.1 Punto de partida: diagnóstico de su borrador
 
-Un manuscrito compite por espacio y por la confianza del editor. En un análisis de 898 informes de rechazo, las causas más frecuentes del rechazo editorial fueron la falta de novedad y no ajustarse al alcance de la revista (Menon et al., 2022). Los revisores, en cambio, señalaron diseños inadecuados, métodos mal descritos y mala redacción. Las dos primeras causas se previenen antes de experimentar; las demás, con lo que se trabaja en este curso.
+Antes de empezar conviene saber en qué estado está su manuscrito. Se usa la rúbrica de Timmerman et al. (2011, 2013), validada con posgraduandos, que evalúa las habilidades de investigación a partir de lo que cada uno escribe. Abra su borrador y califique cada criterio: 0 ausente, 1 inicial, 2 intermedio, 3 competente.
 
-La confianza también se pierde después de publicar. En 2023 se retractaron más de 10 000 artículos, un récord (Van Noorden, 2023). La mayoría de las retractaciones no se debe a errores honestos.
+| Criterio | Pregúntese | Se trabaja en |
+|---|---|---|
+| 1. Contexto | ¿La Introducción sitúa el problema y su importancia? | Sesión 2 |
+| 2. Hipótesis | ¿Es explícita y se puede comprobar? | Sesiones 1 y 2 |
+| 3. Literatura primaria | ¿Se apoya en artículos originales, pertinentes y actuales? | Sesiones 1 y 2 |
+| 4. Validez y confiabilidad | ¿Los métodos de medición son válidos y confiables? | Sesiones 1 y 4 |
+| 5. Diseño experimental | ¿El diseño, los controles y las repeticiones responden a la hipótesis? | Sesión 1 |
+| 6. Selección de datos | ¿Se presentan los datos que responden al objetivo? | Sesión 4 |
+| 7. Presentación de datos | ¿Las tablas y figuras son claras y adecuadas al tipo de dato? | Sesión 4 |
+| 8. Análisis de datos | ¿La estadística es apropiada y está declarada? | Sesión 4 |
+| 9. Conclusiones | ¿Se desprenden de los resultados? | Sesión 2 |
+| 10. Limitaciones | ¿Se discuten otras explicaciones y las limitaciones? | Sesiones 2 y 4 |
 
-![Causas de 2047 retractaciones indexadas en PubMed. Datos de Fang et al. (2012); «Otras» se calculó por diferencia.](figuras/retractaciones.png){fig-alt="Barras: fraude 43,4 %, error 21,3 %, publicación duplicada 14,2 %, plagio 9,8 %, otras 11,3 %. La mala conducta suma 67,4 %"}
+Guarde los puntajes. En la reunión individual de la Sesión 4 se comparan con los de su versión corregida.
 
-Cuatro reglas evitan casi todos esos casos:
+### Las habilidades que pide un doctorado
+
+Escribir es solo una parte. McClements et al. (2024) mencionan ocho habilidades que se desarrollan durante el doctorado: creatividad, pensamiento crítico, gestión del tiempo, comunicación oral, comunicación escrita, habilidades gráficas, trabajo independiente y en equipo, y práctica de laboratorio. Marque para cada una si es fuerte, regular o por mejorar, y repita el ejercicio al terminar el curso.
+
+### El artículo casi nunca es urgente
+
+La matriz de Eisenhower separa las tareas por importancia y urgencia. Responder a los revisores dentro del plazo es importante y urgente: se hace primero. Escribir el artículo es importante, pero nadie lo reclama hoy, y por eso se posterga durante meses. La salida es darle un horario fijo en la agenda, como se hace con una clase. Las tareas que no son importantes, como reordenar archivos o asistir a un seminario ajeno al tema, van después o no se hacen.
+
+| | Urgente | No urgente |
+|---|---|---|
+| **Importante** | Hacer primero: respuesta a revisores, entrega de mañana | Programar: escribir el artículo, avanzar la tesis, preparar la ponencia |
+| **No importante** | Dejar para después o delegar: seminario lejano al tema | No hacer: revisar redes cada cinco minutos |
+
+## 1.2 Por qué se rechazan y se retractan los artículos
+
+En un análisis de 898 informes de rechazo, las causas más frecuentes del rechazo editorial fueron la falta de novedad y no ajustarse al alcance de la revista (Menon et al., 2022). Los revisores, además, señalaron diseño inadecuado, métodos mal descritos y redacción deficiente. Las dos primeras se previenen antes de experimentar, cuando se elige la pregunta y la revista. Las otras se trabajan en este curso.
+
+La confianza también se pierde después de publicar. En 2023 se retractaron más de 10 000 artículos, un récord, y los especialistas en integridad creen que es solo una parte del problema (Van Noorden, 2023). Al revisar 2047 retractaciones indexadas en PubMed, Fang et al. (2012) encontraron que el 67,4 % se debió a mala conducta y no a errores honestos.
+
+![Causas de 2047 retractaciones indexadas en PubMed. Datos de Fang et al. (2012); «Otras» se calculó por diferencia.](figuras/retractaciones.png){fig-alt="Barras: fraude 43,4 %, error 21,3 %, publicación duplicada 14,2 %, plagio 9,8 %, otras 11,3 %"}
+
+Los propios científicos lo reconocen en encuestas anónimas. En el metaanálisis de Fanelli (2009), el 1,97 % admitió haber fabricado o falsificado datos alguna vez, y hasta el 33,7 % admitió otras prácticas cuestionables. Cuando se les preguntó por sus colegas, las cifras subieron a 14,12 % y hasta 72 %. El autor considera que son estimaciones conservadoras.
+
+La conducta responsable se resume en cuatro compromisos:
 
 - **Datos.** Nada se fabrica, se falsifica ni se omite para ajustar el resultado.
 - **Texto.** Toda idea ajena se parafrasea y se cita.
 - **Publicación.** Un mismo estudio no se publica dos veces.
 - **Autoría.** Firma solo quien hizo un aporte sustantivo.
 
-## 1.2 Tipos de artículo y orden de redacción
+## 1.3 Cómo funciona la publicación científica
+
+### Quiénes intervienen
+
+El **autor** investiga, redacta el artículo y lo envía a una revista. El **editor** verifica que cumpla el alcance y las normas, y decide si lo manda a evaluar. Los **revisores**, dos o tres especialistas en el tema, recomiendan aceptarlo, corregirlo o rechazarlo. La decisión final es del editor.
+
+El camino tiene varias vueltas. El editor puede rechazar sin enviar a revisión. Si el artículo pasa, los revisores comentan, el autor corrige cada observación y reenvía el texto con una carta de respuesta. Ese ciclo se repite hasta que el editor acepta o rechaza. Un rechazo no termina el trabajo: el artículo corregido se envía a otra revista.
+
+### Tipos de artículo
 
 | Tipo | Qué reporta | Extensión habitual |
 |---|---|---|
 | Artículo original | Un estudio experimental u observacional terminado | Hasta unas 6000 palabras |
-| Comunicación corta | Un solo hallazgo, novedoso y de interés inmediato | Hasta unas 3000 palabras |
-| Revisión narrativa | Un tema amplio, sin justificar cómo se eligieron los estudios | Más de 10 000 palabras |
-| Revisión sistemática | Un tema con búsqueda y criterios explícitos y reproducibles | Más de 10 000 palabras |
-| Metaanálisis | Un efecto global, combinando resultados cuantitativos | Variable |
+| Comunicación corta | Un hallazgo puntual, novedoso y de interés inmediato | Hasta unas 3000 palabras |
+| Carta al editor | Un comentario crítico sobre un artículo ya publicado | Hasta unas 2000 palabras |
+| Artículo de revisión | Una síntesis crítica de lo publicado sobre un tema | Más de 10 000 palabras |
 
-La extensión exacta la fija la guía de cada revista.
+Los límites exactos los fija la guía de cada revista (Day, 2005).
 
-El artículo original tiene forma de reloj de arena: se abre en lo general, se estrecha en lo que usted hizo y vuelve a abrirse en lo que significa. **Se lee de arriba abajo, pero no se escribe en ese orden.**
+El artículo original y la comunicación corta tienen la misma estructura: resumen, introducción, materiales y métodos, resultados y discusión, y conclusión. La diferencia es que el corto informa un solo hallazgo, con menos palabras, tablas y figuras.
 
-![Forma del artículo y orden recomendado para escribirlo. Adaptado de McClements et al. (2024) y del taller de autores de D. Granato.](figuras/reloj.png){fig-alt="Reloj de arena con las secciones del artículo y, al lado, el orden de escritura: primero Métodos, luego Resultados, Discusión, Introducción y Conclusiones"}
+### Tipos de revisión
 
-::: {.callout-tip collapse="true" title="Ejercicio. ¿Qué tipo de artículo corresponde?"}
-Olivia encontró que germinar cañihua por 48 h bajó las saponinas por debajo del umbral de amargor. Es un hallazgo puntual, novedoso y salió de un solo experimento.
+- **Narrativa.** Analiza un tema a fondo, pero no explica cómo se eligieron los artículos. Su desarrollo se ordena por subtemas. Ejemplo: Inguglia et al. (2017), en *Trends in Food Science & Technology*.
+- **Sistemática.** Declara el protocolo, la búsqueda y los criterios de selección, de modo que otro grupo pueda repetirla. Por eso incluye una sección de metodología. Ejemplo: Saldaña et al. (2027), en la misma revista.
+- **Metaanálisis.** Combina con estadística los resultados numéricos de varios estudios para estimar un efecto global.
 
-**Respuesta.** Una comunicación corta. Un original necesitaría más respuestas medidas o un mecanismo; una revisión no corresponde, porque hay datos propios.
+### En qué orden se escribe
+
+El lector recorre el artículo del título a las conclusiones, pero no conviene escribirlo así. En este curso se trabaja en este orden: primero las figuras y las tablas; luego Materiales y métodos, Resultados, Discusión, Introducción y Conclusiones. El resumen, el título y las palabras clave van al final, cuando ya se sabe qué dice el artículo.
+
+::: {.callout-tip collapse="true" title="Ejercicio 1. ¿Qué tipo de artículo corresponde?"}
+1. Un tesista compara 25 años de estudios sobre la sustitución de harina de trigo por harina de quinua.
+2. Un grupo informa un diseño en bloques completo sobre galletas con cañihua germinada y su perfil sensorial dinámico.
+3. Un investigador discrepa del análisis estadístico de un artículo publicado sobre kiwicha extruida.
+
+**Respuesta.** 1: artículo de revisión. 2: artículo original completo. 3: carta al editor.
 :::
 
-## 1.3 Del método científico al artículo
+::: {.callout-tip collapse="true" title="Ejercicio 2. El caso de Olivia"}
+Olivia, doctoranda, encontró que germinar cañihua por 48 h redujo las saponinas por debajo del umbral de amargor. Es un hallazgo puntual, novedoso y de interés inmediato para la industria, obtenido en un solo experimento. ¿Qué debe escribir?
 
-Cada etapa de la investigación termina en una sección. Sirve verlo en un caso real: Santana et al. (2026) buscaron reducir la sal de hamburguesas de res.
+**Respuesta.** Una comunicación corta. El hallazgo no necesita la extensión de un original y tampoco discute un trabajo ajeno.
+:::
 
-| Etapa | Dónde se escribe | En el caso |
+### Por qué publicar durante el doctorado
+
+Lo que no se publica no se puede usar ni citar. Los artículos revisados por pares dan visibilidad, traen colaboraciones e invitaciones como revisor, y se convierten en capítulos de la tesis que el jurado difícilmente objeta. También cuentan para el **índice h**: tener un h de 10 significa tener 10 artículos con al menos 10 citas cada uno.
+
+Las citas importan, pero no lo son todo. Un buen artículo puede recibir pocas porque el tema es muy nuevo, está saturado o lo trabaja poca gente. Ayudan el acceso abierto, las revistas con buena difusión y los artículos de revisión.
+
+A veces la publicación se debe retrasar: hay una patente en trámite, un convenio con una empresa o un acuerdo de transferencia de materiales. Si su proyecto recibe dinero o insumos privados, lea el convenio antes de enviar el artículo.
+
+## 1.4 Del método científico al artículo
+
+La investigación sigue un orden natural: observación, hipótesis, experimentación, resultados, análisis e informe. Cada etapa termina en una sección del artículo. La observación y la hipótesis van en la Introducción; la experimentación, en Materiales y métodos; los resultados y su análisis, en Resultados y Discusión; y el cierre, en las Conclusiones.
+
+### Lo que aportaron los pioneros
+
+La filosofía de la ciencia tiene consecuencias prácticas al redactar (McClements et al., 2024, cap. 2):
+
+| Pensador | Idea central | Qué aplica usted |
 |---|---|---|
-| Pregunta | Introducción, último párrafo | ¿Sal micronizada y extracto de levadura permiten bajar 50 % la sal sin perder aceptación? |
-| Literatura | Introducción | Funciones de la sal, límites del KCl y dos estrategias prometedoras |
-| Hipótesis | Introducción | La combinación mantiene la percepción salada |
-| Experimento | Métodos | Cinco formulaciones, dos lotes en días distintos como bloques, 115 consumidores |
-| Análisis | Métodos | ANOVA con Tukey, modelo mixto para aceptación, Q de Cochran para CATA |
-| Resultado | Resultados | Entre 650 y 706 mg de sodio/100 g, frente a 1073 en el control; aceptación sin diferencias |
-| Contraste | Discusión | La sal micronizada sola no bastó; hizo falta el extracto |
+| Francis Bacon | El conocimiento se basa en evidencia y se comparte | Apoye cada afirmación en datos o en una cita |
+| David Hume | La inducción no prueba nada de forma definitiva | Use un lenguaje prudente: *suggest, may, indicate* |
+| Immanuel Kant | Lo que observamos depende de nuestro marco y de los instrumentos | Declare los métodos y sus límites |
+| Karl Popper | Una teoría es científica si puede refutarse | Formule una hipótesis que sus datos puedan rechazar |
+| Thomas Kuhn | La ciencia avanza dentro de un paradigma que puede cambiar | Reconozca los datos que no encajan |
 
-Observe que el resultado no confirma todo: también dice qué no funcionó, y de ahí sale la siguiente pregunta.
+### Qué tipo de aporte hace su artículo
 
-### Tres maneras de explicar un sistema
+Algunos científicos abren campos nuevos y otros los recorren y los vuelven útiles. La mayoría hace lo segundo, y es necesario. Un aporte **incremental** bien hecho se publica en Q1; no hace falta presentarlo como un cambio de paradigma. Al escribir la novedad, descríbala con honestidad.
 
-Una revista Q1 rara vez acepta un estudio que se queda en «A subió cuando aumentó B». La pregunta del revisor es por qué.
+También se puede estudiar un sistema por partes o completo. El enfoque **reduccionista** trabaja, por ejemplo, con la proteína aislada de quinua. El **holístico** trabaja con la galleta completa y mide propiedades que solo aparecen en el conjunto, como la aceptación.
 
-![Tres enfoques aplicados a la dureza de una galleta. Ejemplos ilustrativos, a partir de McClements et al. (2024), cap. 2.](figuras/cajas.png){fig-alt="Caja negra con un signo de interrogación, caja gris con gránulos y fibras de la masa, y caja blanca con una curva ajustada"}
+### De la idea a la hipótesis
 
-- **Caja negra.** Relaciona entradas y salidas: correlación, superficie de respuesta o IA. Predice, pero no explica.
-- **Caja gris.** Interpreta la tendencia con principios físicos, químicos o biológicos y muestra evidencia.
-- **Caja blanca.** Describe el sistema con un modelo cuyos parámetros tienen significado.
+Las ideas vienen de la experiencia, de la industria y de las necesidades del entorno. La búsqueda de literatura descarta las que ya fueron resueltas y muestra la brecha. Después se leen a fondo los estudios más cercanos y se escribe la hipótesis. Una buena: «La sustitución parcial de harina de trigo por harina de kiwicha aumenta la proteína del pan sin reducir su aceptación». Se puede medir y se puede rechazar.
 
-## 1.4 La tesis por artículos
+### Observar o experimentar
 
-Cada objetivo específico se convierte en un artículo publicable. El primero suele ser la **revisión sistemática**, porque define la brecha que justifica los experimentos.
+En un estudio **observacional** se mide lo que ya existe. Ejemplo: composición y saponinas de 30 accesiones de quinua de Puno, con un muestreo representativo. Permite hablar de asociación.
 
-En la revisión del grupo (Saldaña et al., 2027), 802 registros de Scopus terminaron en 476 estudios sobre granos andinos en alimentos. Al ordenarlos aparecieron dos vacíos: solo 13 incluían cañihua y solo 4 usaron métodos sensoriales dinámicos. El artículo siguiente estudió justamente galletas con cañihua y percepción dinámica (Estalla et al., 2026). Así se enlazan los capítulos.
+En un estudio **experimental** el investigador aplica tratamientos y mide su efecto. Ejemplo: galletas con 0, 10, 20 y 30 % de cañihua germinada, elaboradas en tres lotes que actúan como bloques. Permite hablar de efecto.
+
+### Cuatro enfoques para explicar un sistema
+
+1. **Ensayo y error.** Se prueba hasta que algo funciona. Explica poco.
+2. **Caja negra.** Relaciona entradas y salidas con correlaciones, superficies de respuesta o modelos de IA. Predice, pero no explica: «la dureza subió con la cañihua».
+3. **Caja gris.** Interpreta la tendencia con principios físicos, químicos o biológicos y muestra evidencia: «subió porque la fibra compite por el agua, como se ve en las micrografías».
+4. **Caja blanca.** Describe el sistema con un modelo cuyos parámetros tienen significado.
+
+Una revista Q1 rara vez acepta un artículo que se queda en la caja negra. El revisor pregunta por qué ocurrió el cambio.
+
+### Dónde fallan los experimentos
+
+| Fuente del problema | Qué suele pasar |
+|---|---|
+| Diseño | El protocolo no se planificó bien o no responde al problema |
+| Ensayos preliminares | No se probaron reactivos, equipos ni protocolos antes del experimento principal |
+| Reactivos | No tienen la pureza adecuada o están vencidos |
+| Instrumentos | No están limpios, calibrados o en buen estado |
+| Protocolo | No está optimizado o no se siguió con rigor |
+| Interpretación | Los datos no se registraron o no se analizaron con cuidado |
+
+## 1.5 Un caso completo: menos sal en hamburguesas
+
+Santana et al. (2026) buscaron reducir el sodio de hamburguesas de res. El artículo es de acceso abierto, así que puede descargarlo y seguir cada paso: <https://doi.org/10.1016/j.meatsci.2026.110061>.
+
+**Pregunta.** Está en el último párrafo de la Introducción. Ningún estudio había combinado sal micronizada y extracto de levadura en productos cárnicos. ¿Esa combinación permite bajar 50 % la sal sin afectar la calidad ni la aceptación?
+
+**Literatura.** La Introducción explica por qué importa: los alimentos procesados aportan la mayor parte del sodio de la dieta. La sal, sin embargo, solubiliza las proteínas miofibrilares y retiene agua. El reemplazo más conocido, el KCl, da sabor amargo y metálico en niveles altos. De ahí salen las dos estrategias: sal micronizada, que se disuelve rápido, y extracto de levadura, rico en umami.
+
+**Hipótesis.** Si la sal micronizada intensifica lo salado y el extracto aporta umami, su combinación permitirá reducir la sal a la mitad sin disminuir la aceptación. Es comprobable porque predice dos resultados medibles: el sodio, por fotometría de llama, y la aceptación, en escala hedónica de nueve puntos. La refutaría una aceptación menor que la del control.
+
+**Experimento.** Cinco tratamientos: un control con 1,75 % de sal y cuatro con la mitad (sal regular, micronizada, y micronizada con 1 o 2 % de extracto). El diseño fue en bloques completos al azar, con dos lotes elaborados en días distintos y veinte hamburguesas por tratamiento en cada bloque. Se midió composición, sodio, cocción, color, pH, actividad de agua, textura y TBARS.
+
+**Consumidores y ética.** El comité de ética de la universidad aprobó el estudio y los participantes firmaron su consentimiento. Las hamburguesas pasaron un análisis microbiológico antes de la prueba. Participaron 115 consumidores, en cabinas individuales, con muestras codificadas con tres dígitos y servidas en orden aleatorio. Respondieron un cuestionario CATA de 16 términos y la escala hedónica.
+
+**Análisis.** ANOVA del diseño en bloques y Tukey al 5 % para los datos fisicoquímicos; modelo mixto para la aceptación, con consumidor y orden como efectos aleatorios; Q de Cochran y análisis de correspondencias para los datos CATA. Todo en R, y así se declara.
+
+**Resultados.** El sodio bajó de 1073 mg/100 g en el control a entre 650 y 706 mg/100 g, un 36 % menos en promedio. El color, el pH y la grasa no cambiaron. Con menos sal aumentaron la actividad de agua y la pérdida por cocción. El extracto elevó los TBARS, aunque por debajo de 2 mg MDA/kg. La aceptación de todas las muestras fue cercana a 7 y no difirió del control.
+
+**Contraste.** Con sal micronizada y 2 % de extracto, los consumidores describieron la hamburguesa como «justo de sal». La sal micronizada sola, en cambio, dio un producto poco salado, seco y quebradizo. La hipótesis se cumplió solo en parte, y de ahí sale la siguiente pregunta: qué nivel de extracto mantiene lo salado sin cambiar el sabor típico.
+
+| Etapa del método | Sección del artículo |
+|---|---|
+| Pregunta y literatura | Introducción |
+| Hipótesis y objetivo | Introducción, último párrafo |
+| Experimentación | Materiales y métodos 2.1 a 2.3 |
+| Análisis de datos | Materiales y métodos 2.4 |
+| Resultados | Resultados y discusión |
+| Contraste de la hipótesis | Discusión y Conclusión |
+
+## 1.6 La tesis por artículos
+
+Cada objetivo específico se convierte en un artículo publicable. El primero suele ser la revisión sistemática del tema, porque define la brecha que justifica los experimentos. Los siguientes son artículos originales.
+
+### Ejemplos
+
+- **Ríos-Mera (2021), Universidade de São Paulo.** Seis capítulos que son artículos: dos revisiones y cuatro originales, publicados en *Trends in Food Science & Technology*, *Food Research International*, *Meat Science* y *LWT*.
+- **Saldaña (2019), Universidade de São Paulo.** Ocho estudios: siete artículos y un capítulo de libro, la mayoría en *Meat Science*.
+- **Miano (2018), Universidade de São Paulo.** Un cuerpo corto, de unas 30 páginas, que integra los resultados en tres partes, y los artículos completos como anexos.
+
+El trabajo del grupo con antioxidantes naturales en hamburguesas muestra la secuencia: primero la revisión (*Meat Science*), luego la capacidad antioxidante de los extractos (*Food Chemistry*), después su efecto durante el almacenamiento (*Food Research International*) y, por último, el perfil sensorial y nutricional (*Meat Science*).
+
+### Qué pide la UNS
+
+La norma vigente es el Reglamento General de Grados y Títulos, Res. N.° 337-2024-CU-R-UNS. Para el grado de doctor conviene tener presentes cuatro artículos:
+
+| Artículo | Qué establece |
+|---|---|
+| 24, inciso f | Publicar el trabajo de tesis en una revista científica nacional o internacional |
+| 24, inciso e | Presentar avances en dos o más eventos académicos |
+| 101 | El informe final se organiza en introducción, marco teórico, metodología, resultados y discusión, y conclusiones |
+| 120 | Asesor y tesista publican, de preferencia en revistas indizadas, con afiliación a la UNS |
+
+El reglamento no contempla la compilación de artículos. La solución es una **tesis integrada**, como la de Miano: la revisión sustenta el marco teórico, los artículos originales sustentan los resultados y la discusión, y los artículos completos van como anexos y acreditan la publicación. Cada parte del cuerpo resume dos o tres artículos y los conecta, y la conclusión general responde la pregunta de la tesis. Confirme siempre los lineamientos con su asesor y la Escuela de Posgrado.
+
+### Flujo de trabajo
+
+1. Revisión: estado del arte y brecha.
+2. Mapa: la tesis dividida en artículos.
+3. Revista objetivo para cada artículo.
+4. Experimentos: solo los que exigen las figuras.
+5. Redacción según la guía de la revista.
+6. Envío, revisión por pares y respuesta.
+7. Publicación.
+8. Tesis: cuerpo integrado y artículos en anexos.
+
+::: {.actividad}
+**Actividad 1.1. Mapa de la tesis.** 15 min, individual. Escriba su objetivo general, liste los específicos, asigne a cada uno un artículo y su tipo, marque qué datos ya tiene y defina el orden de publicación. Cada artículo debe responder a un solo objetivo y tener un mes estimado de envío.
+:::
+
+::: {.callout-note collapse="true" title="Modelo del docente: mapa de una tesis en tres artículos"}
+**Objetivo general.** Evaluar cómo la incorporación de granos andinos modifica la calidad nutricional, tecnológica y sensorial de productos de panificación.
+
+1. **Revisión** de 476 estudios con quinua, kiwicha y cañihua (Saldaña et al., 2027, *Trends in Food Science & Technology*).
+2. **Original:** galletas con cañihua y cáscara de uva, factorial en bloques (Estalla et al., 2026, *Food Research International*).
+3. **Original:** galletas con quinua germinada y menos grasa, con perfil sensorial temporal (Tique et al., 2026, *Applied Food Research*).
+
+La revisión va primero porque delimita la brecha que los otros dos responden.
+:::
+
+## 1.7 La revisión sistemática como punto de partida
+
+Antes de definir los experimentos hay que saber qué se conoce del tema y dónde están los vacíos. En la revisión del grupo la pregunta fue cómo cambia la calidad nutricional, tecnológica y sensorial de los alimentos al incorporar quinua, kiwicha y cañihua (Saldaña et al., 2027).
+
+### La búsqueda
+
+Se recuperaron 802 registros de Scopus y dos más por búsqueda de citas. El protocolo, con cuatro criterios de inclusión y seis de exclusión, se escribió antes de empezar. Hubo tres verificaciones a texto completo y quedaron 476 estudios. Cada exclusión está documentada en el material suplementario.
 
 ::: {.callout-note collapse="true" title="Cómo hacer un mapa bibliométrico en cinco pasos"}
-1. Busque en Scopus con su cadena, por ejemplo `TITLE-ABS-KEY((quinoa OR cañihua) AND (cookie* OR biscuit*))`.
+1. Busque en Scopus con su cadena, por ejemplo `TITLE-ABS-KEY((quinoa OR amaranth OR kañiwa OR cañihua) AND (cookie* OR biscuit*))`, y filtre años y tipo.
 2. Exporte en CSV con resumen, palabras clave y referencias.
 3. Cree en VOSviewer el mapa de coocurrencia de palabras clave.
 4. Una sinónimos: *germinated* y *sprouted* son lo mismo.
-5. Los nodos aislados son pistas, no pruebas. Lea los artículos antes de afirmar que hay un vacío.
+5. Lea los grupos, su tamaño y los nodos poco conectados. Los nodos aislados son pistas; confirme la brecha leyendo los artículos.
+:::
+
+### Lo que encontró
+
+- **Panorama.** De 476 estudios, 286 usaron solo quinua, 132 solo kiwicha y 6 solo cañihua. El pan, las pastas y las galletas concentran la investigación, y el interés crece desde 2019.
+- **Composición.** La proteína aumentó en el 74 % de los estudios que declararon dirección (mediana de +17,1 % frente al control) y la fibra dietaria en el 83 % (+55,9 %).
+- **Textura y color.** La dureza no siguió una dirección dominante: depende del tipo de matriz y del nivel de sustitución. La luminosidad bajó en el 71 % de los estudios (−8,8 %).
+- **Evaluación sensorial.** 294 estudios (61,8 %) aplicaron alguna prueba, casi siempre hedónica. Solo 4 usaron métodos temporales.
+- **El problema.** La aceptación cayó frente al control en 32 de 38 combinaciones de producto, grano y nivel, aun cuando subió la proteína. Las que más ganaron en ceniza, proteína y fenoles fueron las que más aceptación perdieron.
+
+El artículo propone un mecanismo en cuatro pasos. La harina andina aporta proteína, fibra, fenoles, saponinas y pigmentos. En la masa se diluye el gluten, la fibra interrumpe la red y compite por el agua. En el horno avanza la reacción de Maillard y se limita la gelatinización. Al comer, el amargor, la astringencia y el color oscuro explican la pérdida de aceptación.
+
+### De los resultados a la brecha
+
+Al ordenar los datos aparecieron dos vacíos: solo 13 estudios incluyeron cañihua y solo 4 midieron la percepción en el tiempo. Además, muchos no informaron la dispersión y no se pudieron combinar. El artículo siguiente respondió a esa brecha con galletas de cañihua y perfil sensorial dinámico (Estalla et al., 2026).
+
+![El mismo jugo evaluado con dos métodos dinámicos, TDS y TCATA. Seis jugos de naranja y 50 consumidores; datos de Ares et al. (2016).](figuras/dinamica.png){fig-alt="Curvas en 20 segundos: el sabor extraño supera la línea de significancia a los 9 segundos y el amargor después de los 16"}
+
+Con una sola nota al final del consumo no se vería en qué momento aparece cada sensación. En este jugo, el sabor extraño domina de forma significativa desde los 9 s y el amargor recién después de los 16 s.
+
+### Cómo escribir una revisión que se publique
+
+1. Elija un tema con al menos unos 50 artículos originales y sin revisión reciente.
+2. Arme el esquema de secciones y subsecciones antes de leer a fondo.
+3. Sintetice tendencias, controversias y vacíos. Un párrafo por artículo no es una revisión.
+4. Incluya a todos los grupos relevantes y las posturas opuestas.
+5. Prepare esquemas propios o pida permiso al editor para usar los ajenos.
+6. Cierre con implicaciones y líneas futuras.
+
+Las revistas líderes piden, además, un protocolo previo (PRISMA 2020), una búsqueda reproducible y una síntesis con datos: mapas de evidencia, cambio frente al control y modelos estadísticos.
+
+## 1.8 Diseño experimental del primer artículo
+
+Una buena redacción no compensa un diseño deficiente. La validez de la metodología es uno de los criterios que todo revisor evalúa.
+
+### Empezar por el manuscrito
+
+En el enfoque tradicional se hacen muchos experimentos, se analizan y recién entonces se piensa en el artículo. McClements et al. (2024) recomiendan lo contrario: imagine el artículo y la revista, bocete las figuras y haga solo los experimentos que esas figuras exigen.
+
+::: {.callout-note collapse="true" title="Modelo del docente: ficha del artículo de Pleurotus (Coaguila-Gonza et al., 2027)"}
+- **Título.** *Pleurotus ostreatus extracts enhance amino acid bioaccessibility and modulate the volatile profile of cooked beef burgers.*
+- **Novedad.** Ningún estudio había evaluado en un mismo sistema los aminoácidos libres, su bioaccesibilidad tras la digestión y los volátiles.
+- **Hipótesis.** Los extractos reducen los volátiles de oxidación y preservan los aminoácidos de sabor umami, con mayor efecto del extracto de sombrero.
+- **Subsecciones de Resultados.** Color, aminoácidos en la hamburguesa cocida, aminoácidos tras la digestión, volátiles, análisis multivariado y mecanismo integrado.
+- **Figuras previstas.** Una tabla de color y una figura por subsección.
 :::
 
 ::: {.actividad}
-**Actividad 1.1. Mapa de la tesis.** 15 min, individual. Escriba su objetivo general, asigne un artículo a cada objetivo específico, indique su tipo y marque qué datos ya tiene.
+**Actividad 1.2. Ficha del primer artículo.** 25 min. Escriba título tentativo, objetivo, relevancia y novedad. Formule una hipótesis que sus datos puedan poner a prueba, defina de 3 a 5 subsecciones de Resultados y bosqueje las figuras de cada una, con sus ejes.
 :::
 
-## 1.5 Diseño experimental del primer artículo
+### Ocho etapas
 
-> Una buena redacción no compensa un diseño deficiente.
+| Etapa | Ejemplo con cañihua |
+|---|---|
+| 1. Pregunta e hipótesis | ¿La germinación reduce la dureza de las galletas? |
+| 2. Respuestas y métodos | Dureza por TPA, fenoles por Folin-Ciocalteu y aceptación |
+| 3. Factores y niveles | Germinación de 0, 24 y 48 h; sustitución de 10 y 20 % |
+| 4. Ensayos preliminares | Humedad de la masa y tiempo de horneado |
+| 5. Diseño y repeticiones | Bloques completos al azar con tres lotes de harina |
+| 6. Ejecución aleatorizada | Orden de horneado sorteado dentro de cada lote |
+| 7. Análisis | ANOVA del diseño y Tukey |
+| 8. Interpretación | Figuras, discusión y manuscrito |
 
-Conviene **imaginar el artículo antes de entrar al laboratorio**: dibuje las figuras que espera, elija la revista y haga solo los experimentos que esas figuras exigen.
+La etapa 8 genera nuevas preguntas y el ciclo vuelve a empezar.
+
+### Tres principios
+
+- **Repetición.** Varias unidades experimentales independientes por tratamiento, para estimar el error.
+- **Aleatorización.** El azar asigna los tratamientos y evita sesgos.
+- **Control local.** Se agrupan unidades parecidas en bloques cuando hay una fuente de variación conocida.
 
 ### Repetición verdadera
 
-Es el error que más rechazos evitables produce. Medir tres veces la misma masa no da tres repeticiones: da una, medida con cuidado.
+Si prepara una sola masa y la mide tres veces, tiene n = 1: las lecturas solo informan el error del equipo. Si prepara tres masas en días distintos, tiene n = 3, porque cada una pasó por todo el proceso.
 
-![Repetición verdadera y medición repetida.](figuras/repeticion.png){fig-alt="A la izquierda, una masa con tres lecturas, n igual a 1. A la derecha, tres masas de días distintos, n igual a 3"}
+Lo mismo ocurre en el laboratorio. En la determinación de fenoles, cada lote de quinua que se extrae, centrifuga, hace reaccionar y lee por separado es una unidad experimental. Tres alícuotas de un mismo extracto son unidades de observación: estiman el error de la reacción y de la lectura, no la variación entre lotes. Otro ejemplo: si seca una bandeja por método y toma cuatro muestras de cada una, el n parece 4, pero es 1.
 
-Si un día trabaja con tres masas y mide cada galleta por triplicado, primero promedie las lecturas de cada masa; su n sigue siendo 3.
+Si mide cada galleta por triplicado, promedie primero las lecturas de cada masa.
+
+::: {.callout-tip collapse="true" title="Ejercicio. ¿Cuál es el n?"}
+Una tesista extrae fenoles de tres lotes de quinua. De cada extracto lee tres alícuotas en el espectrofotómetro.
+
+**Respuesta.** n = 3, los lotes. Tratar las nueve lecturas como independientes es lo que Hurlbert (1984) llamó pseudorrepetición.
+:::
 
 ### Bloques y azar
 
-Cuando no puede hacerlo todo el mismo día, el día se convierte en **bloque**: cada uno incluye todos los tratamientos y el orden se sortea. Así la diferencia entre días no se confunde con el efecto de la harina.
+Cuando no puede hacer todo el mismo día, el día se convierte en bloque. Cada bloque incluye todos los tratamientos y el orden se sortea. Así la diferencia entre días no se confunde con el efecto de la harina. El modelo es:
 
-![Diseño en bloques completos al azar con cuatro niveles de cañihua y tres días de horneado.](figuras/bloques.png){fig-alt="Tres hornos, uno por día, con cuatro bandejas cada uno en orden distinto"}
+$$Y_{ij} = \mu + \text{Bloque}_j + \text{Tratamiento}_i + \varepsilon_{ij}$$
+
+![Un sorteo posible: cuatro niveles de cañihua en tres días de horneado.](figuras/bloques.png){fig-alt="Cuadrícula de tres días por cuatro posiciones, con los niveles de cañihua en orden distinto cada día"}
 
 El sorteo se hace en R en una línea y se guarda con su semilla:
 
@@ -150,67 +390,189 @@ data.frame(orden = 1:4, replicate(3, sample(niveles))) |>
   knitr::kable()
 ```
 
+¿Qué puede ser un bloque? Depende del experimento:
+
+| Experimento | Bloque | Razón |
+|---|---|---|
+| Pan con 5 a 30 % de harina de quinua | Día de procesamiento | Cambian el lote de harina, el horno y la fermentación |
+| Galletas con cañihua y cáscara de uva | Procesamiento independiente | Cada tanda difiere en amasado y horneado |
+| Germinado de quinua para harinas | Lote de grano | La germinación varía entre lotes |
+| Aceptación de barras de kiwicha | Consumidor | Cada persona usa la escala de forma distinta |
+
+En un pan con quinua, por ejemplo, cada procesamiento es un bloque con las seis formulaciones, y el pan estándar es el control negativo. En un estudio de muffins, dos niveles de cañihua por dos de reducción de azúcar, más un control, se elaboraron en tres bloques; se midieron tres muffins por unidad experimental y se promediaron.
+
+### Elegir el diseño
+
 | Si hay… | Use |
 |---|---|
 | Unidades homogéneas, sin fuente de variación conocida | Diseño completamente al azar (DCA) |
 | Una fuente de variación: día, lote de grano, consumidor | Bloques completos al azar (DBCA) |
 | Dos fuentes: día y evaluador | Cuadrado latino (DCL) |
-| Dos o más factores de interés | Esquema factorial, dentro de cualquiera de los anteriores |
+| Dos o más factores de interés | Esquema factorial, en DCA o en DBCA, con análisis de la interacción |
 
-::: {.callout-tip collapse="true" title="Ejercicio. ¿Cuál es el n?"}
-Una tesista extrae fenoles de tres lotes de quinua. De cada extracto lee tres alícuotas en el espectrofotómetro.
+**Un cuidado con las superficies de respuesta.** McClements et al. (2024, p. 44) cuentan el caso de un gel estudiado con 0, 100 y 200 mM de NaCl. La curva salía suave y no mostraba el máximo de dureza, que estaba entre 0 y 100 mM. Haga ensayos preliminares con más niveles antes de fijar los rangos.
 
-**Respuesta.** n = 3, los lotes. Las nueve lecturas estiman el error de la reacción y de la lectura, no la variación entre lotes. Hurlbert (1984) llamó pseudorrepetición a tratarlas como independientes.
+### Cómo se declara en el artículo
+
+Estalla et al. (2026) lo escriben así: diseño en bloques completos al azar, donde cada bloque es un procesamiento independiente (n = 3); factorial de 3 × 2, con tres niveles de cañihua (5, 10 y 15 %) y dos de cáscara de uva (5 y 15 %); y un control adicional de trigo. Luego dan el modelo y declaran la verificación de supuestos, el ANOVA y la prueba de Tukey. Con eso, el revisor no tiene que preguntar cuál es el n.
+
+::: {.callout-note collapse="true" title="Modelo del docente: diseño del artículo de Pleurotus"}
+- **Factor.** Antioxidante con cuatro niveles: sin antioxidante, eritorbato de sodio al 0,01 %, extracto de estípite al 0,5 % y extracto de sombrero al 0,5 %.
+- **Unidad experimental.** La formulación elaborada en un lote de producción.
+- **Unidad de observación.** Cada hamburguesa: cuatro por tratamiento y lote.
+- **Repeticiones y bloque.** Tres lotes independientes; el lote es el bloque.
+- **Total.** 3 lotes × 4 tratamientos × 4 hamburguesas = 48.
 :::
 
 ::: {.actividad}
-**Actividades 1.2 y 1.3. Ficha y diseño del primer artículo.** 50 min. Escriba título tentativo, novedad e hipótesis; defina factores, control, unidad experimental, repeticiones y bloque; dibuje el croquis sorteado.
+**Actividad 1.3. Diseño del primer artículo.** 20 min. Defina factores, niveles y control; identifique la unidad experimental y la de observación; fije las repeticiones verdaderas; decida si bloquea y dibuje el croquis sorteado. Cada tratamiento debe tener al menos tres unidades independientes.
 :::
 
-## 1.6 Elegir la revista antes de escribir
+### Leer un artículo como modelo
 
-La revista define la extensión, el estilo, el tipo de estadística y hasta qué estudios acepta. *Food Research International*, por ejemplo, rechaza los que solo buscan la mejor formulación, sin explicar el mecanismo.
+Antes de escribir, analice un artículo de su revista con cuatro preguntas. Con Tique et al. (2026) quedaría así: **relevancia**, la desnutrición y el sobrepeso coexisten y motivan reformular snacks; **objetivo**, evaluar harina de quinua germinada (0 y 20 %) con reducción de grasa (0, 10 y 20 %); **subsecciones**, composición, color y textura, antioxidantes, perfil temporal y aceptación; **hallazgo**, se puede reducir 20 % de grasa sin afectar la aceptación.
+
+## 1.9 Taller 1: elegir la revista antes de escribir
+
+La revista define la extensión, el estilo, la estadística y qué estudios acepta. Por eso se elige antes de redactar.
+
+### Buscar los tipos de artículo de su tema
+
+::: {.actividad}
+**Actividad 1.4. Búsqueda en Scopus.** 10 min. Busque su grano junto con su producto, filtre por *Article*, *Review*, *Letter* y *Note*, y registre una referencia Q1 o Q2 de cada tipo. En temas aplicados, las cartas y las notas suelen ser escasas.
+:::
 
 ### Qué significa Q1
 
-![Cuartiles de una categoría con 120 revistas. Datos ilustrativos.](figuras/cuartiles.png){fig-alt="Barras descendentes de impacto divididas en cuatro grupos iguales, de Q1 a Q4"}
+Las revistas de una categoría se ordenan por su indicador y se dividen en cuatro partes iguales. Q1 es el 25 % superior; Q2 va del 25 al 50 %. La posición se calcula dentro de cada categoría, así que una revista puede ser Q1 en una y Q2 en otra. El cuartil también cambia según se use el SJR o el factor de impacto.
 
-| Métrica | Base | Ventana | Cuidado |
+| Métrica | Base | Ventana | Qué mide y qué cuidar |
 |---|---|---|---|
-| Factor de impacto (JIF) | Web of Science | 2 años | No compara áreas distintas |
-| Journal Citation Indicator | Web of Science | 3 años | Normalizado: 1,0 es el promedio |
-| CiteScore | Scopus | 4 años | Incluye más tipos de documento |
-| SJR | Scopus | 3 años | Pondera el prestigio de quien cita; lo usa el Concytec |
-| SNIP | Scopus | 3 años | Corrige por los hábitos de citación del área |
+| Factor de impacto (JIF) | Web of Science | 2 años | Citas promedio por artículo; no compara áreas distintas |
+| Journal Citation Indicator | Web of Science | 3 años | Impacto normalizado por campo; 1,0 es el promedio |
+| CiteScore | Scopus | 4 años | Citas promedio; incluye más tipos de documento |
+| SJR | Scopus | 3 años | Pondera el prestigio de quien cita; define el cuartil de SCImago y lo usa el Concytec |
+| SNIP | Scopus | 3 años | Corrige por los hábitos de citación de cada campo |
 
-### Cinco filtros, en orden
+Anote siempre la métrica, la categoría y el año. Sin esos tres datos, «Q1» no dice nada.
 
-1. **Alcance.** ¿Publica estudios como el suyo? Lea *aims and scope* y dos artículos recientes.
-2. **Tipo y extensión.** ¿Acepta su formato?
-3. **Indexación y cuartil.** Verifíquelos en Scopus y en SCImago, en la categoría que exige su programa.
-4. **Costo y tiempo.** APC, opción por suscripción y días hasta la primera decisión.
-5. **Confianza.** Comité con afiliaciones reales y revisión por pares seria.
+El factor de impacto divide las citas que recibieron en un año los artículos de los dos años anteriores entre el número de esos artículos. La química y la física tienen valores altos porque son comunidades grandes; los de ciencia de alimentos son menores. Compare solo dentro de su categoría.
 
-Un atajo útil: exporte las referencias de su borrador, agrúpelas por revista y cuente. Las que usted más cita suelen ser las que leerán su trabajo. En el artículo de *Pleurotus* del grupo, la más citada fue *Meat Science*, y allí se publicó.
+### Suscripción o acceso abierto
 
-::: {.callout-warning title="Señales de una revista depredadora"}
-Invitaciones no solicitadas con descuentos, promesa de publicar en pocos días, comité sin afiliaciones verificables e indexación que no aparece en Scopus ni en Web of Science (Grudniewicz et al., 2019).
+En el modelo de **suscripción**, la biblioteca paga por leer y muchas revistas no cobran al autor. En **acceso abierto**, el autor paga un cargo (APC) y cualquiera puede leer el artículo, lo que suele aumentar las citas. Muchas revistas son híbridas y permiten elegir.
+
+### Seis filtros, en orden
+
+1. **Alcance.** ¿Publica estudios como el suyo? Lea *aims and scope* y los artículos de los últimos dos años.
+2. **Tipo de artículo.** ¿Acepta su formato y su extensión?
+3. **Indexación y cuartil.** ¿Está en Scopus, en Q1 o Q2, en la categoría que exige su programa?
+4. **Confianza.** ¿Editorial reconocida y comité verificable?
+5. **Costo.** ¿El APC cabe en el presupuesto o hay opción por suscripción?
+6. **Tiempo.** ¿La primera decisión llega a tiempo para su graduación?
+
+Descarte en cuanto una revista no pase un filtro. Al final debe quedar una revista objetivo y dos alternativas.
+
+### Lo que dice la guía de autores
+
+La guía también define cómo se escribe. *Food Research International* deja fuera de alcance los estudios que solo eligen la mejor formulación y los que caracterizan ingredientes sin explicar el mecanismo. *Meat Science* pone como ejemplo de pseudorrepetición unos jamones hechos con un solo lote de carne, y exige repetir el mezclado de cada formulación. La consecuencia es directa: en el primer caso, su Discusión debe explicar por qué cambió la textura; en el segundo, sus Métodos deben declarar los lotes como bloques.
+
+| Editorial | Nombre de la guía | Buscador de revistas |
+|---|---|---|
+| Elsevier | *Guide for authors* | Elsevier Journal Finder, a partir del título y el resumen |
+| Springer | *Submission guidelines* | Springer Journal Suggester, a partir del resumen |
+| Wiley | *Author guidelines* | Wiley Journal Finder, que compara títulos y métricas |
+
+Registre siete datos en la plantilla P1: tipo de artículo y límite de palabras; estructura; resumen, *highlights* y palabras clave; estilo y número de referencias; formato de figuras y tablas; declaraciones; y archivos de envío. Lo que no cumple la guía se devuelve sin evaluar.
+
+### Sus referencias ya le dicen dónde publicar
+
+Exporte las referencias de su borrador, agrúpelas por revista y cuente. Las que usted más cita suelen ser las que leerán y evaluarán su trabajo. En el artículo de *Pleurotus*, de 54 referencias, *Meat Science* tuvo 7, *Food Chemistry* 5 y *LWT* 4. Se envió a *Meat Science*, y allí se publicó.
+
+::: {.actividad}
+**Actividad 1.5. Las referencias como guía.** 20 min. Haga ese conteo con su borrador, marque las revistas que publican estudios parecidos y verifique su cuartil en SCImago. La lista debe tener al menos cinco revistas Q1 o Q2.
+:::
+
+### Buscar con SciVal
+
+1. Escriba el tema de su tesis en el buscador, por ejemplo «quinoa».
+2. Elija el tópico que corresponde a su estudio. El de quinua reúne 1705 artículos entre 2019 y 2027.
+3. Revise la producción, el impacto normalizado (FWCI) y la prominencia.
+4. Abra la pestaña *Scopus Sources*, que lista las revistas que más publican sobre el tópico.
+5. Con *Change metric*, ponga SJR y CiteScore en las columnas.
+6. Conserve solo las Q1 y Q2 de su categoría.
+
+La revista que más publica sobre un tema no siempre es la de mayor impacto. En el tópico de quinua (SciVal, consultado el 22 de noviembre de 2026):
+
+| Revista | Artículos sobre el tópico | SJR 2025 | FWCI |
+|---|---|---|---|
+| *Plants* | 69 | 0,960 | 1,55 |
+| *Foods* | 60 | 1,061 | 2,03 |
+| *Food Chemistry* | 35 | 1,865 | 2,27 |
+| *LWT* | 21 | 1,394 | 2,05 |
+| *Food Research International* | 17 | 1,666 | 1,83 |
+| *Food Hydrocolloids* | 5 | 2,960 | 1,54 |
+| *Trends in Food Science & Technology* | 4 | 3,041 | 1,45 |
+
+Otras herramientas: **SCImago**, para el cuartil por categoría y su evolución; **Scopus Sources**, para CiteScore y cobertura; **Journal Citation Reports**, para el factor de impacto; y los buscadores de las editoriales.
+
+### Tres candidatas
+
+::: {.callout-note collapse="true" title="Modelo del docente: tres candidatas para el artículo de Pleurotus"}
+- **Primera opción:** *Meat Science*. Q1, publica productos cárnicos reformulados y es la más citada en el manuscrito.
+- **Alternativa:** *Food Research International*. Q1, exige énfasis en el mecanismo, que el estudio ofrece.
+- **Respaldo:** *Food Chemistry*. Q1, segunda más citada.
+
+**Justificación.** El estudio responde a un problema de la industria cárnica con un enfoque químico, y esa es la audiencia de *Meat Science*.
 :::
 
 ::: {.actividad}
-**Actividades 1.4 a 1.7. Ficha de la revista.** 70 min. Elija tres candidatas, registre cuartil, categoría, tiempo y APC, ordénelas y justifique la primera en dos líneas.
+**Actividad 1.6. Sus tres revistas.** 30 min. Pruebe su resumen en dos buscadores editoriales, lea el alcance y dos artículos recientes de cada candidata, registre cuartil, categoría, tiempo y APC, ordénelas y justifique la primera en dos líneas.
 :::
 
-## 1.7 Referencias
+### Revistas depredadoras
 
+Desconfíe si recibe una invitación con descuentos y plazo corto, si prometen publicar en pocos días, si el comité no tiene afiliaciones verificables o si la indexación no aparece en Scopus ni en Web of Science (Grudniewicz et al., 2019).
+
+Hay también casos intermedios. Desde 2025, el foro de publicaciones de Finlandia bajó al nivel 0 a 271 revistas de MDPI y Frontiers. Un artículo allí puede valer menos en una evaluación internacional. Prefiera una buena revisión por pares a la rapidez.
+
+::: {.actividad}
+**Actividad 1.7. Verificación.** 10 min. Confirme que la revista está activa en Scopus, su cuartil del último año en SCImago, que los editores tengan afiliaciones reales y la política de cargos. Las cuatro respuestas deben ser positivas.
+:::
+
+## 1.10 Trabajo autónomo 1
+
+Entregue en [Cargar trabajos](../trabajos.qmd) el mapa de la tesis y la ficha del primer artículo, el diseño experimental con su croquis, la ficha de la revista objetivo y el borrador actual de su manuscrito. La plantilla es la P1 y el plazo vence hoy, lunes 4 de enero, a las 21:00 h.
+
+| Criterio | Qué se espera | Peso |
+|---|---|---|
+| Mapa de la tesis | Cada objetivo corresponde a un artículo, con su tipo y orden | 20 % |
+| Ficha del primer artículo | Título, objetivo, novedad, hipótesis contrastable y 3 a 5 subsecciones con figuras bocetadas | 30 % |
+| Diseño experimental | Unidad experimental, repeticiones verdaderas, bloques justificados y croquis sorteado | 25 % |
+| Revista objetivo | Tres candidatas con alcance, cuartil, tiempos y APC; primera opción justificada | 25 % |
+
+## 1.11 Referencias
+
+- Ares, G., et al. (2016). *Food Research International, 78*, 148–158. <https://doi.org/10.1016/j.foodres.2015.10.023>
+- Coaguila-Gonza, M., et al. (2027). *Meat Science, 243*, 110244. <https://doi.org/10.1016/j.meatsci.2026.110244>
+- Day, R. A. (2005). *Cómo escribir y publicar trabajos científicos* (3.ª ed.). Organización Panamericana de la Salud.
 - Estalla, A., et al. (2026). *Food Research International, 239*, 119573. <https://doi.org/10.1016/j.foodres.2026.119573>
+- Fanelli, D. (2009). *PLoS ONE, 4*(5), e5738. <https://doi.org/10.1371/journal.pone.0005738>
 - Fang, F. C., Steen, R. G., y Casadevall, A. (2012). *PNAS, 109*(42), 17028–17033. <https://doi.org/10.1073/pnas.1212247109>
 - Grudniewicz, A., et al. (2019). *Nature, 576*, 210–212. <https://doi.org/10.1038/d41586-019-03759-y>
 - Hurlbert, S. H. (1984). *Ecological Monographs, 54*(2), 187–211. <https://doi.org/10.2307/1942661>
+- Inguglia, E. S., et al. (2017). *Trends in Food Science & Technology, 59*, 70–78.
 - McClements, D. J., McClements, J., y Farrell McClements, I. (2024). *How to be a Successful Scientist*. Springer. <https://doi.org/10.1007/978-3-031-51402-9>
 - Menon, V., et al. (2022). *Indian Journal of Psychological Medicine, 44*(1), 59–65. <https://doi.org/10.1177/0253717620965845>
+- Miano Pastor, A. C. (2018). Tesis doctoral, ESALQ, Universidade de São Paulo. <https://doi.org/10.13140/RG.2.2.30794.21442>
+- Rios Mera, J. D. (2021). Tesis doctoral, ESALQ, Universidade de São Paulo. <https://doi.org/10.11606/T.11.2021.tde-11022021-143905>
+- Saldaña, E., y Eduardo, K. (2026). *Manual del curso Diseño de Experimentos I*. Universidad Nacional de Moquegua.
 - Saldaña, E., Eduardo, K., y Salvador-Reyes, R. (2027). *Trends in Food Science & Technology, 179*, 106172. <https://doi.org/10.1016/j.tifs.2026.106172>
+- Saldaña Villa, E. M. (2019). Tesis doctoral, ESALQ, Universidade de São Paulo. <https://doi.org/10.11606/T.11.2019.tde-29082019-121159>
 - Santana, L. P., et al. (2026). *Meat Science, 235*, 110061. <https://doi.org/10.1016/j.meatsci.2026.110061>
+- Timmerman, B. E. C., et al. (2013). *Studies in Higher Education, 38*(5), 693–710. <https://doi.org/10.1080/03075079.2011.590971>
+- Tique, D., et al. (2026). *Applied Food Research, 6*, 102614. <https://doi.org/10.1016/j.afres.2026.102614>
+- Universidad Nacional del Santa. (2024). *Reglamento General de Grados y Títulos*, Res. N.° 337-2024-CU-R-UNS.
 - Van Noorden, R. (2023). *Nature, 624*, 479–481. <https://doi.org/10.1038/d41586-023-03974-8>
 
 

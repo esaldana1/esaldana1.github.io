@@ -40,171 +40,519 @@ Cinco secciones escritas, cada una entregada por separado.
 : {tbl-colwidths="[15,85]"}
 :::
 
-## 2.1 Qué responde cada sección
+## 2.1 Estructura del manuscrito
+
+### Qué responde cada sección
 
 | Sección | Pregunta | Tiempo verbal en inglés |
 |---|---|---|
+| Introducción | ¿Por qué era necesario el estudio? | Presente y presente perfecto |
 | Materiales y métodos | ¿Cómo se hizo, para poder repetirlo? | Pasado |
 | Resultados | ¿Qué se encontró? | Pasado |
 | Discusión | ¿Qué significa frente a lo publicado? | Presente |
-| Introducción | ¿Por qué era necesario el estudio? | Presente y presente perfecto |
 | Conclusiones | ¿Qué aporta y qué falta? | Presente |
 
-Hoy se escribe en ese orden. Métodos va primero porque describe lo que usted ya hizo y no exige interpretar nada: en una mañana tiene páginas escritas.
+Ese es el orden en que se lee. Hoy se escribe en otro: Materiales y métodos, Resultados, Discusión, Introducción y Conclusiones. Se empieza por Métodos porque describe lo que usted ya hizo y no exige interpretar nada, así que se avanza rápido. El resumen y el título se dejan para el final (McClements et al., 2024, cap. 6).
 
-Antes de empezar, ordene sus archivos: una carpeta por artículo, una hoja de Excel por figura con nombre claro (`Fig 1 dureza-germinación`) y versiones con sus iniciales.
+### Un artículo base para toda la sesión
+
+Todas las secciones se analizan con el mismo artículo: Selani et al. (2016), *Meat Science, 115*, 9–15, sobre hamburguesas de res bajas en grasa con aceite de canola y subproducto de piña. Se eligió porque describe con detalle cada paso. Del mismo experimento salió un segundo artículo, con las propiedades fisicoquímicas y sensoriales (*Meat Science, 112*, 69–76). Es un buen ejemplo de cómo un experimento bien planificado rinde dos publicaciones con objetivos distintos.
+
+En la primera página ya hay información útil para el autor. El título nombra los ingredientes, el producto y las tres respuestas medidas. El asterisco identifica al autor de correspondencia. El historial editorial muestra los plazos reales: recibido en julio de 2015, revisado el 5 de enero de 2016 y aceptado un día después. El resumen trae objetivo, tratamientos, resultados y conclusión, y le siguen cinco palabras clave.
+
+### Ordene sus archivos antes de redactar
+
+- **Una hoja por figura.** Un libro de Excel con una hoja por cada figura o tabla, con nombre claro: `Fig 1 (dureza-germinación)`.
+- **Esquemas aparte.** Un archivo de PowerPoint para diagramas y fotografías.
+- **Una carpeta por artículo.** Por ejemplo, `Galletas quinua germinada (2026)`, con datos, figuras y texto.
+- **Versiones con iniciales.** `Texto galletas (EMS 1)`; si cambia mucho, `EMS 2`; si lo edita un coautor, `EMS 2-DRM 1`.
+
+Respalde la carpeta en la nube y en un disco externo con una frecuencia fija.
+
+::: {.callout-tip collapse="true" title="Ejercicio 1. ¿A qué sección pertenece cada frase?"}
+1. *Cholesterol level of CN was significantly higher than those of the low-fat treatments (CT, PA, OC, PC).*
+2. *The study was a randomized block design, with three blocks (each block corresponding to an independent burger processing).*
+3. *There are few studies evaluating the association of fiber and vegetable oils as fat replacers.*
+4. *This behavior can be attributed to the increased susceptibility of unsaturated fatty acids to lipid oxidation.*
+
+**Respuesta.** 1: Resultados. 2: Materiales y métodos. 3: Introducción. 4: Discusión.
+:::
+
+### El esqueleto
+
+Antes de escribir párrafos se arma la estructura. Cada análisis de Métodos tiene su subsección en Resultados, con el mismo nombre y en el mismo orden:
+
+| Métodos en el artículo base | Resultados |
+|---|---|
+| 2.1 Preparación del subproducto | |
+| 2.2 Elaboración de las hamburguesas | |
+| 2.3 Almacenamiento | |
+| 2.4 Cocción | |
+| 2.5 Colesterol | 3.1 Colesterol |
+| 2.6 Perfil de ácidos grasos | 3.2 Perfil de ácidos grasos |
+| 2.7 Estabilidad oxidativa | 3.3 Estabilidad oxidativa |
+| 2.8 Diseño experimental y estadística | |
+
+El lector encuentra rápido lo que busca y usted no olvida ningún análisis.
 
 ::: {.actividad}
-**Actividad 2.1. Esqueleto.** 20 min. Abra la [plantilla del manuscrito](../manuscrito.qmd), escriba las subsecciones de Métodos y su par en Resultados, y reserve el lugar de cada figura.
+**Actividad 2.1. Esqueleto del manuscrito.** 20 min. Abra la [plantilla del manuscrito](../manuscrito.qmd) y ajústela a la guía de su revista. Cree los encabezados, escriba las subsecciones de Métodos y su par en Resultados, reserve un recuadro por cada figura y tabla, y anote el límite de palabras de cada parte.
 :::
 
 ## 2.2 Materiales y métodos
 
-### La receta que no salió
+### La receta de Nanci
 
-Manuel le pide a Nanci una receta de plátanos fritos. Ella le dice que corte los plátanos, ponga azúcar y los fría. A Manuel no le salen igual. ¿Qué faltó? El tamaño de los plátanos, la cantidad de azúcar, la temperatura del aceite y el tiempo.
+Manuel le pide a Nanci la receta de unas tortillas de plátano. Ella le dice que bata dos plátanos y dos huevos con un poco de azúcar, que caliente aceite y que fría un poco de la mezcla un minuto por lado. Al día siguiente, en su cocina, Manuel duda en cada paso. ¿Plátanos grandes o pequeños? ¿Cuánto azúcar es un poco? ¿A qué temperatura está el aceite? ¿Cuánta mezcla va en cada tortilla? Al final no le salen como las de Nanci.
 
-Con un artículo pasa lo mismo. Si faltan cantidades, condiciones o equipos, nadie puede repetir el estudio.
+Con un artículo ocurre lo mismo. Si Materiales y métodos omite cantidades, condiciones o equipos, nadie podrá repetir el estudio. Piense en el recorrido: un grupo de Brasil publica cómo elaboró sus hamburguesas; otro grupo, en Chimbote, lee el método y repite el experimento sin consultar a los autores; si obtiene resultados parecidos, el hallazgo se confirma, el artículo se cita y sirve de base para nuevos estudios. Un trabajo que no se puede replicar no debería usarse como referencia.
 
-### Tres partes
+### Las tres partes
 
-1. **Materia prima y elaboración.** De dónde vino cada material y cómo se hizo el producto, paso a paso.
+1. **Materia prima y elaboración.** De dónde vino cada material y cómo se hizo el producto.
 2. **Análisis.** Una subsección por análisis, con equipo, condiciones, momento de la medición y método citado.
 3. **Diseño y estadística.** Unidad experimental, bloques, repeticiones, pruebas, nivel de significancia y programa.
 
-### Anatomía de una buena oración de Métodos
+Las subsecciones cambian con el tipo de estudio. En uno experimental suelen ser: materia prima, preparación de la muestra, proceso, análisis físicos, químicos y sensoriales, y diseño estadístico. En uno con consumidores: muestreo y participantes, descripción del cuestionario o la tarea, condiciones de aplicación y análisis estadístico.
 
-![Cada tramo responde a una pregunta que haría quien quiera repetir el estudio. Ejemplo de elaboración propia.](figuras/metodo_anotado.png){fig-alt="Párrafo en inglés con tramos coloreados: material y variedad, pasos con temperatura y tiempo, equipo y fabricante, punto final y método citado"}
+### Cómo se describe la muestra
+
+El lector debe poder reconstruir la muestra desde su origen. Esto es lo que se hizo con el subproducto de piña del artículo base, y cada paso, con su condición, aparece en el texto:
+
+| Paso | Condición que se declara |
+|---|---|
+| 1. Higienización de la fruta | 200 ppm de hipoclorito de sodio |
+| 2. Enjuague | Con agua |
+| 3. Despulpado | Extractor de pulpa; se recogen la cáscara y el bagazo |
+| 4. Congelamiento y transporte | Congelado hasta el laboratorio |
+| 5. Liofilización | Equipo, fabricante y país |
+| 6. Molienda y tamizado | Molino de cuchillas, tamiz de 40 mesh |
+| 7. Almacenamiento | −18 °C |
+| 8. Tratamiento térmico | 100 °C por 2 h, para inactivar la bromelina |
+
+El último paso dice también para qué se hizo. Cuando una operación no es obvia, explique su propósito en la misma oración.
+
+### Cómo se describe la elaboración
+
+Las hamburguesas siguieron seis pasos: molienda de carne y grasa por separado, con disco de 0,8 cm; formulación de cinco tratamientos; mezcla con sal, condimento y agua por 5 min; moldeado de porciones de 100 g, de 10 × 1 cm; almacenamiento a −18 °C en polietileno; y cocción a 150 °C hasta alcanzar 75 °C en el centro.
+
+En el artículo se cuenta en ese orden y con estos datos: equipo, fabricante, país y abertura del disco; los tratamientos y su contenido de grasa, con la formulación exacta en la Tabla 1 y las siglas al pie; los ingredientes con su proveedor y el tiempo de amasado; la masa y las dimensiones; el envase; y cuántos procesamientos independientes se hicieron.
+
+Un diagrama de flujo puede reemplazar varios párrafos. En Miano et al. (2017), una sola figura muestra la muestra (cilindros de melón de 1,5 cm), los dos tratamientos (ácido cítrico con y sin ultrasonido, a 25 °C) y el ensayo mecánico. En estudios sensoriales, el esquema del protocolo cumple la misma función.
+
+### Cómo se describe cada análisis
+
+**Diga cuándo se hizo.** En el artículo base, el colesterol y los ácidos grasos se analizaron en los primeros 15 días; la oxidación, a 1, 30, 60, 90 y 120 días. También se indica cuánto se enfrió la muestra antes de medir.
+
+**Separe la extracción de la medición.** Para el colesterol: repeticiones del análisis, método citado, extracción del compuesto y condiciones de medición (equipo, columna, fase móvil, detector y patrón). Para los ácidos grasos se agregan la derivatización, los patrones de identificación, las unidades y los índices que se calculan, con su referencia. Para la oxidación: la reacción del malonaldehído, la curva estándar y los tiempos de evaluación.
+
+**Cite a quien creó el método.** La escala hedónica de nueve puntos es de Peryam y Pilgrim (1957), no del último artículo que la usó. Para fenoles por Folin-Ciocalteu, un protocolo de referencia es el de Ainsworth y Gillespie (2007). No citar a nadie es peor: se niega el reconocimiento al autor original.
+
+**Declare los reactivos completos.** *NaOH (≥ 98 %, grado reactivo) and ethanol (HPLC grade, 99.8 %) were purchased from Sigma-Aldrich (St. Louis, MO, USA).* Con «NaOH, Sigma» el lector no sabe qué compró, y la pureza puede cambiar el resultado.
+
+### Cómo se describe el diseño
+
+Tres datos no pueden faltar. Qué es una repetición: en el artículo base, cada procesamiento independiente de hamburguesas es un bloque. Cuál es el esquema: cinco tratamientos por cinco tiempos de almacenamiento, en bloques. Y cómo se analizó: ANOVA y Tukey, con el nivel de significancia y el programa (SAS).
+
+### Un ejemplo, parte por parte
+
+::: {.ejemplo}
+[Cañihua grains (cv. Cupi)]{.m1} [were soaked for 8 h, germinated at 20 °C for 48 h and dried at 50 °C]{.m2} [in a forced-air oven (model, manufacturer, city, country)]{.m3} [to 10% moisture.]{.m4} [Moisture was determined by the oven method (AOAC, 2015).]{.m5}
+
+[Material y variedad]{.m1}, [pasos en orden, con tiempo y temperatura]{.m2}, [equipo y fabricante]{.m3}, [punto final]{.m4} y [método citado]{.m5}. Ejemplo de elaboración propia.
+:::
+
+### Reglas de redacción
+
+- **Párrafos, no listas.** En la tesis se listan los materiales; en el artículo se mencionan dentro del procedimiento.
+- **Pasado y sin primera persona.** *Samples were milled…*, no *We milled* ni «usaremos».
+- **Detalle justo.** Si el método está publicado, cite y declare solo sus cambios. Si es nuevo, descríbalo paso a paso.
+- **Términos correctos.** Nombre científico en cursiva y unidades del Sistema Internacional.
+
+| Redacción deficiente | Redacción adecuada |
+|---|---|
+| • Quinua • Vasos de precipitados de 250 mL • Estufa • Molino de martillos | Granos de quinua (*Chenopodium quinoa* Willd.) adquiridos en Puno se lavaron, se secaron a 50 °C y se molieron en un molino de martillos (IKA, Alemania). |
+| En el presente trabajo nosotros usaremos 50 g de harina de cañihua, los cuales serán molidos… | Se molieron 50 g de harina de cañihua en un molino de martillos (IKA, Alemania). |
+| Para determinar la humedad se pesaron 2 g de harina en una placa Petri. Luego se colocó en una estufa a 105 °C por 2 h y después se pesó… | La humedad de la harina se determinó por el método de estufa (AOAC, 2015). |
+| Se colocaron 10 litros de agua y 50 gr de quinua en un recipiente de 3 pulgadas. | Se colocaron 10 L de agua y 50 g de quinua en un recipiente de 7,6 cm. |
 
 ### De lo vago a lo medible
 
-| Impide repetir | Permite repetir |
-|---|---|
-| Se secó durante la noche. | Se secó a 50 °C por 16 h, hasta 10 % de humedad. |
-| Se centrifugó a alta velocidad. | Se centrifugó a 10 000 × *g* por 15 min a 4 °C. |
-| Se mezcló bien la masa. | Se mezcló a 60 rpm por 5 min en una amasadora de 5 L. |
-| NaOH, Sigma. | NaOH (≥ 98 %, grado reactivo; Sigma-Aldrich, St. Louis, MO, EE. UU.). |
+| Impide repetir | Permite repetir | Qué se agregó |
+|---|---|---|
+| Se secó durante la noche. | Se secó a 50 °C por 16 h, hasta 10 % de humedad. | Condición final |
+| Se centrifugó a alta velocidad. | Se centrifugó a 10 000 × *g* por 15 min a 4 °C. | Fuerza, no rpm |
+| Se mezcló bien la masa. | Se mezcló a 60 rpm por 5 min en una amasadora de 5 L. | Equipo y escala |
+| Participaron varios consumidores. | Participaron 100 consumidores de galletas, de 18 a 65 años. | Quiénes y cuántos |
+| Se siguió a López et al. con cambios. | Se siguió a López et al. (2020), con 2 g de muestra en lugar de 5 g. | El cambio exacto |
 
-### Cinco reglas
+Subraye cada adjetivo y adverbio de su sección. Casi todos se pueden reemplazar por un número.
 
-- Párrafos, no listas de materiales como en la tesis.
-- Pasado y sin primera persona: *Samples were milled…*
-- Si el método está publicado, **cite a quien lo creó** y declare solo sus cambios. La escala hedónica de nueve puntos es de Peryam y Pilgrim (1957), no del último artículo que la usó.
-- Unidades del Sistema Internacional: 10 L, 50 g, 7,6 cm.
-- Fuerza centrífuga en × *g*, no en rpm: depende del rotor.
+::: {.callout-tip collapse="true" title="Ejercicio 2. Ordene las subsecciones (estudio ficticio)"}
+A. La dureza se midió con un texturómetro y una sonda de 3 mm, a 24 h del horneado.\
+B. La cañihua (variedad Cupi) se adquirió en Puno; la harina de trigo, el azúcar y la margarina, en un mercado local.\
+C. Se usó un DBCA con tres lotes de producción como bloques; los datos se analizaron con ANOVA y Tukey.\
+D. Se elaboraron cuatro formulaciones con 0, 10, 20 y 30 % de cañihua germinada, horneadas a 180 °C por 12 min.\
+E. Cien consumidores evaluaron la aceptación con una escala hedónica de 9 puntos, en orden balanceado.\
+F. Los granos se remojaron 8 h, germinaron 48 h a 20 °C, se secaron a 50 °C hasta 10 % de humedad y se molieron.\
+G. Humedad, proteína, grasa, fibra y cenizas se determinaron según los métodos AOAC (2016).
 
-::: {.callout-tip collapse="true" title="Ejercicio. Corrija estas frases"}
-1. *Nosotros molimos 20 kg de quinua usando un molino.*
-2. *Se encuestaron 120 consumidores de cinco distritos de Moquegua.*
-3. *Se colocaron 10 litros de agua y 50 gr de quinua.*
+**Respuesta.** B, F, D, G, A, E, C: materias primas, germinación y harina, elaboración, composición, textura, evaluación sensorial, y diseño y estadística.
+:::
 
-**Respuesta.** 1: quite la primera persona y agregue modelo, fabricante y tamaño de partícula. 2: correcta. 3: escriba 10 L y 50 g.
+::: {.callout-tip collapse="true" title="Ejercicio 3. ¿Qué está mal en estas frases?"}
+1. Se encuestaron 120 consumidores de cinco distritos de Moquegua.
+2. Nosotros molimos 20 kg de quinua usando un molino…
+3. Determinamos la proteína con la metodología propuesta por Liu (2015).
+4. Dentro de los materiales fueron usados un termómetro, una estufa, una balanza y 2 kg de quinua…
+
+**Respuesta.** 1: correcta. 2 y 3: primera persona. 4: es una lista de materiales de tesis.
+:::
+
+### Del laboratorio al texto
+
+Un buen Métodos se prepara desde el laboratorio. McClements et al. (2024, cap. 4) describen cinco pasos: problema, diseño, datos, análisis y difusión. Tres registros alimentan la sección: los procedimientos operativos estándar, el cuaderno de laboratorio con fecha, autor, reactivos y datos crudos, y la copia de respaldo.
+
+Antes de redactar los resultados, revise cuatro puntos:
+
+1. **Reactivos, equipos y protocolos.** ¿Tienen la pureza, la vigencia y la calibración necesarias?
+2. **Ensayos preliminares.** ¿Muestran que los resultados son confiables? El libro cuenta el caso de unos geles de proteína cuya dureza variaba mucho por las burbujas de aire; se detectó en esta etapa.
+3. **Diseño.** ¿Los experimentos darán datos para una historia publicable?
+4. **Interpretación.** ¿Los datos están tabulados y los cálculos se verificaron dos veces?
+
+Y algunas costumbres que ayudan: planifique antes de entrar al laboratorio, cuestione las técnicas, use la versión vigente de las normas, anote también lo inesperado, no ahorre en repeticiones y redacte mientras experimenta. Al escribir se descubre qué falta, y todavía hay tiempo de hacerlo.
+
+::: {.callout-note collapse="true" title="Modelo del docente: de la nota de laboratorio a la oración"}
+**Lo que se hizo.** Se cocinaron las hamburguesas congeladas en una parrilla y se controló la temperatura del centro.
+
+**Lo que se escribió** (Selani et al., 2016):
+
+- La acción, en pasado: *The burgers were cooked before the analyses (without previous defrosting), in an electrical grill…*
+- El equipo, con fabricante, ciudad y país, precalentado a 150 °C.
+- El punto final: termómetro digital hasta 75 °C en el centro.
+- Lo que pasó antes del análisis: enfriamiento a temperatura ambiente por unos 30 min.
 :::
 
 ::: {.actividad}
-**Actividades 2.2 y 2.3. Sus Métodos.** 60 min. Pase cinco pasos de su cuaderno a oraciones en pasado y complete la sección en la [plantilla](../manuscrito.qmd#metodos).
+**Actividad 2.2. Del cuaderno al manuscrito.** 20 min. Liste en orden cinco pasos de su procedimiento. Escriba una oración en pasado para cada uno, con cantidad, equipo, condiciones y tiempo. Agregue fabricante, ciudad y país, cite el método si está publicado y una todo en un párrafo.
 :::
+
+### Lista de verificación
+
+| Subsección | Debe incluir |
+|---|---|
+| Materiales | Nombre, código, pureza y proveedor con ciudad y país; tipo de agua; aprobación ética si participaron personas |
+| Métodos | Pasos en el orden en que se hicieron; método citado; modelo y fabricante de cada equipo; pH y composición de las soluciones |
+| Repeticiones | Muestras independientes y mediciones por muestra: 3 × 2 = 6 datos |
+| Estadística | Media ± desviación estándar, prueba, nivel de confianza y programa |
+| Redacción | En pasado, con descripción breve y cita si el método ya está publicado |
+
+::: {.actividad}
+**Actividad 2.3. Sus Métodos.** 30 min en clase. Redacte en la [plantilla](../manuscrito.qmd#metodos) las materias primas y tratamientos, un análisis con equipo y condiciones, el diseño y la estadística. El resto queda como trabajo autónomo. Pregúntese si otro investigador podría repetir el experimento solo con su texto.
+:::
+
+**Cómo se califica.** Materiales 20 %, procedimientos 30 %, métodos de análisis 20 %, diseño y estadística 20 %, redacción 10 %.
 
 ## 2.3 Resultados
 
-### Primero la figura
+### Qué va dónde
 
-Una idea por figura. Boceto a mano, tipo de gráfico según el dato, leyenda que se entienda sola y, al final, el texto que la interpreta.
+Hay una jerarquía. Lo esencial va en tablas y figuras; el texto destaca lo importante; lo accesorio pasa al material suplementario; y algunos datos simplemente no se muestran.
 
-![Partes de una figura lista para enviar.](figuras/figura_anatomia.png){fig-alt="Gráfico de dureza por nivel de cañihua con puntos individuales, media con barra de error, letras de Tukey y leyenda completa"}
+### Tabla o figura
 
-- **Tabla**, si otros reutilizarán los valores exactos. **Figura**, si importa la tendencia. Nunca los mismos datos en ambas.
-- Categorías independientes, como variedades: puntos o barras separadas. Variable continua, como tiempo o nivel: gráfico x–y.
-- En la tabla, el título va arriba, con qué se midió, unidad y estadístico; las siglas y las letras se explican al pie.
+Use **tabla** si otros reutilizarán los valores exactos y **figura** si importa la tendencia o la comparación. Repetir los mismos datos en ambas ocupa espacio y los revisores lo observan. Si son dos o tres valores, basta el texto.
 
-### El texto: directo y con estadística prudente
+En una tabla, el título va arriba e indica qué se midió, la unidad y el estadístico (media ± DE). Las variables van en columnas. Al pie se explican las letras, la prueba, las siglas y cuándo se hizo el análisis (Renard, 2021).
 
-| En lugar de | Escriba |
+El tipo de gráfico depende del dato. Unas variedades de quinua son categorías independientes: puntos o barras separadas, con su dispersión. El tiempo de germinación es continuo: puntos en un gráfico x–y, unidos por el modelo, nunca barras.
+
+### Planifique las figuras primero
+
+1. Una idea principal por figura.
+2. Boceto a mano, antes del experimento.
+3. Tipo de gráfico según la variable y el mensaje.
+4. Leyenda completa, con n y tipo de barra.
+5. Texto que remite a la figura y la interpreta.
+
+![Amargor de seis chocolates evaluados por 29 panelistas en dos sesiones. Cada punto gris es un panelista; el punto de color y la barra son la media y su IC 95 %. Letras distintas indican diferencias (Tukey, p < 0,05). Datos de SensoMineR (Lê y Husson, 2008).](figuras/fig_anatomia.png){fig-alt="Puntos individuales de amargor para seis chocolates, con media, intervalo de confianza y letras de Tukey"}
+
+Tape el texto y lea solo la figura con su leyenda. Si se entiende qué se midió, en qué unidades y qué significan los símbolos, está lista. En la Sesión 4 se trabaja con más detalle.
+
+Las figuras también ayudan desde la Introducción. Castanha et al. (2017) usan un esquema del gránulo de almidón para indicar dónde ocurre la oxidación. En el texto dan primero el contexto con su cita, remiten a la figura, dicen en qué trabajos se inspira y explican para qué sirve. Luego vuelven a cada panel en la discusión.
+
+### Cómo se escribe
+
+| Redacción deficiente | Redacción adecuada |
 |---|---|
-| Como resultado se obtuvo que, entre el tiempo y el nivel de cañihua, este último tuvo el efecto más fuerte. | El nivel de cañihua tuvo mayor efecto sobre la dureza que el tiempo de horneado. |
-| Afectó significativamente, debido a que el F calculado fue mayor que el tabulado. | Afectó la dureza (p < 0,05). |
+| Como resultado se obtuvo que, entre el tiempo de horneado y el nivel de cañihua, este último tuvo el efecto más fuerte sobre la dureza. | El nivel de cañihua tuvo mayor efecto sobre la dureza que el tiempo de horneado. |
+| Puede apreciarse que el nivel de cañihua afectó significativamente la dureza, debido a que el valor de F calculado fue mayor que el tabulado con un nivel de confianza del 95 %. | El nivel de cañihua afectó significativamente la dureza (p < 0,05). |
 
-La prueba respalda el hallazgo; no es el hallazgo. Y una diferencia no significativa también se informa.
+Empiece por el hallazgo. La prueba estadística lo respalda, pero no lo reemplaza, y su explicación va en Métodos.
+
+Cinco cuidados más:
+
+- **Tiempo verbal.** Los resultados, en pasado; la mención de figuras y tablas, en presente: *Figure 1 shows…*
+- **Sin duplicar.** El dato va en una tabla o en una figura.
+- **Estadística explícita.** Valores con su error y su significancia: «2230 ± 23 nm frente a 882 ± 1 nm (p < 0,05)».
+- **Sin exagerar.** Evite «esto prueba de forma concluyente» y no especule sin datos.
+- **Limitaciones.** Declárelas; muestran que conoce el panorama completo.
+
+Una diferencia no significativa también se informa.
 
 ### Cinco pasos por subsección
 
-**Propósito**, qué se buscaba; **enfoque**, cómo se midió; **dato**, qué tendencia hay; **interpretación**, por qué ocurrió; **relevancia**, qué implica.
+**Propósito**, qué se buscaba; **enfoque**, con qué método; **datos**, qué tendencia hay; **interpretación**, por qué ocurrió; **relevancia**, qué implica.
 
-::: {.callout-tip collapse="true" title="Ejercicio. Ordene la subsección"}
-A. *El aumento se atribuye a la fibra y la proteína, que compiten por el agua.* B. *Se evaluó la dureza para saber si la cañihua germinada modifica la textura.* C. *Este nivel de dureza podría reducir la aceptación en niños.* D. *La dureza subió de 32 N a 48 N con 30 % de sustitución (p < 0,05).* E. *Se midió por análisis de perfil de textura a las 24 h.*
+::: {.callout-tip collapse="true" title="Ejercicio 4. Ordene la subsección (estudio ficticio)"}
+A. El aumento se atribuye a la fibra y la proteína de la cañihua, que compiten por el agua y limitan la expansión de la masa.\
+B. Se evaluó la dureza para conocer si la cañihua germinada modifica la textura, atributo decisivo para la aceptación.\
+C. Por ello, se recomienda no superar 20 % de sustitución para conservar una textura semejante a la de las galletas comerciales.\
+D. La dureza aumentó de 32 N en el control a 48 N con 30 % de cañihua germinada (p < 0,05; Figura 2).\
+E. La dureza se midió por análisis del perfil de textura en galletas almacenadas 24 h.
 
-**Respuesta.** B, E, D, A, C: propósito, enfoque, dato, interpretación y relevancia.
+**Respuesta.** B, E, D, A, C.
 :::
+
+::: {.callout-note collapse="true" title="Modelo del docente: la subsección 3.1 del artículo base"}
+- **Subsección.** 3.1 *Cholesterol content*, par de la 2.5 de Métodos.
+- **Tabla.** Colesterol de hamburguesas crudas y cocidas, media ± DE con letras de Tukey.
+- **Resultado principal.** *Fat reduction showed significant effect in the cholesterol content of cooked products (Table 2).*
+- **Comparación.** Con un estudio previo que encontró el mismo efecto.
+- **Explicación.** La reducción observada, 7,62 mg/100 g, coincide con la esperada según las tablas de composición.
+:::
+
+**Cómo se califica.** Jerarquía de la información, tablas y figuras adecuadas, leyendas completas, estadística (media ± DE o IC, valores p y cifras significativas) y redacción directa.
 
 ## 2.4 Discusión
 
-Discutir es explicar y comparar, no repetir la tabla. Un párrafo sólido tiene cuatro movimientos.
+### Para qué sirve
 
-![Un párrafo de Discusión y la función de cada tramo. Citas y datos ficticios, con fines didácticos.](figuras/discusion_anotada.png){fig-alt="Párrafo en inglés con cuatro tramos coloreados: hallazgo, mecanismo, comparación e implicación"}
+La Discusión cumple tres funciones: **compara** sus resultados con trabajos similares y explica las diferencias, **propone** el mecanismo con base en lo ya establecido, y **reconoce** los límites y el siguiente estudio.
+
+Un párrafo completo tiene cuatro partes.
+
+::: {.ejemplo}
+[Hardness increased from 32 to 48 N with 30% germinated cañihua flour (p < 0.05; Table 2).]{.m1} [This increase may be related to the fibre and protein of cañihua, which compete with starch for water and limit dough expansion.]{.m2} [Similar trends were reported for quinoa cookies (Author, 2024), whereas lower values were found in thinner products (Author, 2023).]{.m3} [Replacement should therefore stay below 20% when a tender texture is expected.]{.m4}
+
+[Hallazgo, con su dato]{.m1}, [mecanismo, con prudencia]{.m2}, [comparación]{.m3} e [implicación]{.m4}. Citas y datos ficticios, solo para mostrar la estructura.
+:::
 
 Una plantilla para empezar:
 
-> [Respuesta] aumentó de A a B (Tabla n), probablemente porque [mecanismo], lo que se observa en [evidencia propia: micrografía, espectro, perfil]. Esto concuerda con [o difiere de] Autor (año), que encontró [hallazgo], quizá por [diferencia entre los estudios].
+> [Parámetro] aumentó o disminuyó de A a B (Tabla n), probablemente porque [mecanismo], lo que se observa en [evidencia propia: micrografía, espectro, perfil] (Fig. n). Este resultado concuerda con [o difiere de] Autor (año), que encontró [hallazgo].
 
-Miano et al. (2017) muestran cómo se hace en el nivel más exigente: midieron la rigidez del melón, la ajustaron a un modelo y usaron micrografías para explicar cada parámetro. El líquido que entró al tejido lo volvió más rígido. El ultrasonido, en cambio, redujo el módulo E₁: la cavitación rompió los espacios intercelulares y lo ablandó. Número, modelo e imagen cuentan la misma historia.
+Explique cada cambio importante, no solo el más llamativo. Respalde el mecanismo con sus propias imágenes o análisis. Si no lo demostró, escriba *may*, *could* o *likely*.
 
-Si el mecanismo no se demostró, use *may*, *could* o *likely*. Cierre la sección con las limitaciones y el estudio que las resolvería.
+### Un ejemplo exigente: microestructura, modelo y mecanismo
+
+Miano et al. (2017) acidificaron cilindros de melón de forma convencional y con ultrasonido, y midieron cómo cambiaba su textura con un ensayo de relajación de esfuerzos. Ajustaron los datos a un modelo de Maxwell generalizado y le dieron un significado físico a cada parámetro:
+
+| Componente del modelo | Comportamiento | Qué representa en el melón |
+|---|---|---|
+| Resorte (E) | Elástico, como un sólido | Estructura de cavidades cerradas |
+| Amortiguador (η) | Viscoso, como un fluido | Aire o líquido que sale al comprimir |
+| Cuerpo 1 (E₁, η₁) | Elástico y viscoso | Espacios intercelulares |
+| Cuerpo 2 (E₂, η₂) | Elástico y viscoso | Células: pared, membrana y citoplasma |
+| Resorte residual (E₀) | Solo elástico | Lámina media que une las células |
+
+Con esa asignación, los números se leen como cambios en la estructura:
+
+| Parámetro | Sin procesar | Convencional | Con ultrasonido | Lectura |
+|---|---|---|---|---|
+| E₁ (kPa) | 131 | 184 | 64 | El líquido reemplaza al aire y da rigidez; la cavitación rompe los espacios intercelulares |
+| η₁ (kPa·s) | 1451 | 2142 | 525 | Las células hinchadas reducen la porosidad; los microcanales la aumentan |
+| E₂ (kPa) | 87 | 108 | 74 | Las células se ponen más turgentes; el ultrasonido las rompe |
+| E₀ (kPa) | 253 | 124 | 15 | La lámina media se solubiliza, mucho más con ultrasonido |
+
+Al redactar, los autores siguen siempre el mismo orden: la tendencia del parámetro, el valor de partida unido a la estructura, el mecanismo de cada tratamiento y una evidencia independiente, las micrografías.
+
+### ¿Hasta dónde llega su explicación?
+
+| Nivel | Qué hace | Ejemplo |
+|---|---|---|
+| Caja negra, correlación | Informa que dos variables cambian juntas | La dureza aumentó con la sustitución |
+| Caja negra, IA | Predice sin explicar | Un modelo sugiere la mejor formulación |
+| Caja gris | Interpreta con principios conocidos | Las células turgentes aumentan la rigidez del melón |
+| Caja blanca, teórica | Ajusta un modelo con base física | Maxwell generalizado, cada resorte una estructura |
+| Caja blanca, computacional | Simula moléculas y sus interacciones | Proteína en la interfaz aceite–agua |
+
+Para una revista Q1, apunte como mínimo a la caja gris.
+
+::: {.callout-tip collapse="true" title="Ejercicio 5. ¿Qué función cumple cada frase?"}
+1. La mayor dureza se debió probablemente a la interacción entre la fibra de la cañihua y el almidón (Figura 3).
+2. El contenido de proteína fue mayor que el reportado por Gómez et al. (2014) para panes con 10 % de quinua.
+3. Se recomienda evaluar en futuros estudios el efecto del tamaño de partícula de la harina.
+4. La menor luminosidad pudo deberse a las reacciones de Maillard, como propone Rojas (2011).
+
+**Respuesta.** 1 y 4: explicación. 2: comparación. 3: recomendación. Las citas son ficticias.
+:::
 
 ::: {.actividad}
-**Actividad 2.4. Una subsección completa.** 70 min. Elija su resultado más sólido, prepare la figura y escriba los cinco pasos con dos comparaciones en la [plantilla](../manuscrito.qmd#resultados).
+**Actividad 2.4. Una subsección completa.** 30 min en clase. Elija su resultado más sólido y prepare la figura o la tabla. Redacte el resultado con su estadística, compare con dos estudios, proponga la explicación y cierre con la relevancia. Use la [plantilla](../manuscrito.qmd#resultados).
 :::
 
 ## 2.5 Introducción
 
-Ahora que sabe qué encontró, puede decir por qué hacía falta. La Introducción va de lo general a lo específico en cuatro partes:
+### Qué debe lograr
 
-1. **Realidad problemática.** Uno o dos párrafos con cifras y fuente.
-2. **Marco teórico.** Los antecedentes, de dos a cinco párrafos. Agrupe los estudios por lo que encontraron, no por autor.
-3. **Justificación.** La brecha: qué falta, con precisión, y por qué importa.
-4. **Objetivo e hipótesis.** Con un verbo medible y una predicción que sus datos puedan rechazar.
+Cada párrafo de la Introducción sirve para una de tres cosas: dar **contexto** (el problema y su importancia), declarar el **propósito** (qué se busca y por qué) o crear una **expectativa** (qué se espera encontrar).
 
-### Tipos de brecha
+### Cuatro partes, de lo general a lo específico
 
-| Tipo | Cómo se escribe |
-|---|---|
-| Nadie lo estudió | *No study has examined how germination time affects cañihua cookies.* |
-| Los estudios no coinciden | *Some studies reported harder cookies, whereas others found no change.* |
-| Hay explicación, pero sin datos | *The proposed mechanism has not been tested experimentally.* |
+| Parte | Qué contiene | Extensión |
+|---|---|---|
+| Realidad problemática | Situación actual e importancia del tema, con cifras y fuentes | 1 o 2 párrafos |
+| Marco teórico y antecedentes | Lo publicado, de lo general a lo específico, hasta llegar a la brecha | 2 a 5 párrafos |
+| Justificación | Por qué y para qué se hizo el estudio | 1 párrafo |
+| Objetivo e hipótesis | Qué se evaluó, con qué variables y qué se espera | 1 párrafo |
 
-«Hay pocos estudios» no es una brecha: diga qué falta y en qué material.
+McClements et al. (2024) proponen siete elementos que caben en esas partes:
 
-### Citar bien
+| Elemento | Qué responde | Ejemplo |
+|---|---|---|
+| Contexto general | ¿Cuál es el gran problema? | La malnutrición infantil y la baja ingesta de proteína |
+| Contexto específico | ¿De qué trata el artículo? | Galletas con harina de quinua germinada |
+| Antecedentes | ¿Qué se sabe y qué falta? | La germinación mejora la proteína, pero su efecto en la textura no es claro |
+| Objetivo | ¿Qué se busca? | Evaluar el efecto del nivel de sustitución |
+| Hipótesis | ¿Qué se espera y puede rechazarse? | La dureza aumentará con la sustitución |
+| Enfoque | ¿Cómo se abordará? | Diseño en bloques y análisis de perfil de textura |
+| Novedad | ¿Qué aporta y a quién? | Primera evaluación conjunta de textura y aceptación |
 
-- **Parentética**, si importa la idea: *…its low price (Hoogenkamp, 1997).*
-- **Narrativa**, si importa el autor: *Hoogenkamp (1997) reported…*
-- Al final de la idea, sin cortar la frase.
-- Con Mendeley, Zotero o EndNote. Cambiar 60 referencias de APA a Vancouver toma segundos con un gestor y horas a mano.
-- No le pida referencias a la IA: las inventa con facilidad. Compruebe cada DOI.
+### La brecha
 
-::: {.actividad}
-**Actividad 2.5. Su Introducción.** 30 min en clase y el resto en casa, en la [plantilla](../manuscrito.qmd#introduccion). Escriba primero la brecha y el objetivo; después, los antecedentes que llevan a ellos.
+| Tipo | Qué falta | Cómo se escribe |
+|---|---|---|
+| Conocimiento | Nadie lo estudió | *No study has examined how germination time affects cañihua cookies.* |
+| Contradicción | Los estudios no coinciden | *Some studies reported harder cookies, whereas others found no change.* |
+| Empírica | Hay una explicación sin datos | *The proposed fibre–starch interaction has not been verified after baking.* |
+| Metodológica | El método no capta el fenómeno | *Hedonic scales do not capture how perception changes while chewing.* |
+| Contexto | Falta esa población o material | *Most evidence comes from consumers unfamiliar with Andean grains.* |
+| Desempeño | La solución actual es limitada | *Washing removes saponins but also reduces phenolic compounds.* |
+
+«Hay pocos estudios» no es una brecha. Diga qué falta, en qué material o condición y por qué importa.
+
+### Cómo lo resuelve el artículo base
+
+**Realidad problemática.** Parte de un contexto amplio, la hamburguesa como uno de los cárnicos más consumidos. Plantea el problema, la cantidad y la calidad de la grasa, y cierra explicando por qué la hamburguesa es un buen candidato para reformular.
+
+**Marco teórico.** Presenta las alternativas, fibras y aceites vegetales. Va de lo general a lo específico: funciones de la fibra, subproductos de frutas ricos en fibra y, por último, la canola, por su perfil de ácidos grasos.
+
+**Antecedentes, brecha y objetivo.** Resume tres estudios por lo que encontraron. Señala que pocos combinan fibra y aceite vegetal. El objetivo responde a esa brecha y nombra las tres respuestas medidas.
+
+**Lo que se puede mejorar.** No declara una hipótesis. Una posible sería: *We hypothesized that canola oil would improve the fatty acid profile and lower cholesterol, whereas the pineapple by-product would limit lipid oxidation.* En su manuscrito, escríbala.
+
+### Recomendaciones
+
+- La cita va al final de la idea, sin cortar la frase.
+- Lo que ya se sabe se redacta en presente y voz activa.
+- Use las referencias necesarias para sostener cada afirmación, no más.
+- Escriba párrafos, no viñetas. La Introducción es un argumento continuo.
+- Agrupe los estudios por lo que encontraron, no autor por autor.
+
+::: {.callout-tip collapse="true" title="Ejercicio 6. Ordene los párrafos de la Introducción (estudio ficticio)"}
+A. Por ello, el objetivo fue evaluar el efecto de la sustitución de harina de trigo por cañihua germinada (0, 10, 20 y 30 %) sobre la composición, la textura y la aceptación de galletas.\
+B. La cañihua es un grano andino con alto contenido de proteína, hierro y fibra, y con un perfil de aminoácidos más equilibrado que el del trigo.\
+C. Conocer este efecto permitiría ofrecer un producto nutritivo a partir de un grano subutilizado y agregar valor a la producción altoandina.\
+D. La malnutrición infantil persiste en las zonas altoandinas del Perú, donde la anemia y el bajo consumo de proteína de calidad limitan el desarrollo de los niños.\
+E. Aunque se han elaborado panes con cañihua, no se ha evaluado el efecto de la cañihua germinada sobre la textura y la aceptación de galletas.\
+F. Las galletas son uno de los productos más consumidos por los escolares; sin embargo, se elaboran con harina refinada, pobre en hierro, fibra y compuestos bioactivos.\
+G. La germinación incrementa la disponibilidad de minerales y fenoles; no obstante, modifica la masa y puede intensificar el amargor.
+
+**Respuesta.** D y F, realidad problemática; B, marco teórico; G y E, antecedentes y brecha; C, justificación; A, objetivo.
 :::
 
-## 2.6 Conclusiones
+## 2.6 Citas y referencias
 
-Un solo párrafo, sin citas ni cifras repetidas: responde al objetivo, destaca uno o dos hallazgos, dice para qué sirven y señala lo que falta.
+Una **cita** es la marca dentro del texto que dice de dónde viene una idea: (Autor, año) o Autor (año). Una **referencia** es la ficha completa en la lista final: quién, cuándo, qué y dónde. Toda cita tiene su referencia y toda referencia está citada al menos una vez.
+
+### Cómo se escribe la cita
+
+| Caso | Regla | Ejemplo |
+|---|---|---|
+| Parentética | Importa la idea; autor y año al final | *…its convenience and low price (Hoogenkamp, 1997).* |
+| Narrativa | El autor es parte de la frase; solo el año entre paréntesis | *Jiménez-Colmenero (2000) reported that…* |
+| Dos autores | Con & entre paréntesis; con «and» o «y» en la frase | *(Saldaña & Eduardo, 2026)* |
+| Tres o más | Primer autor y *et al.* desde la primera cita (APA 7) | *(Selani et al., 2016)* |
+| Varias fuentes | Separadas por punto y coma | *(Castanha et al., 2017; Selani et al., 2016)* |
+| Estilo numérico | Número en orden de aparición | *…and low price [1].* |
+
+### La misma referencia en tres estilos
+
+- **APA 7:** Castanha, N., da Matta Junior, M. D., & Augusto, P. E. D. (2017). Potato starch modification using the ozone technology. *Food Hydrocolloids, 66*, 343–356. https://doi.org/10.1016/j.foodhyd.2016.12.001
+- **Elsevier Harvard:** Castanha, N., da Matta Junior, M.D., Augusto, P.E.D., 2017. Potato starch modification using the ozone technology. Food Hydrocoll. 66, 343–356.
+- **Vancouver:** 1. Castanha N, da Matta Junior MD, Augusto PED. Potato starch modification using the ozone technology. Food Hydrocoll. 2017;66:343–56.
+
+Los datos son los mismos; cambian el orden, la puntuación y la forma de citar. La guía de su revista indica el estilo.
+
+### Use un gestor
+
+Cambiar 60 referencias de APA a Vancouver toma horas a mano y segundos con Mendeley, Zotero o EndNote. Importe cada fuente con su DOI o desde Scopus, inserte la cita desde Word y deje que el programa arme la lista.
+
+La IA puede ayudar a revisar: pídale que compare las citas del texto con la lista y diga qué falta y qué sobra. No le pida referencias. En un estudio, con IA sola hasta el 70 % resultaron inexactas (Kacena et al., 2024). Verifique cada una con su DOI.
+
+### Qué artículos citar
+
+- **Equilibrio.** Cite a todos los grupos que hicieron aportes importantes y a ambas posturas de una controversia. Esos autores pueden ser sus revisores.
+- **Actualidad.** La mayoría, de la última década. Los antiguos, si son fundacionales o el método sigue vigente.
+- **Pertinencia.** Solo trabajos relacionados directamente con el suyo.
+- **Autocitas moderadas.** Algunas revistas limitan su porcentaje.
+
+::: {.callout-tip collapse="true" title="Ejercicio 7. Encuentre las citas mal escritas (citas ficticias)"}
+«Las condiciones de germinación de la quinua varían según la variedad [1] (Doymaz, 2005). Según [2] (Torres, 2016), se debe controlar la temperatura, la humedad y la aireación. Por otro lado, [3] Lecca (2010) indica que solo es importante la temperatura. Además, las condiciones de almacenamiento también deben tenerse en cuenta, [4] Pérez (1999). Sin embargo, tienen un efecto menor en la calidad final de la harina [5] (Cassio, 2014).»
+
+**Respuesta.** Están mal la 2 y la 4. En la 2, «según» ya introduce al autor: *Según Torres (2016)*. En la 4, el autor no forma parte de la frase: *…tenerse en cuenta (Pérez, 1999)*.
+:::
+
+::: {.actividad}
+**Actividad 2.5. Su Introducción.** 30 min en clase. Complete la tabla de las cuatro partes con su estudio. Redacte en inglés el párrafo de realidad problemática, el de la brecha con la secuencia *previous studies… however… remain*, y el objetivo con su hipótesis. Use la [plantilla](../manuscrito.qmd#introduccion).
+:::
+
+## 2.7 Conclusiones
+
+La conclusión responde al objetivo, destaca uno o dos hallazgos y dice para qué sirven. No lleva citas ni repite cifras. McClements et al. (2024) lo detallan en cinco elementos: propósito, hallazgos (y si la hipótesis se sostuvo), contexto, investigación futura y relevancia.
+
+**Un ejemplo.** El objetivo de Tique et al. (2026) fue evaluar el efecto de la harina de quinua germinada y de la reducción de grasa en galletas. Su conclusión, parafraseada, dice que la grasa puede reducirse hasta 20 % sin desventajas sensoriales; que la quinua germinada aumentó la fibra, las cenizas y la capacidad antioxidante, pero también la dureza y el amargor; y que puede usarse al 20 % si se enmascara el amargor y se recupera la textura. Está todo: respuesta, detalles y aplicación con su condición.
+
+El artículo base sigue el mismo camino: la canola con el subproducto de piña dio hamburguesas más saludables; bajó el colesterol y mejoró el perfil de ácidos grasos; la oxidación aumentó, pero quedó bajo el umbral de aceptación; y ambos ingredientes sirven para reformular.
 
 | Débil | Mejor |
 |---|---|
-| Se determinó la dureza, el color y los fenoles de las galletas. | La harina de cañihua germinada mejora la composición de la galleta sin afectar su aceptación hasta el 20 % de sustitución. |
+| Se determinó la dureza, el color y los fenoles de las galletas. | La cañihua germinada mejora la composición de la galleta sin afectar su aceptación hasta el 20 % de sustitución. |
 
 ::: {.actividad}
-**Actividad 2.6. Sus Conclusiones.** 15 min. Copie cada objetivo y respóndalo con una oración en la [plantilla](../manuscrito.qmd#conclusiones).
+**Actividad 2.6. Sus Conclusiones.** 15 min. Copie su objetivo general y los específicos, escriba una oración que responda a cada uno, agregue la aplicación práctica y cierre con una limitación y el estudio siguiente. Use la [plantilla](../manuscrito.qmd#conclusiones).
 :::
 
-## 2.7 Referencias
+## 2.8 Trabajo autónomo 2
 
+Son cinco entregas por separado en [Cargar trabajos](../trabajos.qmd), como archivo de Word o desde la plantilla en línea. Todas vencen hoy, martes 5 de enero, a las 22:00 h.
+
+| Sección | Qué debe traer |
+|---|---|
+| Materiales y métodos | Elaboración, análisis con método citado, diseño y estadística |
+| Resultados | Al menos dos subsecciones, con sus tablas o figuras |
+| Discusión | Un párrafo por resultado: hallazgo, explicación, comparación e implicación |
+| Introducción | Cuatro partes, brecha, objetivo e hipótesis |
+| Conclusiones | Respuesta al objetivo, hallazgos relevantes y aplicación |
+
+Cada sección se comenta en grupo en la Sesión 3 y de forma individual en la Sesión 4.
+
+## 2.9 Referencias
+
+- Ainsworth, E. A., y Gillespie, K. M. (2007). *Nature Protocols, 2*, 875–877. <https://doi.org/10.1038/nprot.2007.102>
+- American Psychological Association. (2020). *Publication manual* (7.ª ed.).
+- Castanha, N., et al. (2017). *Food Hydrocolloids, 66*, 343–356. <https://doi.org/10.1016/j.foodhyd.2016.12.001>
 - Day, R. A. (2005). *Cómo escribir y publicar trabajos científicos* (3.ª ed.). Organización Panamericana de la Salud.
+- Kacena, M. A., Plotkin, L. I., y Fehrenbacher, J. C. (2024). *Current Osteoporosis Reports, 22*, 115–121. <https://doi.org/10.1007/s11914-023-00852-0>
+- Lê, S., y Husson, F. (2008). *Journal of Sensory Studies, 23*(1), 14–25. <https://doi.org/10.1111/j.1745-459X.2007.00137.x>
 - McClements, D. J., McClements, J., y Farrell McClements, I. (2024). *How to be a Successful Scientist*, caps. 4 a 6. Springer. <https://doi.org/10.1007/978-3-031-51402-9>
 - Miano, A. C., et al. (2017). *Food Research International, 100*, 468–476. <https://doi.org/10.1016/j.foodres.2017.07.045>
 - Peryam, D. R., y Pilgrim, F. J. (1957). *Food Technology, 11*, 9–14.
 - Renard, C. M. G. C. (2021). *LWT, 139*, 110578. <https://doi.org/10.1016/j.lwt.2020.110578>
-- Selani, M. M., et al. (2016). Artículo base de la sesión. *Meat Science, 115*, 9–15. <https://doi.org/10.1016/j.meatsci.2016.01.002>
+- Selani, M. M., et al. (2016). Artículo base. *Meat Science, 115*, 9–15. <https://doi.org/10.1016/j.meatsci.2016.01.002>
+- Selani, M. M., et al. (2016). *Meat Science, 112*, 69–76. <https://doi.org/10.1016/j.meatsci.2015.10.020>
+- Tique, D., et al. (2026). *Applied Food Research, 6*, 102614. <https://doi.org/10.1016/j.afres.2026.102614>
 
 
 ```{=html}

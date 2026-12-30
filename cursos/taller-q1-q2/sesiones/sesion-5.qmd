@@ -41,174 +41,422 @@ Verificación previa al envío, cover letter, respuesta a revisores simulada, pr
 ## 5.1 Qué pasa después de enviar
 
 1. **Envío.** Archivos y declaraciones en la plataforma de la revista.
-2. **Editor.** Decide si el tema encaja y si la calidad alcanza. Puede rechazar sin enviar a revisión.
-3. **Revisores.** Dos o más especialistas evalúan pertinencia, originalidad, métodos, conclusiones y presentación.
-4. **Decisión.** Aceptado, revisión menor, revisión mayor o rechazo. La aceptación directa es rara.
-5. **Respuesta.** Nueva versión y carta, punto por punto.
+2. **Editor.** Revisa si el tema encaja y si la calidad alcanza. Puede rechazar sin enviar a revisión.
+3. **Revisores.** Dos o más especialistas evalúan el manuscrito.
+4. **Decisión.** El editor integra los informes.
+5. **Respuesta.** Usted envía una nueva versión y una carta.
+
+### Las cuatro decisiones
+
+| Decisión | Qué suele significar |
+|---|---|
+| Aceptado | Poco frecuente en la primera ronda |
+| Revisión menor | Ajustes de redacción, figuras o análisis |
+| Revisión mayor | Nuevos análisis o experimentos |
+| Rechazo | A veces con invitación a reenviar |
+
+### Cuánto demora
 
 ![Mediana del tiempo hasta el rechazo en 898 informes. Datos de Menon et al. (2022).](figuras/decision.png){fig-alt="Barras: rechazo del editor 3 días, tras la primera revisión 42 días, tras la segunda revisión 96 días"}
 
-Un rechazo del editor en tres días no es una mala noticia: puede enviar a la segunda revista de su lista esa misma semana. Lo que cuesta caro es equivocarse de revista y saberlo tres meses después.
+Un rechazo del editor a los tres días permite enviar a la segunda revista de su lista esa misma semana. Equivocarse de revista y saberlo después de la revisión cuesta meses.
 
-## 5.2 Qué se envía
+### Qué miran los revisores
+
+- **Pertinencia.** El tema corresponde a la revista.
+- **Originalidad.** Los hallazgos son nuevos e importantes.
+- **Métodos.** La metodología es válida.
+- **Conclusiones.** Los resultados y la discusión las sostienen.
+- **Presentación.** La redacción, las figuras y las tablas tienen calidad.
+
+## 5.2 Taller 8: qué se envía
+
+### Archivos
 
 | Archivo | Qué verificar |
 |---|---|
-| Cover letter | Editor, revista y título exactos |
-| Página de título | Autores, afiliaciones, ORCID y autor de correspondencia |
-| Manuscrito | Extensión, líneas numeradas y estilo de la guía |
-| Highlights y resumen gráfico | Solo si la revista los pide, con sus medidas |
-| Figuras y tablas | Resolución y leyendas completas |
-| Material suplementario | Citado en el texto |
+| Cover letter | Dirigida al editor, con aporte, pertinencia y declaración de originalidad |
+| Página de título | Autores, afiliaciones, autor de correspondencia y ORCID |
+| Manuscrito | Extensión, líneas y páginas numeradas, estilo de referencias de la guía |
+| Resumen y palabras clave | Dentro del límite de la revista |
+| Highlights | De 3 a 5; en Elsevier, 85 caracteres como máximo cada uno |
+| Resumen gráfico | Si la revista lo pide, con sus dimensiones |
+| Figuras y tablas | Archivos separados, resolución exigida y leyendas que se entienden solas |
+| Material suplementario | Citado en el texto y en un formato aceptado |
 
-Y las declaraciones, que el editor revisa antes que la ciencia:
+### Declaraciones y permisos
 
-- **Ética y consentimiento**, obligatorios si hubo consumidores: comité, código y fecha.
-- **Conflictos de interés**, **financiamiento** con el código del proyecto y **contribuciones CRediT**.
-- **Disponibilidad de datos** e **IA generativa**.
-- **Permisos** de figuras ajenas o hechas en BioRender.
+| Declaración | Qué verificar |
+|---|---|
+| Comité de ética | Obligatoria si hubo evaluación sensorial o participantes: nombre del comité y número de protocolo |
+| Consentimiento informado | Que cada participante lo firmó antes de la evaluación |
+| Conflicto de intereses | De todos los autores |
+| Contribuciones (CRediT) | Rol de cada autor |
+| Financiamiento | Entidad y número de proyecto, por ejemplo PROCIENCIA |
+| Disponibilidad de datos | Dónde y cómo se accede |
+| Uso de IA generativa | Herramienta, propósito y revisión humana |
+| Permisos y licencias | Figuras de terceros o de BioRender |
+| Revisores sugeridos | Entre 2 y 5, sin conflicto de interés |
 
-El sistema une todo en un PDF. Léalo completo antes de aprobar y guárdelo: los revisores citarán sus líneas.
+Santana et al. (2026) muestran cómo se declara la ética en un artículo publicado: nombre del comité, código y fecha de aprobación; consentimiento firmado por los participantes; y análisis microbiológico de las muestras antes de la evaluación sensorial. Si falta, el editor devuelve el manuscrito sin enviarlo a revisión.
+
+### Disponibilidad de datos
+
+Deposite lo que respalda cada figura y cada tabla: datos crudos, réplicas y código, sin información que identifique a los participantes. Los principios FAIR piden que los datos sean:
+
+- **Localizables.** Un repositorio con DOI: Mendeley Data, Zenodo, Figshare o Dryad.
+- **Accesibles.** Abiertos, o con condiciones claras para pedirlos.
+- **Interoperables.** En CSV o TXT, no en un PDF ni en una captura de Excel.
+- **Reutilizables.** Con un archivo README que explique variables, unidades y n, y con una licencia.
+
+| Caso | Modelo |
+|---|---|
+| Con depósito | *The data supporting this study are available in [repository] at https://doi.org/[DOI].* |
+| Con restricción | *Data will be made available on request. Consumer data are restricted to protect participants' privacy.* |
+
+### Revisores sugeridos
+
+Proponga especialistas del tema, de preferencia autores que usted cita. No incluya coautores recientes ni colaboradores cercanos.
+
+### La plataforma, paso a paso
+
+| Editorial | Sistema habitual |
+|---|---|
+| Elsevier | Editorial Manager |
+| Springer Nature | Snapp o Editorial Manager |
+| Wiley | Research Exchange |
+| ACS | ACS Publishing Center |
+| Sage | Sage Track (ScholarOne) |
+
+1. Cree su cuenta y registre su ORCID.
+2. Elija el tipo de artículo y copie sus datos.
+3. Agregue a todos los autores, con correo y afiliación.
+4. Suba cada archivo con el tipo que le corresponde.
+5. Complete las declaraciones.
+6. Lea completo el PDF que arma el sistema y recién entonces apruebe el envío.
+
+Guarde ese PDF. Los revisores citarán sus números de línea y usted los necesitará para responder.
 
 ::: {.callout-note collapse="true" title="Si la revista usa doble anonimato"}
-Quite del manuscrito autores, afiliaciones, agradecimientos y número de proyecto. Borre también el nombre del autor en las propiedades del archivo de Word.
+Quite del manuscrito autores, afiliaciones, agradecimientos y número de proyecto. Borre también el nombre del autor en las propiedades del archivo.
 :::
 
 ::: {.actividad}
-**Actividad 5.1. Lista de envío.** 10 min. Abra la guía de su revista y marque qué tiene, qué falta y en qué formato lo piden.
+**Actividad 5.1. Lista de envío.** 10 min. Abra la guía de su revista, marque cada archivo que exige y anote su formato, extensión y resolución. Identifique lo que le falta.
 :::
 
 ## 5.3 La cover letter
 
-Una página que el editor lee en menos de un minuto. Cinco partes:
+El editor la lee en menos de un minuto. Una página basta.
 
 | Parte | Modelo |
 |---|---|
-| Saludo | *Dear Dr. [Name],* |
+| Encabezado | *Dear Dr. [Name], Editor-in-Chief, [Journal]* |
 | Presentación | *Please find enclosed our manuscript entitled "…", submitted as an original research article.* |
-| Aporte, con un dato | *We show that germinated kañiwa can replace 20% of wheat flour without reducing liking.* |
-| Pertinencia | *These findings will interest readers of [Journal] because…* |
-| Declaraciones | *The manuscript is original and is not under consideration elsewhere. All authors approved it.* |
+| Aporte | *We show that … which addresses …* |
+| Pertinencia | *These findings will interest readers of [Journal] because …* |
+| Declaraciones | *The manuscript has not been published or submitted elsewhere, and all authors approved it.* |
+| Firma | *Sincerely,* autor de correspondencia, afiliación y ORCID |
 
-La **pertinencia** decide si pasa a revisión. Conecte su hallazgo con un tema que la revista publicó hace poco. No copie el resumen y revise dos veces el nombre de la revista: un error ahí delata una carta reciclada.
+El aporte lleva un dato y es la parte que decide si el manuscrito pasa a revisión. La pertinencia se demuestra conectando su hallazgo con un tema que la revista publicó hace poco. Un error en el nombre del editor o de la revista delata una carta reciclada.
+
+::: {.callout-note collapse="true" title="Modelo del docente: carta para el artículo de Pleurotus (ilustrativa)"}
+*Dear Editor,*
+
+*Please find enclosed our manuscript entitled "Pleurotus ostreatus extracts enhance amino acid bioaccessibility and modulate the volatile profile of cooked beef burgers".*
+
+*The cap extract nearly doubled the umami amino acid fraction of cooked burgers (18.1 vs 9.7 mg/100 g). The study addresses natural antioxidants in meat reformulation, a central topic of Meat Science.*
+
+*The manuscript is original and is not under consideration elsewhere.*
+:::
 
 ::: {.actividad}
-**Actividad 5.2. Su cover letter.** 20 min. Un compañero la lee en 30 segundos y dice qué aporta el estudio y por qué va a esa revista. Si no puede, reescriba el aporte.
+**Actividad 5.2. Su cover letter.** 20 min. Revise su borrador con estas partes, reemplace las frases genéricas por su hallazgo con un dato y mencione un artículo reciente de la revista. Un compañero la lee en 30 segundos y dice qué aporta y por qué va a esa revista.
 :::
 
 ## 5.4 Quién firma
 
-Según el ICMJE, un autor cumple **los cuatro criterios a la vez**: aporta de forma sustancial, escribe o revisa, aprueba la versión final y responde por el trabajo. Conseguir los fondos, dirigir el laboratorio o traducir el texto no bastan por sí solos; se reconocen en los agradecimientos. La IA nunca es autora.
+### Los cuatro criterios se cumplen juntos
 
-::: {.callout-tip collapse="true" title="Ejercicio. ¿Autor o agradecimientos?"}
-1. Rosa tradujo el artículo al inglés.
-2. Luis propuso la idea, hizo los ensayos, redactó y aprobó la versión final.
-3. El gerente prestó la panificadora.
-4. La coasesora diseñó el estudio, corrigió dos versiones y aprobó la última.
+Según el ICMJE (2026), un autor:
 
-**Respuesta.** Luis y la coasesora son autores, si además asumen la responsabilidad por el trabajo. Rosa y el gerente van en agradecimientos.
+1. **aporta** de forma sustancial al diseño, los datos, el análisis o la interpretación;
+2. **escribe** el manuscrito o lo revisa con aportes intelectuales;
+3. **aprueba** la versión que se publicará;
+4. **responde** por la exactitud y la integridad de todo el trabajo.
+
+Conseguir los fondos, dirigir el laboratorio, dar apoyo administrativo o corregir el idioma no dan autoría por sí solos. Se reconocen en los agradecimientos. La IA nunca es autora, porque no puede aprobar una versión ni responder por ella.
+
+**Orden.** Lo habitual en el área es poner primero a quienes hicieron el trabajo, de mayor a menor aporte o por consenso, y al final al asesor, el coasesor y el investigador sénior.
+
+::: {.callout-tip collapse="true" title="Ejercicio 1. ¿Quién firma y en qué orden?"}
+Un equipo estudió panes con cañihua germinada:
+
+- Sonia tradujo el artículo al inglés.
+- Matías propuso la idea, redactó el artículo y participó en la germinación.
+- Esteban es gerente de la panificadora donde se hicieron las pruebas.
+- María propuso la idea y participó en la elaboración de los panes.
+- Arturo ejecutó el análisis estadístico, sin aportar a la interpretación.
+- Milagros es coasesora de la investigación.
+- José es el asesor especialista.
+
+**Respuesta.** Firman Matías, María, Milagros y José, en ese orden, con José como autor de correspondencia, siempre que todos hayan revisado y aprobado la versión final. Sonia, Esteban y Arturo van en los agradecimientos.
 :::
 
-**Una sola firma para toda la carrera.** Las bases de datos toman como apellido la última palabra. Una los dos apellidos con guion para que no se pierdan sus citas:
+### Contribuciones: la taxonomía CRediT
 
-| Firma | Cómo la indexan |
+Son 14 roles. Los más usados:
+
+| Rol | Significado |
+|---|---|
+| *Conceptualization* | Idea y objetivos del estudio |
+| *Methodology* | Diseño de los métodos |
+| *Investigation* | Ejecución de experimentos o recolección de datos |
+| *Formal analysis* | Análisis estadístico o computacional |
+| *Writing – original draft* | Primer borrador |
+| *Supervision* | Dirección del equipo |
+
+### Una sola firma para toda la carrera
+
+Las bases de datos suelen tomar como apellido la última palabra. Una los dos apellidos con guion, use siempre la misma forma y registre sus variantes en ORCID.
+
+| Firma | Cómo suele indexarse |
 |---|---|
 | Rosa Quispe Mamani | Mamani, R. Q. |
 | Rosa Quispe-Mamani | Quispe-Mamani, R. |
 
-La afiliación es la institución **donde se hizo el estudio**. Acuerde el orden de los autores por escrito, antes de redactar.
+**Afiliación.** Es la institución donde se hizo el estudio, no donde trabaja hoy. Escriba departamento, facultad, universidad, ciudad, código postal y país. Si cambió de institución, agregue la nueva como *Present address*. Verifique el nombre oficial en [ror.org](https://ror.org).
+
+Acuerde por escrito, antes de redactar, el orden de autores, el autor de correspondencia y las afiliaciones.
+
+::: {.callout-note collapse="true" title="Modelo del docente: declaraciones del artículo de Pleurotus"}
+- **CRediT, primera autora.** M. Coaguila-Gonza: *Conceptualization, Methodology, Investigation, Formal analysis, Writing – original draft*, entre otros.
+- **CRediT, supervisión.** E. Saldaña: *Supervision, Project administration, Funding acquisition, Writing – review & editing*, entre otros.
+- **Financiamiento.** FAPESP, PROCIENCIA y CAPES, cada uno con su código.
+- **Conflictos y datos.** Sin conflictos de interés; datos disponibles a solicitud.
+:::
 
 ::: {.actividad}
-**Actividad 5.3. Declaraciones.** 10 min. Escriba CRediT por autor, financiamiento con código, conflictos de interés, datos y uso de IA.
+**Actividad 5.3. Declaraciones.** 10 min. Escriba CRediT por autor, financiamiento con código, conflictos de interés y la declaración de IA que preparó en la sesión 3. Cada autor debe tener al menos un rol.
 :::
 
 ## 5.5 Responder a los revisores
 
-Lea los comentarios, espere un día y vuelva a leerlos. El objetivo de la carta es que **el editor verifique cada cambio sin buscarlo** (Noble, 2017).
+Lea los comentarios dos veces y espere un día antes de responder. La carta sirve para que el editor verifique cada cambio sin buscarlo (Noble, 2017):
 
-![Una respuesta completa. Ejemplo de elaboración propia.](figuras/respuesta_anotada.png){fig-alt="Respuesta en inglés con tramos coloreados: comentario copiado, agradecimiento, respuesta directa y ubicación del cambio"}
+1. agradezca el tiempo y los aportes;
+2. copie cada comentario completo y numerado;
+3. responda uno por uno, con página y línea;
+4. marque los cambios en el manuscrito.
+
+::: {.ejemplo}
+[Why was a 0.5% extract level chosen?]{.m1}
+
+[We thank the reviewer.]{.m2} [The level was defined in preliminary assays to match the antioxidant activity of the synthetic reference.]{.m3} [This is now stated in Section 2.2 (page 5, lines 112–114).]{.m4}
+
+[El comentario, copiado completo]{.m1}, [agradecimiento]{.m2}, [respuesta]{.m3} y [dónde está el cambio]{.m4}. Ejemplo ilustrativo.
+:::
 
 ### Tres tipos de comentario
 
 | Usted… | Qué hace |
 |---|---|
-| Está de acuerdo | Cambia el texto y dice dónde |
-| Está de acuerdo, pero faltan datos | Hace el análisis o el ensayo e indica la tabla nueva |
-| No está de acuerdo | Argumenta con evidencia y ofrece una aclaración en el texto |
+| Está de acuerdo y no faltan datos | Hace el cambio y lo explica debajo del comentario |
+| Está de acuerdo, pero faltan datos | Hace el ensayo o el análisis e indica dónde aparece |
+| No está de acuerdo | Argumenta con evidencia y cortesía |
 
-### Discrepar sin pelear
+### Discrepar con cortesía
 
 | En lugar de | Escriba |
 |---|---|
-| *The reviewer is wrong. This is obviously not relevant here.* | *We thank the reviewer for this comment. This point was discussed in Section 3.4 (lines 310–325); we have now expanded it.* |
+| *The reviewer is wrong. Hydrophobic interactions are obviously not relevant here.* | *We thank the reviewer for this comment. Hydrophobic interactions were discussed in Section 3.4 (lines 310–325); we have now expanded this discussion.* |
 
-Si el revisor no entendió, es probable que otro lector tampoco entienda. Aclare el texto aunque tenga razón.
+La segunda agradece, muestra dónde se trató el tema y ofrece una mejora que se puede verificar. Si un revisor no entendió, es probable que otro lector tampoco entienda: aclare el texto aunque tenga razón.
 
-Se envían la versión con cambios marcados, la versión limpia y la carta. Si hubo rechazo, use los comentarios antes de enviar a otra revista: el siguiente revisor puede ser la misma persona.
+### Qué se envía de vuelta
+
+- **Versión marcada**, con control de cambios.
+- **Versión limpia**, la que se diagramará si se acepta.
+- **Carta de respuesta**, con cada comentario y la línea modificada.
+- **Archivos modificados**: figuras, tablas o material suplementario.
+
+Si el rechazo le parece injusto, puede apelar con argumentos sólidos. También puede mejorar el manuscrito con los comentarios y enviarlo a otra revista.
+
+### Usar IA en esta etapa
+
+| Tarea | Cómo ayuda | Lo que usted no delega |
+|---|---|---|
+| Ordenar | Separa y numera cada observación en una tabla | Decidir qué se acepta y qué se discute |
+| Clasificar | Agrupa por sección y por tipo | Juzgar cuáles exigen nuevos análisis |
+| Redactar con cortesía | Propone un tono respetuoso | Los argumentos y los datos |
+| Verificar | Comprueba que cada comentario tenga respuesta | Revisar cada cambio en el manuscrito |
+
+El riesgo es moderado, porque la herramienta coescribe. Quite los datos que identifiquen a terceros y use una versión privada.
 
 ::: {.actividad}
-**Actividad 5.4. Tres revisores.** 20 min. Clasifique los tres comentarios que recibirá en clase y responda cada uno con página y línea. En uno, discrepe con argumentos.
+**Actividad 5.4. Tres revisores.** 20 min. Lea los tres comentarios ficticios sobre su manuscrito, al final de su ficha individual. Clasifique cada uno, respóndalo con página y línea y discrepe con argumentos al menos una vez.
 :::
 
-## 5.6 Presentar en cinco minutos
+## 5.6 Taller 9: presentar en cinco minutos
 
-![La atención del público en una charla corrida y en una dividida en temas. Esquema adaptado de McClements et al. (2024), cap. 9.](figuras/atencion.png){fig-alt="Una línea discontinua cae en medio de la charla; otra línea se recupera al inicio de cada tema"}
+### Estructura
 
 Cuatro diapositivas como máximo:
 
 1. **Título y revista objetivo.**
-2. **Brecha y aporte.** Su mensaje, en el primer minuto.
+2. **Brecha y aporte.** Diga su mensaje en el primer minuto.
 3. **Tres cambios hechos en el curso**, con un antes y un después.
-4. **Próximo paso y fecha de envío.**
+4. **Próximos pasos y fecha de envío.**
 
-Pocas palabras, una imagen por diapositiva y letra de 18 puntos o más. Ensaye con cronómetro.
+Para el artículo de *Pleurotus* serían: extractos en hamburguesas, *Meat Science*; cocción, digestión y volátiles evaluados juntos; título conclusivo, diseño declarado y resumen con datos; fecha de envío y revista alternativa.
 
-**Si no sabe la respuesta a una pregunta**, dígalo y explique cómo lo averiguaría.
+### Contarlo
 
-| Criterio de la exposición | Peso |
+La estructura **y, pero, por lo tanto** de la sesión 3 también sirve para exponer. Un ejemplo de McClements et al. (2024): la población crece y consume más productos de origen animal; pero aumentan las emisiones y se pierde biodiversidad; por lo tanto, conviene desarrollar alimentos de origen vegetal.
+
+En una charla corrida, la atención cae después de los primeros minutos y vuelve al final. Diga su mensaje al inicio y al final. En medio, divida en temas y abra cada uno con una frase que lo presente.
+
+### Diapositivas
+
+- **Ritmo.** Una o dos por minuto. Termine un poco antes.
+- **Densidad.** Pocas palabras y al menos una imagen en cada una.
+- **Letra.** Título de 28 a 40 puntos y texto de 18 a 24.
+- **Contraste.** Oscuro sobre claro, o claro sobre oscuro.
+- **Ensayo.** Practique ante un compañero, con cronómetro.
+
+### Preguntas
+
+| Situación | Qué hacer |
+|---|---|
+| Comprende la pregunta | Responda claro y breve |
+| No la comprende | Pida que la repitan o la aclaren |
+| No sabe la respuesta | Dígalo y explique cómo lo averiguaría |
+| Critican su trabajo | Agradezca y responda con evidencia |
+
+### Cómo se evalúa la exposición
+
+| Criterio | Peso |
 |---|---|
 | Claridad del aporte y de la brecha | 30 % |
 | Calidad de los cambios realizados | 30 % |
 | Pertinencia de la revista elegida | 20 % |
 | Manejo del tiempo y de las diapositivas | 20 % |
 
+Vale 5 de los 100 puntos del trabajo.
+
 ::: {.actividad}
-**Actividades 5.5 y 5.6. Exposición y evaluación.** 5 minutos más 2 de comentarios. Como evaluador, anote el aporte en una frase, una fortaleza y una sugerencia concreta para dos compañeros.
+**Actividad 5.5. Exposición.** 5 min y 2 de comentarios. Al terminar, el grupo debe poder repetir su aporte en una frase.
+:::
+
+::: {.actividad}
+**Actividad 5.6. Evaluar a dos compañeros.** Durante las exposiciones. Anote el aporte en una frase, una fortaleza y una sugerencia concreta. Por ejemplo: «El diseño en bloques está bien justificado. Agregue en la Discusión el mecanismo de endurecimiento, con dos citas».
 :::
 
 ## 5.7 Cuatro semanas hasta el envío
 
 | Semana | Tarea | Responsable |
 |---|---|---|
-| 11 al 17 de enero | Incorporar los comentarios de la sesión | Usted |
-| 18 al 24 de enero | Lectura completa de un coautor | |
-| 25 al 31 de enero | Formato final y declaraciones | |
+| 11 al 17 de enero | Incorporar los comentarios de la sesión | Autor principal |
+| 18 al 24 de enero | Lectura completa por un coautor | Un coautor, de preferencia externo al laboratorio |
+| 25 al 31 de enero | Formato final, figuras y declaraciones | Usted lo asigna |
 | 1 al 7 de febrero | **Envío** y registro de la fecha | Autor de correspondencia |
 
 ::: {.actividad}
-**Actividad 5.7. Su plan.** 10 min. Complete los responsables, anote qué podría retrasar cada semana y diga su fecha de envío al grupo.
+**Actividad 5.7. Su plan.** 10 min. Copie las cuatro semanas en su calendario, asigne un responsable a cada tarea, anote qué podría retrasarla y diga su fecha de envío al grupo.
 :::
 
 ## 5.8 Después de la aceptación
 
-**Pruebas de imprenta.** Es la última oportunidad de corregir. Revise nombres, afiliaciones, unidades y numeración de tablas. No se admiten cambios grandes.
+### Pruebas de imprenta y difusión
 
-**Difusión.** Comparta el DOI y el resumen gráfico en LinkedIn o ResearchGate. Muchas revistas envían un enlace de acceso gratuito por tiempo limitado: úselo esos días.
+La editorial le enviará las **pruebas de imprenta**. Es la última oportunidad de corregir. Responda las consultas y verifique nombres, afiliaciones, citas y numeración de tablas y figuras. No se admiten cambios grandes. Luego el artículo aparece en línea con su DOI.
 
-**Congresos.** Póster si los resultados son preliminares; charla si son sólidos. Desconfíe de las invitaciones masivas ajenas a su campo.
+Muchas revistas envían un enlace de acceso gratuito, por un tiempo o un número de descargas limitados. Compártalo. Publique el resumen gráfico en LinkedIn o ResearchGate y, si el hallazgo interesa al público, avise a la oficina de comunicación de su universidad.
 
-**Proyectos.** Su artículo ya contiene media propuesta: la brecha es la justificación, los datos son el estudio preliminar y los objetivos salen de lo que quedó sin responder.
+Desconfíe de las invitaciones de revistas que llegan con plazos muy cortos y cobros por adelantado (Grudniewicz et al., 2019).
 
-**Currículum.** Registre cada producto cuando ocurre, incluidos los manuscritos enviados, y mantenga al día ORCID, Scopus y CTI Vitae.
+### Congresos
 
-## 5.9 Referencias
+El resumen suele tener entre 150 y 500 palabras. Cuente el problema, por qué importa, qué hizo y qué encontró. Elija póster si los resultados son preliminares y charla si son sólidos. Cuídese de los congresos depredadores: invitaciones masivas, ajenas a su campo, con sitios web de baja calidad.
+
+### El póster
+
+Un tamaño frecuente es 122 × 91 cm. El texto debe leerse a un metro.
+
+| Sección | Palabras | Figuras o tablas | Letra (puntos) |
+|---|---|---|---|
+| Título | 8 a 15 | | 60 a 120 |
+| Autores e instituciones | 25 a 200 | | 60 a 80 |
+| Resumen | 50 a 100 | | 30 a 36 |
+| Introducción | 50 a 150 | 1 a 2 | 30 a 36 |
+| Materiales y métodos | 50 a 150 | 1 a 3 | 30 a 36 |
+| Resultados y discusión | 50 a 150 | 1 a 5 | 30 a 36 |
+| Agradecimientos y referencias | 10 a 200 | | 24 a 30 |
+
+Agregue un código QR hacia su artículo.
+
+### Presentarse en 30 segundos
+
+«Mucho gusto, soy [nombre], doctorando de la Universidad Nacional del Santa. Investigo [tema] para [beneficio]. Me encantaría conversar sobre [posible colaboración o pregunta]».
+
+Antes del congreso, revise la lista de asistentes y elija a quién conocer. Durante la conversación, pregunte y escuche. Después, escriba a los contactos valiosos.
+
+### Del artículo al proyecto
+
+| Sección de la propuesta | De dónde sale |
+|---|---|
+| Objetivo general | Su Introducción |
+| Hipótesis | La hipótesis de su artículo |
+| De 2 a 4 objetivos específicos, sin que uno dependa del otro | Los artículos de su tesis |
+| Justificación e impacto | La novedad y las implicancias |
+| Estudios preliminares | Sus resultados publicados |
+| Enfoque experimental y cronograma | Materiales y métodos, con un diagrama de Gantt |
+
+Las dos primeras páginas deciden la evaluación.
+
+### El currículum
+
+Registre cada producto cuando ocurre: publicaciones, incluidas las enviadas y aceptadas; charlas y pósteres; premios y becas; equipos, métodos y programas que domina; revisión de manuscritos y organización de eventos. Mantenga al día ORCID, Scopus, Google Académico y CTI Vitae.
+
+### Diez consejos para terminar
+
+McClements et al. (2024) cierran su libro con diez consejos que comparto: conocer las reglas de su programa, fijar metas claras, dominar su campo, desarrollar habilidades de investigación, publicar y presentar, comunicarse con claridad, trabajar con constancia, colaborar, administrar bien el tiempo y cuidar su bienestar.
+
+## 5.9 Trabajo final y cierre
+
+Entregue en [Cargar trabajos](../trabajos.qmd), hasta el domingo 10 de enero a las 20:00 h:
+
+- el manuscrito final, editado según la guía de su revista;
+- la lista de verificación, la cover letter y la carta de respuesta (plantillas P5, P6 y P7).
+
+**Cómo se evalúa el trabajo (80 % de la nota).** Cada criterio se califica como Logrado, En proceso, Inicial o No presentado.
+
+| Criterio | Qué se espera | Puntos |
+|---|---|---|
+| Avances y mejora del manuscrito | Entregó los trabajos 1 a 4 a tiempo y el manuscrito final muestra los cambios pedidos en la ficha individual. | 10 |
+| Título, resumen y novedad | Título claro; resumen con los cinco movimientos y al menos dos datos; la novedad está sustentada con literatura. | 10 |
+| Introducción | Contexto con cifras, antecedentes agrupados por hallazgo, brecha precisa, objetivo medible e hipótesis contrastable. | 10 |
+| Materiales y métodos | Otro laboratorio podría repetir el estudio: materiales, equipos, condiciones, métodos citados, unidad experimental, repeticiones y estadística. | 15 |
+| Resultados, tablas y figuras | Hallazgos en orden, con datos y estadística correcta; cada figura comunica una idea, tiene unidades, n, tipo de barra y leyenda completa. | 15 |
+| Discusión y conclusiones | Explica el mecanismo con prudencia, compara con literatura reciente, declara limitaciones y responde al objetivo sin exagerar. | 15 |
+| Inglés, estilo y normas de la revista | Texto claro y conciso, tiempos verbales correctos, citas completas y verificadas, formato de la guía y uso de IA declarado. | 10 |
+| Documentos de envío | Cover letter dirigida al editor con aporte y pertinencia, checklist completo y respuesta a los revisores con evidencia y ubicación de cada cambio. | 10 |
+| Exposición final | Presenta brecha, aporte y cambios en 5 minutos, con diapositivas claras, y responde las preguntas con evidencia. | 5 |
+
+El examen de salida se habilita a las 12:00 h en la página de asistencia. Tiene las mismas 15 preguntas del examen de entrada y toma unos 15 minutos. Al enviarlo verá su avance y las respuestas correctas. Después complete la valoración de la sesión.
+
+## 5.10 Referencias
 
 - Bourne, P. E. (2005). *PLoS Computational Biology, 1*(5), e57. <https://doi.org/10.1371/journal.pcbi.0010057>
 - Brand, A., et al. (2015). *Learned Publishing, 28*(2), 151–155. <https://doi.org/10.1087/20150211>
-- ICMJE. *Defining the role of authors and contributors*. <https://www.icmje.org>
+- Coaguila-Gonza, M., et al. (2027). *Meat Science, 243*, 110244. <https://doi.org/10.1016/j.meatsci.2026.110244>
+- Grudniewicz, A., et al. (2019). *Nature, 576*, 210–212. <https://doi.org/10.1038/d41586-019-03759-y>
+- ICMJE. (2026). *Defining the role of authors and contributors*. <https://www.icmje.org>
 - McClements, D. J., McClements, J., y Farrell McClements, I. (2024). *How to be a Successful Scientist*, caps. 7 a 12. Springer. <https://doi.org/10.1007/978-3-031-51402-9>
 - Menon, V., et al. (2022). *Indian Journal of Psychological Medicine, 44*(1), 59–65. <https://doi.org/10.1177/0253717620965845>
 - Noble, W. S. (2017). *PLoS Computational Biology, 13*(10), e1005730. <https://doi.org/10.1371/journal.pcbi.1005730>
+- Santana, L. P., et al. (2026). *Meat Science, 235*, 110061. <https://doi.org/10.1016/j.meatsci.2026.110061>
+- Wilkinson, M. D., et al. (2016). *Scientific Data, 3*, 160018. <https://doi.org/10.1038/sdata.2016.18>
 
 
 ```{=html}

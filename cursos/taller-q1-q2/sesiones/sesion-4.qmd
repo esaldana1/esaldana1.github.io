@@ -38,37 +38,56 @@ Plan de corrección, checklist aplicado por un par, y título, resumen, boceto d
 : {tbl-colwidths="[15,85]"}
 :::
 
-## 4.1 El título
+## 4.1 Título
 
-Es lo primero que se lee y, muchas veces, lo único. Las revistas con títulos más cortos reciben más citas por artículo (Letchford et al., 2015); una explicación posible es que se entienden mejor.
+### Por qué importa tanto
+
+El título es lo primero que se lee y, muchas veces, lo único. Las revistas que publican artículos con títulos más cortos reciben más citas por artículo (Letchford et al., 2015). Una explicación posible es que se entienden mejor.
+
+### Seis criterios
+
+1. **Extensión.** Entre 10 y 14 palabras.
+2. **Tipo.** Conclusivo si el hallazgo es claro.
+3. **Orden.** Las palabras de más peso, al inicio.
+4. **Términos clave.** El material y el método que lo distinguen.
+5. **Lenguaje.** Sin siglas poco conocidas.
+6. **Medida.** Nada que los datos no sostengan.
 
 | En lugar de | Escriba |
 |---|---|
 | *Effect of ultrasound power on the germination capacity of quinoa (*Chenopodium quinoa*) seeds from the Otuzco district* | *Ultrasound accelerates the germination of quinoa seeds* |
 
-La segunda versión dice el hallazgo en siete palabras. La procedencia del grano va en Métodos.
+La segunda versión dice el hallazgo en siete palabras. Evita fórmulas como «efecto de X sobre Y» y deja la procedencia del grano para Métodos.
 
-**Para revisar el suyo:** entre 10 y 14 palabras como guía, el término de más peso al inicio, el material y el método que lo distinguen, sin siglas poco conocidas y sin prometer más de lo que muestran los datos.
+| Tipo | Cuándo usarlo | Ejemplo del grupo |
+|---|---|---|
+| Conclusivo | El hallazgo es claro y está respaldado | *Pleurotus ostreatus extracts enhance amino acid bioaccessibility and modulate the volatile profile of cooked beef burgers* |
+| Descriptivo | Hay varios resultados y ninguno domina | *Effect of P. ostreatus extracts on amino acids and volatile compounds of cooked beef burgers* (versión ilustrativa) |
+| Con dos puntos | Conviene separar el tema general del caso | *Mushroom extracts in beef burgers: amino acid bioaccessibility and volatile profile* (versión ilustrativa) |
 
-| Tipo | Cuándo usarlo |
-|---|---|
-| Descriptivo | Hay varios resultados y ninguno domina |
-| Conclusivo | El hallazgo es claro y está bien respaldado |
-| Con dos puntos | Conviene separar el tema general del caso estudiado |
+Del artículo de *Pleurotus* se publicó la versión conclusiva: comunica el hallazgo y empieza por el material que lo distingue.
 
 ::: {.actividad}
-**Actividad 4.1. Tres versiones del título.** 15 min. Escriba uno descriptivo, uno conclusivo y uno con dos puntos. Cuente palabras, elija uno y explique por qué.
+**Actividad 4.1. Tres versiones del título.** 15 min. Escriba uno descriptivo, uno conclusivo y uno con dos puntos. Cuente palabras, elija uno y justifique su elección.
 :::
 
-## 4.2 El resumen en cinco movimientos
+## 4.2 Resumen
 
-Una o dos oraciones para cada uno: **contexto, objetivo, métodos, resultados con datos e importancia**. Debe entenderse sin leer el artículo.
+Se escribe en cinco movimientos, con una o dos oraciones para cada uno: **contexto, objetivo, métodos, resultados con datos** e **importancia**. Debe entenderse sin leer el artículo.
 
-::: {.callout-tip collapse="true" title="Ejercicio. Ordene el resumen (texto ficticio)"}
-A. *Germinated kañiwa increased hardness from 32 to 48 N, while liking remained above 6.5 up to 20% replacement.*
-B. *Kañiwa is an Andean grain rich in protein and iron, but its use in bakery products remains limited.*
-C. *Up to 20% of wheat flour can therefore be replaced, offering a nutritious use for an underexploited grain.*
-D. *Cookies were produced in a randomized complete block design with three batches; texture and liking (n = 100) were assessed.*
+::: {.callout-note collapse="true" title="Modelo del docente: el resumen del artículo de Pleurotus"}
+- **Contexto.** *…the effects of mushroom-derived ingredients remain unclear.*
+- **Objetivo.** *This study evaluated the effects of Pleurotus ostreatus cap and stipe extracts…*
+- **Métodos.** HS-SPME/GC–MS para los volátiles y HPLC-FLD para los aminoácidos libres.
+- **Resultados con datos.** El extracto de sombrero casi duplicó la fracción de aminoácidos umami: 18,1 frente a 9,7 mg/100 g.
+- **Importancia.** Su potencial como ingredientes cárnicos sostenibles.
+:::
+
+::: {.callout-tip collapse="true" title="Ejercicio 1. Ordene el resumen (texto ficticio)"}
+A. *Germinated kañiwa increased hardness from 32 to 48 N, while liking remained above 6.5 up to 20% replacement.*\
+B. *Kañiwa is an Andean grain rich in protein and iron, but its use in bakery products remains limited.*\
+C. *Up to 20% of wheat flour can therefore be replaced, offering a nutritious use for an underexploited grain.*\
+D. *Cookies were produced in a randomized complete block design with three batches; texture and liking (n = 100) were assessed.*\
 E. *This study evaluated the effect of replacing wheat flour with germinated kañiwa flour (0–30%) on cookie quality.*
 
 **Respuesta.** B, E, D, A, C.
@@ -78,123 +97,294 @@ E. *This study evaluated the effect of replacing wheat flour with germinated ka�
 
 | En lugar de | Escriba |
 |---|---|
-| *The reformulated cookies showed higher antioxidant activity and were darker than the control.* | *Total phenolic content rose from 1.03 to 3.96 mg GAE/g, and lightness decreased from 61.4 to 35.2.* |
+| *The reformulated cookies showed higher antioxidant activity and were darker than the control.* | *Total phenolic content was up to 3.96 mg GAE/g, compared with 1.03 in the control, and lightness decreased from 61.4 to 35.2.* |
 
-Los datos son de Estalla et al. (2026). Con la segunda versión, otro investigador ya puede comparar sus resultados.
+Los datos son de Estalla et al. (2026). «Más alto» y «más oscuro» no informan cuánto. Con cuatro pares de valores, el lector conoce el cambio sin abrir el PDF:
+
+| | Control | Reformulada |
+|---|---|---|
+| Fenoles totales (mg GAE/g) | 1,03 | 3,96 |
+| ORAC (μmol TE/g) | 12,1 | 27,7 |
+| Fibra cruda (g/100 g) | 0,14 | 0,81 |
+| Luminosidad L* | 61,4 | 35,2 |
 
 ::: {.actividad}
-**Actividad 4.2. Su resumen.** 25 min. Escriba una oración por movimiento, con dos datos como mínimo, y ajuste al límite de su revista en la [plantilla](../manuscrito.qmd#resumen).
+**Actividad 4.2. Su resumen.** 25 min. Escriba una oración por movimiento, con dos datos como mínimo. Elimine citas y siglas no definidas y ajuste al límite de su revista en la [plantilla](../manuscrito.qmd#resumen).
 :::
 
 ## 4.3 Highlights, palabras clave y novedad
 
-- **Highlights.** De 3 a 5 viñetas, cada una con una idea y un verbo. En Elsevier, 85 caracteres como máximo, espacios incluidos.
-- **Palabras clave.** No repita el título. Cubra cinco preguntas: qué material, qué proceso, qué propiedad, qué producto y con qué sinónimo lo buscan otros.
-- **Novedad.** Busque en Scopus y Web of Science antes de afirmarla y escríbala con prudencia: *To our knowledge, no study has…* en lugar de *for the first time*.
+**Highlights.** De 3 a 5 viñetas, cada una con una idea, un verbo y un resultado. En Elsevier, 85 caracteres como máximo, espacios incluidos.
 
-## 4.4 ¿Cuánto vale su *n*?
+**Palabras clave.** Entre 5 y 10, sin repetir el título. Cubra una pregunta con cada término:
 
-Antes de la prueba estadística viene una pregunta más simple: **cuántas unidades independientes tiene**. Se explicó en la [sesión 1](sesion-1.qmd#repetición-verdadera): tres lecturas de una misma masa son n = 1.
+| Pregunta | Ejemplo: galletas con cañihua germinada |
+|---|---|
+| ¿Qué se estudió? | *Chenopodium pallidicaule* |
+| ¿Cómo se trató o midió? | *seed germination* |
+| ¿Qué se evaluó? | *textural properties* |
+| ¿Para qué se usa? | *shortcrust cookie* |
+| ¿Cómo lo buscan otros? | *sprouted grains; pseudocereals* |
 
-### Exactitud no es precisión
+Compruebe cada término en Scopus. Si da muy pocos resultados, nadie lo busca; si da demasiados, su artículo se pierde.
 
-![Cuatro situaciones al medir la misma muestra. Adaptado de McClements et al. (2024), cap. 5.](figuras/exactitud.png){fig-alt="Cuatro dianas con puntos: agrupados en el centro, dispersos alrededor del centro, agrupados lejos del centro y dispersos lejos del centro"}
+**Novedad.** Busque en Scopus y Web of Science antes de afirmarla. Diga qué se sabe, qué falta y por qué importa. Prefiera *To our knowledge, no study has…* a *for the first time*.
 
-Repetir reduce el error aleatorio. **No corrige una balanza mal calibrada.**
+::: {.callout-note collapse="true" title="Modelo del docente: highlights, palabras clave y novedad del artículo de Pleurotus"}
+**Highlights.** *Pleurotus ostreatus extracts enhanced amino acid bioaccessibility in beef burgers. The Cap extract doubled the umami-related free amino acid fraction (ASP + GLU).*
+
+**Palabras clave.** *Pleurotus ostreatus; In vitro digestion; Amino acid bioaccessibility; Chemometrics; Volatile compounds; Beef burger.*
+
+**Novedad.** Se sabía que los extractos son antioxidantes en carne cruda y congelada. Cocción, digestión y volátiles se habían estudiado por separado. El artículo evaluó los tres en un mismo sistema. La búsqueda que lo respalda: `TITLE-ABS-KEY("Pleurotus ostreatus" AND burger* AND digest* AND volatil*)`, con su fecha y número de resultados.
+:::
+
+::: {.actividad}
+**Actividades 4.4 y 4.5. Highlights, palabras clave y novedad.** 30 min, mientras espera su reunión individual. Escriba sus *highlights* dentro del límite, elija palabras clave que no repitan el título y agregue un sinónimo. Luego escriba tres oraciones: lo que se sabe, lo que falta y lo que aporta su estudio, con la búsqueda que lo respalda.
+:::
+
+## 4.4 Análisis de datos: por dónde empezar
+
+El módulo avanza de la unidad experimental al análisis multivariado, y cada parte se apoya en la anterior:
+
+| Parte | Tema | Lectura clave |
+|---|---|---|
+| A | Diseño y repeticiones: qué es n | Cumming et al. (2007); Nunes et al. (2015) |
+| B | Naturaleza del dato | Granato et al. (2014) |
+| C | Descripción y presentación: barras de error, decimales, gráficos y tablas | Renard (2021) |
+| D | Análisis univariado: comparar muestras | Granato et al. (2014) |
+| E | Análisis bivariado: correlación y regresión | Renard (2021); Nunes et al. (2015) |
+| F | Análisis multivariado: explorar, clasificar, predecir | Granato et al. (2018) |
+| G | Datos sensoriales | Meyners et al. (2013) |
+
+Renard es editora de *LWT* y escribió a partir de los errores más frecuentes en los manuscritos que evaluó. Su consejo de fondo: piense la hipótesis antes de experimentar y mire los datos, no solo la estadística.
+
+La estadística **descriptiva** verifica la consistencia de los datos y muestra su relación. La **inferencial** estima cantidades desconocidas, prueba hipótesis y extrapola a la población. La **probabilidad** cuantifica la incertidumbre de cada conclusión.
+
+## 4.5 Parte A. ¿Cuánto vale su *n*?
+
+El n es el número de unidades independientes. Se explicó en la [sesión 1](sesion-1.qmd#repetición-verdadera): tres lecturas de una misma masa son n = 1.
+
+Nunes et al. (2015) lo muestran con cerveza: medir una tres veces no da repeticiones verdaderas; se elaboran tres cervezas y cada una se analiza por triplicado. Cumming et al. (2007) agregan otro caso: si un ensayo por triplicado se repite cuatro veces de forma independiente, n es 4, no 3 ni 12. Con mediciones repetidas, las barras de error reflejan la precisión del equipo, no la del proceso.
 
 ### Cuántas repeticiones
 
 $$n = \left(\frac{z \cdot \sigma}{E}\right)^2$$
 
-donde *E* es la precisión que busca. Para medir proteína con ±0,3 g/100 g, 95 % de confianza y una desviación de 0,4 g/100 g, resulta n = (1,96 × 0,4 / 0,3)², cerca de 7. Con una desviación de 0,2 bastarían 2, pero use tres repeticiones verdaderas como mínimo.
+*E* es la precisión que busca. Para medir la proteína de un pan con ±0,3 g/100 g, 95 % de confianza (z = 1,96) y una desviación de 0,4 g/100 g, resulta n cercano a 7. Con una desviación de 0,2 bastarían 2. Estime la desviación con un ensayo preliminar y use al menos tres repeticiones verdaderas, aunque el cálculo dé menos.
 
-## 4.5 Mostrar los datos
+### Exactitud, precisión y fuentes de error
 
-### Las barras esconden
+Una medición es **exacta** si se acerca al valor verdadero y **precisa** si se repite con poca variación. Una balanza mal calibrada puede ser muy precisa y dar siempre un valor equivocado.
 
-Estos cuatro grupos tienen la misma media. La barra los muestra iguales; los datos no lo son.
+- **Equivocaciones.** Reactivo incorrecto, muestra derramada, dato mal anotado. Se detectan repitiendo con muestras nuevas; la prueba Q ayuda a decidir si un valor se descarta.
+- **Errores aleatorios.** Fluctuaciones del equipo, el procedimiento, el ambiente o la muestra. Se reducen con más repeticiones.
+- **Errores sistemáticos.** Equipo descalibrado o sesgo en el procedimiento, el muestreo o el investigador. No se corrigen repitiendo, sino calibrando y diseñando mejor.
 
-![Datos simulados, a partir del argumento de Weissgerber et al. (2015). Barras de error: error estándar.](figuras/barras_ocultan.png){fig-alt="A la izquierda, cuatro barras de altura 50. A la derecha, los puntos de cada grupo: homogéneo, dos grupos separados, un valor extremo y muy disperso"}
+Mejore primero el paso con mayor error. En un ensayo de velocidad ultrasónica, la distancia (1 %) pesaba más que el tiempo (0,01 %); de nada servía un cronómetro mejor.
 
-Con muestras pequeñas, dibuje cada punto y la media.
+### Supuestos que los datos de alimentos rara vez cumplen
+
+- **Tamaño.** Para un estadístico, 30 repeticiones ya es una muestra pequeña. Comparar varianzas entre triplicados no es buena práctica.
+- **Independencia.** El producto a 3 meses está entre el de 2 y el de 4. En una variable continua, dé prioridad a más puntos antes que a más réplicas.
+- **Normalidad.** Los datos sensoriales y microbiológicos casi nunca son normales. Verifique con un gráfico, no solo con una prueba.
+- **Pruebas múltiples.** Si evalúa 14 parámetros con p < 0,05, la probabilidad de hallar al menos uno significativo por azar es algo mayor que 1 en 2.
+
+## 4.6 Parte B. Qué tipo de dato tiene
+
+| Tipo de dato | Ejemplo andino | Resumen | Gráfico | Prueba |
+|---|---|---|---|---|
+| Continuo | Proteína, dureza, L* | Media ± DE o IC; mediana si hay asimetría | Puntos con media, cajas | *t*, ANOVA o Welch; Mann–Whitney o Kruskal–Wallis |
+| Conteo | UFC/g de mohos en harina | Media de log₁₀ UFC/g | Puntos en escala logarítmica | ANOVA sobre log₁₀ |
+| Factor continuo | Tiempo de germinación, % de sustitución | Parámetros del modelo | x–y con puntos o modelo | Regresión; medidas repetidas |
+| Ordinal | Aceptación en escala de 9 puntos | Mediana, o media con cautela | Distribución de respuestas | ANOVA con consumidor como bloque; Friedman |
+| Binario o frecuencia | Atributos CATA, prueba triangular | Frecuencias y porcentajes | Barras de frecuencia | Q de Cochran, binomial, χ² |
+| Nominal | Variedad, color del grano, región | Frecuencias | Barras | χ² |
+
+Antes de abrir el programa, ubique su variable en esta tabla. La naturaleza del dato decide el resumen, el gráfico y la prueba.
+
+## 4.7 Parte C. Mostrar los datos
 
 ### Qué significa la barra de error
 
-![La misma dispersión con tres tamaños de muestra. Datos simulados con desviación estándar de 4 N.](figuras/de_ee_ic.png){fig-alt="Tres paneles con n de 3, 10 y 30. La desviación estándar no cambia; el error estándar y el intervalo de confianza se acortan"}
+![Contenido de alcohol de los vinos Barolo con 5, 20 y 59 muestras. 178 vinos de tres cultivares del Piamonte; datos de Aeberhard y Forina (1992).](figuras/de_ee_ic.png){fig-alt="Tres paneles con n de 5, 20 y 59. La desviación estándar cambia poco; el error estándar y el intervalo de confianza se acortan"}
 
-- **DE:** cuánto varían los datos. No se encoge al medir más.
-- **EE:** cuán bien se conoce la media. Es DE/√n.
-- **IC 95 %:** rango compatible con la media verdadera. Con n = 3 es muy ancho, cerca de cuatro veces el EE a cada lado.
+- **DE.** Cuánto varían los datos. No disminuye al medir más.
+- **EE.** Cuán bien se conoce la media. Es DE/√n.
+- **IC 95 %.** Rango compatible con la media verdadera.
 
-La leyenda debe decir cuál usó y el valor de n (Cumming et al., 2007). Sin eso, la barra no se puede interpretar.
+En el gráfico se ve la diferencia: al medir más vinos, la DE casi no cambia, mientras que el EE y el IC se acortan.
+
+Cumming et al. (2007) dan reglas que conviene tener a mano:
+
+1. La leyenda dice si las barras son DE, EE o IC, y cuánto vale n.
+2. Barras y estadísticos solo para repeticiones independientes.
+3. Con n = 3, grafique los puntos individuales.
+4. El IC 95 % es aproximadamente la media ± 2 EE si n ≥ 10. Con n = 3, multiplique el EE por 4.
+5. Con n ≥ 10, una separación de un EE entre las barras equivale a p ≈ 0,05. Si son IC 95 %, equivale a un solapamiento de medio brazo.
+6. En mediciones repetidas del mismo grupo, las barras no sirven para comparar dentro del grupo.
+
+En una tendencia continua se usa una **banda de confianza** alrededor de la curva.
+
+### Coeficiente de variación
+
+CV = (DE / media) × 100 %. Permite comparar la variabilidad de medidas distintas. Un resultado de 0,2 ± 0,1 tiene una desviación pequeña, pero su CV es 50 %. Uno de 100 ± 1 tiene una desviación mayor y un CV de 1 %.
 
 ### Cuántos decimales
 
-La desviación manda: redondéela a dos cifras significativas y deje la media con los mismos decimales.
+La desviación indica hasta dónde se conoce la media. Redondéela a dos cifras significativas y deje la media con los mismos decimales:
 
 | Como suele reportarse | Como debe reportarse |
 |---|---|
+| 12,3452 ± 0,1254 | 12,35 ± 0,13 |
 | 5342,20 ± 32,91 | 5342 ± 33 |
 | 0,002910 ± 0,000567 | 0,00291 ± 0,00057 |
 
-Algunos editores piden incluso una sola cifra (Renard, 2021). Siga la guía de su revista.
+Renard (2021) es más estricta y pide una sola cifra: 56 ± 7 g/kg en lugar de 56,3 ± 6,6 g/kg. Siga la guía de su revista.
 
-### Qué gráfico elegir
+### Propagación de errores
 
-| Lo que tiene | Lo que conviene |
-|---|---|
-| 12 formulaciones y seis variables de composición | Tabla |
-| Fenoles de cuatro formulaciones, n = 3 | Puntos individuales con la media |
-| Humedad durante 30 días | Gráfico x–y, con el tiempo a escala real |
-| Cambio porcentual frente al control | Barras divergentes |
+Si combina mediciones con error, el resultado hereda los dos:
 
-## 4.6 Comparar tratamientos
+- Suma o resta: ΔZ = √(ΔX² + ΔY²)
+- Producto o cociente: ΔZ/Z = √((ΔX/X)² + (ΔY/Y)²)
+
+Ejemplo: 3,1 ± 0,3 g de proteína en 10,5 ± 0,7 g de muestra dan 29,5 ± 3,5 %. Resuelva primero las sumas y restas, y después los productos.
+
+### Qué gráfico corresponde
+
+![Seis gráficos y la pregunta que responde cada uno. Datos de Lê y Husson (2008), Ares et al. (2016), Aeberhard y Forina (1992) y Saldaña et al. (2027).](figuras/tipos_grafico.png){fig-alt="Puntos, líneas, dispersión, histograma, cajas y barras divergentes, con datos reales"}
+
+- **Muestras independientes** (variedades, tratamientos): puntos o barras separadas, sin unir los valores.
+- **Variable continua o tiempo:** gráfico x–y con puntos unidos o con el modelo; nunca barras.
+- **Tortas:** evítelas. Si el radio se duplica, el área se cuadruplica y el lector exagera la diferencia.
+
+El lector debe poder ver el resultado de un vistazo. Por eso conviene probar varios gráficos con el mismo dato y quedarse con el que mejor representa su naturaleza y su distribución:
+
+![Seis chocolates y 29 panelistas; datos de SensoMineR (Lê y Husson, 2008).](figuras/mismo_dato.png){fig-alt="Cuatro gráficos del mismo dato: torta, barras con desviación estándar, cajas y puntos ordenados con su media"}
+
+- **Torta.** No corresponde: el amargor no es parte de un total.
+- **Barras.** Muestran la media, pero esconden a los panelistas. Grupos muy distintos pueden dar la misma barra (Weissgerber et al., 2015).
+- **Cajas.** Resumen bien una muestra como esta, de 29 datos.
+- **Puntos con la media, en orden.** Muestran todos los datos. Con menos de unos 20 por grupo, es la mejor opción.
+
+Los chocolates son categorías sin orden propio: no se unen con una línea y conviene ordenarlos por su media.
+
+### Cuidado con el eje x
+
+![Los mismos ocho puntos de una curva de inactivación bacteriana. Datos de Baty y Delignette-Muller, paquete nlsMicrobio.](figuras/eje_x.png){fig-alt="A la izquierda, tiempos en casillas iguales; a la derecha, tiempos a escala real, donde la caída inicial se ve más rápida"}
+
+Son los mismos ocho puntos. En el gráfico de líneas, el paso de 0 a 0,33 ocupa el mismo ancho que el de 4 a 6. Con el tiempo a escala real se ve que la caída es rápida al inicio y después más lenta.
+
+### Una figura, una idea
+
+![Seis jugos de naranja y 50 consumidores; datos de Ares et al. (2016).](figuras/saturacion.png){fig-alt="A la izquierda, 18 curvas de colores con marcadores; a la derecha, solo el dulzor, con el jugo 2 y el jugo 4 destacados"}
+
+A la izquierda hay 18 líneas y no se sabe qué mirar. A la derecha, con los mismos datos, se responde una pregunta: qué jugo es más dulce durante el consumo. Lo demás puede ir en el material suplementario.
+
+### Cuándo poner etiquetas
+
+![Izquierda: cambio mediano frente al control en alimentos con granos andinos (Saldaña et al., 2027). Derecha: datos de Ares et al. (2016).](figuras/etiquetas.png){fig-alt="Barras con su valor escrito y curvas con el nombre del atributo al final de cada línea"}
+
+Escriba el valor cuando son pocos y el lector los va a citar. En una curva con muchos puntos, el eje ya da los valores; ponga el nombre junto a la línea y quite la leyenda aparte.
+
+Las **barras divergentes** sirven para mostrar cambios frente a un control. En la revisión de granos andinos (Saldaña et al., 2027) se ve de inmediato que subieron los fenoles (+83,7 %), la fibra (+55,9 %), las cenizas (+28,6 %) y la proteína (+17,1 %), y que bajaron la luminosidad (−8,8 %) y el volumen específico (−10,2 %).
+
+### Color
+
+![La misma figura con dos paletas, como la ve la mayoría y como la ve una persona con deuteranopía (simulación).](figuras/paletas.png){fig-alt="Con rojo, verde y marrón, las líneas se confunden en la simulación; con bermellón, azul y negro se distinguen"}
+
+Alrededor de 8 de cada 100 hombres distinguen mal el rojo del verde. La paleta de Okabe e Ito evita el problema (Wong, 2011): naranja `#E69F00`, celeste `#56B4E9`, verde `#009E73`, amarillo `#F0E442`, azul `#0072B2`, bermellón `#D55E00`, rosado `#CC79A7` y negro. Use color solo si distingue algo, y agregue forma o tipo de línea por si se imprime en gris.
+
+Si midió color de alimentos, informe L\*, a\*, b\* o L\*, C\*, h, pero no los cinco parámetros como si fueran independientes: C\* y h se calculan a partir de a\* y b\*.
+
+### Antes y después
+
+![Seis chocolates y 29 panelistas; datos de SensoMineR (Lê y Husson, 2008). Derecha: media e IC 95 %; letras distintas difieren según Tukey (p < 0,05).](figuras/antes_despues.png){fig-alt="A la izquierda, barras de colores con el eje cortado en 2; a la derecha, puntos individuales con media, intervalo y letras"}
+
+El de la izquierda usa el estilo por defecto de Excel. Tiene tres problemas: el eje empieza en 2 y el chocolate 3 desaparece, los colores no informan nada y no dice qué son las barras.
+
+### Tablas
+
+Muestras en filas y variables en columnas: el ojo compara mejor hacia abajo. Una sola fila final con la desviación estándar agrupada reemplaza los ± de cada celda. Las siglas se definen al pie. Las series en el tiempo no van en tabla, porque un gráfico muestra la pendiente y la meseta (Renard, 2021).
+
+| Muestra | Proteína | Fibra | Cenizas |
+|---|---|---|---|
+| Control | 7,8 c | 1,2 c | 0,9 b |
+| GK10 | 8,6 b | 2,0 b | 1,1 ab |
+| GK20 | 9,2 a | 2,6 a | 1,3 a |
+| DE agrupada | 0,26 | 0,10 | 0,05 |
+
+*Datos ilustrativos, en g/100 g. Letras distintas en una misma columna indican diferencias (Tukey, p < 0,05).* Con dos factores se usan minúsculas en la columna y mayúsculas en la fila.
+
+::: {.callout-tip collapse="true" title="Ejercicio 2. ¿Tabla o figura?"}
+1. Composición proximal de 12 formulaciones, seis variables.
+2. Fenoles totales de cuatro formulaciones, n = 3.
+3. Pérdida de humedad durante 30 días de almacenamiento.
+4. Cambio porcentual de seis atributos frente al control.
+
+**Respuesta.** 1: tabla. 2: puntos individuales con la media. 3: gráfico x–y, con el tiempo a escala real. 4: barras divergentes.
+:::
+
+## 4.8 Parte D. Comparar muestras
+
+### Diferencia numérica y diferencia significativa
+
+McClements et al. (2024) dan dos casos con cuatro personas por grupo. En vitamina D, las medias fueron 23,2 y 34,4 ng/mL, y la diferencia no fue significativa (p = 0,16) porque los datos estaban muy dispersos. En vitamina E, con poca dispersión, 20,9 y 40,0 sí difirieron. En el primer caso no se puede escribir «aumentó».
 
 ### Elegir la prueba
 
 | Situación | Dos muestras | Tres o más |
 |---|---|---|
-| Residuos normales y varianzas iguales | *t* de Student | ANOVA y Tukey |
+| Residuos normales y varianzas iguales | *t* de Student | ANOVA, y luego Tukey, Fisher o Duncan |
 | Residuos normales y varianzas distintas | *t* de Welch | ANOVA de Welch |
-| Sin normalidad | Mann–Whitney o Wilcoxon | Kruskal–Wallis o Friedman |
+| Sin normalidad, muestras independientes | Mann–Whitney | Kruskal–Wallis |
+| Sin normalidad, muestras pareadas | Wilcoxon | Friedman |
 
-Decida la prueba **antes** de ver los resultados y úsela en todo el estudio.
+La normalidad se verifica con Shapiro–Wilk y la homogeneidad de varianzas con Levene. Si el ANOVA da p ≥ 0,05, no se hacen comparaciones posteriores.
+
+### Decisiones que cambian el valor p
+
+Nunes et al. (2015) analizaron los mismos datos de distintas maneras y obtuvieron conclusiones distintas:
+
+- Con los mismos tres jugos, Levene indicó varianzas distintas (p = 0,0076) y Brown–Forsythe, iguales.
+- El ANOVA clásico dio F = 13,77 (p = 0,0057) y el de Welch, F = 132,96 (p = 0,0009).
+- Algunos programas calculan Levene con la mediana y otros con la media.
+- La prueba posterior también cuenta. En tres extractos, Fisher y Duncan separaron a los tres; Tukey, Scheffé y Bonferroni consideraron iguales a dos de ellos.
+
+Elija la prueba antes de ver los resultados, justifíquela y úsela en todo el estudio. Declare el tipo de ANOVA, la prueba, el programa y su versión.
 
 ### Un ejemplo completo en R
 
-Dureza de galletas con cuatro niveles de cañihua en tres días de horneado. Los datos son simulados.
+Veintinueve panelistas calificaron el amargor de seis chocolates de 0 a 10. Los datos son reales y vienen con el paquete SensoMineR (Lê y Husson, 2008); aquí se usa el promedio de las dos sesiones.
 
 ```{r}
 #| label: datos-anova
-set.seed(7)
-d <- expand.grid(nivel = factor(c(0, 10, 20, 30)), dia = factor(1:3))
-d$dureza <- c(32, 35, 41, 48)[d$nivel] + c(-1.5, 0, 1.5)[d$dia] + rnorm(12, 0, 1.4)
+d <- read.csv("datos/chocolates.csv", colClasses = c("factor", "factor", "numeric"))
 
-m <- aov(dureza ~ nivel + dia, data = d)
+m <- aov(amargor ~ chocolate + panelista, data = d)
 summary(m)
 ```
 
-El día entra como bloque: su variación se separa del error y la comparación entre niveles gana precisión. Ahora, qué niveles difieren:
+El panelista entra como bloque, porque cada persona usa la escala a su manera. Así su variación se separa del error y la comparación entre chocolates gana precisión. Ahora, qué chocolates difieren:
 
 ```{r}
 #| label: tukey
-round(TukeyHSD(m, "nivel")$nivel, 3)
+round(TukeyHSD(m, "chocolate")$chocolate, 3)
 ```
 
-Lea la última columna, `p adj`. Cuando es menor de 0,05, esos dos niveles difieren.
+Lea la última columna, `p adj`. El chocolate 1 difiere de todos y el 3 también; los demás no se distinguen entre sí.
 
 ```{r}
-#| label: fig-dureza
-#| fig-cap: "Dureza por nivel de cañihua. Cada línea une las masas de un mismo día (n = 3). Datos simulados."
-#| fig-alt: "Tres líneas casi paralelas que suben de cerca de 32 a 48 N al aumentar la cañihua, y una línea gruesa con la media"
+#| label: fig-amargor
+#| fig-cap: "Amargor de seis chocolates, ordenados por su media. Cada punto es un panelista (n = 29); la línea es la media."
+#| fig-alt: "Puntos individuales por chocolate, del 3, con media cercana a 1, al 1, con media cercana a 7"
 #| fig-width: 7
 #| fig-height: 3.8
 library(ggplot2)
-ggplot(d, aes(as.numeric(as.character(nivel)), dureza)) +
-  geom_line(aes(group = dia), colour = "#BFD5D9", linewidth = 0.9) +
-  geom_point(aes(shape = dia), colour = "#0B6477", size = 3) +
-  stat_summary(fun = mean, geom = "line", colour = "#B4532A", linewidth = 1.2) +
-  labs(x = "Harina de cañihua (%)", y = "Dureza (N)", shape = "Día") +
+ggplot(d, aes(reorder(chocolate, amargor), amargor)) +
+  geom_jitter(width = 0.12, height = 0, colour = "grey60") +
+  stat_summary(fun = mean, geom = "crossbar", width = 0.5, colour = "#0B6477") +
+  labs(x = "Chocolate", y = "Amargor (0 a 10)") +
   theme_classic(base_size = 14)
 ```
 
@@ -202,75 +392,299 @@ ggplot(d, aes(as.numeric(as.character(nivel)), dureza)) +
 
 | En lugar de | Escriba |
 |---|---|
-| La germinación aumentó la dureza (p < 0,05). | La germinación aumentó la dureza de 32 a 36 N (p = 0,032), una diferencia menor que la que distingue un consumidor. |
+| Los chocolates difirieron en amargor (p < 0,05). | El chocolate 1 fue el más amargo (7,1 de 10) y el 3, el menos amargo (1,4); los otros cuatro no difirieron entre sí (Tukey, p > 0,05). |
+| La germinación aumentó la dureza (p < 0,05). | La germinación aumentó la dureza de 32 a 36 N (p = 0,032); la diferencia de 4 N es menor que la que distingue un consumidor. |
 
-El ejemplo es ilustrativo. Una diferencia puede ser significativa y no importar en la práctica; diga las dos cosas.
+La segunda fila es ilustrativa. Informe el valor p exacto y la magnitud del cambio: una diferencia puede ser significativa y no importar en la práctica.
 
-::: {.callout-tip collapse="true" title="Ejercicio. ¿Qué está mal?"}
-1. Se midió 14 veces un parámetro distinto con p < 0,05 y se destaca el único significativo.
-2. Dos grupos con medias de 23,2 y 34,4 y p = 0,16 se describen como «un aumento».
-3. Una figura tiene barras de error sin explicación.
+::: {.callout-tip collapse="true" title="Ejercicio 3. ¿Qué está mal?"}
+1. Una tanda de galletas medida tres veces se informa como n = 3.
+2. Medias de 23,2 y 34,4 con p = 0,16 se describen como «un aumento».
+3. Un resultado se informa como 12,3452 ± 0,1254.
+4. «Consumir quinua causa mejor rendimiento escolar», en un estudio observacional.
+5. Una figura tiene barras de error sin explicación.
 
-**Respuesta.** 1: con 14 pruebas, la probabilidad de hallar al menos una significativa por azar es cercana a 1 en 2. 2: no se demostró una diferencia; dígalo así. 3: falta indicar DE, EE o IC, y n.
+**Respuesta.** 1: es medición repetida; el n es 1. 2: no hay diferencia significativa. 3: sobran cifras; es 12,35 ± 0,13. 4: es una asociación; escriba «se asocia con». 5: falta decir si es DE, EE o IC, y el n.
 :::
 
-## 4.7 Relacionar variables
+## 4.9 Parte E. Relacionar dos variables
 
-![Tres relaciones con coeficientes parecidos. Datos simulados, a partir del argumento de Renard (2021).](figuras/correlacion.png){fig-alt="Tres diagramas de dispersión con r cercano a 0,98: dos grupos separados, relación lineal y relación curva. Solo el segundo justifica una correlación lineal"}
+### Correlación
 
-Los tres coeficientes son altos; solo uno describe una relación lineal. **Grafique antes de calcular.**
+![178 vinos de tres cultivares del Piamonte; datos de Aeberhard y Forina (1992).](figuras/correlaciones.png){fig-alt="Cuatro diagramas de dispersión con r de 0,86, 0,55, 0,26 y menos 0,56"}
 
-- **Pearson**, si la relación es lineal y ambas variables son normales. **Spearman**, si no lo son, si la muestra es pequeña o si los datos son ordinales.
-- Informe el coeficiente, su valor p, el n y si usó medias o repeticiones.
-- Correlación no es causa: escriba «se asocia con».
-- En regresión, R² no basta. Revise residuos, falta de ajuste y significancia de los parámetros.
+El coeficiente mide qué tan cerca están los puntos de una recta. Con r = 0,26 la recta existe, pero dice poco. Haga siempre el gráfico: Renard (2021) muestra tres conjuntos de datos con el mismo r = 0,973, y solo uno es una relación lineal. En otro hay dos nubes de puntos unidas por una recta que cruza un espacio vacío, y en el tercero la relación es curva.
 
-### Muchas variables a la vez
+**Pearson o Spearman.** Pearson exige normalidad y mide relación lineal. Use Spearman si alguna variable no es normal, si la muestra es pequeña o si los datos son ordinales. Granato et al. (2014) dan un ejemplo: como una de las variables no era normal, correspondía informar ρ = 0,753 (p = 0,004) y no r = 0,660 (p = 0,014).
 
-El **PCA explora**; no clasifica ni prueba causas. Escriba «las muestras se agruparon», no «el PCA clasificó las muestras». Para clasificar existen métodos supervisados, como LDA o PLS-DA, que exigen validación (Granato et al., 2018).
+**Intensidad.** No hay consenso. Para Renard, un |r| entre 0,70 y 0,90 es alto; para Granato, fuerte es a partir de 0,80. Dé el valor y deje que el lector juzgue. Con muchos datos, un r bajo puede ser significativo.
 
-### Datos sensoriales
+**Diga con qué datos la calculó.** En Nunes et al. (2015), la correlación entre capacidad antioxidante y catequina fue r = 0,89 (p = 0,02) con las medias de cinco jugos, y r = 0,49 (p = 0,08) con las 15 determinaciones.
 
-Cada consumidor evalúa todas las muestras, en orden balanceado, y entra como bloque en el análisis. Los atributos CATA son frecuencias: se comparan con la Q de Cochran, no con ANOVA (Meyners et al., 2013).
+**Asociación no es causa.**
 
-## 4.8 Hacer la figura
+![178 vinos de tres cultivares del Piamonte; datos de Aeberhard y Forina (1992).](figuras/tercera_variable.png){fig-alt="A la izquierda, r de 0,54 con todos los vinos; a la derecha, los mismos vinos por cultivar, con r cercano a cero"}
+
+Al juntar los 178 vinos, los que tienen más flavonoides parecen tener más matiz. Dentro de cada cultivar esa relación desaparece: la diferencia la pone el cultivar. Lo mismo puede pasar con un estudio donde los niños que comen más quinua tienen mejor estado nutricional; quizá la explicación sea el ingreso familiar.
+
+### Regresión
+
+Un modelo es adecuado si cumple varias condiciones, no una sola (Granato et al., 2014):
+
+- sus parámetros son significativos y precisos;
+- la prueba F es significativa y la falta de ajuste no lo es;
+- los residuos son normales y con varianza constante;
+- el R² es alto; con menos de 0,70 el modelo no es bueno, pero más de 0,90 tampoco basta.
+
+Para comparar modelos se usa el R² ajustado, porque el R² siempre aumenta al agregar términos.
+
+![Curva de inactivación bacteriana. Datos de Baty y Delignette-Muller, paquete nlsMicrobio.](figuras/residuos.png){fig-alt="Ajuste lineal con R cuadrado de 0,81 y residuos que forman una curva"}
+
+Un R² de 0,81 parece aceptable, pero los residuos forman una curva: la recta no describe estos datos.
+
+**R² y error de predicción se leen juntos.** Entre los modelos de calibración que revisan Nunes et al. (2015), uno con R² = 0,77 tuvo un error (RMSE) de 0,62, y otro con R² = 0,96, un error de 1,80, tres veces mayor. En un tercero, un solo valor extremo subía el R² a 0,93; al quitarlo bajó a 0,60.
+
+| Modelo | Ecuación | Cuándo usarlo |
+|---|---|---|
+| Lineal | Y = A + BX | Y cambia a ritmo constante |
+| Cuadrático | Y = A + BX + CX² | Hay curvatura o un máximo |
+| Exponencial | Y = A·exp(BX) | Cinética de degradación o de crecimiento |
+
+Las constantes resumen el efecto. Con una cinética de primer orden, el valor de *k* permite comparar temperaturas o valores de pH con un solo número.
+
+## 4.10 Parte F. Muchas variables a la vez
+
+Elija según la pregunta:
+
+| Pregunta | Métodos | Qué informar |
+|---|---|---|
+| **Explorar**, sin información de grupos | PCA, conglomerados, análisis de correspondencias | Varianza explicada y cargas |
+| **Clasificar**, con grupos conocidos | LDA, PLS-DA, SIMCA, k-NN | Porcentaje de muestras bien clasificadas, con validación |
+| **Predecir** una respuesta numérica | PLS, regresión múltiple | R², RMSE y gráfico de observados frente a predichos |
+
+### PCA
+
+![178 vinos de tres cultivares del Piamonte; datos de Aeberhard y Forina (1992).](figuras/pca.png){fig-alt="PCA de los vinos sin autoescalar y autoescalado, con los tres cultivares separados en el segundo"}
+
+Sin autoescalar, la prolina, que se mide en cientos de mg/L, define sola el primer componente. Al autoescalar pesan las 13 variables y los cultivares se separan. Si sus variables tienen unidades distintas, autoescale y dígalo en Métodos.
+
+Otros cuidados que mira el revisor (Granato et al., 2018; Nunes et al., 2015):
+
+- Al menos cinco variables y cinco muestras. Con n muestras solo hay n − 1 dimensiones.
+- Un criterio para retener componentes, fijado de antemano.
+- Cargas de 0,60 o más para interpretar una variable.
+- Los dos ejes con la misma escala; estirar el segundo exagera diferencias.
+- En el biplot se interpretan direcciones, no cercanías entre muestras y variables.
+- En conglomerados, el corte define los grupos: el mismo dendrograma da 2, 3 o 6 según dónde se corte. Pruebe más de una distancia y regla de unión.
+
+### Explorar no es clasificar
+
+| En lugar de | Escriba |
+|---|---|
+| El PCA clasificó las muestras de quinua según su origen y los minerales tuvieron el mayor poder discriminante. | En el PCA, las muestras de quinua se agruparon según su origen; los minerales presentaron las mayores cargas en el CP1. |
+
+El PCA no clasifica muestras, no identifica atípicos a simple vista y no prueba causas. Con seis formulaciones, a veces basta un coeficiente de correlación con su gráfico.
+
+## 4.11 Parte G. Datos sensoriales
+
+Antes de evaluar se toman seis decisiones, y todas se declaran en Métodos: el objetivo (discriminar, describir o medir aceptación); los participantes, panel o consumidores, con su número justificado; las muestras, con códigos de tres dígitos e igual porción y temperatura; el orden, balanceado; el método, según el objetivo; y el análisis, con el consumidor como bloque.
+
+| Cuide | Evite |
+|---|---|
+| Orden de presentación balanceado y aleatorizado | El mismo orden para todos |
+| Consumidor como bloque en el ANOVA | Promediar consumidores y analizar solo las medias |
+| Explorar segmentos de consumidores | Suponer que todos prefieren lo mismo |
+| Q de Cochran para datos CATA | Tratar las frecuencias como datos continuos |
+| Curvas TDS con líneas de azar y significancia | Interpretar picos sin esos límites |
+| Justificar el número de participantes | Concluir aceptación con muy pocos |
+
+![Seis jugos de naranja y 50 consumidores; datos de Ares et al. (2016). Valores p de la prueba Q de Cochran.](figuras/cata.png){fig-alt="Porcentaje de consumidores que marcó cada atributo en seis jugos; difieren cuatro de los seis atributos"}
+
+En CATA se cuentan los consumidores que marcaron cada atributo. En este ejemplo los jugos difieren en cuatro atributos; en acidez y astringencia no (Meyners et al., 2013).
+
+## 4.12 Figuras científicas
+
+### Del mensaje a la figura
 
 1. **Mensaje.** Una oración que la figura debe demostrar.
-2. **Boceto a mano.** Dibuje qué va dónde.
-3. **Crítica.** Muéstrelo a un compañero o a una IA y pregunte qué entendió, qué sobra y qué falta.
-4. **Versión final.** Datos en R, Python o Prism; esquemas en BioRender, SiliCoDraw o Inkscape.
-5. **Leyenda.** Qué se ve, n, qué son las barras, la prueba y las siglas.
+2. **Gráfico.** En R, Python o Prism, desde los valores.
+3. **Ensamblaje.** Paneles y textos en Inkscape.
+4. **Exportación.** Vectorial, o TIFF. Elsevier pide 300 ppp para fotografías, 500 para figuras mixtas y 1000 para dibujos de línea.
+5. **Leyenda.** Que se entienda sola.
 
-::: {.callout-warning title="IA e imágenes"}
-Un esquema explicativo puede hacerse con ayuda de IA si la revista lo permite y se declara. Las micrografías, los geles y las fotografías de muestras nunca se generan ni se modifican con IA. Lea la política de su revista: varias no aceptan imágenes generadas.
-:::
+| Herramienta | Para qué sirve | Costo |
+|---|---|---|
+| R (ggplot2) o Python | Gráficos reproducibles desde un script | Gratuitos |
+| GraphPad Prism, OriginPro | Estadística y gráficos de laboratorio | Licencia |
+| Inkscape | Ensamblar paneles y corregir textos | Gratuito |
+| BioRender | Esquemas y resúmenes gráficos con íconos científicos | Gratis sin derecho de publicación; plan pagado para publicar |
+| SiliCoDraw | Esquemas, gráficos y resúmenes gráficos | Gratuito y de código abierto |
+
+### Esquemas y mecanismos: de la hoja al artículo
+
+**1. Usted, a mano.** Escriba el mensaje en una oración. Dibuje los elementos y el orden, y fotografíe la hoja.
+
+**2. La IA o un compañero, como crítico.** Pregunte qué se entiende, qué sobra y qué falta. No le pida que dibuje.
+
+```text
+Adjunto la foto de un boceto a mano para una figura de mi artículo.
+Mensaje: [una oración]. Revista: [nombre y ancho de columna].
+Elementos reales: [material, equipo, condiciones, resultados].
+Tarea: 1) describa lo que entiende del boceto; 2) señale qué sobra,
+qué falta y qué se lee en desorden; 3) proponga dos composiciones
+por paneles, con el ícono, la flecha y el texto de cada una.
+Límites: no genere la imagen; no agregue datos, mecanismos ni citas
+que no estén en el boceto; marque con [?] lo que no quede claro.
+```
+
+Usted decide cada cambio. Cada mecanismo se verifica con sus datos o con una cita. Use una herramienta que no entrene con sus archivos y anote nombre y versión para la declaración.
+
+**3. Usted, en BioRender o SiliCoDraw.** Ancho de columna de la revista (90, 140 o 190 mm), íconos fieles, un significado por tipo de flecha, una tipografía de 7 pt o más al tamaño final, y exportación a 300 ppp o más.
+
+### Cómo se nota una figura descuidada
+
+Una espiga de trigo donde debería haber cañihua. Texto deformado o sin condiciones. Flechas de muchos tipos. Adornos que no informan, como una hélice de ADN. Brillos y degradados. Una figura cuidada tiene el grano correcto, tiempo y temperatura escritos, una secuencia clara y pocos colores con significado. Si intervino una IA, se declara; lo que se corrige es la falta de criterio, no el uso.
+
+### Una figura mecanística por dentro
+
+Se construye por capas: qué se hizo, qué cambió en el material y qué consecuencia tuvo. Por ejemplo: la germinación de la cañihua (48 h, 20 °C) aumenta la fibra y la proteína solubles; estas compiten por el agua con el almidón; la masa se expande menos y la galleta queda más dura. Por otra vía, aumentan los fenoles libres y la capacidad antioxidante.
+
+La figura 11 de Saldaña et al. (2027) sigue ese principio: una secuencia numerada de cuatro pasos, verde para la ganancia nutricional y rojo o ámbar para el costo, recuadros punteados para los mecanismos, los datos del propio estudio en cada elemento y un cierre con el mensaje. Su leyenda dice qué muestra, de qué tablas y figuras vienen los valores y qué significan los colores.
+
+### BioRender: licencia y cita
+
+- Publicar exige un plan pagado; la prueba gratuita no da derechos.
+- Al exportar, marque la licencia de publicación e indique si la revista es de acceso abierto.
+- Cite: «Created in BioRender. Apellido, I. (Año). BioRender.com/código».
+- Con plan individual, el titular debe ser primer autor, coprimer autor o último autor.
+
+| Leyenda insuficiente | Leyenda completa |
+|---|---|
+| *Figure 1. Process diagram.* | *Figure 1. Production of cookies with germinated kañiwa flour: germination (48 h, 20 °C), drying (50 °C), milling and baking (180 °C, 12 min). Created in BioRender. Apellido, I. (2026). BioRender.com/xxxxxxx* |
+
+### SiliCoDraw: una alternativa gratuita
+
+Es de código abierto, no pide cuenta y trae unos 2600 íconos propios que se publican sin pagar (Carlsson, 2026). Abra [silicodraw.com](https://silicodraw.com) en Chrome o Edge, cree la figura con *File → New figure* y guarde una copia con *Save all figures*: si borra los datos del navegador, la pierde. Los íconos se buscan en inglés; lo que no existe, como la cañihua, se dibuja con formas.
+
+También hace gráficos con todos los puntos a partir de una tabla de Excel. Su autor advierte que la estadística es experimental y no debe usarse en publicaciones: el análisis que se publica se hace en R u otro programa validado.
+
+Si pide el análisis a una IA, exija el código y repítalo con sus datos. Una IA que no ejecuta código puede inventar un F o un valor p.
+
+| | IA que genera imágenes | BioRender | SiliCoDraw |
+|---|---|---|---|
+| Costo | Según el servicio | Pagado para publicar | Gratis |
+| Íconos | Los inventa | Más de 50 000, revisados | 2600 propios y 13 000 importables |
+| Publicación | Restringida o prohibida | Con licencia y cita | Libre; los importados conservan su crédito |
+| Úsela para | Criticar el boceto | Figura principal, si hay licencia | Esquemas y resumen gráfico sin presupuesto |
+
+### Revisión antes de enviar
+
+- [ ] ¿Se entiende el mensaje en cinco segundos?
+- [ ] ¿Cada ícono representa exactamente el material o el equipo?
+- [ ] ¿Las flechas tienen un único significado?
+- [ ] ¿El texto se lee al ancho de una columna?
+- [ ] ¿Los colores se distinguen con daltonismo?
+- [ ] ¿Está la cita de BioRender o el crédito de los íconos?
+- [ ] ¿Se declaró el uso de IA, si lo hubo?
+
+### Resumen gráfico
+
+Muestra el hallazgo central en una imagen distinta de las figuras del artículo. Elsevier pide como mínimo 1328 × 531 píxeles y lo muestra en una ventana de 500 × 200: si no se lee ahí, no funciona. Funciona bien en tres paneles, de izquierda a derecha: problema, enfoque y resultado. Para el artículo de *Pleurotus*: hamburguesa cocida con oxidación de lípidos y proteínas; extractos, cocción y digestión *in vitro*; más aminoácidos umami y menos hexanal.
 
 ::: {.actividad}
-**Actividad 4.3. Resumen gráfico.** Dibuje en una hoja el hallazgo central con tres elementos como máximo. Si un compañero lo explica sin ayuda, funciona.
+**Actividad 4.3. Resumen gráfico.** 20 min. Escriba su hallazgo en una oración, dibújelo a mano en tres paneles, pida una crítica y corrija. Muéstrelo 10 segundos a un compañero: debe poder explicar el hallazgo sin leer el artículo.
 :::
 
-## 4.9 Convertir los comentarios en cambios
+## 4.13 Talleres 6 y 7: la clínica
 
-En la clínica recibirá observaciones sobre su manuscrito. Páselas a una tabla: **comentario, sección, qué haré, quién y para cuándo**. Empiece por lo que cambia las conclusiones y deje el estilo para el final.
+### La reunión individual
 
-Al revisar a un compañero, escriba qué aporta el trabajo, una fortaleza y las mejoras concretas. «Mejorar la discusión» no ayuda; «agregar el mecanismo del endurecimiento, con dos citas» sí.
+Son 7 minutos, en el orden que se escribe en la pizarra. Recibirá una ficha con sus fortalezas, tres prioridades y su puntaje en los diez criterios de la rúbrica, el del diagnóstico y el actual. Este es un ejemplo:
+
+| Parte de la ficha | Ejemplo completado |
+|---|---|
+| Manuscrito y revista | Pisco: perfil de volátiles y aceptación. *Food Research International* |
+| Dos fortalezas | La brecha está bien ubicada con cinco estudios recientes. Las figuras se entienden sin leer el texto. |
+| Prioridad 1 y línea | Línea 118. No dice cuántos lotes son independientes. Declare que el estudio es exploratorio. |
+| Prioridad 2 y línea | Tabla 2. Solo aparece p < 0,05. Informe el valor p exacto y el error estándar agrupado. |
+| Prioridad 3 y línea | Líneas 240 a 262. Repite los resultados. Explique la causa probable y compárela con dos estudios. |
+| Figuras | Figura 3: ocho líneas juntas. Destaque dos y deje las demás en gris. |
+
+### El plan de corrección
+
+Cada prioridad se convierte en una acción con fecha. Siguiendo el ejemplo: declarar que el estudio es exploratorio, con un párrafo de limitaciones y una frase en las conclusiones; y agregar los valores p exactos. Ninguna exige datos nuevos, así que ambas se terminan hoy.
 
 ::: {.actividad}
-**Actividades 4.4 a 4.7. Clínica y revisión por pares.** Reunión individual de 7 minutos, plan de corrección y checklist del manuscrito de un compañero.
+**Actividad 4.6. Su plan.** 10 min, al salir de su reunión. Copie las tres prioridades, escriba una acción concreta para cada una, asigne una fecha y marque cuál exige datos o análisis nuevos.
 :::
 
-## 4.10 Referencias
+### Declarar limitaciones
 
+Evite afirmar más de lo que los datos permiten. Un buen modelo es Layme-Panti et al. (2026): aclaran que sus hallazgos aplican a las muestras evaluadas y piden validar con otros lotes y productores. Cada limitación sugiere el próximo estudio.
+
+### Revisar el manuscrito de un compañero
+
+Use esta lista:
+
+- [ ] El título y el resumen comunican el hallazgo con datos.
+- [ ] La Introducción nombra la brecha y el objetivo responde a ella.
+- [ ] Los métodos permiten repetir el estudio.
+- [ ] La Discusión interpreta y compara con la literatura.
+- [ ] Se indica n, el tipo de réplica y si las barras son DE o EE.
+- [ ] Cada figura se entiende sin leer el texto y no duplica tablas.
+- [ ] Las conclusiones se sostienen en los datos y declaran limitaciones.
+
+Un comentario útil dice dónde está el problema, en qué consiste y cómo resolverlo:
+
+| Poco informativo | Constructivo |
+|---|---|
+| *The discussion is poor.* | *Lines 210–230 describe the data again. Please explain why hardness increased, for example through fibre–starch interactions.* |
+
+::: {.callout-note collapse="true" title="Modelo del docente: comentarios sobre un manuscrito de galletas (ilustrativo)"}
+- **Mayor 1.** *Please clarify whether the three batches were independent productions and how treatments were randomized within each batch.*
+- **Mayor 2.** *The discussion should explain why germination increased hardness, not only report it.*
+- **Menor.** *Report exact p-values and state whether error bars show SD or SEM (Figure 2).*
+- **Decisión propuesta.** Revisión mayor.
+:::
+
+El manuscrito de otro autor es confidencial. No lo suba a una herramienta de IA, ni una parte. Puede usarla para mejorar la redacción de su informe, con una herramienta privada, y declararlo. El juicio sobre la novedad y el rigor es suyo.
+
+::: {.actividad}
+**Actividad 4.7. Revisión por pares.** 40 min. Intercambie su manuscrito, aplique la lista indicando la línea de cada problema y escriba en inglés tres comentarios mayores y tres menores. Proponga una decisión y converse 10 minutos con su par.
+:::
+
+## 4.14 Trabajo autónomo 4
+
+Entregue en [Cargar trabajos](../trabajos.qmd), hoy, jueves 7 de enero, hasta las 21:00 h:
+
+| Entrega | Peso |
+|---|---|
+| Manuscrito con el plan de corrección aplicado | 30 % |
+| Resumen gráfico final, con la foto de su boceto | 20 % |
+| Borrador de la cover letter (plantilla P5) | 25 % |
+| Presentación de 5 minutos: revista, brecha y aporte, cambios y próximos pasos, en 4 diapositivas como máximo | 25 % |
+
+## 4.15 Referencias
+
+- Aeberhard, S., y Forina, M. (1992). *Wine* [Conjunto de datos]. UCI Machine Learning Repository. <https://doi.org/10.24432/C5PC7J>
+- Ares, G., et al. (2016). *Food Research International, 78*, 148–158. <https://doi.org/10.1016/j.foodres.2015.10.023>
+- Carlsson, A. D. (2026). *SiliCoDraw* [Programa]. <https://github.com/Alex-D-C/SiliCoDraw>
+- Coaguila-Gonza, M., et al. (2027). *Meat Science, 243*, 110244. <https://doi.org/10.1016/j.meatsci.2026.110244>
 - Cumming, G., Fidler, F., y Vaux, D. L. (2007). *Journal of Cell Biology, 177*, 7–11. <https://doi.org/10.1083/jcb.200611141>
 - Estalla, A., et al. (2026). *Food Research International, 239*, 119573. <https://doi.org/10.1016/j.foodres.2026.119573>
 - Granato, D., Calado, V. M. A., y Jarvis, B. (2014). *Food Research International, 55*, 137–149. <https://doi.org/10.1016/j.foodres.2013.10.024>
 - Granato, D., et al. (2018). *Trends in Food Science & Technology, 72*, 83–90. <https://doi.org/10.1016/j.tifs.2017.12.006>
+- Layme-Panti, W., et al. (2026). *Food Research International, 246*, 121074.
+- Lê, S., y Husson, F. (2008). *Journal of Sensory Studies, 23*(1), 14–25. <https://doi.org/10.1111/j.1745-459X.2007.00137.x>
 - Letchford, A., Moat, H. S., y Preis, T. (2015). *Royal Society Open Science, 2*, 150266. <https://doi.org/10.1098/rsos.150266>
 - McClements, D. J., McClements, J., y Farrell McClements, I. (2024). *How to be a Successful Scientist*, caps. 5 y 6. Springer. <https://doi.org/10.1007/978-3-031-51402-9>
 - Meyners, M., Castura, J. C., y Carr, B. T. (2013). *Food Quality and Preference, 30*, 309–319. <https://doi.org/10.1016/j.foodqual.2013.06.010>
 - Nunes, C. A., et al. (2015). *Food Research International, 75*, 270–280. <https://doi.org/10.1016/j.foodres.2015.06.011>
 - Renard, C. M. G. C. (2021). *LWT, 139*, 110578. <https://doi.org/10.1016/j.lwt.2020.110578>
+- Rougier, N. P., Droettboom, M., y Bourne, P. E. (2014). *PLoS Computational Biology, 10*(9), e1003833. <https://doi.org/10.1371/journal.pcbi.1003833>
+- Saldaña, E., Eduardo, K., y Salvador-Reyes, R. (2027). *Trends in Food Science & Technology, 179*, 106172. <https://doi.org/10.1016/j.tifs.2026.106172>
 - Weissgerber, T. L., et al. (2015). *PLoS Biology, 13*, e1002128. <https://doi.org/10.1371/journal.pbio.1002128>
+- Wong, B. (2011). *Nature Methods, 8*, 441. <https://doi.org/10.1038/nmeth.1618>
 
 
 ```{=html}
