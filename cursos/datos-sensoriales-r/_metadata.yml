@@ -1,0 +1,4 @@
+# Ingreso con correo para todas las páginas de este curso. Para abrirlo a todos, borre este archivo.
+search: false
+include-in-header:
+  text: '<meta name="robots" content="noindex"><meta name="aplicativo" content="https://script.google.com/macros/s/AKfycbxeup76NqR_Fs8puMeHCyK5YbxNfSSDLeHBTgB9WpHDtOSUm5n5z-Nbcq51m8jQRQ5n/exec"><script src="/estilos/acceso.js"></script>'
