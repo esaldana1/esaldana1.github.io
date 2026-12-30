@@ -53,8 +53,10 @@ website:
       collapse-level: 2
       contents:
         - cursos/taller-q1-q2/index.qmd
+        - cursos/taller-q1-q2/silabo.qmd
         - cursos/taller-q1-q2/programa.qmd
         - cursos/taller-q1-q2/calendario.qmd
+        - cursos/taller-q1-q2/evaluacion.qmd
         - section: "Sesiones"
           contents:
             - text: "1. Estructura, método científico y revista objetivo"
@@ -69,10 +71,11 @@ website:
               href: cursos/taller-q1-q2/sesiones/sesion-5.qmd
         - section: "Participar"
           contents:
+            - cursos/taller-q1-q2/inscripcion.qmd
             - cursos/taller-q1-q2/asistencia.qmd
-            - cursos/taller-q1-q2/materiales.qmd
-            - cursos/taller-q1-q2/manuscrito.qmd
             - cursos/taller-q1-q2/trabajos.qmd
+            - cursos/taller-q1-q2/manuscrito.qmd
+            - cursos/taller-q1-q2/materiales.qmd
             - cursos/taller-q1-q2/valoracion.qmd
   page-navigation: true
   page-footer:

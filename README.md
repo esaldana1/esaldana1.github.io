@@ -14,17 +14,20 @@ Abra el archivo en GitHub, pulse el lápiz, edite y guarde con **Commit changes*
 | Formación, cargos, proyectos, premios | `trayectoria.qmd` |
 | Lista de publicaciones | `datos/publicaciones.yml` |
 | Páginas del taller y sus sesiones | `cursos/taller-q1-q2/` |
+| Sílabo | `cursos/taller-q1-q2/silabo.qmd` |
+| Formularios de asistencia, ficha y trabajos | `estilos/participar.js` |
 | Fechas de «Próxima sesión» y «Próxima entrega» | `estilos/proximo.js` |
 | Recomendaciones de la plantilla del manuscrito | `estilos/manuscrito-datos.js` |
 | Colores y letra | `estilos/tema.scss` |
 | Menú | `_quarto.yml` |
 
-## Activar la asistencia y la carga de trabajos
+## Cómo funciona el ingreso, la asistencia y los trabajos
 
-1. Instale el aplicativo de Google con los pasos de su archivo `LEEME.txt` y copie la URL que termina en `/exec`.
-2. Abra `_variables.yml`, pegue la URL entre las comillas y guarde.
+Las páginas están aquí. Los registros se guardan en una hoja y una carpeta privadas de Google, por medio del aplicativo cuya dirección está en `_variables.yml`.
 
-En unos minutos se activan las páginas del taller y la entrega desde la plantilla del manuscrito. Los registros y los archivos quedan en su Google Drive, no en GitHub.
+- La lista de participantes, los códigos de clase, las preguntas y las respuestas están solo en el aplicativo. Nunca las escriba en este repositorio, que es público.
+- El archivo `_metadata.yml` de cada curso activa el ingreso con correo. Sin ese archivo, el curso queda abierto.
+- Para agregar a un participante, edite la hoja «Participantes» en Google.
 
 ## Compartir los materiales
 

@@ -1,6 +1,6 @@
 # Pegue entre las comillas la URL del aplicativo de Google que termina en /exec.
 # Las páginas «Asistencia y preguntas», «Cargar trabajos» y «Valoración» se activan solas.
-aplicativo: ""
+aplicativo: "https://script.google.com/macros/s/AKfycbxeup76NqR_Fs8puMeHCyK5YbxNfSSDLeHBTgB9WpHDtOSUm5n5z-Nbcq51m8jQRQ5n/exec"
 
 # Enlace de la carpeta de Google Drive con las presentaciones y plantillas, compartida solo con los participantes.
 materiales: ""
