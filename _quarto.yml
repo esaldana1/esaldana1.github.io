@@ -1,4 +1,5 @@
 project:
+  post-render: estable.py
   type: website
   output-dir: _site
   render:
