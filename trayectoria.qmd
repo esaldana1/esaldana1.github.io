@@ -1,0 +1,70 @@
+---
+title: "Trayectoria"
+description: "Formación, docencia, proyectos y reconocimientos."
+toc: true
+---
+
+::: {.perfil}
+![](estilos/erick-saldana.jpg){fig-alt="Erick Saldaña"}
+
+::: {}
+Soy profesor investigador de análisis sensorial de alimentos y diseño de experimentos en la Universidad Nacional de Moquegua, y **Investigador Distinguido** del RENACYT (código P0017994).
+
+En la Universidade de São Paulo estudié cómo responden los consumidores a productos cárnicos más saludables. Durante el doctorado trabajé un año en el Centre des Sciences du Goût et de l’Alimentation, en Dijon, Francia.
+
+[CTI Vitae](https://ctivitae.concytec.gob.pe/appDirectorioCTI/VerDatosInvestigador.do?id_investigador=17994), [Scopus](https://www.scopus.com/authid/detail.uri?authorId=56255077000), [ORCID](https://orcid.org/0000-0002-4018-2852)
+:::
+:::
+
+## Formación
+
+| Grado | Institución |
+|---|---|
+| Doctor en Ciencias, Ciencia y Tecnología de Alimentos | Universidade de São Paulo, Brasil |
+| Magíster en Ciencias, Ciencia y Tecnología de Alimentos | Universidade de São Paulo, Brasil |
+| Ingeniero agroindustrial | Universidad Nacional de Trujillo, Perú |
+
+En 2015 hice una pasantía en el grupo de Sensometría y Ciencia del Consumidor de la Universidad de la República, Uruguay. Trabajo en español, portugués e inglés.
+
+## Experiencia
+
+| Periodo | Cargo | Institución |
+|---|---|---|
+| 2019 a la fecha | Docente nombrado; profesor asociado desde 2022 | Universidad Nacional de Moquegua |
+| 2016 a 2019 | Investigador doctoral | Universidade de São Paulo |
+| 2013 a 2015 | Investigador de maestría | Universidade de São Paulo |
+| 2012 | Docente de práctica en Tecnología Agroindustrial | Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas |
+| 2011 | Técnico de laboratorio de Tecnología de Alimentos | Universidad Nacional de Trujillo |
+
+He asesorado 11 tesis concluidas entre 2017 y 2026, diez de pregrado y una de doctorado, en Moquegua, Trujillo y São Paulo.
+
+## Trabajo editorial
+
+- Editor asociado de *Scientia Agropecuaria*
+- Miembro del comité editorial de *Frontiers in Animal Science*, *Frontiers in Food Science and Technology* y *Brazilian Journal of Food Technology*
+- Editor invitado de *Foods*, número especial sobre propiedades fisicoquímicas y sensoriales de la carne
+- Editor del libro *Sensory Analysis for the Development of Meat Products* (Elsevier, 2022)
+
+## Proyectos como investigador principal
+
+| Proyecto | Institución | Periodo |
+|---|---|---|
+| Extracto del residuo de *Pleurotus ostreatus* como antioxidante y mejorador de sabor en una hamburguesa saludable | Universidad Nacional de Moquegua | 2023 a 2026 |
+| Interacciones olfato-gustativas de la calidad aromática del pisco | Universidad Nacional de Moquegua | 2023 a 2026 |
+| Emociones evocadas por el consumo de carne bovina en consumidores brasileños | Universidade de São Paulo | 2017 a 2019 |
+| Del análisis sensorial clásico a las redes sociales en el desarrollo de tocino ahumado | Universidade de São Paulo | 2016 a 2019 |
+| Mortadela con grasa vegetal y marina en reemplazo de la grasa animal | Universidade de São Paulo | 2013 a 2015 |
+
+## Solicitudes de propiedad intelectual en trámite
+
+- Hamburguesa de pescados amazónicos con menos sodio y omega 3, y su proceso de elaboración. Universidad Nacional de la Amazonía Peruana, Indecopi
+- Composición de partículas alimenticias para encapsular aceite de pescado. Universidade de São Paulo, Brasil
+
+## Reconocimientos
+
+- Beca de Excelencia Presidente de la República, Pronabec
+- Mayor número de publicaciones Q1 y Q2 de la Universidad Nacional de Moquegua, 2020
+- Reconocimiento de *Scientia Agropecuaria* por su aporte a la indización de la revista en Scopus
+- Primer puesto de la carrera de Ingeniería Agroindustrial, Universidad Nacional de Trujillo
+
+Información de la [ficha CTI Vitae](https://ctivitae.concytec.gob.pe/appDirectorioCTI/VerDatosInvestigador.do?id_investigador=17994), consultada el 30 de diciembre de 2026.

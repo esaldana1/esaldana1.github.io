@@ -1,0 +1,93 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "cursos/**/*.qmd"
+    - "!_plantilla-curso/"
+  resources:
+    - "cursos/datos-sensoriales-r/datos/*.csv"
+    - "estilos/*.js"
+    - "estilos/*.jpg"
+    - "cursos/**/*.ics"
+
+lang: es
+
+website:
+  title: "Erick Saldaña"
+  description: "Ciencia sensorial y del consumidor, desarrollo de alimentos y análisis de datos."
+  site-url: https://esaldana1.github.io
+  draft-mode: gone
+  search: true
+  navbar:
+    background: white
+    foreground: "#14201F"
+    left:
+      - text: Inicio
+        href: index.qmd
+      - text: Trayectoria
+        href: trayectoria.qmd
+      - text: Publicaciones
+        href: publicaciones.qmd
+      - text: Cursos
+        href: cursos/index.qmd
+    right:
+      - text: ORCID
+        href: https://orcid.org/0000-0002-4018-2852
+      - text: Scopus
+        href: https://www.scopus.com/authid/detail.uri?authorId=56255077000
+  # Cada curso tiene su propio menú lateral. Para un curso nuevo, copie un bloque "- id".
+  sidebar:
+    - id: datos-sensoriales-r
+      title: "Datos sensoriales con R"
+      style: docked
+      contents:
+        - cursos/datos-sensoriales-r/index.qmd
+        - cursos/datos-sensoriales-r/01-preparar-datos.qmd
+        - cursos/datos-sensoriales-r/02-anova-tukey.qmd
+        - cursos/datos-sensoriales-r/03-cata.qmd
+        - cursos/datos-sensoriales-r/referencias.qmd
+    - id: taller-q1-q2
+      title: "Taller Q1 y Q2"
+      style: docked
+      collapse-level: 2
+      contents:
+        - cursos/taller-q1-q2/index.qmd
+        - cursos/taller-q1-q2/programa.qmd
+        - cursos/taller-q1-q2/calendario.qmd
+        - section: "Sesiones"
+          contents:
+            - text: "1. Estructura, método científico y revista objetivo"
+              href: cursos/taller-q1-q2/sesiones/sesion-1.qmd
+            - text: "2. Redacción de cada sección del manuscrito"
+              href: cursos/taller-q1-q2/sesiones/sesion-2.qmd
+            - text: "3. Redacción en inglés y revisión con herramientas"
+              href: cursos/taller-q1-q2/sesiones/sesion-3.qmd
+            - text: "4. Revisión técnica, datos, figuras y retroalimentación"
+              href: cursos/taller-q1-q2/sesiones/sesion-4.qmd
+            - text: "5. Simulación de envío y trabajos finales"
+              href: cursos/taller-q1-q2/sesiones/sesion-5.qmd
+        - section: "Participar"
+          contents:
+            - cursos/taller-q1-q2/asistencia.qmd
+            - cursos/taller-q1-q2/materiales.qmd
+            - cursos/taller-q1-q2/manuscrito.qmd
+            - cursos/taller-q1-q2/trabajos.qmd
+            - cursos/taller-q1-q2/valoracion.qmd
+  page-navigation: true
+  page-footer:
+    left: "Erick Saldaña, Universidad Nacional de Moquegua"
+    right: "Hecho con [Quarto](https://quarto.org) y alojado en GitHub Pages"
+
+format:
+  html:
+    theme: [cosmo, estilos/tema.scss]
+    include-in-header: estilos/fuentes.html
+    toc: true
+    toc-title: "En esta página"
+    code-copy: true
+    code-overflow: scroll
+    lang: es
+
+execute:
+  freeze: auto

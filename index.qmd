@@ -1,0 +1,103 @@
+---
+pagetitle: "Erick Saldaña, ciencia sensorial y del consumidor"
+toc: false
+page-layout: custom
+listing:
+  - id: recientes
+    contents: datos/publicaciones.yml
+    type: table
+    fields: [anio, title, revista]
+    field-display-names: {anio: "Año", title: "Artículo", revista: "Revista"}
+    max-items: 6
+    sort-ui: false
+    filter-ui: false
+---
+
+```{=html}
+<section class="portada"><div class="dentro">
+<div>
+<h1>Erick Saldaña</h1>
+<p>Estudio cómo se perciben los alimentos, segundo a segundo, para hacerlos más saludables sin perder lo que gusta de ellos.</p>
+<a class="boton" href="cursos/index.html">Ver los cursos</a><a class="boton segundo" href="publicaciones.html">Ver publicaciones</a>
+</div>
+<figure>
+<svg id="tds" role="img" aria-label="Curvas de dominancia temporal de una galleta con quinua: primero domina crocante, luego dulce, después sabor a quinua y al final amargo"></svg>
+<figcaption id="tds-pie">Qué sensación domina mientras se mastica una galleta con quinua, en segundos. Datos ilustrativos; recorra el gráfico para leerlo.</figcaption>
+</figure>
+</div></section>
+<script src="estilos/tds.js"></script>
+```
+
+:::: {.cuerpo}
+
+## Sobre mí
+
+::: {.perfil}
+![](estilos/erick-saldana.jpg){fig-alt="Erick Saldaña"}
+
+::: {}
+Soy profesor asociado de la Universidad Nacional de Moquegua, en el sur del Perú, donde investigo y enseño análisis sensorial de alimentos y diseño de experimentos.
+
+Me formé como ingeniero agroindustrial en la Universidad Nacional de Trujillo e hice la maestría y el doctorado en la Universidade de São Paulo, con una estancia de un año en Dijon, Francia. Soy Investigador Distinguido del RENACYT y editor asociado de *Scientia Agropecuaria*.
+
+[Ver mi trayectoria](trayectoria.qmd)
+:::
+:::
+
+## Qué investigo
+
+::: {.lineas}
+::: {}
+### Granos andinos en alimentos cotidianos
+Galletas, panes y bocaditos con quinua y cañihua: qué ganan en nutrición, qué cambia en la textura y cómo los reciben niños y adultos.
+:::
+::: {}
+### Menos sodio, azúcar y grasa
+Sal micronizada, ultrasonido, hongos y extractos naturales para reformular carnes, galletas y embutidos sin perder aceptación.
+:::
+::: {}
+### Percepción dinámica
+Dominancia temporal de sensaciones y de emociones para describir lo que ocurre entre el primer bocado y el último.
+:::
+::: {}
+### Consumidores y contexto
+CATA, asociación de palabras y análisis multivariado para entender expectativas, hábitos y decisiones de compra.
+:::
+:::
+
+## Publicaciones recientes
+
+```{=html}
+<ul class="cifras"><li><strong>123</strong>documentos en Scopus</li><li><strong>2885</strong>citas</li><li><strong>33</strong>índice h</li></ul>
+```
+
+Datos de Scopus al 30 de diciembre de 2026.
+
+::: {#recientes}
+:::
+
+```{=html}
+<script>document.getElementById('listing-recientes').insertAdjacentHTML('beforeend', '<ul class="pagination" hidden></ul>');</script>
+```
+
+[Ver los 123 documentos](publicaciones.qmd)
+
+::::
+
+:::: {.franja}
+:::: {.cuerpo}
+## Cursos
+
+[**Análisis de datos sensoriales con R**](cursos/datos-sensoriales-r/index.qmd). Tres lecciones para pasar de la hoja de cálculo a una figura y una conclusión que resistan la revisión por pares.
+
+[**Revisión y edición de artículos científicos en inglés**](cursos/taller-q1-q2/index.qmd). Curso taller para revistas Q1 y Q2, enero de 2027: programa, sesiones, materiales, asistencia y trabajos.
+
+[Ver todos los cursos](cursos/index.qmd)
+
+## Contacto
+
+Correo: [esaldanav@unam.edu.pe](mailto:esaldanav@unam.edu.pe)
+
+Perfiles: [ORCID](https://orcid.org/0000-0002-4018-2852) y [Scopus](https://www.scopus.com/authid/detail.uri?authorId=56255077000)
+::::
+::::

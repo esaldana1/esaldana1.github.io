@@ -1,0 +1,20 @@
+---
+title: "Publicaciones"
+description: "Los 123 documentos indexados en Scopus entre 2014 y 2027. Busque por título, revista o año, o filtre por tema."
+toc: false
+page-layout: full
+listing:
+  contents: datos/publicaciones.yml
+  type: table
+  fields: [anio, title, revista, tipo]
+  field-display-names: {anio: "Año", title: "Artículo", revista: "Revista o libro", tipo: "Tipo"}
+  categories: true
+  sort: false
+  sort-ui: [anio, title, revista, tipo]
+  filter-ui: [anio, title, revista, tipo]
+  page-size: 25
+---
+
+Son 97 artículos, 12 revisiones, 11 capítulos, 1 libro, 1 nota y 1 corrigendum, según el perfil de Scopus revisado el 30 de diciembre de 2026. Cada título lleva a su DOI cuando está disponible. Los temas se asignaron según el título y un documento puede tener más de uno. Perfiles: [Scopus](https://www.scopus.com/authid/detail.uri?authorId=56255077000) y [ORCID](https://orcid.org/0000-0002-4018-2852).
+
+Fuera de Scopus: [visión computacional en frutas y verduras](https://doi.org/10.1590/s1981-67232013005000031), *Brazilian Journal of Food Technology*, 2013, y [galletas con taumatina y menos sacarosa](https://doi.org/10.4322/2359-6643.12233), *Revista Ciência, Tecnologia & Ambiente*, 2022.
