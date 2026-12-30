@@ -1,0 +1,17 @@
+---
+title: "1. Título de la lección"
+draft: true
+---
+
+La pregunta que responde esta lección.
+
+## Explicación
+
+## Ejemplo
+
+## Practique
+
+::: {.callout-tip collapse="true"}
+## Escriba aquí la pregunta
+Escriba aquí la respuesta.
+:::

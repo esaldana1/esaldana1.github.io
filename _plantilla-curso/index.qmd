@@ -1,0 +1,20 @@
+---
+title: "Nombre del curso"
+description: "Una oración: para quién es y qué podrá hacer al terminar."
+order: 3
+draft: true   # Cambie a false cuando esté listo para publicarse.
+categories: [Tema]
+---
+
+## Para quién es
+
+## Qué podrá hacer al terminar
+
+1. 
+2. 
+
+## Lecciones
+
+| Lección | Pregunta que responde |
+|---|---|
+| [1. Título](01-leccion.qmd) |  |
