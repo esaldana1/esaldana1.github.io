@@ -429,7 +429,7 @@ Entregue en [Cargar trabajos](../trabajos.qmd), hasta el domingo 10 de enero a l
 - el manuscrito final, editado según la guía de su revista;
 - la lista de verificación, la cover letter y la carta de respuesta (plantillas P5, P6 y P7).
 
-**Cómo se evalúa el trabajo (80 % de la nota).** Cada criterio se califica como Logrado, En proceso, Inicial o No presentado.
+**Cómo se evalúa el trabajo (80 % de la nota).** Cada criterio se abre en aspectos con sus puntos; véalos en la [rúbrica completa](../evaluacion.qmd).
 
 | Criterio | Qué se espera | Puntos |
 |---|---|---|
