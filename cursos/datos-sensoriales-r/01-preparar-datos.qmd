@@ -1,0 +1,41 @@
+---
+title: "1. Preparar los datos"
+---
+
+La mayoría de los errores de análisis empieza en la hoja de cálculo. Una tabla ordenada cumple tres reglas:
+
+1. Cada columna es una variable.
+2. Cada fila es una observación.
+3. Cada celda tiene un solo valor, sin unidades ni comentarios.
+
+## Leer el archivo
+
+En `dureza.csv` hay cuatro galletas con 0, 10, 20 y 30 % de harina de cañihua, y seis lotes horneados por separado de cada una.
+
+```{r}
+dureza <- read.csv("datos/dureza.csv")
+head(dureza)
+```
+
+## Decirle a R qué es cada columna
+
+El porcentaje de harina está escrito como número, pero aquí identifica un tratamiento. Por eso se convierte en factor.
+
+```{r}
+dureza$harina <- factor(dureza$harina)
+str(dureza)
+table(dureza$harina)
+```
+
+`table()` confirma que hay seis lotes por tratamiento. Si faltara alguno, este es el momento de averiguar por qué.
+
+## El lote es la réplica
+
+Si se miden cinco galletas del mismo lote, esas cinco lecturas no son cinco repeticiones: describen un solo lote. Se promedian primero y el análisis se hace con los promedios. Aquí ese paso ya está hecho.
+
+## Practique
+
+::: {.callout-tip collapse="true"}
+## ¿Cuántas filas debería tener una tabla con 3 galletas, 5 lotes y 4 mediciones por lote?
+Sesenta filas (3 × 5 × 4) para los datos originales y quince (3 × 5) para el análisis, después de promediar las mediciones de cada lote.
+:::

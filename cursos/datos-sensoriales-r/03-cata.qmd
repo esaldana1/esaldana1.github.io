@@ -1,0 +1,70 @@
+---
+title: "3. Datos CATA"
+---
+
+En una pregunta CATA cada consumidor marca todas las palabras que describen el producto. El dato es 0 o 1, así que no se promedia: se cuenta.
+
+```{r}
+library(ggplot2)
+cata <- read.csv("datos/cata.csv")
+head(cata, 3)
+```
+
+Aquí, 60 consumidores evaluaron tres galletas: sin quinua, con 15 % y con 30 %.
+
+## Contar
+
+```{r}
+atributos <- c("crocante", "dulce", "amargo", "arenoso", "sabor_a_quinua")
+frecuencias <- aggregate(cata[atributos], by = list(galleta = cata$galleta), FUN = sum)
+frecuencias
+```
+
+## Probar cada atributo
+
+Los mismos consumidores evaluaron las tres galletas, por lo que las respuestas están relacionadas. La prueba Q de Cochran toma en cuenta esa relación.
+
+```{r}
+q_cochran <- function(x) {
+  k <- ncol(x)
+  col <- colSums(x)
+  fil <- rowSums(x)
+  Q <- (k - 1) * (k * sum(col^2) - sum(col)^2) / (k * sum(fil) - sum(fil^2))
+  c(Q = Q, gl = k - 1, p = pchisq(Q, k - 1, lower.tail = FALSE))
+}
+
+resultado <- t(sapply(atributos, function(a) {
+  q_cochran(xtabs(cata[[a]] ~ cata$consumidor + cata$galleta))
+}))
+p_ajustado <- p.adjust(resultado[, "p"], method = "holm")
+data.frame(Q = round(resultado[, "Q"], 1), gl = resultado[, "gl"],
+           p_ajustado = format.pval(p_ajustado, digits = 2, eps = 0.001))
+```
+
+Son cinco pruebas, una por atributo. La columna `p_ajustado` corrige ese número de pruebas con el método de Holm.
+
+## Mostrar
+
+```{r}
+#| fig-width: 7
+#| fig-height: 4.4
+#| fig-alt: "Porcentaje de consumidores que marcó cada atributo en tres galletas. Con más quinua aumentan sabor a quinua, arenoso y amargo, y disminuye crocante."
+largo <- reshape(frecuencias, direction = "long", varying = atributos, v.names = "n",
+                 timevar = "atributo", times = atributos, idvar = "galleta")
+largo$porcentaje <- 100 * largo$n / 60
+largo$atributo <- factor(largo$atributo, levels = rev(atributos))
+
+ggplot(largo, aes(porcentaje, atributo, colour = galleta)) +
+  geom_line(aes(group = atributo), colour = "grey75", linewidth = 1) +
+  geom_point(size = 4) +
+  scale_colour_manual(values = c(control = "#8A9698", quinua_15 = "#C8663A", quinua_30 = "#0C343D")) +
+  labs(x = "Consumidores que marcaron el atributo (%)", y = NULL, colour = NULL) +
+  theme_minimal(base_size = 14) + theme(legend.position = "top")
+```
+
+## Practique
+
+::: {.callout-tip collapse="true"}
+## ¿Por qué no usar un ANOVA con estos datos?
+Porque cada respuesta solo puede ser 0 o 1. El ANOVA supone errores con distribución normal alrededor de una media, y una respuesta binaria no los tiene.
+:::

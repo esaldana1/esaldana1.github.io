@@ -1,0 +1,39 @@
+---
+title: "Análisis de datos sensoriales con R"
+description: "Tres lecciones para pasar de la hoja de cálculo a una figura y una conclusión que resistan la revisión por pares."
+order: 1
+categories: [R, Análisis sensorial]
+---
+
+::: {.callout-note}
+Curso en construcción. Los datos son simulados y sirven solo para practicar.
+:::
+
+## Para quién es
+
+Para estudiantes e investigadores de alimentos que ya hicieron una prueba sensorial o de textura y no saben por dónde empezar el análisis. No hace falta experiencia en programación.
+
+## Qué podrá hacer al terminar
+
+1. Ordenar sus datos en un formato que R entienda.
+2. Comparar tratamientos con ANOVA y la prueba de Tukey, y revisar los supuestos.
+3. Analizar una pregunta CATA (*check-all-that-apply*) con frecuencias y la prueba Q de Cochran.
+4. Hacer figuras que muestren todos los datos.
+
+## Lecciones
+
+| Lección | Pregunta que responde |
+|---|---|
+| [1. Preparar los datos](01-preparar-datos.qmd) | ¿Mi tabla está lista para analizarse? |
+| [2. ANOVA y Tukey](02-anova-tukey.qmd) | ¿Cambia la dureza de la galleta con más harina de cañihua? |
+| [3. Datos CATA](03-cata.qmd) | ¿Qué palabras describen a cada galleta? |
+
+## Qué necesita
+
+Instale [R](https://cran.r-project.org) y [RStudio](https://posit.co/download/rstudio-desktop/), ambos gratuitos. Luego instale el paquete para las figuras, una sola vez:
+
+``` r
+install.packages("ggplot2")
+```
+
+Descargue los datos y guárdelos en una carpeta llamada `datos`: [dureza.csv](datos/dureza.csv) y [cata.csv](datos/cata.csv).

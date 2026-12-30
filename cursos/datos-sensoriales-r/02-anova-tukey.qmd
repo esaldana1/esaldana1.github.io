@@ -1,0 +1,65 @@
+---
+title: "2. ANOVA y Tukey"
+---
+
+La pregunta: ¿cambia la dureza de la galleta cuando se reemplaza harina de trigo por harina de cañihua?
+
+```{r}
+library(ggplot2)
+dureza <- read.csv("datos/dureza.csv")
+dureza$harina <- factor(dureza$harina)
+```
+
+## Primero, mire los datos
+
+```{r}
+#| fig-width: 7
+#| fig-height: 4.2
+#| fig-alt: "Dureza de galletas con 0, 10, 20 y 30 % de harina de cañihua. Cada punto es un lote; la barra indica la media. La dureza aumenta con el porcentaje."
+ggplot(dureza, aes(harina, dureza_N)) +
+  geom_jitter(width = 0.08, height = 0, size = 2.6, colour = "#0B6477") +
+  stat_summary(fun = mean, geom = "crossbar", width = 0.4, colour = "#0C343D") +
+  labs(x = "Harina de cañihua (%)", y = "Dureza (N)") +
+  theme_minimal(base_size = 14)
+```
+
+Cada punto es un lote y la barra es la media. La figura ya sugiere la respuesta; la prueba dice con cuánta seguridad.
+
+## Ajustar el modelo
+
+```{r}
+modelo <- aov(dureza_N ~ harina, data = dureza)
+summary(modelo)
+```
+
+El valor F compara la variación entre tratamientos con la variación entre lotes. Con F(3, 20) = 69,8 y p < 0,001, al menos una galleta difiere de las demás.
+
+## Revisar los supuestos
+
+Los supuestos se revisan en los residuos, no en los datos originales.
+
+```{r}
+shapiro.test(residuals(modelo))
+bartlett.test(dureza_N ~ harina, data = dureza)
+```
+
+Ninguna prueba da motivos para rechazar la normalidad ni la igualdad de varianzas. Con seis lotes por grupo estas pruebas detectan poco, así que mire también el gráfico de residuos con `plot(modelo, 1)`.
+
+## ¿Cuáles difieren?
+
+```{r}
+TukeyHSD(modelo)
+```
+
+Todas las comparaciones resultan significativas. Fíjese en la columna `diff`: pasar de 0 a 10 % agrega unos 2,6 N; pasar de 0 a 30 %, casi 11 N. **Un valor p dice si hay diferencia; el tamaño dice si importa.**
+
+## Cómo se escribe
+
+> Hardness increased with cañihua flour (one-way ANOVA, F(3, 20) = 69.8, p < 0.001). Cookies with 30% flour were 10.9 N harder than the control (95% CI: 8.6 to 13.1 N; Tukey's test).
+
+## Practique
+
+::: {.callout-tip collapse="true"}
+## ¿Qué cambiaría si los seis lotes se hubieran horneado en seis días distintos?
+El día sería un bloque. El modelo pasa a ser `aov(dureza_N ~ harina + factor(lote), data = dureza)`, que separa la variación entre días de la variación entre lotes.
+:::

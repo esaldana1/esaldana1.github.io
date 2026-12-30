@@ -1,0 +1,9 @@
+---
+title: "Referencias"
+---
+
+- Granato, D., Calado, V. M. A., & Jarvis, B. (2014). Observations on the use of statistical methods in Food Science and Technology. *Food Research International, 55*, 137–149. <https://doi.org/10.1016/j.foodres.2013.10.024>
+- Lawless, H. T., & Heymann, H. (2010). *Sensory evaluation of food: Principles and practices* (2nd ed.). Springer. <https://doi.org/10.1007/978-1-4419-6488-5>
+- Meyners, M., Castura, J. C., & Carr, B. T. (2013). Existing and new approaches for the analysis of CATA data. *Food Quality and Preference, 30*(2), 309–319. <https://doi.org/10.1016/j.foodqual.2013.06.010>
+- Pineau, N., Schlich, P., Cordelle, S., Mathonnière, C., Issanchou, S., Imbert, A., Rogeaux, M., Etiévant, P., & Köster, E. (2009). Temporal Dominance of Sensations: Construction of the TDS curves and comparison with time–intensity. *Food Quality and Preference, 20*(6), 450–455. <https://doi.org/10.1016/j.foodqual.2009.04.005>
+- Renard, C. M. G. C. (2021). Good practices for data presentation in LWT-Food Science and Technology. *LWT, 139*, 110578. <https://doi.org/10.1016/j.lwt.2020.110578>
