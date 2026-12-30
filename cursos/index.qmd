@@ -1,6 +1,6 @@
 ---
 title: "Cursos"
-description: "Material abierto para aprender a su ritmo. Cada curso tiene su propio menú, con las lecciones en orden."
+description: "Cada curso tiene su propio menú, con las lecciones en orden. Para ingresar se pide el correo institucional."
 toc: false
 listing:
   contents: "*/index.qmd"
