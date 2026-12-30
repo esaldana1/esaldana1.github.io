@@ -91,17 +91,16 @@
   $('m-copia').addEventListener('click', () => { bajar(new Blob([JSON.stringify({ ...E, nombre: '', correo: '' }, null, 1)], { type: 'application/json' }), 'Copia_manuscrito.json'); estado('Copia descargada: ábrala en otra computadora con «Abrir una copia».'); });
   $('m-abrir').addEventListener('change', seguro(async () => { const g = JSON.parse(await $('m-abrir').files[0].text()); if (!g || typeof g.texto !== 'object' || !Array.isArray(g.analisis)) throw new Error('Ese archivo no es una copia de esta plantilla.');
     const T = {}; for (const k in g.texto) if (typeof g.texto[k] === 'string') T[k] = g.texto[k]; E = { ...E, texto: T, analisis: g.analisis.map(String), proceso: String(g.proceso || E.proceso) }; guardar(); pintar(); }));
-  ['nombre', 'correo'].forEach(k => { $('m-' + k).value = E[k] || ''; $('m-' + k).addEventListener('input', e => { E[k] = e.target.value; guardar(); }); });
+  try { const c = (JSON.parse(localStorage.getItem('curso-ingreso')) || {}).correo || ''; if (c.includes('@')) E.correo = c; } catch (e) {}
+  ['correo'].forEach(k => { $('m-' + k).value = E[k] || ''; $('m-' + k).addEventListener('input', e => { E[k] = e.target.value; guardar(); }); });
   if (!ACTIVO) { $('m-entregar').disabled = true; $('m-aviso').textContent = 'La entrega en línea se activa cuando el docente publique el enlace. Mientras tanto, descargue su texto en Word.'; }
   $('m-datos').addEventListener('submit', e => { e.preventDefault(); seguro(async () => {
-    const s = SECCIONES.find(x => x.id === actual), dni = $('m-dni').value.trim();
-    if (!/^\d{8}$/.test(dni)) throw new Error('Escriba su DNI de 8 dígitos.');
-    if (E.nombre.trim().length < 5) throw new Error('Escriba sus apellidos y nombres.');
+    const s = SECCIONES.find(x => x.id === actual);
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(E.correo.trim())) throw new Error('Escriba un correo válido.');
     const blob = await word(s.trabajo.startsWith('TA2') ? [s.id] : SECCIONES.map(x => x.id)), b = $('m-entregar'); b.disabled = true; estado('Entregando…');
     try {
       const datos = await new Promise((ok, no) => { const l = new FileReader(); l.onload = () => ok(l.result.split(',')[1]); l.onerror = no; l.readAsDataURL(blob); });
-      const r = await (await fetch(URL_APP, { method: 'POST', body: JSON.stringify({ accion: 'subirTrabajo', trabajo: s.trabajo, dni, nombre: E.nombre, correo: E.correo, comentario: 'Enviado desde la plantilla web', nombreArchivo: limpio(s.corto) + '.docx', mime: blob.type, datos }) })).json();
+      const r = await (await fetch(URL_APP, { method: 'POST', body: JSON.stringify({ accion: 'subirTrabajo', trabajo: s.trabajo, correo: E.correo, comentario: 'Enviado desde la plantilla web', nombreArchivo: limpio(s.corto) + '.docx', mime: blob.type, datos }) })).json();
       if (!r.ok) throw new Error(r.error || 'No se pudo entregar.');
       estado(`Entrega recibida: ${s.corto}, versión ${r.version}, ${r.estado.toLowerCase()}, ${r.hora} h.`);
     } catch (x) { throw new Error(x instanceof TypeError ? 'No hubo conexión con el aplicativo. Descargue el Word y súbalo en «Cargar trabajos».' : x.message); } finally { b.disabled = false; }

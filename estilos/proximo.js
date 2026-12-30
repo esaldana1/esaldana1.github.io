@@ -9,76 +9,56 @@
  },
  {
   "t": "Sesión 2. Redacción de cada sección del manuscrito",
-  "i": "2027-01-06T08:30:00-05:00",
-  "f": "2027-01-06T13:30:00-05:00",
+  "i": "2027-01-05T08:30:00-05:00",
+  "f": "2027-01-05T13:30:00-05:00",
   "u": "sesiones/sesion-2.html"
  },
  {
   "t": "Sesión 3. Redacción en inglés y revisión con herramientas",
-  "i": "2027-01-08T08:30:00-05:00",
-  "f": "2027-01-08T13:30:00-05:00",
+  "i": "2027-01-06T08:30:00-05:00",
+  "f": "2027-01-06T13:30:00-05:00",
   "u": "sesiones/sesion-3.html"
  },
  {
   "t": "Sesión 4. Revisión técnica, datos, figuras y retroalimentación",
-  "i": "2027-01-12T08:30:00-05:00",
-  "f": "2027-01-12T13:30:00-05:00",
+  "i": "2027-01-07T08:30:00-05:00",
+  "f": "2027-01-07T13:30:00-05:00",
   "u": "sesiones/sesion-4.html"
  },
  {
   "t": "Sesión 5. Simulación de envío y trabajos finales",
-  "i": "2027-01-14T08:30:00-05:00",
-  "f": "2027-01-14T13:30:00-05:00",
+  "i": "2027-01-08T08:30:00-05:00",
+  "f": "2027-01-08T13:30:00-05:00",
   "u": "sesiones/sesion-5.html"
  },
  {
   "t": "Borrador del manuscrito para el diagnóstico",
-  "f": "2026-12-30T23:59:00-05:00",
+  "f": "2027-01-03T20:00:00-05:00",
   "u": "trabajos.html"
  },
  {
   "t": "Trabajo 1: tesis, diseño y revista objetivo",
-  "f": "2027-01-05T20:00:00-05:00",
+  "f": "2027-01-04T21:00:00-05:00",
   "u": "trabajos.html"
  },
  {
-  "t": "Trabajo 2: Materiales y métodos",
-  "f": "2027-01-06T20:00:00-05:00",
-  "u": "trabajos.html"
- },
- {
-  "t": "Trabajo 2: Resultados",
-  "f": "2027-01-07T10:00:00-05:00",
-  "u": "trabajos.html"
- },
- {
-  "t": "Trabajo 2: Discusión",
-  "f": "2027-01-07T14:00:00-05:00",
-  "u": "trabajos.html"
- },
- {
-  "t": "Trabajo 2: Introducción",
-  "f": "2027-01-07T18:00:00-05:00",
-  "u": "trabajos.html"
- },
- {
-  "t": "Trabajo 2: Conclusiones",
-  "f": "2027-01-07T21:00:00-05:00",
+  "t": "Trabajo 2: las cinco secciones del manuscrito",
+  "f": "2027-01-05T22:00:00-05:00",
   "u": "trabajos.html"
  },
  {
   "t": "Trabajo 3: manuscrito revisado en inglés",
-  "f": "2027-01-09T20:00:00-05:00",
+  "f": "2027-01-06T21:00:00-05:00",
   "u": "trabajos.html"
  },
  {
   "t": "Trabajo 4: manuscrito corregido, resumen gráfico, cover letter y presentación",
-  "f": "2027-01-13T20:00:00-05:00",
+  "f": "2027-01-07T21:00:00-05:00",
   "u": "trabajos.html"
  },
  {
   "t": "Trabajo final",
-  "f": "2027-01-14T20:00:00-05:00",
+  "f": "2027-01-10T20:00:00-05:00",
   "u": "trabajos.html"
  }
 ];
