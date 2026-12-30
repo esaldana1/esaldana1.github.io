@@ -202,11 +202,11 @@
       const irA = f => () => { if (cambios && !confirm('Hay cambios sin guardar. ¿Salir de todos modos?')) return; cambios = false; f(); };
       if (L.length) ver(actual); else { visor.append(nota('', 'Este participante no ha entregado el trabajo. Puede marcar la rúbrica de todos modos.')); }
       const sig = P[i + 1];
-      raiz.replaceChildren(el('p', { className: 'p-volver' }, el('button', { type: 'button', className: 'p-enlace', on: { click: irA(lista) } }, 'Volver a la lista'), sig ? el('button', { type: 'button', className: 'p-enlace', on: { click: irA(() => abrirUno(sig, t)) } }, 'Siguiente: ' + sig.nombre) : null),
+      raiz.replaceChildren(...[el('p', { className: 'p-volver' }, el('button', { type: 'button', className: 'p-enlace', on: { click: irA(lista) } }, 'Volver a la lista'), sig ? el('button', { type: 'button', className: 'p-enlace', on: { click: irA(() => abrirUno(sig, t)) } }, 'Siguiente: ' + sig.nombre) : null),
         el('h2', { className: 'p-quien' }, p.nombre), el('p', { className: 'p-ayuda' }, t.titulo + '.' + (p.revista ? ` Revista de interés: ${p.revista}.` : '') + (p.tema ? ` Tema: ${p.tema}.` : '')),
         actual && actual.comentario ? nota('', b('Comentario del participante: '), actual.comentario) : null,
         el('div', { className: 'p-revision' }, el('div', { className: 'p-izq' }, enlaces, visor),
-          el('div', { className: 'p-der' }, el('div', { className: 'p-total' }, total, falta), ...bloques, campo('Comentario general', general), el('div', { className: 'p-acciones' }, b1, b2, b3), aviso)));
+          el('div', { className: 'p-der' }, el('div', { className: 'p-total' }, total, falta), ...bloques, campo('Comentario general', general), el('div', { className: 'p-acciones' }, b1, b2, b3), aviso))].filter(Boolean));
       sumar(); raiz.scrollIntoView({ block: 'start' });
     }
     inicio();
