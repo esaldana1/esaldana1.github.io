@@ -15,6 +15,7 @@ Abra el archivo en GitHub, pulse el lápiz, edite y guarde con **Commit changes*
 | Lista de publicaciones | `datos/publicaciones.yml` |
 | Páginas del taller y sus sesiones | `cursos/taller-q1-q2/` |
 | Sílabo | `cursos/taller-q1-q2/silabo.qmd` |
+| Rúbrica y evaluación | `cursos/taller-q1-q2/evaluacion.qmd` y `trabajos.qmd` (los puntajes se calculan en el código de Google: cambie ambos) |
 | Formularios de asistencia, ficha y trabajos | `estilos/participar.js` |
 | Fechas de «Próxima sesión» y «Próxima entrega» | `estilos/proximo.js` |
 | Recomendaciones de la plantilla del manuscrito | `estilos/manuscrito-datos.js` |
@@ -29,12 +30,11 @@ Las páginas están aquí. Los registros se guardan en una hoja y una carpeta pr
 - El archivo `_metadata.yml` de cada curso activa el ingreso con correo. Sin ese archivo, el curso queda abierto.
 - Para agregar a un participante, edite la hoja «Participantes» en Google.
 
-## Compartir los materiales
+## Material de clase
 
-1. Ponga las presentaciones y plantillas en una carpeta de Google Drive y compártala solo con los participantes.
-2. Pegue el enlace en `materiales`, dentro de `_variables.yml`.
+Los PDF de `cursos/taller-q1-q2/materiales` llevan dos diapositivas por hoja, como imagen y con las respuestas difuminadas. Están divididos en partes (`partes/`), porque GitHub limita el tamaño de cada carga; `estable.py` los une al construir la web. Las plantillas de Word están en `plantillas/`.
 
-No suba las presentaciones a este repositorio: es público.
+No suba las presentaciones originales (.pptx): el repositorio es público y contienen las respuestas.
 
 ## Agregar un curso
 
