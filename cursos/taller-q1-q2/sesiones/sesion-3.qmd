@@ -1,0 +1,49 @@
+---
+title: "Sesión 3. Redacción en inglés y revisión con herramientas"
+description: "Viernes 8 de enero de 2027, de 08:30 a 13:30 h"
+toc: false
+include-in-header:
+  text: '<meta name="robots" content="noindex">'
+---
+
+Escribir con precisión, claridad y cohesión en inglés, y revisar el manuscrito con herramientas digitales e IA de forma ética.
+
+::: {.acciones}
+[Registrar asistencia](../asistencia.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-3){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
+:::
+
+## Antes de venir
+
+Entregue las cinco secciones del Trabajo 2 entre el miércoles 6 y el jueves 7 de enero.
+
+## Qué se trabaja
+
+- Estructura lógica del párrafo científico
+- Verbos, tiempos verbales y voz según la sección
+- Falsos cognados, calcos, artículos y preposiciones
+- Conectores, cohesión y coherencia
+- Concisión: frases de relleno y nominalizaciones
+- Paráfrasis, plagio y autoplagio
+- Grammarly, Writefull e IA generativa: verificación y declaración
+
+## Horario
+
+| Hora | Actividad |
+|---|---|
+| 08:30 | Repaso de la Sesión 2 |
+| 08:45 | Claridad y estilo |
+| 10:00 | Receso |
+| 10:30 | Taller 4. Clínica de errores y reescritura de la Introducción y la Discusión |
+| 12:00 | Taller 5. Revisión asistida con herramientas e IA |
+
+: {tbl-colwidths="[15,85]"}
+
+## Qué se lleva
+
+Introducción y Discusión reescritas, registro personal de errores y manuscrito revisado.
+
+**Entrega:** Trabajo 3, hasta el sábado 9 de enero, 20:00 h.
+
+## Lecturas
+
+McClements, D. J., McClements, J. y Farrell McClements, I. (2024). *How to be a Successful Scientist*. Springer. Capítulo 6, pp. 147 a 151.

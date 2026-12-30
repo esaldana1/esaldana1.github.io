@@ -1,0 +1,48 @@
+---
+title: "Sesión 5. Simulación de envío y trabajos finales"
+description: "Jueves 14 de enero de 2027, de 08:30 a 13:30 h"
+toc: false
+include-in-header:
+  text: '<meta name="robots" content="noindex">'
+---
+
+Simular el envío y la respuesta a revisores, presentar el manuscrito mejorado y planificar su difusión.
+
+::: {.acciones}
+[Registrar asistencia](../asistencia.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-5){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
+:::
+
+## Antes de venir
+
+Entregue el Trabajo 4 hasta el miércoles 13 de enero, 20:00 h. Prepare 5 minutos de presentación, con 4 diapositivas como máximo.
+
+## Qué se trabaja
+
+- Cover letter, declaraciones, autoría y revisores sugeridos
+- Disponibilidad de datos y plataformas de envío
+- Respuesta a revisores y versión corregida
+- Presentación y defensa del manuscrito
+- Pruebas de imprenta, difusión, congresos y póster
+- Del artículo al proyecto y al currículum
+
+## Horario
+
+| Hora | Actividad |
+|---|---|
+| 08:30 | Repaso de la Sesión 4 |
+| 08:45 | Taller 8. Cover letter, simulación de envío y respuesta a revisores |
+| 10:00 | Receso |
+| 10:30 | Taller 9. Presentación de trabajos finales |
+| 12:45 | Difusión, examen de salida y cierre |
+
+: {tbl-colwidths="[15,85]"}
+
+## Qué se lleva
+
+Verificación previa al envío, cover letter, respuesta a revisores simulada, presentación y plan de envío.
+
+**Entrega:** Trabajo final, hasta el jueves 14 de enero, 20:00 h.
+
+## Lecturas
+
+McClements, D. J., McClements, J. y Farrell McClements, I. (2024). *How to be a Successful Scientist*. Springer. Capítulos 7, 8, 9, 11, 12 y 13; capítulo 10, p. 234.

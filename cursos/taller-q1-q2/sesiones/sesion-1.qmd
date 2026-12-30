@@ -1,0 +1,50 @@
+---
+title: "Sesión 1. Estructura, método científico y revista objetivo"
+description: "Lunes 4 de enero de 2027, de 08:30 a 13:30 h"
+toc: false
+include-in-header:
+  text: '<meta name="robots" content="noindex">'
+---
+
+Organizar la tesis en artículos, justificar el diseño experimental del primero y elegir una revista adecuada para el manuscrito.
+
+::: {.acciones}
+[Registrar asistencia](../asistencia.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-1){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
+:::
+
+## Antes de venir
+
+Suba el borrador de su manuscrito, completo o en desarrollo. Traiga su laptop.
+
+## Qué se trabaja
+
+- Formato IMRaD, tipos de artículo y orden de redacción
+- Integridad científica y conducta responsable
+- Habilidades del investigador y gestión del tiempo
+- Método científico y tipos de aporte
+- Tesis por artículos, revisión sistemática y mapa bibliométrico
+- Diseño experimental: repeticiones verdaderas y bloques
+- Guías de autores de Elsevier, Springer y Wiley
+- Alcance, cuartil, métricas, acceso abierto y revistas depredadoras
+
+## Horario
+
+| Hora | Actividad |
+|---|---|
+| 08:30 | Examen de entrada, sin nota |
+| 08:45 | Presentación, integridad, método científico y tesis por artículos |
+| 10:00 | Receso |
+| 10:30 | Diseño experimental del primer artículo |
+| 11:45 | Taller 1. Selección de la revista objetivo con Scopus, SJR, SciVal y JCR |
+
+: {tbl-colwidths="[15,85]"}
+
+## Qué se lleva
+
+Mapa de la tesis, ficha y diseño del primer artículo, ficha de la revista objetivo y esquema del manuscrito.
+
+**Entrega:** Trabajo 1, hasta el martes 5 de enero, 20:00 h.
+
+## Lecturas
+
+McClements, D. J., McClements, J. y Farrell McClements, I. (2024). *How to be a Successful Scientist*. Springer. Capítulos 1, 2 y 3; capítulo 6, pp. 145 a 147; capítulo 7, pp. 153 a 158; capítulo 10, pp. 217 a 219.

@@ -1,0 +1,48 @@
+---
+title: "Sesión 4. Revisión técnica, datos, figuras y retroalimentación"
+description: "Martes 12 de enero de 2027, de 08:30 a 13:30 h"
+toc: false
+include-in-header:
+  text: '<meta name="robots" content="noindex">'
+---
+
+Mejorar el título, el resumen y la novedad, presentar los datos con la estadística adecuada y elaborar figuras propias.
+
+::: {.acciones}
+[Registrar asistencia](../asistencia.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-4){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
+:::
+
+## Antes de venir
+
+Entregue el Trabajo 3, el manuscrito completo revisado, hasta el sábado 9 de enero, 20:00 h.
+
+## Qué se trabaja
+
+- Título, resumen, highlights y palabras clave
+- Novedad frente al estado del arte
+- Repeticiones, error, intervalos, ANOVA, correlación y modelos
+- Elección del gráfico y color accesible
+- Figuras: boceto a mano, crítica con IA y versión final en BioRender o SiliCoDraw
+- Checklist de calidad y revisión por pares
+
+## Horario
+
+| Hora | Actividad |
+|---|---|
+| 08:30 | Repaso de la Sesión 3 |
+| 08:45 | Título, resumen y novedad |
+| 10:00 | Receso |
+| 10:15 | Datos y figuras |
+| 11:15 | Talleres 6 y 7. Clínica individual y revisión por pares |
+
+: {tbl-colwidths="[15,85]"}
+
+## Qué se lleva
+
+Plan de corrección, checklist aplicado por un par, y título, resumen, boceto del resumen gráfico y declaración de novedad mejorados.
+
+**Entrega:** Trabajo 4, hasta el miércoles 13 de enero, 20:00 h.
+
+## Lecturas
+
+McClements, D. J., McClements, J. y Farrell McClements, I. (2024). *How to be a Successful Scientist*. Springer. Capítulo 5; capítulo 6, pp. 121 a 128; capítulo 7, pp. 158 a 160.

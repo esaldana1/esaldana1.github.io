@@ -1,0 +1,51 @@
+---
+title: "Sesión 2. Redacción de cada sección del manuscrito"
+description: "Miércoles 6 de enero de 2027, de 08:30 a 13:30 h"
+toc: false
+include-in-header:
+  text: '<meta name="robots" content="noindex">'
+---
+
+Escribir el manuscrito propio empezando por Materiales y métodos, con un artículo Q1 como modelo.
+
+::: {.acciones}
+[Registrar asistencia](../asistencia.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-2){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
+:::
+
+## Antes de venir
+
+Entregue el Trabajo 1 hasta el martes 5 de enero, 20:00 h. Abra la [plantilla del manuscrito](../manuscrito.qmd) y tenga a mano su cuaderno de laboratorio.
+
+## Qué se trabaja
+
+- Qué pregunta responde cada sección y en qué orden se escribe
+- Materiales y métodos: del cuaderno de laboratorio al texto
+- Resultados: jerarquía, tablas, figuras y leyendas
+- Discusión: hallazgo, mecanismo, evidencia y comparación
+- Introducción: problema, antecedentes, brecha, objetivo e hipótesis
+- Citas, referencias y gestores bibliográficos
+- Conclusiones: respuesta al objetivo, aplicación e investigación futura
+
+## Horario
+
+| Hora | Actividad |
+|---|---|
+| 08:30 | Repaso de la Sesión 1 |
+| 08:40 | Artículo base y orden de redacción |
+| 08:50 | Taller 2, parte 1. Materiales y métodos |
+| 10:00 | Receso |
+| 10:30 | Taller 2, parte 2. Resultados y Discusión |
+| 11:40 | Taller 3. Introducción y Conclusiones |
+| 13:00 | Entregables y plan de escritura |
+
+: {tbl-colwidths="[15,85]"}
+
+## Qué se lleva
+
+Cinco secciones escritas, cada una entregada por separado.
+
+**Entrega:** Trabajo 2, por secciones, entre el miércoles 6 y el jueves 7 de enero.
+
+## Lecturas
+
+McClements, D. J., McClements, J. y Farrell McClements, I. (2024). *How to be a Successful Scientist*. Springer. Capítulos 4 y 6, pp. 115 a 145; capítulo 5, pp. 106 a 112.
