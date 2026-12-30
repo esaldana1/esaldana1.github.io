@@ -1,32 +1,59 @@
 ---
-title: "Materiales"
+title: "Material de clase"
 toc: true
 ---
 
-```{=html}
-<div id="carpeta" class="aviso" data-url="{{< var materiales >}}">Las presentaciones y las plantillas están en la carpeta del curso, solo para los participantes. El docente publicará el enlace antes de la primera sesión.</div>
-<script>{const c=document.getElementById('carpeta'),u=c.dataset.url.trim();if(/^https:\/\//.test(u)){c.className='acciones';c.innerHTML='';const a=document.createElement('a');a.href=u;a.className='boton';a.textContent='Abrir la carpeta del curso';c.append(a);}}</script>
-```
+Son las diapositivas de cada sesión. Las respuestas de los ejercicios y de los cuestionarios están difuminadas: se resuelven en clase.
 
 ## Sesión 1 {#sesion-1}
 
-Estructura, método científico y revista objetivo: presentación, plantilla P1 (planificación del artículo y revista objetivo) y sílabo.
+Estructura, método científico y revista objetivo. 71 hojas, con dos diapositivas en cada una.
+
+```{=html}
+<div class="material" data-pdf="materiales/Sesion_1_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_1_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a></p></div>
+```
+
+Plantilla: [P1. Planificación del artículo y revista objetivo](materiales/plantillas/P1_Planificacion_y_revista_objetivo.docx).
 
 ## Sesión 2 {#sesion-2}
 
-Redacción de cada sección del manuscrito: presentación y plantilla P2 (manuscrito en inglés). También puede escribir en la [plantilla en línea](manuscrito.qmd).
+Redacción de cada sección del manuscrito. 72 hojas, con dos diapositivas en cada una.
+
+```{=html}
+<div class="material" data-pdf="materiales/Sesion_2_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_2_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a></p></div>
+```
+
+Plantilla: [P2. Manuscrito en inglés](materiales/plantillas/P2_Manuscrito_en_ingles.docx). También puede escribir en la [plantilla en línea](manuscrito.qmd).
 
 ## Sesión 3 {#sesion-3}
 
-Redacción en inglés y revisión con herramientas: presentación y plantilla P3 (revisión del inglés y uso de IA).
+Redacción en inglés y revisión con herramientas. 47 hojas, con dos diapositivas en cada una.
+
+```{=html}
+<div class="material" data-pdf="materiales/Sesion_3_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_3_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a></p></div>
+```
+
+Plantilla: [P3. Revisión del inglés y uso de IA](materiales/plantillas/P3_Revision_del_ingles_y_uso_de_IA.docx).
 
 ## Sesión 4 {#sesion-4}
 
-Revisión técnica, datos, figuras y retroalimentación: presentación y plantillas P4 (título, resumen y figuras) y P7 (checklist y revisión por pares).
+Revisión técnica, datos, figuras y retroalimentación. 77 hojas, con dos diapositivas en cada una.
+
+```{=html}
+<div class="material" data-pdf="materiales/Sesion_4_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_4_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a></p></div>
+```
+
+Plantillas: [P4. Título, resumen, figuras y resumen gráfico](materiales/plantillas/P4_Titulo_resumen_figuras_y_resumen_grafico.docx), [P7. Checklist, revisión por pares y plan de corrección](materiales/plantillas/P7_Checklist_revision_por_pares_y_plan_de_correccion.docx).
 
 ## Sesión 5 {#sesion-5}
 
-Simulación de envío y trabajos finales: presentación y plantillas P5 (cover letter y envío), P6 (respuesta a revisores) y P8 (presentación final).
+Simulación de envío y trabajos finales. 35 hojas, con dos diapositivas en cada una.
+
+```{=html}
+<div class="material" data-pdf="materiales/Sesion_5_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_5_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a></p></div>
+```
+
+Plantillas: [P5. Cover letter, declaraciones y plan de envío](materiales/plantillas/P5_Cover_letter_declaraciones_y_plan_de_envio.docx), [P6. Respuesta a revisores](materiales/plantillas/P6_Respuesta_a_revisores.docx), [P8. Presentación de 5 minutos](materiales/plantillas/P8_Presentacion_de_5_minutos.pptx).
 
 ## Herramientas
 
@@ -36,3 +63,11 @@ Simulación de envío y trabajos finales: presentación y plantillas P5 (cover l
 - Figuras: [SiliCoDraw](https://silicodraw.com), gratuito, y [BioRender](https://www.biorender.com)
 - Datos: [Zenodo](https://zenodo.org), [Mendeley Data](https://data.mendeley.com)
 - Buenas prácticas: [COPE](https://publicationethics.org), [ICMJE](https://www.icmje.org), [CRediT](https://credit.niso.org)
+
+```{=html}
+<script>
+document.querySelectorAll('.material').forEach(m => { const b = m.querySelector('button'); let v = null;
+  b.addEventListener('click', () => { if (v) { v.remove(); v = null; b.textContent = 'Ver aquí'; return; }
+    v = document.createElement('iframe'); v.src = m.dataset.pdf + '#toolbar=0&view=FitH'; v.title = 'Material de clase'; v.className = 'visor'; m.append(v); b.textContent = 'Cerrar'; }); });
+</script>
+```

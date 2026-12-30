@@ -3,10 +3,10 @@ title: "Cargar trabajos"
 toc: true
 ---
 
-Suba un archivo de hasta 20 MB. Puede volver a entregar: se guarda como una versión nueva y se califica la última recibida dentro del plazo. Las secciones del Trabajo 2 también se pueden escribir y entregar desde la [plantilla del manuscrito](manuscrito.qmd).
+Suba un archivo de hasta 20 MB. Puede volver a entregar: se guarda como una versión nueva y se califica la última recibida dentro del plazo. Al elegir el trabajo verá debajo su rúbrica completa: revísela antes de entregar. Las secciones del Trabajo 2 también se pueden escribir y entregar desde la [plantilla del manuscrito](manuscrito.qmd).
 
 ```{=html}
-<script type="application/json" id="datos-trabajos">[{"id": "DIAG", "titulo": "Diagnóstico: borrador del manuscrito", "limite": "2027-01-03T20:00:00-05:00", "cuando": "domingo 3 de enero, 20:00 h", "formatos": ["docx", "doc", "pdf"]}, {"id": "TA1", "titulo": "Trabajo 1: tesis, diseño y revista objetivo", "limite": "2027-01-04T21:00:00-05:00", "cuando": "lunes 4 de enero, 21:00 h", "formatos": ["docx", "pdf", "pptx", "xlsx", "zip"]}, {"id": "TA2-MYM", "titulo": "Trabajo 2: Materiales y métodos", "limite": "2027-01-05T22:00:00-05:00", "cuando": "martes 5 de enero, 22:00 h", "formatos": ["docx", "pdf"]}, {"id": "TA2-RES", "titulo": "Trabajo 2: Resultados", "limite": "2027-01-05T22:00:00-05:00", "cuando": "martes 5 de enero, 22:00 h", "formatos": ["docx", "pdf", "pptx", "xlsx"]}, {"id": "TA2-DIS", "titulo": "Trabajo 2: Discusión", "limite": "2027-01-05T22:00:00-05:00", "cuando": "martes 5 de enero, 22:00 h", "formatos": ["docx", "pdf"]}, {"id": "TA2-INT", "titulo": "Trabajo 2: Introducción", "limite": "2027-01-05T22:00:00-05:00", "cuando": "martes 5 de enero, 22:00 h", "formatos": ["docx", "pdf"]}, {"id": "TA2-CON", "titulo": "Trabajo 2: Conclusiones", "limite": "2027-01-05T22:00:00-05:00", "cuando": "martes 5 de enero, 22:00 h", "formatos": ["docx", "pdf"]}, {"id": "TA3", "titulo": "Trabajo 3: manuscrito revisado en inglés", "limite": "2027-01-06T21:00:00-05:00", "cuando": "miércoles 6 de enero, 21:00 h", "formatos": ["docx", "pdf", "zip"]}, {"id": "TA4", "titulo": "Trabajo 4: versión mejorada y presentación", "limite": "2027-01-07T21:00:00-05:00", "cuando": "jueves 7 de enero, 21:00 h", "formatos": ["docx", "pdf", "pptx", "png", "zip"]}, {"id": "FINAL", "titulo": "Trabajo final", "limite": "2027-01-10T20:00:00-05:00", "cuando": "domingo 10 de enero, 20:00 h", "formatos": ["docx", "pdf", "zip"]}]</script>
+<script type="application/json" id="datos-trabajos">[{"id": "DIAG", "titulo": "Diagnóstico: borrador del manuscrito", "limite": "2027-01-03T20:00:00-05:00", "cuando": "domingo 3 de enero, 20:00 h", "formatos": ["docx", "doc", "pdf"], "descripcion": "Borrador del manuscrito, completo o en desarrollo, en formato editable. No se califica: sirve para el diagnóstico inicial con la rúbrica validada de habilidades de investigación.", "rubrica": [{"criterio": "Contexto", "espera": "El manuscrito sitúa el problema y su importancia, con cifras y fuentes.", "peso": 3, "aspectos": [{"puntos": 3, "nombre": "Contexto", "espera": "El manuscrito sitúa el problema y su importancia, con cifras y fuentes."}]}, {"criterio": "Hipótesis", "espera": "Es explícita, se deduce del objetivo y los datos podrían rechazarla.", "peso": 3, "aspectos": [{"puntos": 3, "nombre": "Hipótesis", "espera": "Es explícita, se deduce del objetivo y los datos podrían rechazarla."}]}, {"criterio": "Literatura primaria", "espera": "Se apoya en artículos originales, pertinentes y actuales.", "peso": 3, "aspectos": [{"puntos": 3, "nombre": "Literatura primaria", "espera": "Se apoya en artículos originales, pertinentes y actuales."}]}, {"criterio": "Validez y confiabilidad", "espera": "Los métodos de medición son válidos, están citados y se pueden repetir.", "peso": 3, "aspectos": [{"puntos": 3, "nombre": "Validez y confiabilidad", "espera": "Los métodos de medición son válidos, están citados y se pueden repetir."}]}, {"criterio": "Diseño experimental", "espera": "El diseño, los controles y las repeticiones verdaderas responden a la hipótesis.", "peso": 3, "aspectos": [{"puntos": 3, "nombre": "Diseño experimental", "espera": "El diseño, los controles y las repeticiones verdaderas responden a la hipótesis."}]}, {"criterio": "Selección de datos", "espera": "Se presentan los datos que responden al objetivo, sin relleno.", "peso": 3, "aspectos": [{"puntos": 3, "nombre": "Selección de datos", "espera": "Se presentan los datos que responden al objetivo, sin relleno."}]}, {"criterio": "Presentación de datos", "espera": "Las tablas y figuras son claras y adecuadas al tipo de dato.", "peso": 3, "aspectos": [{"puntos": 3, "nombre": "Presentación de datos", "espera": "Las tablas y figuras son claras y adecuadas al tipo de dato."}]}, {"criterio": "Análisis de datos", "espera": "La estadística es apropiada, cumple los supuestos y está declarada.", "peso": 3, "aspectos": [{"puntos": 3, "nombre": "Análisis de datos", "espera": "La estadística es apropiada, cumple los supuestos y está declarada."}]}, {"criterio": "Conclusiones", "espera": "Se desprenden de los resultados y responden al objetivo.", "peso": 3, "aspectos": [{"puntos": 3, "nombre": "Conclusiones", "espera": "Se desprenden de los resultados y responden al objetivo."}]}, {"criterio": "Limitaciones", "espera": "Se discuten otras explicaciones y los límites del estudio.", "peso": 3, "aspectos": [{"puntos": 3, "nombre": "Limitaciones", "espera": "Se discuten otras explicaciones y los límites del estudio."}]}], "escala": [{"nombre": "Competente", "valor": 100}, {"nombre": "Intermedio", "valor": 66.66666666666667}, {"nombre": "Inicial", "valor": 33.333333333333336}, {"nombre": "Ausente", "valor": 0}]}, {"id": "TA1", "titulo": "Trabajo 1: tesis, diseño y revista objetivo", "limite": "2027-01-04T21:00:00-05:00", "cuando": "lunes 4 de enero, 21:00 h", "formatos": ["docx", "pdf", "pptx", "xlsx", "zip"], "descripcion": "Mapa de la tesis y ficha del primer artículo, diseño experimental, ficha de la revista objetivo y borrador actual del manuscrito (actividades 1.1 a 1.7). Puede subir un archivo comprimido o un documento único.", "rubrica": [{"criterio": "Mapa de la tesis", "espera": "Cada objetivo específico corresponde a un artículo, con su tipo y su orden de publicación.", "peso": 20, "aspectos": [{"puntos": 8, "nombre": "Objetivos y artículos", "espera": "Cada objetivo específico corresponde a un solo artículo; el conjunto cubre el objetivo general."}, {"puntos": 6, "nombre": "Tipo de artículo", "espera": "Indica si cada uno es revisión, original o comunicación corta, y por qué."}, {"puntos": 6, "nombre": "Orden y fechas", "espera": "Ordena las publicaciones con un mes estimado de envío y señala qué datos ya tiene."}]}, {"criterio": "Ficha del primer artículo", "espera": "Título, objetivo, relevancia, novedad, hipótesis contrastable y 3 a 5 subsecciones con figuras bocetadas.", "peso": 30, "aspectos": [{"puntos": 6, "nombre": "Título y objetivo", "espera": "Título tentativo y objetivo con un verbo medible (evaluar, determinar, comparar)."}, {"puntos": 5, "nombre": "Relevancia", "espera": "Explica por qué importa el problema, con al menos una cifra y su fuente."}, {"puntos": 7, "nombre": "Novedad", "espera": "Dice qué se sabe, qué falta y qué aporta, respaldado por una búsqueda en Scopus."}, {"puntos": 6, "nombre": "Hipótesis", "espera": "Predice un resultado medible que los datos pueden rechazar."}, {"puntos": 6, "nombre": "Resultados previstos", "espera": "De 3 a 5 subsecciones con sus figuras bocetadas y los ejes rotulados."}]}, {"criterio": "Diseño experimental", "espera": "Unidad experimental, repeticiones verdaderas, bloques justificados y croquis aleatorizado.", "peso": 25, "aspectos": [{"puntos": 5, "nombre": "Factores y control", "espera": "Define factores, niveles y control."}, {"puntos": 5, "nombre": "Unidades", "espera": "Distingue la unidad experimental de la unidad de observación."}, {"puntos": 6, "nombre": "Repeticiones verdaderas", "espera": "Al menos tres por tratamiento, independientes; no cuenta mediciones repetidas."}, {"puntos": 4, "nombre": "Bloques", "espera": "Usa bloques si hay una fuente de variación conocida (día, lote, consumidor) o justifica por qué no."}, {"puntos": 5, "nombre": "Croquis", "espera": "Presenta el croquis con el orden sorteado."}]}, {"criterio": "Revista objetivo", "espera": "Tres candidatas con alcance, cuartil, tiempos y APC; primera opción justificada y verificada.", "peso": 25, "aspectos": [{"puntos": 5, "nombre": "Búsqueda", "espera": "Revisó en Scopus los tipos de artículo del tema y contó en qué revistas están sus referencias."}, {"puntos": 8, "nombre": "Tres candidatas", "espera": "Cada una con alcance, tipo de artículo, cuartil (métrica, categoría y año), tiempo de decisión y APC."}, {"puntos": 5, "nombre": "Verificación", "espera": "Confirmó que están activas en Scopus y que no son depredadoras."}, {"puntos": 7, "nombre": "Elección", "espera": "Justifica la primera opción y resume lo que exige su guía de autores."}]}], "escala": [{"nombre": "Logrado", "valor": 100}, {"nombre": "En proceso", "valor": 60}, {"nombre": "Inicial", "valor": 30}, {"nombre": "No presentado", "valor": 0}]}, {"id": "TA2-MYM", "titulo": "Trabajo 2: Materiales y métodos", "limite": "2027-01-05T22:00:00-05:00", "cuando": "martes 5 de enero, 22:00 h", "formatos": ["docx", "pdf"], "descripcion": "Materiales y métodos reproducibles: elaboración, análisis, diseño experimental y estadística (actividades 2.2 y 2.3).", "rubrica": [{"criterio": "Materiales", "espera": "Cada material con proveedor, ciudad, país y pureza o código.", "peso": 20, "aspectos": [{"puntos": 10, "nombre": "Materia prima", "espera": "Nombre científico, variedad, procedencia y estado de la muestra."}, {"puntos": 10, "nombre": "Reactivos y equipos", "espera": "Proveedor o fabricante, ciudad y país; pureza del reactivo y modelo del equipo."}]}, {"criterio": "Procedimientos", "espera": "Pasos en orden, con cantidades, condiciones, tiempos y equipos (modelo y fabricante).", "peso": 30, "aspectos": [{"puntos": 10, "nombre": "Orden", "espera": "Los pasos aparecen en el orden en que se hicieron, sin saltos."}, {"puntos": 12, "nombre": "Condiciones medibles", "espera": "Cantidades, temperaturas, tiempos y velocidades con número y unidad (fuerza g, no rpm)."}, {"puntos": 8, "nombre": "Punto final", "espera": "Cada etapa dice cuándo termina, por ejemplo «hasta 10 % de humedad»."}]}, {"criterio": "Métodos de análisis", "espera": "Cada análisis con su método citado, indicando cuándo se realizó.", "peso": 20, "aspectos": [{"puntos": 8, "nombre": "Cita del método", "espera": "Cita a quien creó el método, no al último que lo usó."}, {"puntos": 5, "nombre": "Cambios", "espera": "Declara con exactitud qué modificó del método citado."}, {"puntos": 7, "nombre": "Momento y repeticiones", "espera": "Dice cuándo se midió y cuántas lecturas se hicieron por muestra."}]}, {"criterio": "Diseño y estadística", "espera": "Repeticiones, diseño, pruebas estadísticas, nivel de significancia y programa.", "peso": 20, "aspectos": [{"puntos": 8, "nombre": "Diseño", "espera": "Tipo de diseño, factores, bloques, unidad experimental y número de repeticiones verdaderas."}, {"puntos": 7, "nombre": "Pruebas", "espera": "Supuestos verificados, prueba principal y comparación posterior, según el tipo de dato."}, {"puntos": 5, "nombre": "Reporte", "espera": "Nivel de significancia, programa y versión."}]}, {"criterio": "Redacción", "espera": "Pasado, párrafos continuos, unidades del SI y terminología uniforme.", "peso": 10, "aspectos": [{"puntos": 6, "nombre": "Estilo", "espera": "Pasado, sin primera persona, en párrafos y no en listas."}, {"puntos": 4, "nombre": "Unidades y términos", "espera": "Sistema Internacional, nombre científico en cursiva y un solo nombre para cada cosa."}]}], "escala": [{"nombre": "Logrado", "valor": 100}, {"nombre": "En proceso", "valor": 60}, {"nombre": "Inicial", "valor": 30}, {"nombre": "No presentado", "valor": 0}]}, {"id": "TA2-RES", "titulo": "Trabajo 2: Resultados", "limite": "2027-01-05T22:00:00-05:00", "cuando": "martes 5 de enero, 22:00 h", "formatos": ["docx", "pdf", "pptx", "xlsx"], "descripcion": "Al menos dos subsecciones de Resultados con sus tablas o figuras (actividad 2.4).", "rubrica": [{"criterio": "Jerarquía", "espera": "Cada subsección empieza por el hallazgo principal y sigue el orden de los objetivos.", "peso": 25, "aspectos": [{"puntos": 10, "nombre": "Hallazgo primero", "espera": "Cada subsección empieza por el resultado principal, no por la prueba estadística."}, {"puntos": 8, "nombre": "Orden", "espera": "Sigue el orden de los objetivos y de las subsecciones de Métodos."}, {"puntos": 7, "nombre": "Texto y tablas", "espera": "El texto destaca tendencias y magnitudes; no repite la tabla."}]}, {"criterio": "Tablas y figuras", "espera": "El tipo de tabla o gráfico corresponde a la naturaleza del dato, sin duplicar información.", "peso": 25, "aspectos": [{"puntos": 10, "nombre": "Tipo adecuado", "espera": "Corresponde al tipo de dato: puntos o cajas para categorías, gráfico x–y para variables continuas, tabla para valores exactos."}, {"puntos": 8, "nombre": "Una idea por figura", "espera": "Comunica un mensaje y no duplica datos entre tabla y figura."}, {"puntos": 7, "nombre": "Legibilidad", "espera": "Ejes con magnitud y unidad, letra legible y colores que se distinguen con daltonismo."}]}, {"criterio": "Leyendas", "espera": "Se entienden solas: indican n, tipo de barra de error y significado de las letras.", "peso": 20, "aspectos": [{"puntos": 8, "nombre": "n y barras", "espera": "Indica n y si la barra es DE, EE o IC."}, {"puntos": 6, "nombre": "Letras y prueba", "espera": "Explica las letras, la prueba y el nivel de significancia."}, {"puntos": 6, "nombre": "Autonomía", "espera": "Se entiende sin leer el texto y define las siglas."}]}, {"criterio": "Estadística", "espera": "Media ± DE o IC, letras o valores p correctos y cifras significativas adecuadas.", "peso": 20, "aspectos": [{"puntos": 7, "nombre": "Dispersión y cifras", "espera": "Media con DE o IC, con las cifras significativas correctas."}, {"puntos": 7, "nombre": "Valor p y magnitud", "espera": "Informa el valor p exacto y cuánto cambió la respuesta."}, {"puntos": 6, "nombre": "Interpretación", "espera": "No llama «aumento» a una diferencia no significativa ni «causa» a una correlación."}]}, {"criterio": "Redacción", "espera": "Directa, en pasado, y remite a cada tabla o figura en presente.", "peso": 10, "aspectos": [{"puntos": 5, "nombre": "Tiempos verbales", "espera": "Pasado para lo encontrado y presente para remitir a figuras y tablas."}, {"puntos": 5, "nombre": "Concisión", "espera": "Oraciones directas, sin frases de relleno."}]}], "escala": [{"nombre": "Logrado", "valor": 100}, {"nombre": "En proceso", "valor": 60}, {"nombre": "Inicial", "valor": 30}, {"nombre": "No presentado", "valor": 0}]}, {"id": "TA2-DIS", "titulo": "Trabajo 2: Discusión", "limite": "2027-01-05T22:00:00-05:00", "cuando": "martes 5 de enero, 22:00 h", "formatos": ["docx", "pdf"], "descripcion": "Un párrafo de Discusión por resultado: hallazgo, explicación, comparación e implicación (actividad 2.4).", "rubrica": [{"criterio": "Estructura del párrafo", "espera": "Cada párrafo inicia con el hallazgo en una oración temática.", "peso": 20, "aspectos": [{"puntos": 10, "nombre": "Oración temática", "espera": "Cada párrafo empieza con el hallazgo y su dato."}, {"puntos": 10, "nombre": "Una idea por párrafo", "espera": "Sigue hallazgo, explicación, comparación e implicancia, sin mezclar resultados."}]}, {"criterio": "Explicación", "espera": "Mecanismo físico, químico o biológico apoyado en evidencia propia o citada.", "peso": 30, "aspectos": [{"puntos": 15, "nombre": "Mecanismo", "espera": "Explica por qué ocurrió, con una causa física, química o biológica."}, {"puntos": 15, "nombre": "Evidencia", "espera": "Sustenta el mecanismo con datos propios (micrografía, espectro, perfil) o con una cita."}]}, {"criterio": "Comparación", "espera": "Contrasta con estudios previos y explica coincidencias y diferencias.", "peso": 25, "aspectos": [{"puntos": 13, "nombre": "Estudios previos", "espera": "Compara cada resultado principal con al menos dos estudios."}, {"puntos": 12, "nombre": "Diferencias", "espera": "Explica por qué coincide o difiere: matriz, nivel, método o condiciones."}]}, {"criterio": "Implicaciones y limitaciones", "espera": "Declara la relevancia práctica y las limitaciones del estudio.", "peso": 15, "aspectos": [{"puntos": 8, "nombre": "Relevancia", "espera": "Dice para qué sirve el hallazgo y en qué condiciones."}, {"puntos": 7, "nombre": "Limitaciones", "espera": "Declara hasta dónde se pueden extender los resultados."}]}, {"criterio": "Lenguaje prudente", "espera": "La certeza de cada afirmación corresponde a la evidencia.", "peso": 10, "aspectos": [{"puntos": 5, "nombre": "Certeza", "espera": "Usa «may», «suggest» o «likely» cuando el mecanismo no se demostró."}, {"puntos": 5, "nombre": "Asociación y causa", "espera": "No presenta como causa una correlación ni un PCA."}]}], "escala": [{"nombre": "Logrado", "valor": 100}, {"nombre": "En proceso", "valor": 60}, {"nombre": "Inicial", "valor": 30}, {"nombre": "No presentado", "valor": 0}]}, {"id": "TA2-INT", "titulo": "Trabajo 2: Introducción", "limite": "2027-01-05T22:00:00-05:00", "cuando": "martes 5 de enero, 22:00 h", "formatos": ["docx", "pdf"], "descripcion": "Introducción del manuscrito con sus partes, la brecha, el objetivo y la hipótesis (actividad 2.5).", "rubrica": [{"criterio": "Realidad problemática", "espera": "Contexto amplio con datos y citas que justifican la importancia del tema.", "peso": 20, "aspectos": [{"puntos": 10, "nombre": "Contexto con cifras", "espera": "Presenta el problema general con datos y fuentes recientes."}, {"puntos": 10, "nombre": "Del problema al estudio", "espera": "Conecta el problema con su material o proceso."}]}, {"criterio": "Marco teórico y antecedentes", "espera": "Avanza de lo general a lo específico y resume lo que encontraron los estudios previos.", "peso": 20, "aspectos": [{"puntos": 10, "nombre": "De lo general a lo específico", "espera": "Avanza con orden hacia el tema del estudio."}, {"puntos": 10, "nombre": "Agrupa hallazgos", "espera": "Resume lo que encontraron los estudios, no autor por autor."}]}, {"criterio": "Brecha", "espera": "Vacío de conocimiento preciso y verificable, que se deriva de los antecedentes.", "peso": 20, "aspectos": [{"puntos": 10, "nombre": "Qué falta", "espera": "Nombra con precisión qué no se sabe, en qué material o condición; no basta «hay pocos estudios»."}, {"puntos": 5, "nombre": "Movimiento", "espera": "Usa la secuencia antecedentes, «however…» y vacío."}, {"puntos": 5, "nombre": "Por qué importa", "espera": "Explica qué se gana al resolverlo."}]}, {"criterio": "Objetivo e hipótesis", "espera": "El objetivo responde a la brecha y la hipótesis puede rechazarse con los datos.", "peso": 25, "aspectos": [{"puntos": 13, "nombre": "Objetivo", "espera": "Responde a la brecha con un verbo medible y nombra factores y respuestas."}, {"puntos": 12, "nombre": "Hipótesis", "espera": "Predice un resultado que los datos pueden rechazar."}]}, {"criterio": "Citas y referencias", "espera": "Citas pertinentes, actuales y equilibradas, en el estilo de la revista.", "peso": 15, "aspectos": [{"puntos": 8, "nombre": "Selección", "espera": "Pertinentes, mayormente de la última década y de distintos grupos."}, {"puntos": 7, "nombre": "Forma", "espera": "Bien escritas, al final de la idea y verificadas con su DOI."}]}], "escala": [{"nombre": "Logrado", "valor": 100}, {"nombre": "En proceso", "valor": 60}, {"nombre": "Inicial", "valor": 30}, {"nombre": "No presentado", "valor": 0}]}, {"id": "TA2-CON", "titulo": "Trabajo 2: Conclusiones", "limite": "2027-01-05T22:00:00-05:00", "cuando": "martes 5 de enero, 22:00 h", "formatos": ["docx", "pdf"], "descripcion": "Conclusiones: objetivo, detalles resaltantes y aplicación práctica (actividad 2.6).", "rubrica": [{"criterio": "Respuesta al objetivo", "espera": "Responde directamente al objetivo y a la hipótesis.", "peso": 35, "aspectos": [{"puntos": 20, "nombre": "Objetivo", "espera": "Responde de forma directa al objetivo general y a los específicos."}, {"puntos": 15, "nombre": "Hipótesis", "espera": "Dice si la hipótesis se sostuvo."}]}, {"criterio": "Hallazgos resaltantes", "espera": "Uno o dos detalles relevantes, sin repetir las cifras de Resultados.", "peso": 25, "aspectos": [{"puntos": 15, "nombre": "Selección", "espera": "Destaca uno o dos hallazgos, no todos."}, {"puntos": 10, "nombre": "Sin repetir", "espera": "No copia cifras de Resultados ni lleva citas."}]}, {"criterio": "Aplicación práctica", "espera": "Indica para qué sirve el hallazgo y a quién beneficia.", "peso": 25, "aspectos": [{"puntos": 15, "nombre": "Utilidad", "espera": "Indica para qué sirve y a quién beneficia."}, {"puntos": 10, "nombre": "Condición", "espera": "Señala el límite de uso, por ejemplo el nivel máximo de sustitución."}]}, {"criterio": "Investigación futura", "espera": "Señala una limitación o la investigación que falta.", "peso": 15, "aspectos": [{"puntos": 7, "nombre": "Limitación", "espera": "Nombra una limitación real del estudio."}, {"puntos": 8, "nombre": "Siguiente estudio", "espera": "Propone el trabajo que la resuelve."}]}], "escala": [{"nombre": "Logrado", "valor": 100}, {"nombre": "En proceso", "valor": 60}, {"nombre": "Inicial", "valor": 30}, {"nombre": "No presentado", "valor": 0}]}, {"id": "TA3", "titulo": "Trabajo 3: manuscrito revisado en inglés", "limite": "2027-01-06T21:00:00-05:00", "cuando": "miércoles 6 de enero, 21:00 h", "formatos": ["docx", "pdf", "zip"], "descripcion": "Manuscrito completo con la Introducción y la Discusión reescritas, registro de errores, tabla de cambios de la IA y declaración de uso de IA (actividades 3.4 y 3.9).", "rubrica": [{"criterio": "Introducción y Discusión reescritas", "espera": "Brecha y objetivo con movimientos retóricos; Discusión con hallazgo, explicación y comparación.", "peso": 30, "aspectos": [{"puntos": 10, "nombre": "Cierre de la Introducción", "espera": "Contiene los tres movimientos: territorio, vacío y objetivo."}, {"puntos": 5, "nombre": "Objetivo", "espera": "Tiene un verbo medible."}, {"puntos": 10, "nombre": "Párrafos de Discusión", "espera": "Hallazgo, explicación, comparación e implicancia."}, {"puntos": 5, "nombre": "Paráfrasis", "espera": "Dos ideas ajenas con estructura propia y su cita."}]}, {"criterio": "Corrección del inglés", "espera": "Se corrigen los errores del registro personal: tiempos, artículos, preposiciones y falsos cognados.", "peso": 25, "aspectos": [{"puntos": 8, "nombre": "Registro personal", "espera": "Al menos cinco errores propios con corrección y regla, buscados en todo el texto."}, {"puntos": 6, "nombre": "Tiempos y voz", "espera": "Cada sección usa los que le corresponden."}, {"puntos": 6, "nombre": "Concisión", "espera": "Oraciones de 25 palabras o menos en lo posible, sin relleno ni nominalizaciones innecesarias."}, {"puntos": 5, "nombre": "Errores frecuentes", "espera": "Artículos, preposiciones, falsos cognados y calcos corregidos."}]}, {"criterio": "Revisión con IA documentada", "espera": "Tabla de cambios aceptados y rechazados, con la verificación de cada uno.", "peso": 25, "aspectos": [{"puntos": 6, "nombre": "Contexto e indicación", "espera": "Incluye la indicación usada, la guía de la revista y el artículo modelo."}, {"puntos": 9, "nombre": "Decisiones", "espera": "Tabla con al menos diez cambios aceptados o rechazados y su motivo."}, {"puntos": 10, "nombre": "Verificación", "espera": "Datos, unidades, citas, términos y grado de certeza quedaron intactos."}]}, {"criterio": "Declaración de uso de IA", "espera": "Redactada según la política de la revista objetivo.", "peso": 20, "aspectos": [{"puntos": 8, "nombre": "Herramienta y propósito", "espera": "Dice qué herramienta usó y para qué."}, {"puntos": 7, "nombre": "Responsabilidad", "espera": "Declara la revisión humana; la IA no figura como autora."}, {"puntos": 5, "nombre": "Ubicación", "espera": "Está donde lo pide la política de la revista."}]}], "escala": [{"nombre": "Logrado", "valor": 100}, {"nombre": "En proceso", "valor": 60}, {"nombre": "Inicial", "valor": 30}, {"nombre": "No presentado", "valor": 0}]}, {"id": "TA4", "titulo": "Trabajo 4: versión mejorada y presentación", "limite": "2027-01-07T21:00:00-05:00", "cuando": "jueves 7 de enero, 21:00 h", "formatos": ["docx", "pdf", "pptx", "png", "zip"], "descripcion": "Manuscrito con el plan de corrección aplicado, resumen gráfico, borrador de cover letter y presentación de 5 minutos (máximo 4 diapositivas).", "rubrica": [{"criterio": "Plan de corrección aplicado", "espera": "Atiende las observaciones de la ficha individual y del revisor par.", "peso": 30, "aspectos": [{"puntos": 15, "nombre": "Tres prioridades", "espera": "Las prioridades de su ficha individual están resueltas y se indica la línea de cada cambio."}, {"puntos": 8, "nombre": "Revisor par", "espera": "Atiende los comentarios de su compañero o explica por qué no."}, {"puntos": 7, "nombre": "Título, resumen y novedad", "espera": "Título elegido, resumen con dos datos, highlights y declaración de novedad actualizados."}]}, {"criterio": "Resumen gráfico", "espera": "Muestra el hallazgo central, es distinto de las figuras y cumple el formato de la revista.", "peso": 20, "aspectos": [{"puntos": 7, "nombre": "Hallazgo central", "espera": "Un compañero lo explica en segundos y es distinto de las figuras del artículo."}, {"puntos": 7, "nombre": "Composición", "espera": "Tres paneles, flechas con un solo significado y texto legible en miniatura."}, {"puntos": 6, "nombre": "Origen y formato", "espera": "Incluye la foto del boceto, las medidas de la revista y la licencia o el crédito de los íconos."}]}, {"criterio": "Borrador de cover letter", "espera": "Dirigida al editor, con aporte, ajuste al alcance y declaraciones.", "peso": 25, "aspectos": [{"puntos": 5, "nombre": "Datos exactos", "espera": "Editor, revista y título correctos."}, {"puntos": 8, "nombre": "Aporte", "espera": "Enuncia el hallazgo con un dato."}, {"puntos": 7, "nombre": "Pertinencia", "espera": "Conecta con un tema o artículo reciente de la revista."}, {"puntos": 5, "nombre": "Declaraciones", "espera": "Originalidad, envío único y aprobación de los autores."}]}, {"criterio": "Presentación de 5 minutos", "espera": "Máximo 4 diapositivas: revista, brecha y aporte, cambios realizados y próximos pasos.", "peso": 25, "aspectos": [{"puntos": 8, "nombre": "Contenido", "espera": "Revista, brecha y aporte, en 4 diapositivas como máximo."}, {"puntos": 7, "nombre": "Antes y después", "espera": "Muestra tres cambios hechos en el curso."}, {"puntos": 5, "nombre": "Diseño", "espera": "Pocas palabras, una imagen por diapositiva y letra de 18 puntos o más."}, {"puntos": 5, "nombre": "Próximos pasos", "espera": "Fecha de envío y revista alternativa."}]}], "escala": [{"nombre": "Logrado", "valor": 100}, {"nombre": "En proceso", "valor": 60}, {"nombre": "Inicial", "valor": 30}, {"nombre": "No presentado", "valor": 0}]}, {"id": "FINAL", "titulo": "Trabajo final", "limite": "2027-01-10T20:00:00-05:00", "cuando": "domingo 10 de enero, 20:00 h", "formatos": ["docx", "pdf", "zip"], "descripcion": "Manuscrito final editado según la guía de la revista, checklist de calidad, cover letter y carta de respuesta a revisores simulada. Con la exposición y los avances, forma el 80 % de la nota.", "rubrica": [{"criterio": "Avances y mejora del manuscrito", "espera": "Entregó los trabajos 1 a 4 a tiempo y el manuscrito final muestra los cambios pedidos en la ficha individual.", "peso": 10, "aspectos": [{"puntos": 3, "nombre": "Entregas", "espera": "Los trabajos 1 a 4 llegaron completos y a tiempo."}, {"puntos": 4, "nombre": "Plan de corrección", "espera": "Las tres prioridades de la ficha individual están resueltas en el manuscrito."}, {"puntos": 3, "nombre": "Mejora medible", "espera": "El puntaje en los diez criterios del diagnóstico sube entre el borrador y la versión final."}]}, {"criterio": "Título, resumen y novedad", "espera": "Título claro; resumen con los cinco movimientos y al menos dos datos; la novedad está sustentada con literatura.", "peso": 10, "aspectos": [{"puntos": 2, "nombre": "Título", "espera": "De 10 a 14 palabras, términos clave al inicio, sin siglas ni exageración; conclusivo si el hallazgo es claro."}, {"puntos": 2, "nombre": "Resumen", "espera": "Contexto, objetivo, métodos, resultados e importancia; se entiende sin leer el artículo."}, {"puntos": 2, "nombre": "Datos en el resumen", "espera": "Al menos dos resultados con número, unidad y comparación con el control."}, {"puntos": 2, "nombre": "Highlights y palabras clave", "espera": "De 3 a 5 highlights dentro del límite; palabras clave que no repiten el título e incluyen un sinónimo."}, {"puntos": 2, "nombre": "Novedad", "espera": "Qué se sabía, qué faltaba y qué aporta, con la búsqueda registrada en Scopus o Web of Science."}]}, {"criterio": "Introducción", "espera": "Contexto con cifras, antecedentes agrupados por hallazgo, brecha precisa, objetivo medible e hipótesis contrastable.", "peso": 10, "aspectos": [{"puntos": 2, "nombre": "Contexto", "espera": "Problema con cifras y fuentes recientes."}, {"puntos": 2, "nombre": "Antecedentes", "espera": "Agrupados por hallazgo, de lo general a lo específico."}, {"puntos": 2, "nombre": "Brecha", "espera": "Precisa: qué falta, en qué material o condición y por qué importa."}, {"puntos": 2, "nombre": "Objetivo", "espera": "Responde a la brecha con un verbo medible."}, {"puntos": 1, "nombre": "Hipótesis", "espera": "Los datos pueden rechazarla."}, {"puntos": 1, "nombre": "Citas", "espera": "Pertinentes, actuales y al final de la idea."}]}, {"criterio": "Materiales y métodos", "espera": "Otro laboratorio podría repetir el estudio: materiales, equipos, condiciones, métodos citados, unidad experimental, repeticiones y estadística.", "peso": 15, "aspectos": [{"puntos": 2, "nombre": "Materiales", "espera": "Nombre científico, variedad, procedencia, proveedor, ciudad, país y pureza."}, {"puntos": 3, "nombre": "Elaboración", "espera": "Pasos en orden con cantidades, condiciones, tiempos, equipos y punto final."}, {"puntos": 2, "nombre": "Métodos de análisis", "espera": "Método original citado, cambios declarados y momento de la medición."}, {"puntos": 4, "nombre": "Diseño experimental", "espera": "Factores, niveles, control, unidad experimental, repeticiones verdaderas, bloques y orden aleatorio."}, {"puntos": 3, "nombre": "Estadística", "espera": "Supuestos, prueba y comparación posterior adecuadas al tipo de dato, nivel de significancia, programa y versión."}, {"puntos": 1, "nombre": "Ética", "espera": "Comité, código y consentimiento si hubo participantes. Si no corresponde, se da por logrado."}]}, {"criterio": "Resultados, tablas y figuras", "espera": "Hallazgos en orden, con datos y estadística correcta; cada figura comunica una idea, tiene unidades, n, tipo de barra y leyenda completa.", "peso": 15, "aspectos": [{"puntos": 2, "nombre": "Orden", "espera": "Cada subsección responde a un objetivo y empieza por el hallazgo."}, {"puntos": 3, "nombre": "Reporte de datos", "espera": "Media con DE o IC, valor p exacto, magnitud del cambio y cifras significativas correctas."}, {"puntos": 3, "nombre": "Análisis correcto", "espera": "El n cuenta unidades independientes; no interpreta diferencias no significativas; correlación, regresión y PCA se usan con sus condiciones."}, {"puntos": 3, "nombre": "Tipo de tabla o gráfico", "espera": "Corresponde a la naturaleza del dato, muestra los puntos si n es pequeño y respeta la escala del eje."}, {"puntos": 2, "nombre": "Diseño de la figura", "espera": "Una idea por figura, ejes con unidades, colores accesibles y texto legible; no duplica tablas."}, {"puntos": 2, "nombre": "Leyendas", "espera": "Se entienden solas: n, tipo de barra, letras, prueba y siglas."}]}, {"criterio": "Discusión y conclusiones", "espera": "Explica el mecanismo con prudencia, compara con literatura reciente, declara limitaciones y responde al objetivo sin exagerar.", "peso": 15, "aspectos": [{"puntos": 3, "nombre": "Párrafo completo", "espera": "Hallazgo, explicación, comparación e implicancia."}, {"puntos": 4, "nombre": "Mecanismo", "espera": "Explica la causa física, química o biológica con evidencia propia o citada."}, {"puntos": 3, "nombre": "Comparación", "espera": "Al menos dos estudios por resultado principal; explica coincidencias y diferencias."}, {"puntos": 2, "nombre": "Prudencia", "espera": "La certeza corresponde a la evidencia; no convierte asociación en causa."}, {"puntos": 1, "nombre": "Limitaciones", "espera": "Declara hasta dónde se pueden extender los resultados."}, {"puntos": 2, "nombre": "Conclusiones", "espera": "Responden al objetivo, sin citas ni cifras repetidas, con aplicación y estudio futuro."}]}, {"criterio": "Inglés, estilo y normas de la revista", "espera": "Texto claro y conciso, tiempos verbales correctos, citas completas y verificadas, formato de la guía y uso de IA declarado.", "peso": 10, "aspectos": [{"puntos": 2, "nombre": "Claridad", "espera": "Una idea por oración, sin relleno ni nominalizaciones innecesarias."}, {"puntos": 2, "nombre": "Cohesión", "espera": "Oración temática, conectores que corresponden y un solo término por concepto."}, {"puntos": 2, "nombre": "Gramática", "espera": "Tiempos y voz por sección, artículos, preposiciones y falsos cognados."}, {"puntos": 1, "nombre": "Originalidad", "espera": "Paráfrasis con estructura propia y cita; sin plagio ni autoplagio."}, {"puntos": 1, "nombre": "Referencias", "espera": "Existen, están completas, con DOI y en el estilo de la revista."}, {"puntos": 1, "nombre": "Guía de la revista", "espera": "Extensión, formato, líneas numeradas y una sola variante del inglés."}, {"puntos": 1, "nombre": "Uso de IA", "espera": "Declara herramienta, propósito y verificación."}]}, {"criterio": "Documentos de envío", "espera": "Cover letter dirigida al editor con aporte y pertinencia, checklist completo y respuesta a los revisores con evidencia y ubicación de cada cambio.", "peso": 10, "aspectos": [{"puntos": 3, "nombre": "Cover letter", "espera": "Una página, dirigida al editor, con aporte y dato, pertinencia y declaraciones."}, {"puntos": 2, "nombre": "Declaraciones", "espera": "CRediT, financiamiento con código, conflictos de interés, disponibilidad de datos y ética."}, {"puntos": 1, "nombre": "Checklist", "espera": "Completo y coherente con el manuscrito."}, {"puntos": 3, "nombre": "Respuesta a revisores", "espera": "Cada comentario copiado y respondido con página y línea; al menos una discrepancia con evidencia."}, {"puntos": 1, "nombre": "Resumen gráfico", "espera": "Hallazgo central, legible en miniatura y con las medidas de la revista."}]}, {"criterio": "Exposición final", "espera": "Presenta brecha, aporte y cambios en 5 minutos, con diapositivas claras, y responde las preguntas con evidencia.", "peso": 5, "aspectos": [{"puntos": 2, "nombre": "Brecha y aporte", "espera": "Dice su mensaje en el primer minuto y justifica la revista."}, {"puntos": 1, "nombre": "Cambios", "espera": "Muestra un antes y un después."}, {"puntos": 1, "nombre": "Tiempo y diapositivas", "espera": "5 minutos y 4 diapositivas como máximo, claras."}, {"puntos": 1, "nombre": "Preguntas", "espera": "Responde con evidencia o dice cómo lo averiguaría."}]}], "escala": [{"nombre": "Logrado", "valor": 100}, {"nombre": "En proceso", "valor": 60}, {"nombre": "Inicial", "valor": 30}, {"nombre": "No presentado", "valor": 0}]}]</script>
 <div data-participar="trabajos"></div>
 <script src="../../estilos/participar.js"></script>
 ```
@@ -30,7 +30,16 @@ Suba un archivo de hasta 20 MB. Puede volver a entregar: se guarda como una vers
 
 ## Rúbricas
 
-Cada criterio se valora en cuatro niveles: Logrado 100 %, En proceso 60 %, Inicial 30 %, No presentado 0 %. El puntaje es el peso por el nivel alcanzado.
+Cada trabajo se evalúa con su rúbrica, sobre 100 puntos. Cada aspecto recibe un nivel, y su puntaje es puntos × nivel.
+
+| Nivel | Valor | Cuándo se asigna |
+|---|---|---|
+| Logrado | 100 % | Cumple todo lo que pide el aspecto |
+| En proceso | 60 % | Cumple la mayor parte; falta un elemento o hay un error puntual |
+| Inicial | 30 % | Está mencionado, pero incompleto o con errores que obligan a rehacerlo |
+| No presentado | 0 % | No está |
+
+: {tbl-colwidths="[20,12,68]"}
 
 ### Diagnóstico: borrador del manuscrito {#diag}
 
@@ -38,7 +47,22 @@ Borrador del manuscrito, completo o en desarrollo, en formato editable. No se ca
 
 **Fecha límite:** domingo 3 de enero, 20:00 h.
 
-No se califica: sirve para el diagnóstico inicial.
+No suma nota. Cada criterio se valora como competente (3), intermedio (2), inicial (1) o ausente (0), hasta 30 puntos.
+
+| Criterio | Qué se espera |
+|---|---|
+| Contexto | El manuscrito sitúa el problema y su importancia, con cifras y fuentes. |
+| Hipótesis | Es explícita, se deduce del objetivo y los datos podrían rechazarla. |
+| Literatura primaria | Se apoya en artículos originales, pertinentes y actuales. |
+| Validez y confiabilidad | Los métodos de medición son válidos, están citados y se pueden repetir. |
+| Diseño experimental | El diseño, los controles y las repeticiones verdaderas responden a la hipótesis. |
+| Selección de datos | Se presentan los datos que responden al objetivo, sin relleno. |
+| Presentación de datos | Las tablas y figuras son claras y adecuadas al tipo de dato. |
+| Análisis de datos | La estadística es apropiada, cumple los supuestos y está declarada. |
+| Conclusiones | Se desprenden de los resultados y responden al objetivo. |
+| Limitaciones | Se discuten otras explicaciones y los límites del estudio. |
+
+: {tbl-colwidths="[28,72]"}
 
 ### Trabajo 1: tesis, diseño y revista objetivo {#ta1}
 
@@ -46,14 +70,27 @@ Mapa de la tesis y ficha del primer artículo, diseño experimental, ficha de la
 
 **Fecha límite:** lunes 4 de enero, 21:00 h.
 
-| Criterio | Qué se espera | Peso |
-|---|---|---|
-| Mapa de la tesis | Cada objetivo específico corresponde a un artículo, con su tipo y su orden de publicación. | 20 % |
-| Ficha del primer artículo | Título, objetivo, relevancia, novedad, hipótesis contrastable y 3 a 5 subsecciones con figuras bocetadas. | 30 % |
-| Diseño experimental | Unidad experimental, repeticiones verdaderas, bloques justificados y croquis aleatorizado. | 25 % |
-| Revista objetivo | Tres candidatas con alcance, cuartil, tiempos y APC; primera opción justificada y verificada. | 25 % |
+| Criterio | Aspecto | Qué se espera | Puntos |
+|---|---|---|---|
+| **Mapa de la tesis**<br>20 puntos | Objetivos y artículos | Cada objetivo específico corresponde a un solo artículo; el conjunto cubre el objetivo general. | 8 |
+|  | Tipo de artículo | Indica si cada uno es revisión, original o comunicación corta, y por qué. | 6 |
+|  | Orden y fechas | Ordena las publicaciones con un mes estimado de envío y señala qué datos ya tiene. | 6 |
+| **Ficha del primer artículo**<br>30 puntos | Título y objetivo | Título tentativo y objetivo con un verbo medible (evaluar, determinar, comparar). | 6 |
+|  | Relevancia | Explica por qué importa el problema, con al menos una cifra y su fuente. | 5 |
+|  | Novedad | Dice qué se sabe, qué falta y qué aporta, respaldado por una búsqueda en Scopus. | 7 |
+|  | Hipótesis | Predice un resultado medible que los datos pueden rechazar. | 6 |
+|  | Resultados previstos | De 3 a 5 subsecciones con sus figuras bocetadas y los ejes rotulados. | 6 |
+| **Diseño experimental**<br>25 puntos | Factores y control | Define factores, niveles y control. | 5 |
+|  | Unidades | Distingue la unidad experimental de la unidad de observación. | 5 |
+|  | Repeticiones verdaderas | Al menos tres por tratamiento, independientes; no cuenta mediciones repetidas. | 6 |
+|  | Bloques | Usa bloques si hay una fuente de variación conocida (día, lote, consumidor) o justifica por qué no. | 4 |
+|  | Croquis | Presenta el croquis con el orden sorteado. | 5 |
+| **Revista objetivo**<br>25 puntos | Búsqueda | Revisó en Scopus los tipos de artículo del tema y contó en qué revistas están sus referencias. | 5 |
+|  | Tres candidatas | Cada una con alcance, tipo de artículo, cuartil (métrica, categoría y año), tiempo de decisión y APC. | 8 |
+|  | Verificación | Confirmó que están activas en Scopus y que no son depredadoras. | 5 |
+|  | Elección | Justifica la primera opción y resume lo que exige su guía de autores. | 7 |
 
-: {tbl-colwidths="[25,63,12]"}
+: {tbl-colwidths="[23,20,48,9]"}
 
 ### Trabajo 2: Materiales y métodos {#ta2-mym}
 
@@ -61,15 +98,23 @@ Materiales y métodos reproducibles: elaboración, análisis, diseño experiment
 
 **Fecha límite:** martes 5 de enero, 22:00 h.
 
-| Criterio | Qué se espera | Peso |
-|---|---|---|
-| Materiales | Cada material con proveedor, ciudad, país y pureza o código. | 20 % |
-| Procedimientos | Pasos en orden, con cantidades, condiciones, tiempos y equipos (modelo y fabricante). | 30 % |
-| Métodos de análisis | Cada análisis con su método citado, indicando cuándo se realizó. | 20 % |
-| Diseño y estadística | Repeticiones, diseño, pruebas estadísticas, nivel de significancia y programa. | 20 % |
-| Redacción | Pasado, párrafos continuos, unidades del SI y terminología uniforme. | 10 % |
+| Criterio | Aspecto | Qué se espera | Puntos |
+|---|---|---|---|
+| **Materiales**<br>20 puntos | Materia prima | Nombre científico, variedad, procedencia y estado de la muestra. | 10 |
+|  | Reactivos y equipos | Proveedor o fabricante, ciudad y país; pureza del reactivo y modelo del equipo. | 10 |
+| **Procedimientos**<br>30 puntos | Orden | Los pasos aparecen en el orden en que se hicieron, sin saltos. | 10 |
+|  | Condiciones medibles | Cantidades, temperaturas, tiempos y velocidades con número y unidad (fuerza g, no rpm). | 12 |
+|  | Punto final | Cada etapa dice cuándo termina, por ejemplo «hasta 10 % de humedad». | 8 |
+| **Métodos de análisis**<br>20 puntos | Cita del método | Cita a quien creó el método, no al último que lo usó. | 8 |
+|  | Cambios | Declara con exactitud qué modificó del método citado. | 5 |
+|  | Momento y repeticiones | Dice cuándo se midió y cuántas lecturas se hicieron por muestra. | 7 |
+| **Diseño y estadística**<br>20 puntos | Diseño | Tipo de diseño, factores, bloques, unidad experimental y número de repeticiones verdaderas. | 8 |
+|  | Pruebas | Supuestos verificados, prueba principal y comparación posterior, según el tipo de dato. | 7 |
+|  | Reporte | Nivel de significancia, programa y versión. | 5 |
+| **Redacción**<br>10 puntos | Estilo | Pasado, sin primera persona, en párrafos y no en listas. | 6 |
+|  | Unidades y términos | Sistema Internacional, nombre científico en cursiva y un solo nombre para cada cosa. | 4 |
 
-: {tbl-colwidths="[25,63,12]"}
+: {tbl-colwidths="[23,20,48,9]"}
 
 ### Trabajo 2: Resultados {#ta2-res}
 
@@ -77,15 +122,24 @@ Al menos dos subsecciones de Resultados con sus tablas o figuras (actividad 2.4)
 
 **Fecha límite:** martes 5 de enero, 22:00 h.
 
-| Criterio | Qué se espera | Peso |
-|---|---|---|
-| Jerarquía | Cada subsección empieza por el hallazgo principal y sigue el orden de los objetivos. | 25 % |
-| Tablas y figuras | El tipo de tabla o gráfico corresponde a la naturaleza del dato, sin duplicar información. | 25 % |
-| Leyendas | Se entienden solas: indican n, tipo de barra de error y significado de las letras. | 20 % |
-| Estadística | Media ± DE o IC, letras o valores p correctos y cifras significativas adecuadas. | 20 % |
-| Redacción | Directa, en pasado, y remite a cada tabla o figura en presente. | 10 % |
+| Criterio | Aspecto | Qué se espera | Puntos |
+|---|---|---|---|
+| **Jerarquía**<br>25 puntos | Hallazgo primero | Cada subsección empieza por el resultado principal, no por la prueba estadística. | 10 |
+|  | Orden | Sigue el orden de los objetivos y de las subsecciones de Métodos. | 8 |
+|  | Texto y tablas | El texto destaca tendencias y magnitudes; no repite la tabla. | 7 |
+| **Tablas y figuras**<br>25 puntos | Tipo adecuado | Corresponde al tipo de dato: puntos o cajas para categorías, gráfico x–y para variables continuas, tabla para valores exactos. | 10 |
+|  | Una idea por figura | Comunica un mensaje y no duplica datos entre tabla y figura. | 8 |
+|  | Legibilidad | Ejes con magnitud y unidad, letra legible y colores que se distinguen con daltonismo. | 7 |
+| **Leyendas**<br>20 puntos | n y barras | Indica n y si la barra es DE, EE o IC. | 8 |
+|  | Letras y prueba | Explica las letras, la prueba y el nivel de significancia. | 6 |
+|  | Autonomía | Se entiende sin leer el texto y define las siglas. | 6 |
+| **Estadística**<br>20 puntos | Dispersión y cifras | Media con DE o IC, con las cifras significativas correctas. | 7 |
+|  | Valor p y magnitud | Informa el valor p exacto y cuánto cambió la respuesta. | 7 |
+|  | Interpretación | No llama «aumento» a una diferencia no significativa ni «causa» a una correlación. | 6 |
+| **Redacción**<br>10 puntos | Tiempos verbales | Pasado para lo encontrado y presente para remitir a figuras y tablas. | 5 |
+|  | Concisión | Oraciones directas, sin frases de relleno. | 5 |
 
-: {tbl-colwidths="[25,63,12]"}
+: {tbl-colwidths="[23,20,48,9]"}
 
 ### Trabajo 2: Discusión {#ta2-dis}
 
@@ -93,15 +147,20 @@ Un párrafo de Discusión por resultado: hallazgo, explicación, comparación e 
 
 **Fecha límite:** martes 5 de enero, 22:00 h.
 
-| Criterio | Qué se espera | Peso |
-|---|---|---|
-| Estructura del párrafo | Cada párrafo inicia con el hallazgo en una oración temática. | 20 % |
-| Explicación | Mecanismo físico, químico o biológico apoyado en evidencia propia o citada. | 30 % |
-| Comparación | Contrasta con estudios previos y explica coincidencias y diferencias. | 25 % |
-| Implicaciones y limitaciones | Declara la relevancia práctica y las limitaciones del estudio. | 15 % |
-| Lenguaje prudente | La certeza de cada afirmación corresponde a la evidencia. | 10 % |
+| Criterio | Aspecto | Qué se espera | Puntos |
+|---|---|---|---|
+| **Estructura del párrafo**<br>20 puntos | Oración temática | Cada párrafo empieza con el hallazgo y su dato. | 10 |
+|  | Una idea por párrafo | Sigue hallazgo, explicación, comparación e implicancia, sin mezclar resultados. | 10 |
+| **Explicación**<br>30 puntos | Mecanismo | Explica por qué ocurrió, con una causa física, química o biológica. | 15 |
+|  | Evidencia | Sustenta el mecanismo con datos propios (micrografía, espectro, perfil) o con una cita. | 15 |
+| **Comparación**<br>25 puntos | Estudios previos | Compara cada resultado principal con al menos dos estudios. | 13 |
+|  | Diferencias | Explica por qué coincide o difiere: matriz, nivel, método o condiciones. | 12 |
+| **Implicaciones y limitaciones**<br>15 puntos | Relevancia | Dice para qué sirve el hallazgo y en qué condiciones. | 8 |
+|  | Limitaciones | Declara hasta dónde se pueden extender los resultados. | 7 |
+| **Lenguaje prudente**<br>10 puntos | Certeza | Usa «may», «suggest» o «likely» cuando el mecanismo no se demostró. | 5 |
+|  | Asociación y causa | No presenta como causa una correlación ni un PCA. | 5 |
 
-: {tbl-colwidths="[25,63,12]"}
+: {tbl-colwidths="[23,20,48,9]"}
 
 ### Trabajo 2: Introducción {#ta2-int}
 
@@ -109,15 +168,21 @@ Introducción del manuscrito con sus partes, la brecha, el objetivo y la hipóte
 
 **Fecha límite:** martes 5 de enero, 22:00 h.
 
-| Criterio | Qué se espera | Peso |
-|---|---|---|
-| Realidad problemática | Contexto amplio con datos y citas que justifican la importancia del tema. | 20 % |
-| Marco teórico y antecedentes | Avanza de lo general a lo específico y resume lo que encontraron los estudios previos. | 20 % |
-| Brecha | Vacío de conocimiento preciso y verificable, que se deriva de los antecedentes. | 20 % |
-| Objetivo e hipótesis | El objetivo responde a la brecha y la hipótesis puede rechazarse con los datos. | 25 % |
-| Citas y referencias | Citas pertinentes, actuales y equilibradas, en el estilo de la revista. | 15 % |
+| Criterio | Aspecto | Qué se espera | Puntos |
+|---|---|---|---|
+| **Realidad problemática**<br>20 puntos | Contexto con cifras | Presenta el problema general con datos y fuentes recientes. | 10 |
+|  | Del problema al estudio | Conecta el problema con su material o proceso. | 10 |
+| **Marco teórico y antecedentes**<br>20 puntos | De lo general a lo específico | Avanza con orden hacia el tema del estudio. | 10 |
+|  | Agrupa hallazgos | Resume lo que encontraron los estudios, no autor por autor. | 10 |
+| **Brecha**<br>20 puntos | Qué falta | Nombra con precisión qué no se sabe, en qué material o condición; no basta «hay pocos estudios». | 10 |
+|  | Movimiento | Usa la secuencia antecedentes, «however…» y vacío. | 5 |
+|  | Por qué importa | Explica qué se gana al resolverlo. | 5 |
+| **Objetivo e hipótesis**<br>25 puntos | Objetivo | Responde a la brecha con un verbo medible y nombra factores y respuestas. | 13 |
+|  | Hipótesis | Predice un resultado que los datos pueden rechazar. | 12 |
+| **Citas y referencias**<br>15 puntos | Selección | Pertinentes, mayormente de la última década y de distintos grupos. | 8 |
+|  | Forma | Bien escritas, al final de la idea y verificadas con su DOI. | 7 |
 
-: {tbl-colwidths="[25,63,12]"}
+: {tbl-colwidths="[23,20,48,9]"}
 
 ### Trabajo 2: Conclusiones {#ta2-con}
 
@@ -125,14 +190,18 @@ Conclusiones: objetivo, detalles resaltantes y aplicación práctica (actividad 
 
 **Fecha límite:** martes 5 de enero, 22:00 h.
 
-| Criterio | Qué se espera | Peso |
-|---|---|---|
-| Respuesta al objetivo | Responde directamente al objetivo y a la hipótesis. | 35 % |
-| Hallazgos resaltantes | Uno o dos detalles relevantes, sin repetir las cifras de Resultados. | 25 % |
-| Aplicación práctica | Indica para qué sirve el hallazgo y a quién beneficia. | 25 % |
-| Investigación futura | Señala una limitación o la investigación que falta. | 15 % |
+| Criterio | Aspecto | Qué se espera | Puntos |
+|---|---|---|---|
+| **Respuesta al objetivo**<br>35 puntos | Objetivo | Responde de forma directa al objetivo general y a los específicos. | 20 |
+|  | Hipótesis | Dice si la hipótesis se sostuvo. | 15 |
+| **Hallazgos resaltantes**<br>25 puntos | Selección | Destaca uno o dos hallazgos, no todos. | 15 |
+|  | Sin repetir | No copia cifras de Resultados ni lleva citas. | 10 |
+| **Aplicación práctica**<br>25 puntos | Utilidad | Indica para qué sirve y a quién beneficia. | 15 |
+|  | Condición | Señala el límite de uso, por ejemplo el nivel máximo de sustitución. | 10 |
+| **Investigación futura**<br>15 puntos | Limitación | Nombra una limitación real del estudio. | 7 |
+|  | Siguiente estudio | Propone el trabajo que la resuelve. | 8 |
 
-: {tbl-colwidths="[25,63,12]"}
+: {tbl-colwidths="[23,20,48,9]"}
 
 ### Trabajo 3: manuscrito revisado en inglés {#ta3}
 
@@ -140,14 +209,24 @@ Manuscrito completo con la Introducción y la Discusión reescritas, registro de
 
 **Fecha límite:** miércoles 6 de enero, 21:00 h.
 
-| Criterio | Qué se espera | Peso |
-|---|---|---|
-| Introducción y Discusión reescritas | Brecha y objetivo con movimientos retóricos; Discusión con hallazgo, explicación y comparación. | 30 % |
-| Corrección del inglés | Se corrigen los errores del registro personal: tiempos, artículos, preposiciones y falsos cognados. | 25 % |
-| Revisión con IA documentada | Tabla de cambios aceptados y rechazados, con la verificación de cada uno. | 25 % |
-| Declaración de uso de IA | Redactada según la política de la revista objetivo. | 20 % |
+| Criterio | Aspecto | Qué se espera | Puntos |
+|---|---|---|---|
+| **Introducción y Discusión reescritas**<br>30 puntos | Cierre de la Introducción | Contiene los tres movimientos: territorio, vacío y objetivo. | 10 |
+|  | Objetivo | Tiene un verbo medible. | 5 |
+|  | Párrafos de Discusión | Hallazgo, explicación, comparación e implicancia. | 10 |
+|  | Paráfrasis | Dos ideas ajenas con estructura propia y su cita. | 5 |
+| **Corrección del inglés**<br>25 puntos | Registro personal | Al menos cinco errores propios con corrección y regla, buscados en todo el texto. | 8 |
+|  | Tiempos y voz | Cada sección usa los que le corresponden. | 6 |
+|  | Concisión | Oraciones de 25 palabras o menos en lo posible, sin relleno ni nominalizaciones innecesarias. | 6 |
+|  | Errores frecuentes | Artículos, preposiciones, falsos cognados y calcos corregidos. | 5 |
+| **Revisión con IA documentada**<br>25 puntos | Contexto e indicación | Incluye la indicación usada, la guía de la revista y el artículo modelo. | 6 |
+|  | Decisiones | Tabla con al menos diez cambios aceptados o rechazados y su motivo. | 9 |
+|  | Verificación | Datos, unidades, citas, términos y grado de certeza quedaron intactos. | 10 |
+| **Declaración de uso de IA**<br>20 puntos | Herramienta y propósito | Dice qué herramienta usó y para qué. | 8 |
+|  | Responsabilidad | Declara la revisión humana; la IA no figura como autora. | 7 |
+|  | Ubicación | Está donde lo pide la política de la revista. | 5 |
 
-: {tbl-colwidths="[25,63,12]"}
+: {tbl-colwidths="[23,20,48,9]"}
 
 ### Trabajo 4: versión mejorada y presentación {#ta4}
 
@@ -155,14 +234,24 @@ Manuscrito con el plan de corrección aplicado, resumen gráfico, borrador de co
 
 **Fecha límite:** jueves 7 de enero, 21:00 h.
 
-| Criterio | Qué se espera | Peso |
-|---|---|---|
-| Plan de corrección aplicado | Atiende las observaciones de la ficha individual y del revisor par. | 30 % |
-| Resumen gráfico | Muestra el hallazgo central, es distinto de las figuras y cumple el formato de la revista. | 20 % |
-| Borrador de cover letter | Dirigida al editor, con aporte, ajuste al alcance y declaraciones. | 25 % |
-| Presentación de 5 minutos | Máximo 4 diapositivas: revista, brecha y aporte, cambios realizados y próximos pasos. | 25 % |
+| Criterio | Aspecto | Qué se espera | Puntos |
+|---|---|---|---|
+| **Plan de corrección aplicado**<br>30 puntos | Tres prioridades | Las prioridades de su ficha individual están resueltas y se indica la línea de cada cambio. | 15 |
+|  | Revisor par | Atiende los comentarios de su compañero o explica por qué no. | 8 |
+|  | Título, resumen y novedad | Título elegido, resumen con dos datos, highlights y declaración de novedad actualizados. | 7 |
+| **Resumen gráfico**<br>20 puntos | Hallazgo central | Un compañero lo explica en segundos y es distinto de las figuras del artículo. | 7 |
+|  | Composición | Tres paneles, flechas con un solo significado y texto legible en miniatura. | 7 |
+|  | Origen y formato | Incluye la foto del boceto, las medidas de la revista y la licencia o el crédito de los íconos. | 6 |
+| **Borrador de cover letter**<br>25 puntos | Datos exactos | Editor, revista y título correctos. | 5 |
+|  | Aporte | Enuncia el hallazgo con un dato. | 8 |
+|  | Pertinencia | Conecta con un tema o artículo reciente de la revista. | 7 |
+|  | Declaraciones | Originalidad, envío único y aprobación de los autores. | 5 |
+| **Presentación de 5 minutos**<br>25 puntos | Contenido | Revista, brecha y aporte, en 4 diapositivas como máximo. | 8 |
+|  | Antes y después | Muestra tres cambios hechos en el curso. | 7 |
+|  | Diseño | Pocas palabras, una imagen por diapositiva y letra de 18 puntos o más. | 5 |
+|  | Próximos pasos | Fecha de envío y revista alternativa. | 5 |
 
-: {tbl-colwidths="[25,63,12]"}
+: {tbl-colwidths="[23,20,48,9]"}
 
 ### Trabajo final {#final}
 
@@ -170,16 +259,55 @@ Manuscrito final editado según la guía de la revista, checklist de calidad, co
 
 **Fecha límite:** domingo 10 de enero, 20:00 h.
 
-| Criterio | Qué se espera | Peso |
-|---|---|---|
-| Avances y mejora del manuscrito | Entregó los trabajos 1 a 4 a tiempo y el manuscrito final muestra los cambios pedidos en la ficha individual. | 10 % |
-| Título, resumen y novedad | Título claro; resumen con los cinco movimientos y al menos dos datos; la novedad está sustentada con literatura. | 10 % |
-| Introducción | Contexto con cifras, antecedentes agrupados por hallazgo, brecha precisa, objetivo medible e hipótesis contrastable. | 10 % |
-| Materiales y métodos | Otro laboratorio podría repetir el estudio: materiales, equipos, condiciones, métodos citados, unidad experimental, repeticiones y estadística. | 15 % |
-| Resultados, tablas y figuras | Hallazgos en orden, con datos y estadística correcta; cada figura comunica una idea, tiene unidades, n, tipo de barra y leyenda completa. | 15 % |
-| Discusión y conclusiones | Explica el mecanismo con prudencia, compara con literatura reciente, declara limitaciones y responde al objetivo sin exagerar. | 15 % |
-| Inglés, estilo y normas de la revista | Texto claro y conciso, tiempos verbales correctos, citas completas y verificadas, formato de la guía y uso de IA declarado. | 10 % |
-| Documentos de envío | Cover letter dirigida al editor con aporte y pertinencia, checklist completo y respuesta a los revisores con evidencia y ubicación de cada cambio. | 10 % |
-| Exposición final | Presenta brecha, aporte y cambios en 5 minutos, con diapositivas claras, y responde las preguntas con evidencia. | 5 % |
+| Criterio | Aspecto | Qué se espera | Puntos |
+|---|---|---|---|
+| **Avances y mejora del manuscrito**<br>10 puntos | Entregas | Los trabajos 1 a 4 llegaron completos y a tiempo. | 3 |
+|  | Plan de corrección | Las tres prioridades de la ficha individual están resueltas en el manuscrito. | 4 |
+|  | Mejora medible | El puntaje en los diez criterios del diagnóstico sube entre el borrador y la versión final. | 3 |
+| **Título, resumen y novedad**<br>10 puntos | Título | De 10 a 14 palabras, términos clave al inicio, sin siglas ni exageración; conclusivo si el hallazgo es claro. | 2 |
+|  | Resumen | Contexto, objetivo, métodos, resultados e importancia; se entiende sin leer el artículo. | 2 |
+|  | Datos en el resumen | Al menos dos resultados con número, unidad y comparación con el control. | 2 |
+|  | Highlights y palabras clave | De 3 a 5 highlights dentro del límite; palabras clave que no repiten el título e incluyen un sinónimo. | 2 |
+|  | Novedad | Qué se sabía, qué faltaba y qué aporta, con la búsqueda registrada en Scopus o Web of Science. | 2 |
+| **Introducción**<br>10 puntos | Contexto | Problema con cifras y fuentes recientes. | 2 |
+|  | Antecedentes | Agrupados por hallazgo, de lo general a lo específico. | 2 |
+|  | Brecha | Precisa: qué falta, en qué material o condición y por qué importa. | 2 |
+|  | Objetivo | Responde a la brecha con un verbo medible. | 2 |
+|  | Hipótesis | Los datos pueden rechazarla. | 1 |
+|  | Citas | Pertinentes, actuales y al final de la idea. | 1 |
+| **Materiales y métodos**<br>15 puntos | Materiales | Nombre científico, variedad, procedencia, proveedor, ciudad, país y pureza. | 2 |
+|  | Elaboración | Pasos en orden con cantidades, condiciones, tiempos, equipos y punto final. | 3 |
+|  | Métodos de análisis | Método original citado, cambios declarados y momento de la medición. | 2 |
+|  | Diseño experimental | Factores, niveles, control, unidad experimental, repeticiones verdaderas, bloques y orden aleatorio. | 4 |
+|  | Estadística | Supuestos, prueba y comparación posterior adecuadas al tipo de dato, nivel de significancia, programa y versión. | 3 |
+|  | Ética | Comité, código y consentimiento si hubo participantes. Si no corresponde, se da por logrado. | 1 |
+| **Resultados, tablas y figuras**<br>15 puntos | Orden | Cada subsección responde a un objetivo y empieza por el hallazgo. | 2 |
+|  | Reporte de datos | Media con DE o IC, valor p exacto, magnitud del cambio y cifras significativas correctas. | 3 |
+|  | Análisis correcto | El n cuenta unidades independientes; no interpreta diferencias no significativas; correlación, regresión y PCA se usan con sus condiciones. | 3 |
+|  | Tipo de tabla o gráfico | Corresponde a la naturaleza del dato, muestra los puntos si n es pequeño y respeta la escala del eje. | 3 |
+|  | Diseño de la figura | Una idea por figura, ejes con unidades, colores accesibles y texto legible; no duplica tablas. | 2 |
+|  | Leyendas | Se entienden solas: n, tipo de barra, letras, prueba y siglas. | 2 |
+| **Discusión y conclusiones**<br>15 puntos | Párrafo completo | Hallazgo, explicación, comparación e implicancia. | 3 |
+|  | Mecanismo | Explica la causa física, química o biológica con evidencia propia o citada. | 4 |
+|  | Comparación | Al menos dos estudios por resultado principal; explica coincidencias y diferencias. | 3 |
+|  | Prudencia | La certeza corresponde a la evidencia; no convierte asociación en causa. | 2 |
+|  | Limitaciones | Declara hasta dónde se pueden extender los resultados. | 1 |
+|  | Conclusiones | Responden al objetivo, sin citas ni cifras repetidas, con aplicación y estudio futuro. | 2 |
+| **Inglés, estilo y normas de la revista**<br>10 puntos | Claridad | Una idea por oración, sin relleno ni nominalizaciones innecesarias. | 2 |
+|  | Cohesión | Oración temática, conectores que corresponden y un solo término por concepto. | 2 |
+|  | Gramática | Tiempos y voz por sección, artículos, preposiciones y falsos cognados. | 2 |
+|  | Originalidad | Paráfrasis con estructura propia y cita; sin plagio ni autoplagio. | 1 |
+|  | Referencias | Existen, están completas, con DOI y en el estilo de la revista. | 1 |
+|  | Guía de la revista | Extensión, formato, líneas numeradas y una sola variante del inglés. | 1 |
+|  | Uso de IA | Declara herramienta, propósito y verificación. | 1 |
+| **Documentos de envío**<br>10 puntos | Cover letter | Una página, dirigida al editor, con aporte y dato, pertinencia y declaraciones. | 3 |
+|  | Declaraciones | CRediT, financiamiento con código, conflictos de interés, disponibilidad de datos y ética. | 2 |
+|  | Checklist | Completo y coherente con el manuscrito. | 1 |
+|  | Respuesta a revisores | Cada comentario copiado y respondido con página y línea; al menos una discrepancia con evidencia. | 3 |
+|  | Resumen gráfico | Hallazgo central, legible en miniatura y con las medidas de la revista. | 1 |
+| **Exposición final**<br>5 puntos | Brecha y aporte | Dice su mensaje en el primer minuto y justifica la revista. | 2 |
+|  | Cambios | Muestra un antes y un después. | 1 |
+|  | Tiempo y diapositivas | 5 minutos y 4 diapositivas como máximo, claras. | 1 |
+|  | Preguntas | Responde con evidencia o dice cómo lo averiguaría. | 1 |
 
-: {tbl-colwidths="[25,63,12]"}
+: {tbl-colwidths="[23,20,48,9]"}

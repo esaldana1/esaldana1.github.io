@@ -24,7 +24,71 @@ Por ejemplo, con 85 en el trabajo y 70 en los cuestionarios, la nota es (80 × 8
 
 ## Rúbrica del trabajo
 
-Cada criterio se califica en uno de cuatro niveles. Puntaje = puntos del criterio × nivel alcanzado.
+Son 100 puntos en nueve criterios, abiertos en 48 aspectos que recorren lo que se trabaja en las cinco sesiones. Cada aspecto recibe un nivel, y su puntaje es puntos × nivel.
+
+| Nivel | Valor | Cuándo se asigna |
+|---|---|---|
+| Logrado | 100 % | Cumple todo lo que pide el aspecto |
+| En proceso | 60 % | Cumple la mayor parte; falta un elemento o hay un error puntual |
+| Inicial | 30 % | Está mencionado, pero incompleto o con errores que obligan a rehacerlo |
+| No presentado | 0 % | No está |
+
+: {tbl-colwidths="[20,12,68]"}
+
+| Criterio | Aspecto | Qué se espera | Puntos |
+|---|---|---|---|
+| **Avances y mejora del manuscrito**<br>10 puntos | Entregas | Los trabajos 1 a 4 llegaron completos y a tiempo. | 3 |
+|  | Plan de corrección | Las tres prioridades de la ficha individual están resueltas en el manuscrito. | 4 |
+|  | Mejora medible | El puntaje en los diez criterios del diagnóstico sube entre el borrador y la versión final. | 3 |
+| **Título, resumen y novedad**<br>10 puntos | Título | De 10 a 14 palabras, términos clave al inicio, sin siglas ni exageración; conclusivo si el hallazgo es claro. | 2 |
+|  | Resumen | Contexto, objetivo, métodos, resultados e importancia; se entiende sin leer el artículo. | 2 |
+|  | Datos en el resumen | Al menos dos resultados con número, unidad y comparación con el control. | 2 |
+|  | Highlights y palabras clave | De 3 a 5 highlights dentro del límite; palabras clave que no repiten el título e incluyen un sinónimo. | 2 |
+|  | Novedad | Qué se sabía, qué faltaba y qué aporta, con la búsqueda registrada en Scopus o Web of Science. | 2 |
+| **Introducción**<br>10 puntos | Contexto | Problema con cifras y fuentes recientes. | 2 |
+|  | Antecedentes | Agrupados por hallazgo, de lo general a lo específico. | 2 |
+|  | Brecha | Precisa: qué falta, en qué material o condición y por qué importa. | 2 |
+|  | Objetivo | Responde a la brecha con un verbo medible. | 2 |
+|  | Hipótesis | Los datos pueden rechazarla. | 1 |
+|  | Citas | Pertinentes, actuales y al final de la idea. | 1 |
+| **Materiales y métodos**<br>15 puntos | Materiales | Nombre científico, variedad, procedencia, proveedor, ciudad, país y pureza. | 2 |
+|  | Elaboración | Pasos en orden con cantidades, condiciones, tiempos, equipos y punto final. | 3 |
+|  | Métodos de análisis | Método original citado, cambios declarados y momento de la medición. | 2 |
+|  | Diseño experimental | Factores, niveles, control, unidad experimental, repeticiones verdaderas, bloques y orden aleatorio. | 4 |
+|  | Estadística | Supuestos, prueba y comparación posterior adecuadas al tipo de dato, nivel de significancia, programa y versión. | 3 |
+|  | Ética | Comité, código y consentimiento si hubo participantes. Si no corresponde, se da por logrado. | 1 |
+| **Resultados, tablas y figuras**<br>15 puntos | Orden | Cada subsección responde a un objetivo y empieza por el hallazgo. | 2 |
+|  | Reporte de datos | Media con DE o IC, valor p exacto, magnitud del cambio y cifras significativas correctas. | 3 |
+|  | Análisis correcto | El n cuenta unidades independientes; no interpreta diferencias no significativas; correlación, regresión y PCA se usan con sus condiciones. | 3 |
+|  | Tipo de tabla o gráfico | Corresponde a la naturaleza del dato, muestra los puntos si n es pequeño y respeta la escala del eje. | 3 |
+|  | Diseño de la figura | Una idea por figura, ejes con unidades, colores accesibles y texto legible; no duplica tablas. | 2 |
+|  | Leyendas | Se entienden solas: n, tipo de barra, letras, prueba y siglas. | 2 |
+| **Discusión y conclusiones**<br>15 puntos | Párrafo completo | Hallazgo, explicación, comparación e implicancia. | 3 |
+|  | Mecanismo | Explica la causa física, química o biológica con evidencia propia o citada. | 4 |
+|  | Comparación | Al menos dos estudios por resultado principal; explica coincidencias y diferencias. | 3 |
+|  | Prudencia | La certeza corresponde a la evidencia; no convierte asociación en causa. | 2 |
+|  | Limitaciones | Declara hasta dónde se pueden extender los resultados. | 1 |
+|  | Conclusiones | Responden al objetivo, sin citas ni cifras repetidas, con aplicación y estudio futuro. | 2 |
+| **Inglés, estilo y normas de la revista**<br>10 puntos | Claridad | Una idea por oración, sin relleno ni nominalizaciones innecesarias. | 2 |
+|  | Cohesión | Oración temática, conectores que corresponden y un solo término por concepto. | 2 |
+|  | Gramática | Tiempos y voz por sección, artículos, preposiciones y falsos cognados. | 2 |
+|  | Originalidad | Paráfrasis con estructura propia y cita; sin plagio ni autoplagio. | 1 |
+|  | Referencias | Existen, están completas, con DOI y en el estilo de la revista. | 1 |
+|  | Guía de la revista | Extensión, formato, líneas numeradas y una sola variante del inglés. | 1 |
+|  | Uso de IA | Declara herramienta, propósito y verificación. | 1 |
+| **Documentos de envío**<br>10 puntos | Cover letter | Una página, dirigida al editor, con aporte y dato, pertinencia y declaraciones. | 3 |
+|  | Declaraciones | CRediT, financiamiento con código, conflictos de interés, disponibilidad de datos y ética. | 2 |
+|  | Checklist | Completo y coherente con el manuscrito. | 1 |
+|  | Respuesta a revisores | Cada comentario copiado y respondido con página y línea; al menos una discrepancia con evidencia. | 3 |
+|  | Resumen gráfico | Hallazgo central, legible en miniatura y con las medidas de la revista. | 1 |
+| **Exposición final**<br>5 puntos | Brecha y aporte | Dice su mensaje en el primer minuto y justifica la revista. | 2 |
+|  | Cambios | Muestra un antes y un después. | 1 |
+|  | Tiempo y diapositivas | 5 minutos y 4 diapositivas como máximo, claras. | 1 |
+|  | Preguntas | Responde con evidencia o dice cómo lo averiguaría. | 1 |
+
+: {tbl-colwidths="[23,20,48,9]"}
+
+## Cómo se ve cada nivel, por criterio
 
 | Criterio | Logrado, 100 % | En proceso, 60 % | Inicial, 30 % |
 |---|---|---|---|
@@ -39,8 +103,6 @@ Cada criterio se califica en uno de cuatro niveles. Puntaje = puntos del criteri
 | **Exposición final**<br>5 puntos | Presenta brecha, aporte y cambios en 5 minutos, con diapositivas claras, y responde las preguntas con evidencia. | Mensaje poco claro o se excede en el tiempo. | No comunica el aporte del estudio. |
 
 : {tbl-colwidths="[19,31,27,23]"}
-
-No presentado: 0 %.
 
 ## Qué se entrega
 
