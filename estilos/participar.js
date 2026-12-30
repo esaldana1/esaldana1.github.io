@@ -26,7 +26,7 @@
     raiz.replaceChildren(el('div', { className: 'p-tarjeta' }, el('h2', {}, 'Vista del docente'), el('p', {}, 'Abra una sesión para ver sus preguntas como las verá el participante. No se guarda nada.'),
       el('p', { className: 'p-sesiones' }, ...[1, 2, 3, 4, 5].map(n => el('button', { type: 'button', className: 'p-boton', on: { click: async ev => { ensayo = 'S' + n; const t = ev.target; t.disabled = true;
         try { abrir(await pedir('marcar', { sesion: ensayo, codigo: '' }), ''); } catch (e) { t.disabled = false; raiz.append(nota('mal', e.message)); } } } }, 'Sesión ' + n))),
-      el('p', {}, el('a', { href: yo.hoja, target: '_blank', rel: 'noopener' }, 'Hoja de control'), ' y ', el('a', { href: yo.carpeta, target: '_blank', rel: 'noopener' }, 'carpeta de entregas'), ', en su Google Drive.')));
+      el('p', {}, el('a', { href: yo.hoja, target: '_blank', rel: 'noopener' }, 'Hoja de control'), ' y ', el('a', { href: yo.carpeta, target: '_blank', rel: 'noopener' }, 'carpeta de entregas'), ', en su Google Drive. Para calificar: ', el('a', { href: 'revisar.html' }, 'Revisar trabajos'), '.')));
   }
 
   async function asistencia() {
@@ -102,20 +102,32 @@
       campo('Tema de tesis', tema), campo('¿Tiene un borrador del manuscrito?', borrador), campo('Revista de interés', revista, 'Opcional.'), boton, aviso));
   }
 
+  // ----- Rúbrica que ve el participante al elegir su trabajo -----
+  const num = v => String(Math.round(v * 10) / 10).replace('.', ',');
+  function rubrica(t) {
+    const total = t.rubrica.reduce((a, c) => a + c.peso, 0), diag = t.id === 'DIAG';
+    return el('section', { className: 'p-tarjeta p-rubrica' }, el('h2', {}, 'Así se evaluará este trabajo'), el('p', {}, t.descripcion),
+      el('p', { className: 'p-ayuda' }, diag ? 'No suma nota: es su punto de partida.' : `Son ${total} puntos. Cada aspecto se valora como ` + t.escala.map(n => `${n.nombre.toLowerCase()} (${num(n.valor)} %)`).join(', ') + '.'),
+      ...(diag ? [el('dl', {}, ...t.rubrica.flatMap(c => [el('dt', {}, c.criterio), el('dd', {}, c.espera)]))] : t.rubrica.map(c => el('div', { className: 'p-criterio' }, el('h3', {}, c.criterio, el('span', {}, `${c.peso} puntos`)),
+        el('dl', {}, ...c.aspectos.flatMap(a => [el('dt', {}, a.nombre, el('span', {}, String(a.puntos))), el('dd', {}, a.espera)]))))));
+  }
+
   // ----- Trabajos -----
   function trabajos() {
     const T = JSON.parse(document.getElementById('datos-trabajos').textContent), MAX = 20;
     const sel = el('select', {}, el('option', { value: '' }, 'Seleccione el trabajo'), ...T.map(t => el('option', { value: t.id }, t.titulo))), info = el('p', { className: 'p-ayuda' });
     const archivo = el('input', { type: 'file' }), texto = el('textarea', { maxLength: 600, rows: 2 }), boton = el('button', { type: 'submit', className: 'p-boton' }, 'Entregar trabajo'), aviso = el('div');
-    const actual = () => T.find(t => t.id === sel.value);
-    sel.addEventListener('change', () => { const t = actual(); if (!t) { info.textContent = ''; return; } info.textContent = `Hasta el ${t.cuando}. Formatos: ${t.formatos.join(', ')}. Máximo ${MAX} MB.` + (Date.now() > new Date(t.limite).getTime() ? ' El plazo venció: se registrará como fuera de plazo.' : ''); archivo.accept = t.formatos.map(f => '.' + f).join(','); });
+    const actual = () => T.find(t => t.id === sel.value), debajo = el('div'), leida = el('input', { type: 'checkbox' }), conforme = el('label', { className: 'p-conforme', hidden: true }, leida, el('span', {}, 'Revisé mi trabajo con la rúbrica.'));
+    sel.addEventListener('change', () => { const t = actual(); leida.checked = false; conforme.hidden = !t; debajo.replaceChildren(...(t ? [rubrica(t)] : [])); if (!t) { info.textContent = ''; return; } info.textContent = `Hasta el ${t.cuando}. Formatos: ${t.formatos.join(', ')}. Máximo ${MAX} MB.` + (Date.now() > new Date(t.limite).getTime() ? ' El plazo venció: se registrará como fuera de plazo.' : ''); archivo.accept = t.formatos.map(f => '.' + f).join(','); });
     raiz.replaceChildren(el('form', { className: 'p-tarjeta', noValidate: true, on: { submit: enviarCon(boton, 'Subiendo, no cierre la página…', aviso, async () => {
-      const t = actual(), f = archivo.files[0]; if (!t) throw new Error('Seleccione el trabajo.'); if (!f) throw new Error('Elija el archivo.');
+      const t = actual(), f = archivo.files[0]; if (!t) throw new Error('Seleccione el trabajo.'); if (!f) throw new Error('Elija el archivo.'); if (!leida.checked) throw new Error('Revise la rúbrica, abajo, y marque la casilla antes de entregar.');
       if (!t.formatos.includes(f.name.split('.').pop().toLowerCase())) throw new Error('Formato no admitido. Use: ' + t.formatos.join(', ') + '.'); if (f.size > MAX * 1048576) throw new Error(`El archivo supera ${MAX} MB. Reduzca las imágenes.`);
       const datos = await new Promise((ok, no) => { const l = new FileReader(); l.onload = () => ok(l.result.split(',')[1]); l.onerror = () => no(new Error('No se pudo leer el archivo.')); l.readAsDataURL(f); });
-      const r = await pedir('subirTrabajo', { trabajo: t.id, comentario: texto.value, nombreArchivo: f.name, mime: f.type, datos }); archivo.value = '';
+      const r = await pedir('subirTrabajo', { trabajo: t.id, comentario: texto.value, nombreArchivo: f.name, mime: f.type, datos }); archivo.value = ''; leida.checked = false;
       aviso.replaceChildren(nota('bien', b('Trabajo recibido. '), `${t.titulo}, versión ${r.version}, ${r.estado.toLowerCase()}, ${r.hora} h.`)); }) } },
-      campo('Trabajo', sel), info, campo('Archivo', archivo), campo('Comentario para el docente', texto, 'Opcional.'), boton, aviso));
+      campo('Trabajo', sel), info, campo('Archivo', archivo), campo('Comentario para el docente', texto, 'Opcional.'), conforme, boton, aviso), debajo);
+    if (yo.pase) raiz.prepend(nota('', 'Vista del docente: puede probar la carga. Queda como «Ensayo del docente» y no cuenta como entrega. ', el('a', { href: 'revisar.html' }, 'Revisar trabajos')));
+    const pedido = T.find(t => '#' + t.id.toLowerCase() === location.hash); if (pedido) { sel.value = pedido.id; sel.dispatchEvent(new Event('change')); }
   }
 
   // ----- Valoración de la sesión de hoy -----
@@ -133,5 +145,72 @@
       campo('¿Qué aplicará a su manuscrito?', aplicara), campo('Dudas o comentarios', dudas, 'Opcional.'), campo('Código de la sesión', codigo), boton, aviso));
   }
 
-  ({ asistencia, ficha, trabajos, valoracion })[raiz.dataset.participar]();
+  // ----- Revisión del docente con la rúbrica -----
+  async function revisar() {
+    if (!yo.pase) { raiz.replaceChildren(el('div', { className: 'p-tarjeta p-cerrado' }, el('h2', {}, 'Página del docente'), el('p', {}, 'Sus trabajos se entregan en ', el('a', { href: 'trabajos.html' }, 'Cargar trabajos'), '.'))); return; }
+    const T = JSON.parse(document.getElementById('datos-trabajos').textContent);
+    let D, cambios = false; addEventListener('beforeunload', e => { if (cambios) e.preventDefault(); });
+    const cargar = async () => { raiz.replaceChildren(el('p', { className: 'p-espera' }, 'Cargando las entregas…')); try { D = await pedir('entregas'); return true; } catch (e) { raiz.replaceChildren(nota('mal', e.message), el('p', {}, el('button', { type: 'button', className: 'p-boton', on: { click: inicio } }, 'Intentar de nuevo'))); return false; } };
+    let elegido = guardado.leer('revisar') || (T.find(t => new Date(t.limite).getTime() > Date.now()) || T[T.length - 1]).id;
+    const de = (c, t) => D.entregas.filter(e => e.codigo === c && e.trabajo === t).sort((a, b) => b.version - a.version);
+    const rev = (c, t) => D.revisiones.find(r => r.codigo === c && r.trabajo === t);
+    // Se califica la última versión recibida dentro del plazo; si no hay, la última.
+    const valida = L => L.find(e => e.estado === 'A tiempo') || L[0];
+    const gente = t => { const L = D.participantes.slice(); if (de('ENSAYO', t).length) L.push({ codigo: 'ENSAYO', nombre: 'Ensayo del docente', tema: '', revista: '' }); return L; };
+    async function inicio() { if (await cargar()) lista(); }
+
+    function lista() {
+      const t = T.find(x => x.id === elegido), P = gente(t.id), con = P.filter(p => de(p.codigo, t.id).length).length, listas = P.filter(p => (rev(p.codigo, t.id) || {}).estado === 'Terminada').length;
+      const sel = el('select', { on: { change: () => { elegido = sel.value; guardado.poner('revisar', elegido); lista(); } } }, ...T.map(x => el('option', { value: x.id, selected: x.id === elegido }, x.titulo)));
+      raiz.replaceChildren(el('div', { className: 'p-tarjeta' }, campo('Trabajo', sel), el('p', { className: 'p-ayuda' }, `Vence el ${t.cuando}. Recibidos: ${con} de ${P.length}. Revisados: ${listas}.`),
+          el('p', { className: 'p-ayuda' }, 'También en su Google Drive: ', el('a', { href: D.hoja, target: '_blank', rel: 'noopener' }, 'hoja de notas'), ' y ', el('a', { href: D.carpeta, target: '_blank', rel: 'noopener' }, 'carpeta de archivos'), '.')),
+        el('div', { className: 'p-tabla' }, el('table', {}, el('thead', {}, el('tr', {}, ...['Participante', 'Entrega', 'Revisión', ''].map(h => el('th', {}, h)))),
+          el('tbody', {}, ...P.map(p => { const L = de(p.codigo, t.id), e = valida(L), r = rev(p.codigo, t.id);
+            return el('tr', {}, el('td', {}, p.nombre), el('td', {}, e ? el('span', { className: e.estado === 'A tiempo' ? 'p-si' : 'p-tarde' }, e.estado) : el('span', { className: 'p-falta' }, 'Sin entregar'), e ? ` ${e.fecha}, versión ${e.version}` : ''),
+              el('td', {}, r ? `${num(Number(r.puntaje) || 0)} de ${r.de}` + (r.estado === 'Terminada' ? '' : ', en curso') : 'Pendiente'),
+              el('td', {}, el('button', { type: 'button', className: 'p-boton p-chico', on: { click: () => abrirUno(p, t) } }, r ? 'Abrir' : 'Revisar'))); })))));
+    }
+
+    async function abrirUno(p, t) {
+      raiz.replaceChildren(el('p', { className: 'p-espera' }, `Abriendo el trabajo de ${p.nombre}…`));
+      let R; try { R = await pedir('abrirRevision', { trabajo: t.id, codigo: p.codigo }); } catch (e) { lista(); raiz.prepend(nota('mal', e.message)); return; }
+      const L = de(p.codigo, t.id), P = gente(t.id), i = P.findIndex(x => x.codigo === p.codigo), asp = t.rubrica.flatMap(c => c.aspectos.map(a => ({ c, a }))), est = asp.map((x, k) => ({ nivel: R.aspectos[k].nivel, observacion: R.aspectos[k].observacion }));
+      let actual = valida(L);
+      const valor = Object.fromEntries(t.escala.map(n => [n.nombre, n.valor / 100])), maximo = asp.reduce((s, x) => s + x.a.puntos, 0);
+      const pts = k => est[k].nivel ? asp[k].a.puntos * valor[est[k].nivel] : 0, total = el('strong'), falta = el('span'), sub = new Map();
+      const sumar = () => { total.textContent = `${num(asp.reduce((s, x, k) => s + pts(k), 0))} de ${maximo}`; const n = est.filter(x => !x.nivel).length; falta.textContent = n ? `Faltan ${n} aspectos` : 'Rúbrica completa';
+        t.rubrica.forEach(c => { sub.get(c).textContent = `${num(asp.reduce((s, x, k) => s + (x.c === c ? pts(k) : 0), 0))} de ${c.peso}`; }); };
+      const visor = el('div', { className: 'p-visor' }), enlaces = el('p', { className: 'p-versiones' });
+      const ver = e => { actual = e; const id = (String(e.enlace).match(/\/d\/([\w-]+)/) || [])[1], zip = /\.zip$/i.test(e.archivo);
+        visor.replaceChildren(id && !zip ? el('iframe', { src: `https://drive.google.com/file/d/${id}/preview`, title: 'Archivo del participante', allow: 'autoplay' }) : nota('', 'Este archivo no se puede ver aquí. Ábralo en Drive.'));
+        enlaces.replaceChildren(...L.flatMap(x => [el('button', { type: 'button', className: 'p-enlace' + (x === e ? ' activa' : ''), on: { click: () => ver(x) } }, `Versión ${x.version}, ${x.estado.toLowerCase()}`)]), el('a', { href: e.enlace, target: '_blank', rel: 'noopener' }, 'Abrir en Drive')); };
+      const marcas = asp.map((x, k) => { const g = 'a' + k, obs = el('textarea', { rows: 2, maxLength: 600, value: est[k].observacion, 'aria-label': 'Observación: ' + x.a.nombre, placeholder: 'Observación, con la línea del texto', hidden: !est[k].observacion, on: { input: () => { est[k].observacion = obs.value; cambios = true; } } });
+        const radios = t.escala.map(n => el('label', { className: 'p-nivel' }, el('input', { type: 'radio', name: g, value: n.nombre, checked: est[k].nivel === n.nombre, on: { change: () => { est[k].nivel = n.nombre; cambios = true; sumar(); } } }), el('span', {}, n.nombre)));
+        const boton = el('button', { type: 'button', className: 'p-enlace', on: { click: () => { obs.hidden = !obs.hidden; if (!obs.hidden) obs.focus(); } } }, 'Observación');
+        return { radios, nodo: el('div', { className: 'p-aspecto' }, el('p', {}, b(x.a.nombre), ` (${x.a.puntos}). `, x.a.nombre === x.c.criterio && t.id === 'DIAG' ? x.c.espera : x.a.espera), el('div', { className: 'p-niveles', role: 'radiogroup', 'aria-label': x.a.nombre }, ...radios, boton), obs) }; });
+      const bloques = t.rubrica.map(c => { sub.set(c, el('span')); const ks = asp.map((x, k) => x.c === c ? k : -1).filter(k => k >= 0);
+        return el('section', { className: 'p-criterio' }, t.id === 'DIAG' ? el('span', { hidden: true }, sub.get(c)) : el('h3', {}, c.criterio, sub.get(c)),
+          t.id === 'DIAG' || ks.length < 2 ? null : el('button', { type: 'button', className: 'p-enlace', on: { click: () => { ks.forEach(k => { est[k].nivel = t.escala[0].nombre; marcas[k].radios[0].firstChild.checked = true; }); cambios = true; sumar(); } } }, 'Marcar todo como logrado'), ...ks.map(k => marcas[k].nodo)); });
+      const general = el('textarea', { rows: 4, maxLength: 2000, value: R.comentario, on: { input: () => { cambios = true; } } }), aviso = el('div');
+      const guardar = async terminar => { const r = await pedir('guardarRevision', { trabajo: t.id, codigo: p.codigo, version: actual ? actual.version : '', aspectos: est, comentario: general.value, terminar }); cambios = false;
+        const v = rev(p.codigo, t.id), n = { codigo: p.codigo, trabajo: t.id, puntaje: r.puntaje, de: r.de, estado: r.estado }; if (v) Object.assign(v, n); else D.revisiones.push(n);
+        aviso.replaceChildren(nota('bien', b(terminar ? 'Revisión terminada. ' : 'Avance guardado. '), `${num(r.puntaje)} de ${r.de}, ${r.hora} h.`)); };
+      const b1 = el('button', { type: 'button', className: 'p-boton claro' }, 'Guardar avance'), b2 = el('button', { type: 'button', className: 'p-boton' }, 'Terminar revisión');
+      b1.addEventListener('click', enviarCon(b1, 'Guardando…', aviso, () => guardar(false))); b2.addEventListener('click', enviarCon(b2, 'Guardando…', aviso, () => guardar(true)));
+      const texto = () => [`${t.titulo}. ${p.nombre}`, `Puntaje: ${total.textContent}`, '', ...asp.map((x, k) => est[k].nivel ? `- ${x.c.criterio === x.a.nombre ? '' : x.c.criterio + ', '}${x.a.nombre}: ${est[k].nivel}${est[k].observacion ? '. ' + est[k].observacion : ''}` : null).filter(Boolean), '', general.value].join('\n').trim();
+      const b3 = el('button', { type: 'button', className: 'p-enlace', on: { click: async () => { try { await navigator.clipboard.writeText(texto()); aviso.replaceChildren(nota('bien', 'Copiado. Puede pegarlo en un correo.')); } catch (e) { aviso.replaceChildren(nota('mal', 'El navegador no permitió copiar.')); } } } }, 'Copiar para enviarlo por correo');
+      const irA = f => () => { if (cambios && !confirm('Hay cambios sin guardar. ¿Salir de todos modos?')) return; cambios = false; f(); };
+      if (L.length) ver(actual); else { visor.append(nota('', 'Este participante no ha entregado el trabajo. Puede marcar la rúbrica de todos modos.')); }
+      const sig = P[i + 1];
+      raiz.replaceChildren(el('p', { className: 'p-volver' }, el('button', { type: 'button', className: 'p-enlace', on: { click: irA(lista) } }, 'Volver a la lista'), sig ? el('button', { type: 'button', className: 'p-enlace', on: { click: irA(() => abrirUno(sig, t)) } }, 'Siguiente: ' + sig.nombre) : null),
+        el('h2', { className: 'p-quien' }, p.nombre), el('p', { className: 'p-ayuda' }, t.titulo + '.' + (p.revista ? ` Revista de interés: ${p.revista}.` : '') + (p.tema ? ` Tema: ${p.tema}.` : '')),
+        actual && actual.comentario ? nota('', b('Comentario del participante: '), actual.comentario) : null,
+        el('div', { className: 'p-revision' }, el('div', { className: 'p-izq' }, enlaces, visor),
+          el('div', { className: 'p-der' }, el('div', { className: 'p-total' }, total, falta), ...bloques, campo('Comentario general', general), el('div', { className: 'p-acciones' }, b1, b2, b3), aviso)));
+      sumar(); raiz.scrollIntoView({ block: 'start' });
+    }
+    inicio();
+  }
+
+  ({ asistencia, ficha, trabajos, valoracion, revisar })[raiz.dataset.participar]();
 })();
