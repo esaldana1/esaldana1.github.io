@@ -37,18 +37,22 @@ Doctorandos en Ingeniería Agroindustrial, Universidad Nacional del Santa
 
 ## Sesiones
 
-| Sesión | Fecha | Preguntas | Archivos |
-|---|---|---|---|
-| [1. Estructura, método científico y revista objetivo](sesiones/sesion-1.qmd) | lunes 4 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-1) |
-| [2. Redacción de cada sección del manuscrito](sesiones/sesion-2.qmd) | martes 5 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-2) |
-| [3. Redacción en inglés y revisión con herramientas](sesiones/sesion-3.qmd) | miércoles 6 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-3) |
-| [4. Revisión técnica, datos, figuras y retroalimentación](sesiones/sesion-4.qmd) | jueves 7 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-4) |
-| [5. Simulación de envío y trabajos finales](sesiones/sesion-5.qmd) | viernes 8 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-5) |
+| Sesión | Fecha | Preguntas | Archivos | Si no puede asistir |
+|---|---|---|---|---|
+| [1. Estructura, método científico y revista objetivo](sesiones/sesion-1.qmd) | lunes 4 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-1) | [Por Meet]{data-meet="S1"} |
+| [2. Redacción de cada sección del manuscrito](sesiones/sesion-2.qmd) | martes 5 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-2) | [Por Meet]{data-meet="S2"} |
+| [3. Redacción en inglés y revisión con herramientas](sesiones/sesion-3.qmd) | miércoles 6 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-3) | [Por Meet]{data-meet="S3"} |
+| [4. Revisión técnica, datos, figuras y retroalimentación](sesiones/sesion-4.qmd) | jueves 7 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-4) | [Por Meet]{data-meet="S4"} |
+| [5. Simulación de envío y trabajos finales](sesiones/sesion-5.qmd) | viernes 8 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-5) | [Por Meet]{data-meet="S5"} |
 
-: {tbl-colwidths="[52,22,13,13]"}
+: {tbl-colwidths="[40,17,13,13,17]"}
+
+Las clases son presenciales. El enlace de Meet es un apoyo para los inscritos que no puedan llegar.
 
 **Para ingresar escriba su correo institucional.** El curso es para los becarios de la segunda promoción del doctorado. Cada sesión tiene su lección completa para leer antes o después de clase. Revise también el [sílabo](silabo.qmd), el [programa](programa.qmd) y el [calendario de entregas](calendario.qmd).
 
 ```{=html}
+<div data-participar="portada" hidden></div>
 <script src="../../estilos/proximo.js"></script>
+<script src="../../estilos/participar.js"></script>
 ```
