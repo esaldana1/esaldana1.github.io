@@ -16,6 +16,11 @@ Organizar la tesis en artículos, justificar el diseño experimental del primero
 [Registrar asistencia](../asistencia.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-1){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
 :::
 
+```{=html}
+<div id="videos" data-participar="sesion" data-sesion="S1"></div>
+<script src="../../../estilos/participar.js"></script>
+```
+
 ## Antes de venir
 
 Complete [su ficha](../inscripcion.qmd) y suba el borrador de su manuscrito, completo o en desarrollo, hasta el domingo 3 de enero, 20:00 h. Traiga su laptop.

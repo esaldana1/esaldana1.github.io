@@ -16,6 +16,11 @@ Escribir el manuscrito propio empezando por Materiales y métodos, con un artíc
 [Registrar asistencia](../asistencia.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-2){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
 :::
 
+```{=html}
+<div id="videos" data-participar="sesion" data-sesion="S2"></div>
+<script src="../../../estilos/participar.js"></script>
+```
+
 ## Antes de venir
 
 Entregue el Trabajo 1 hasta el lunes 4 de enero, 21:00 h. Abra la [plantilla del manuscrito](../manuscrito.qmd) y tenga a mano su cuaderno de laboratorio.
