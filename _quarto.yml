@@ -79,7 +79,6 @@ website:
             - cursos/taller-q1-q2/informe.qmd
             - cursos/taller-q1-q2/manuscrito.qmd
             - cursos/taller-q1-q2/materiales.qmd
-            - cursos/taller-q1-q2/virtual.qmd
             - cursos/taller-q1-q2/valoracion.qmd
   page-navigation: true
   page-footer:
