@@ -224,7 +224,7 @@
     }
     function pintar(r, abierto) {
       const s = r.sesiones.find(x => x.id === id), aviso = el('div'), meet = s.meet && r.hoy <= s.fecha;
-      const caja = [meet ? el('p', { className: 'p-remoto' }, b('La clase es presencial. '), 'Si no puede asistir, ', el('a', { href: s.meet, target: '_blank', rel: 'noopener' }, 'escúchela por Meet'), `, el ${fecha(s.fecha)} a las 08:30 h. Entre con su correo institucional; puede preguntar con el micrófono o por el chat.`) : null,
+      const caja = [meet ? el('p', { className: 'p-remoto' }, b('La clase es presencial. '), 'Si no puede asistir, ', el('a', { href: s.meet, target: '_blank', rel: 'noopener' }, 'participe por Meet'), `, el ${fecha(s.fecha)} a las 08:30 h. Entre con su correo institucional: verá la pantalla que comparte el docente y podrá preguntar con el micrófono o por el chat.`) : null,
         s.videos.length ? el('h2', {}, s.videos.length > 1 ? 'Videos de la sesión' : 'Video de la sesión') : null,
         s.videos.length ? el('div', { className: 'p-videos' }, ...s.videos.map(v => el('figure', {}, marco(v), el('figcaption', {}, el('a', { href: v.url, target: '_blank', rel: 'noopener' }, v.titulo), yo.pase ? el('button', { type: 'button', className: 'p-enlace', on: { click: async ev => { ev.target.disabled = true; try { pintar(await pedir('quitarVideo', { sesion: id, url: v.url }), true); } catch (e) { ev.target.disabled = false; aviso.replaceChildren(nota('mal', e.message)); } } } }, 'Quitar') : null)))) : null];
       if (yo.pase) {
@@ -242,7 +242,7 @@
   async function portada() {
     let r; try { r = await pedir('enlaces'); } catch (e) { return; }
     document.querySelectorAll('[data-meet]').forEach(x => { const s = r.sesiones.find(q => q.id === x.dataset.meet); if (!s) return;
-      if (s.meet && r.hoy <= s.fecha) x.replaceChildren(el('a', { href: s.meet, target: '_blank', rel: 'noopener' }, 'Escuchar por Meet'));
+      if (s.meet && r.hoy <= s.fecha) x.replaceChildren(el('a', { href: s.meet, target: '_blank', rel: 'noopener' }, 'Participar por Meet'));
       else if (s.videos.length) x.replaceChildren(el('a', { href: `sesiones/sesion-${s.numero}.html#videos` }, s.videos.length > 1 ? 'Ver videos' : 'Ver video')); });
   }
 
