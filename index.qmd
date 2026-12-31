@@ -90,7 +90,7 @@ Datos de Scopus al 30 de diciembre de 2026.
 
 [**Análisis de datos sensoriales con R**](cursos/datos-sensoriales-r/index.qmd). Tres lecciones para pasar de la hoja de cálculo a una figura y una conclusión que resistan la revisión por pares.
 
-[**Revisión y edición de artículos científicos en inglés**](cursos/taller-q1-q2/index.qmd). Curso taller para revistas Q1 y Q2, enero de 2027: programa, sesiones, materiales, asistencia y trabajos.
+[**Revisión y edición de artículos científicos en inglés**](cursos/taller-q1-q2/index.qmd). Curso taller para los estudiantes de doctorado de la Universidad Nacional del Santa (UNS), orientado a publicar en revistas Q1 y Q2. Enero de 2027.
 
 [Ver todos los cursos](cursos/index.qmd)
 
