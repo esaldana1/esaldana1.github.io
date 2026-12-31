@@ -32,6 +32,8 @@ website:
         href: publicaciones.qmd
       - text: Cursos
         href: cursos/index.qmd
+      - text: Libro
+        href: https://esaldana1.github.io/diseno-experimentos-alimentos/
     right:
       - text: ORCID
         href: https://orcid.org/0000-0002-4018-2852
