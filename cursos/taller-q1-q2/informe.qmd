@@ -1,0 +1,11 @@
+---
+title: "Informe del curso"
+toc: false
+page-layout: full
+search: false
+---
+
+```{=html}
+<div data-informe></div>
+<script src="../../estilos/informe.js"></script>
+```

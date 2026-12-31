@@ -1,0 +1,14 @@
+---
+title: "Sesión virtual y videos"
+toc: false
+page-layout: full
+search: false
+---
+
+Entre a Meet con su correo institucional: el ingreso es solo para los inscritos. Puede preguntar con el micrófono o por el chat. Los videos quedan aquí después de cada sesión.
+
+```{=html}
+<div data-participar="virtual"></div>
+<script src="../../estilos/participar.js"></script>
+```
+

@@ -3,7 +3,7 @@ title: "Asistencia y preguntas"
 toc: false
 ---
 
-Escriba el código que muestra el docente en clase y pulse **Marcar asistencia**. Enseguida se abren las preguntas de hoy. Al enviar ve sus aciertos y, en los repasos y el examen de salida, la respuesta correcta.
+Escriba su DNI y el código que muestra el docente en clase, y pulse **Marcar asistencia**. Enseguida se abren las preguntas de hoy. Al enviar ve sus aciertos y, en los repasos y el examen de salida, la respuesta correcta.
 
 ```{=html}
 <div data-participar="asistencia"></div>
@@ -14,8 +14,9 @@ Escriba el código que muestra el docente en clase y pulse **Marcar asistencia**
 
 - La asistencia se marca el día de la sesión, de 08:00 a 14:00 h. Queda registrada al pulsar el botón, antes de responder.
 - Hay un tiempo mínimo de lectura antes de enviar: 1 min 40 s para 5 preguntas y 5 min para 15. Lo normal es demorar 7 y 15 minutos. Si necesita más, el formulario no se cierra.
-- El examen de salida se abre el viernes 8 a las 12:00 h, con el mismo correo y código.
+- El examen de salida se abre el viernes 8 a las 12:00 h, con el mismo DNI y código.
 - Use siempre su correo institucional: con él se registran su asistencia, sus respuestas y sus trabajos.
+- Revise bien su DNI la primera vez: queda guardado y se le pedirá el mismo en cada sesión. Si se equivocó, avise al docente.
 - Los cuatro repasos y el examen de salida forman el 20 % de la nota. Cuenta el primer envío. El examen de entrada no suma.
 - Se cuenta una asistencia por sesión. Para aprobar se necesitan al menos 4 de 5.
 - Si no pudo marcar al inicio, registre su asistencia con la [valoración de la sesión](valoracion.qmd) y el mismo código.
