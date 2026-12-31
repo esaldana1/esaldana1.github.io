@@ -1,7 +1,7 @@
 ---
 title: "Revisión y edición de artículos científicos en inglés"
 subtitle: "Curso taller para publicar en revistas Q1 y Q2"
-description: "Cinco sesiones para llevar un manuscrito propio hasta la simulación de su envío. Del 4 al 8 de enero de 2027."
+description: "Curso para los estudiantes de doctorado de la Universidad Nacional del Santa (UNS). Cinco sesiones para llevar un manuscrito propio hasta la simulación de su envío. Del 4 al 8 de enero de 2027."
 order: 2
 categories: [Redacción científica, Participantes]
 toc: false
