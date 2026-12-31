@@ -12,7 +12,7 @@
   if (!yo.correo) raiz.classList.add('sin-ingreso');
   if (yo.pase) raiz.classList.add('docente');
   // Visitante: lee las lecciones; no participa, no copia y no imprime.
-  const reservada = yo.visita && /\/(asistencia|trabajos|valoracion|inscripcion|manuscrito|materiales|revisar|informe|virtual)(\.html)?$/.test(location.pathname);
+  const reservada = yo.visita && /\/(asistencia|trabajos|valoracion|inscripcion|manuscrito|materiales|revisar|informe)(\.html)?$/.test(location.pathname);
   if (yo.visita) {
     raiz.classList.add('visita'); if (reservada) raiz.classList.add('visita-no');
     const no = e => { if (!(e.target.closest && e.target.closest('.quien'))) e.preventDefault(); };

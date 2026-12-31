@@ -214,7 +214,7 @@ main a.uri { overflow-wrap: anywhere; }
 .visor { width: 100%; height: 82vh; border: 1px solid #C9D6D8; margin-top: 12px; }
 html:not(.docente) .sidebar-item:has(> .sidebar-item-container > a[href*="revisar"]), html:not(.docente) .sidebar-item:has(> .sidebar-item-container > a[href*="taller-q1-q2/informe"]), html:not(.docente) .sidebar-item:has(> .sidebar-item-container > a[href*="./informe"]) { display: none; }
 .p-tabla td.falto { background: #F8E3DB; font-weight: 600; } .p-firma img { max-height: 90px; max-width: 260px; border-bottom: 1px solid #141414; padding: 0 10px; }
-.p-entrar { display: inline-block; color: #fff; text-decoration: none; } .p-entrar:hover { color: #fff; }
+.p-remoto { border-left: 0; background: #F1F4F4; border-radius: 6px; padding: 12px 16px; margin: 14px 0; }
 .p-videos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 20px; } .p-videos figure { margin: 8px 0; } .p-videos iframe { width: 100%; aspect-ratio: 16 / 9; border: 1px solid #C9D6D8; border-radius: 6px; } .p-videos figcaption { display: flex; justify-content: space-between; gap: 12px; margin-top: 6px; }
 .p-editar { border-top: 1px solid #DDE5E6; margin-top: 16px; padding-top: 12px; } .p-editar summary { cursor: pointer; font-weight: 600; } .p-editar form { margin-bottom: 20px; }
 .p-fotos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 24px; }

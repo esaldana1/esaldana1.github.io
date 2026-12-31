@@ -212,32 +212,39 @@
     inicio();
   }
 
-  // ----- Sesión virtual y videos -----
-  async function virtual() {
-    raiz.replaceChildren(el('p', { className: 'p-espera' }, 'Buscando los enlaces…'));
-    try { pintar(await pedir('enlaces')); } catch (e) { raiz.replaceChildren(nota('mal', e.message), el('button', { type: 'button', className: 'p-boton', on: { click: virtual } }, 'Intentar de nuevo')); }
+  // ----- Clase por Meet, para quien no puede asistir, y videos: dentro de la página de cada sesión -----
+  async function sesion() {
+    const id = raiz.dataset.sesion;
+    try { pintar(await pedir('enlaces')); } catch (e) { if (yo.pase) raiz.replaceChildren(nota('mal', e.message)); }
     // YouTube y Google Drive se ven aquí mismo; cualquier otro video se abre con su enlace.
     function marco(v) {
       const y = v.url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|live\/|embed\/|shorts\/))([\w-]{11})/), d = v.url.match(/drive\.google\.com\/(?:file\/d\/|open\?id=)([\w-]+)/);
       const src = y ? 'https://www.youtube-nocookie.com/embed/' + y[1] : d ? `https://drive.google.com/file/d/${d[1]}/preview` : '';
       return src ? el('iframe', { src, title: v.titulo, loading: 'lazy', allow: 'fullscreen; picture-in-picture', allowFullscreen: true, referrerPolicy: 'strict-origin-when-cross-origin' }) : null;
     }
-    function pintar(r, abierta) {
-      raiz.replaceChildren(...r.sesiones.map(s => {
-        const aviso = el('div'), caja = el('section', { className: 'p-tarjeta' }, el('h2', {}, `Sesión ${s.numero}. ${s.titulo}`), el('p', { className: 'p-ayuda' }, fecha(s.fecha)[0].toUpperCase() + fecha(s.fecha).slice(1) + ', de 08:30 a 13:30 h'),
-          s.meet && r.hoy <= s.fecha ? el('p', {}, el('a', { className: 'p-boton p-entrar', href: s.meet, target: '_blank', rel: 'noopener' }, 'Entrar a la sesión virtual')) : r.hoy <= s.fecha ? el('p', {}, 'El enlace de la sesión virtual aparecerá aquí.') : null,
-          el('div', { className: 'p-videos' }, ...s.videos.map(v => el('figure', {}, marco(v), el('figcaption', {}, el('a', { href: v.url, target: '_blank', rel: 'noopener' }, v.titulo), yo.pase ? el('button', { type: 'button', className: 'p-enlace', on: { click: async ev => { ev.target.disabled = true; try { pintar(await pedir('quitarVideo', { sesion: s.id, url: v.url })); } catch (e) { ev.target.disabled = false; aviso.replaceChildren(nota('mal', e.message)); } } } }, 'Quitar') : null)))),
-          s.videos.length ? null : el('p', { className: 'p-ayuda' }, 'Todavía no hay videos de esta sesión.'));
-        if (yo.pase) {
-          const m = el('input', { type: 'url', value: s.meet, placeholder: 'https://meet.google.com/…' }), t = el('input', { type: 'text', maxLength: 150 }), u = el('input', { type: 'url', placeholder: 'https://…' });
-          const b1 = el('button', { type: 'submit', className: 'p-boton claro' }, 'Guardar enlace de Meet'), b2 = el('button', { type: 'submit', className: 'p-boton claro' }, 'Agregar video');
-          caja.append(el('details', { className: 'p-editar', open: abierta === s.id }, el('summary', {}, 'Editar los enlaces de esta sesión'),
-            el('form', { noValidate: true, on: { submit: enviarCon(b1, 'Guardando…', aviso, async () => pintar(await pedir('guardarMeet', { sesion: s.id, url: m.value.trim() }), s.id)) } }, campo('Enlace de Meet', m, 'Déjelo vacío para quitarlo.'), b1),
-            el('form', { noValidate: true, on: { submit: enviarCon(b2, 'Agregando…', aviso, async () => pintar(await pedir('agregarVideo', { sesion: s.id, titulo: t.value, url: u.value.trim() }), s.id)) } }, campo('Título del video', t, 'Por ejemplo, Grabación completa.'), campo('Enlace del video', u, 'De Google Drive o YouTube, para verlo aquí mismo. En Drive, compártalo solo con los correos de los participantes.'), b2)));
-        }
-        caja.append(aviso); return caja; }));
+    function pintar(r, abierto) {
+      const s = r.sesiones.find(x => x.id === id), aviso = el('div'), meet = s.meet && r.hoy <= s.fecha;
+      const caja = [meet ? el('p', { className: 'p-remoto' }, b('La clase es presencial. '), 'Si no puede asistir, ', el('a', { href: s.meet, target: '_blank', rel: 'noopener' }, 'escúchela por Meet'), `, el ${fecha(s.fecha)} a las 08:30 h. Entre con su correo institucional; puede preguntar con el micrófono o por el chat.`) : null,
+        s.videos.length ? el('h2', {}, s.videos.length > 1 ? 'Videos de la sesión' : 'Video de la sesión') : null,
+        s.videos.length ? el('div', { className: 'p-videos' }, ...s.videos.map(v => el('figure', {}, marco(v), el('figcaption', {}, el('a', { href: v.url, target: '_blank', rel: 'noopener' }, v.titulo), yo.pase ? el('button', { type: 'button', className: 'p-enlace', on: { click: async ev => { ev.target.disabled = true; try { pintar(await pedir('quitarVideo', { sesion: id, url: v.url }), true); } catch (e) { ev.target.disabled = false; aviso.replaceChildren(nota('mal', e.message)); } } } }, 'Quitar') : null)))) : null];
+      if (yo.pase) {
+        const m = el('input', { type: 'url', value: s.meet, placeholder: 'https://meet.google.com/…' }), t = el('input', { type: 'text', maxLength: 150 }), u = el('input', { type: 'url', placeholder: 'https://…' });
+        const b1 = el('button', { type: 'submit', className: 'p-boton claro' }, 'Guardar enlace de Meet'), b2 = el('button', { type: 'submit', className: 'p-boton claro' }, 'Agregar video');
+        caja.push(el('details', { className: 'p-editar', open: !!abierto }, el('summary', {}, 'Editar el enlace de Meet y los videos (solo lo ve usted)'),
+          el('form', { noValidate: true, on: { submit: enviarCon(b1, 'Guardando…', aviso, async () => pintar(await pedir('guardarMeet', { sesion: id, url: m.value.trim() }), true)) } }, campo('Enlace de Meet', m, 'Déjelo vacío para quitarlo.'), b1),
+          el('form', { noValidate: true, on: { submit: enviarCon(b2, 'Agregando…', aviso, async () => pintar(await pedir('agregarVideo', { sesion: id, titulo: t.value, url: u.value.trim() }), true)) } }, campo('Título del video', t, 'Por ejemplo, Grabación completa.'), campo('Enlace del video', u, 'De Google Drive o YouTube, para verlo aquí mismo. En Drive, compártalo solo con los correos de los participantes.'), b2)));
+      }
+      raiz.replaceChildren(...caja.filter(Boolean), aviso);
     }
   }
 
-  ({ asistencia, ficha, trabajos, valoracion, revisar, virtual })[raiz.dataset.participar]();
+  // Tabla de sesiones, en la portada del curso: el enlace de Meet al lado de la asistencia y los materiales.
+  async function portada() {
+    let r; try { r = await pedir('enlaces'); } catch (e) { return; }
+    document.querySelectorAll('[data-meet]').forEach(x => { const s = r.sesiones.find(q => q.id === x.dataset.meet); if (!s) return;
+      if (s.meet && r.hoy <= s.fecha) x.replaceChildren(el('a', { href: s.meet, target: '_blank', rel: 'noopener' }, 'Escuchar por Meet'));
+      else if (s.videos.length) x.replaceChildren(el('a', { href: `sesiones/sesion-${s.numero}.html#videos` }, s.videos.length > 1 ? 'Ver videos' : 'Ver video')); });
+  }
+
+  ({ asistencia, ficha, trabajos, valoracion, revisar, sesion, portada })[raiz.dataset.participar]();
 })();
