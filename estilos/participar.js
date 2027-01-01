@@ -42,23 +42,51 @@
     }
     const s = h.hoy;
     const dni = el('input', { type: 'text', inputMode: 'numeric', maxLength: 14, autocomplete: 'off', required: true }), codigo = el('input', { type: 'text', maxLength: 30, autocomplete: 'off', required: true }), boton = el('button', { type: 'submit', className: 'p-boton' }, 'Marcar asistencia'), aviso = el('div');
-    const marcar = async () => { if (!/^(\d{8}|[a-z0-9]{9,12})$/i.test(dni.value.replace(/[\s.-]/g, ''))) throw new Error('Escriba los ocho dígitos de su DNI, o su carné de extranjería completo.'); if (!codigo.value.trim()) throw new Error('Escriba el código que muestra el docente.'); const r = await pedir('marcar', { dni: dni.value, codigo: codigo.value }); guardado.poner('codigo-' + s.fecha, codigo.value); guardado.poner('dni', dni.value); abrir(r, codigo.value); };
+    const marcar = async () => { if (!/^(\d{8}|[a-z0-9]{9,12})$/i.test(dni.value.replace(/[\s.-]/g, ''))) throw new Error('Escriba los ocho dígitos de su DNI, o su carné de extranjería completo.'); if (!codigo.value.trim()) throw new Error('Escriba el código que muestra el docente.'); const modo = raiz.querySelector('input[name=modalidad]:checked'); if (!modo) throw new Error('Indique cómo asiste hoy.'); const r = await pedir('marcar', { dni: dni.value, codigo: codigo.value, modalidad: modo.value }); guardado.poner('modalidad-' + s.fecha, modo.value); guardado.poner('codigo-' + s.fecha, codigo.value); guardado.poner('dni', dni.value); abrir(r, codigo.value); };
     raiz.replaceChildren(el('form', { className: 'p-tarjeta', noValidate: true, on: { submit: enviarCon(boton, 'Registrando…', aviso, marcar) } },
       el('p', { className: 'p-hoy' }, 'Hoy, ' + fecha(s.fecha)), el('h2', {}, `Sesión ${s.numero}`), el('p', {}, s.titulo),
-      campo('Su DNI', dni, 'Saldrá en el registro de asistencia que se presenta a la universidad.'), campo('Código de la sesión', codigo, 'Lo muestra el docente en clase.'), boton, aviso));
+      campo('Su DNI', dni, 'Saldrá en el registro de asistencia que se presenta a la universidad.'), campo('Código de la sesión', codigo, 'Lo muestra el docente en clase.'),
+      el('fieldset', { className: 'p-pregunta' }, el('legend', {}, '¿Cómo asiste hoy?'), ...[['presencial', 'Presencialmente, en el aula'], ['meet', 'Por Meet, porque no puedo asistir presencialmente']].map(([v, t]) => el('label', { className: 'p-opcion' }, el('input', { type: 'radio', name: 'modalidad', value: v }), el('span', {}, t)))), boton, aviso));
     // Si recarga la página el mismo día, vuelve a donde estaba.
-    const previo = guardado.leer('codigo-' + s.fecha); dni.value = guardado.leer('dni'); if (previo && dni.value) { codigo.value = previo; raiz.querySelector('form').requestSubmit(); }
+    const previo = guardado.leer('codigo-' + s.fecha), modo = raiz.querySelector(`input[name=modalidad][value="${guardado.leer('modalidad-' + s.fecha)}"]`); dni.value = guardado.leer('dni'); if (modo) modo.checked = true; if (previo && dni.value && modo) { codigo.value = previo; raiz.querySelector('form').requestSubmit(); }
   }
 
   function abrir(p, codigo) {
     const listo = p.cuestionarios.find(c => c.preguntas && !c.respondido);
-    const cab = el('div', { className: 'p-tarjeta' }, p.ensayo ? nota('bien', b('Ensayo: no se guarda nada.'), ` Sesión ${p.sesion}.`) : p.cuestionarios.some(c => c.respondido) ? nota('bien', b('Su asistencia ya está registrada.'), ` ${p.nombre}, DNI ${p.dni}, Sesión ${p.sesion}.`)
-      : nota('', b('Falta un paso. '), `${p.nombre}, DNI ${p.dni}. Su asistencia a la Sesión ${p.sesion} se registrará cuando termine y envíe el cuestionario.`),
+    const cab = el('div', { className: 'p-tarjeta' }, situacion(p),
       ...p.cuestionarios.filter(c => c.respondido).map(c => el('p', { className: 'p-ayuda' }, `${c.titulo}: ya lo respondió.`)),
       ...p.cuestionarios.filter(c => c.abre).map(c => el('p', { className: 'p-ayuda' }, `${c.titulo}: se abre hoy a las ${c.abre} h, en esta misma página.`)));
     if (yo.pase) cab.append(el('button', { type: 'button', className: 'p-boton', on: { click: panelDocente } }, 'Elegir otra sesión'));
-    raiz.replaceChildren(cab); cab.dataset.cab = 1; if (listo) preguntar(p, listo, codigo);
+    raiz.replaceChildren(cab); cab.dataset.cab = 1; if (p.ensayo || p.asistencia.meet) raiz.append(captura(p)); if (listo) preguntar(p, listo, codigo);
     raiz.scrollIntoView({ block: 'start' });
+  }
+
+  // Qué falta para que cuente la asistencia: el cuestionario y, si asiste por Meet, la captura.
+  function situacion(p, hora) {
+    if (p.ensayo) return nota('bien', b('Ensayo: no se guarda nada.'), ` Sesión ${p.sesion}.`);
+    const a = p.asistencia, quien = `${p.nombre}, DNI ${p.dni}, Sesión ${p.sesion}${a.meet ? ', por Meet' : ''}`;
+    if (a.completa) return nota('bien', b('Asistencia registrada. '), quien + (hora ? `, ${hora} h.` : '.'));
+    const falta = [a.cuestionario ? null : 'termine y envíe el cuestionario', a.meet && !a.captura ? 'cargue la captura de la clase' : null].filter(Boolean);
+    return nota('', b(falta.length > 1 ? 'Faltan dos pasos. ' : 'Falta un paso. '), `${quien}. Su asistencia se registrará cuando ${falta.join(' y ')}.`);
+  }
+  const actualizar = (p, r) => { if (p.ensayo) return; p.asistencia = r.asistencia; const n = raiz.querySelector('[data-cab] .p-nota'); if (n) n.replaceWith(situacion(p, r.hora)); };
+
+  // Captura diaria de quien asiste por Meet. Se reduce en su equipo y va a la carpeta privada del docente.
+  function captura(p) {
+    const archivo = el('input', { type: 'file', accept: 'image/png,image/jpeg,image/webp' }), muestra = el('div', { className: 'p-firma' }), boton = el('button', { type: 'submit', className: 'p-boton' }, 'Cargar captura'), aviso = el('div'); let datos = '';
+    if (!p.ensayo && p.asistencia.captura) aviso.append(nota('bien', b('Captura recibida.'), ' Si hace falta, puede cargar otra.'));
+    archivo.addEventListener('change', async () => { datos = ''; muestra.replaceChildren(); aviso.replaceChildren(); const a = archivo.files[0]; if (!a) return;
+      try { const i = new Image(), u = URL.createObjectURL(a); await new Promise((ok, no) => { i.onload = ok; i.onerror = () => no(new Error('No se pudo abrir la imagen. Use una captura en JPG o PNG.')); i.src = u; }); URL.revokeObjectURL(u);
+        const e = Math.min(1, 1600 / Math.max(i.naturalWidth, i.naturalHeight)), c = el('canvas', { width: Math.round(i.naturalWidth * e), height: Math.round(i.naturalHeight * e) }), g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(i, 0, 0, c.width, c.height);
+        const url = c.toDataURL('image/jpeg', .85); datos = url.split(',')[1]; muestra.append(el('img', { src: url, alt: 'Vista previa de su captura' })); }
+      catch (e) { archivo.value = ''; aviso.replaceChildren(nota('mal', e.message)); } });
+    return el('form', { className: 'p-tarjeta', noValidate: true, on: { submit: enviarCon(boton, 'Cargando…', aviso, async () => { if (!datos) throw new Error('Elija la captura.');
+        const r = await pedir('captura', { sesion: ensayo, datos }); actualizar(p, r); archivo.value = ''; datos = ''; muestra.replaceChildren(); aviso.replaceChildren(nota('bien', b(p.ensayo ? 'Ensayo: la carga funciona y no se guardó.' : 'Captura recibida. '), p.ensayo ? '' : `${r.hora} h.`)); }) } },
+      el('h2', {}, 'Captura de la clase por Meet'), p.ensayo ? el('p', { className: 'p-ayuda' }, 'Solo la ve quien indica que asiste por Meet.') : null,
+      el('p', {}, 'Durante la clase, con su cámara encendida, tome una captura de toda la pantalla. Se deben ver la reunión de Meet y su imagen con su nombre.'),
+      p.meet ? el('p', {}, el('a', { href: p.meet, target: '_blank', rel: 'noopener' }, 'Entrar a la clase por Meet')) : null,
+      el('p', { className: 'p-ayuda' }, 'En Windows, pulse la tecla Windows junto con Impr Pant; en Mac, Mayús, Comando y 3. Cierre antes los mensajes y otras ventanas privadas.'),
+      campo('Su captura de hoy', archivo, `En JPG o PNG. Se recibe hoy de 08:30 a ${p.cierre || '14:00'} h. La ve solo el docente y puede incluirla en el informe que presenta a la universidad.`), muestra, boton, aviso);
   }
 
   const barajar = n => { const a = [...Array(n).keys()]; for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -72,7 +100,7 @@
     const enviar = async ev => { ev.preventDefault(); const sin = orden.map((i, k) => resp[i] === null ? k + 1 : 0).filter(Boolean);
       if (sin.length) { aviso.replaceChildren(nota('mal', `Falta responder ${sin.length > 1 ? 'las preguntas' : 'la pregunta'} ${sin.join(', ')}.`)); return; }
       enviando = true; boton.disabled = true; boton.textContent = 'Enviando…'; aviso.replaceChildren();
-      try { const r = await pedir('responder', { cuestionario: c.id, codigo, sesion: ensayo, respuestas: resp, orden }); clearInterval(tic); c.respondido = true; const cab = raiz.querySelector('[data-cab]'); if (cab && !p.ensayo) { cab.querySelector('.p-nota').remove(); if (!cab.childElementCount) cab.remove(); } f.replaceWith(resultado(p, r, c, resp, orden, codigo)); raiz.scrollIntoView({ block: 'start' }); }
+      try { const r = await pedir('responder', { cuestionario: c.id, codigo, sesion: ensayo, respuestas: resp, orden }); clearInterval(tic); c.respondido = true; actualizar(p, r); f.replaceWith(resultado(p, r, c, resp, orden, codigo)); raiz.scrollIntoView({ block: 'start' }); }
       catch (e) { enviando = false; correr(); aviso.replaceChildren(nota('mal', e.message)); } };
     const f = el('form', { className: 'p-tarjeta', noValidate: true, on: { submit: enviar } }, el('h2', {}, c.titulo),
       el('p', { className: 'p-ayuda' }, `Responda sin consultar materiales. Son ${resp.length} preguntas; tome unos ${c.minutos} minutos. Si necesita más, no se cierra.` + (c.tipo === 'salida' ? ' Son las mismas del examen de entrada, para medir su avance.' : '')),
@@ -84,7 +112,7 @@
 
   function resultado(p, r, c, resp, orden, codigo) {
     const sig = p.cuestionarios.find(x => x.preguntas && !x.respondido);
-    const caja = el('div', { className: 'p-tarjeta' }, r.asistencia ? nota('bien', b('Asistencia registrada. '), `Sesión ${r.sesion}, ${r.hora} h.`) : null, el('h2', {}, r.titulo), el('p', { className: 'p-nota-grande' }, b(String(r.aciertos)), ` de ${r.total} correctas (${dec(r.porcentaje)} %)`),
+    const caja = el('div', { className: 'p-tarjeta' }, el('h2', {}, r.titulo), el('p', { className: 'p-nota-grande' }, b(String(r.aciertos)), ` de ${r.total} correctas (${dec(r.porcentaje)} %)`),
       r.tipo === 'entrada' ? el('p', {}, 'Este es su punto de partida. No suma nota. Las respuestas correctas las verá en el examen de salida, en la Sesión 5.') : null,
       r.tipo === 'salida' && r.entrada !== undefined ? nota('bien', `Entrada: ${dec(r.entrada)} %. Salida: ${dec(r.porcentaje)} %. Avance: ${r.ganancia >= 0 ? '+' : ''}${dec(r.ganancia)} puntos.`) : null,
       ...(r.claves ? orden.map((i, k) => { const q = r.claves[i], suya = c.preguntas[i].opciones[resp[i]];
@@ -225,7 +253,8 @@
     }
     function pintar(r, abierto) {
       const s = r.sesiones.find(x => x.id === id), aviso = el('div'), meet = s.meet && r.hoy <= s.fecha;
-      const caja = [meet ? el('p', { className: 'p-remoto' }, b('La clase es presencial. '), 'Si no puede asistir, ', el('a', { href: s.meet, target: '_blank', rel: 'noopener' }, 'participe por Meet'), `, el ${fecha(s.fecha)} a las 08:30 h. Entre con su correo institucional: verá la pantalla que comparte el docente y podrá preguntar con el micrófono o por el chat.`) : null,
+      const caja = [meet ? el('p', { className: 'p-remoto' }, b('La clase es presencial. '), 'Si no puede asistir presencialmente, ', el('a', { href: s.meet, target: '_blank', rel: 'noopener' }, 'participe por Meet'), `, el ${fecha(s.fecha)} a las 08:30 h, con su correo institucional y la cámara encendida. Verá la pantalla que comparte el docente y podrá preguntar con el micrófono o por el chat. Para que cuente su asistencia, responda el cuestionario y cargue ese día una captura de la clase en `, el('a', { href: '../asistencia.html' }, 'Asistencia y preguntas'), '.') : null,
+        !s.videos.length && r.hoy <= s.fecha ? el('p', { className: 'p-ayuda' }, 'La sesión será grabada. El video quedará en esta página para los inscritos.') : null,
         s.videos.length ? el('h2', {}, s.videos.length > 1 ? 'Videos de la sesión' : 'Video de la sesión') : null,
         s.videos.length ? el('div', { className: 'p-videos' }, ...s.videos.map(v => el('figure', {}, marco(v), el('figcaption', {}, el('a', { href: v.url, target: '_blank', rel: 'noopener' }, v.titulo), yo.pase ? el('button', { type: 'button', className: 'p-enlace', on: { click: async ev => { ev.target.disabled = true; try { pintar(await pedir('quitarVideo', { sesion: id, url: v.url }), true); } catch (e) { ev.target.disabled = false; aviso.replaceChildren(nota('mal', e.message)); } } } }, 'Quitar') : null)))) : null];
       if (yo.pase) {

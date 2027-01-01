@@ -45,8 +45,9 @@
     D.participantes.forEach((p, i) => {
       p.n = i + 1; p.s = {};
       S.forEach(s => { const a = D.asistencia.find(x => x.codigo === p.codigo && x.sesion === s.id), q = D.respuestas.filter(x => x.codigo === p.codigo && x.sesion === s.id && !x.repetido).pop();
-        const docente = D.asistencia.some(x => x.codigo === p.codigo && x.sesion === s.id && x.docente), si = q || docente;      // cuenta al enviar el cuestionario, o si el docente la agregó
-        p.s[s.id] = { estado: si ? 'A' : s.cerrada ? 'F' : '', fecha: q ? q.fecha : a ? a.fecha : '', ingreso: a ? a.hora : '', termino: q ? q.hora : docente ? 'Docente' : '', sinTerminar: !si && !!a }; });
+        const docente = D.asistencia.some(x => x.codigo === p.codigo && x.sesion === s.id && x.docente), meet = D.asistencia.some(x => x.codigo === p.codigo && x.sesion === s.id && x.modalidad === 'Por Meet'), foto = D.capturas.filter(x => x.codigo === p.codigo && x.sesion === s.id && x.valida).pop();
+        const si = docente || (q && (!meet || foto));      // cuenta al enviar el cuestionario y, por Meet, al cargar además la captura; o si el docente la agregó
+        p.s[s.id] = { estado: si ? 'A' : s.cerrada ? 'F' : '', fecha: q ? q.fecha : a ? a.fecha : '', ingreso: a ? a.hora : '', termino: q ? q.hora : docente ? 'Docente' : '', modo: !a ? '' : meet ? 'Por Meet' : 'Presencial', captura: meet ? foto : null, falta: si || !a ? '' : q ? 'Sin captura' : 'No envió' }; });
       p.asistencias = S.filter(s => p.s[s.id].estado === 'A').length; p.faltas = S.filter(s => p.s[s.id].estado === 'F').length;
       p.cumple = p.faltas > faltasMax ? 'No' : S.length - p.asistencias <= faltasMax ? 'Sí' : 'En curso';
       p.q = {}; D.cuestionarios.forEach(c => { const r = D.respuestas.find(x => x.codigo === p.codigo && x.id === c.id && !x.repetido); p.q[c.id] = r ? r.porcentaje : ''; });
@@ -54,6 +55,7 @@
       p.nota = D.notas.find(x => x.codigo === p.codigo) || { criterios: [], trabajo: '', cuestionarios: '', nota: '' };
     });
     D.presentes = s => D.participantes.filter(p => p.s[s.id].estado === 'A').length;
+    D.porMeet = s => D.participantes.filter(p => p.s[s.id].estado === 'A' && p.s[s.id].modo === 'Por Meet').length;
     D.completo = S.every(s => s.cerrada);
   }
   const promedio = v => { const n = v.filter(x => x !== '' && x != null); return n.length ? n.reduce((a, x) => a + x, 0) / n.length : ''; };
@@ -69,11 +71,20 @@
       { k: 'tabla', cab: ['N.º', 'Apellidos y nombres', 'DNI', 'Correo', ...S.map(s => 'S' + s.numero + '\n' + corta(s.fecha).slice(0, 5)), 'Total'], w: [8, 53, 17, 36, 9.5, 9.5, 9.5, 9.5, 9.5, 12.5], c: [0, 4, 5, 6, 7, 8, 9],
         filas: P.map(p => [p.n, p.nombre, p.dni, p.correo, ...S.map(s => p.s[s.id].estado), `${p.asistencias} de ${S.length}`]), pie: ['', 'Presentes', '', '', ...S.map(s => s.cerrada || D.presentes(s) ? D.presentes(s) : ''), ''] },
       ...S.flatMap(s => [{ k: h, t: `${s.nombre}. ${s.titulo}`, junto: true, salto: true },
-        { k: 'p', t: `${mayus(conDia(s.fecha))}, ${HORARIO}. ` + (s.cerrada || D.presentes(s) ? `Asistieron ${D.presentes(s)} de ${P.length} participantes.` : 'Sesión pendiente.'), junto: true },
-        { k: 'tabla', cab: ['N.º', 'Apellidos y nombres', 'DNI', 'Correo', 'Fecha', 'Ingreso', 'Término del cuestionario'], w: [8, 58, 17, 36, 19, 14, 22], c: [0, 4, 5, 6],
-          filas: P.map(p => { const x = p.s[s.id]; return [p.n, p.nombre, p.dni, p.correo, x.sinTerminar ? 'No envió' : x.estado === 'F' ? 'Faltó' : corta(x.fecha), x.ingreso, x.termino]; }) }]) ];
+        { k: 'p', t: `${mayus(conDia(s.fecha))}, ${HORARIO}. ` + (s.cerrada || D.presentes(s) ? `Asistieron ${D.presentes(s)} de ${P.length} participantes${D.porMeet(s) ? `, ${D.porMeet(s)} por Meet` : ''}.` : 'Sesión pendiente.'), junto: true },
+        { k: 'tabla', cab: ['N.º', 'Apellidos y nombres', 'DNI', 'Correo', 'Modalidad', 'Fecha', 'Ingreso', 'Término del cuestionario'], w: [8, 46, 16.5, 36.5, 17, 18.5, 12, 19.5], c: [0, 4, 5, 6, 7],
+          filas: P.map(p => { const x = p.s[s.id]; return [p.n, p.nombre, p.dni, p.correo, x.modo, x.falta || (x.estado === 'F' ? 'Faltó' : corta(x.fecha)), x.ingreso, x.termino]; }) }]) ];
   };
-  const FUENTE = 'Cada participante registra su asistencia en la página web del curso, con su correo institucional, su DNI y el código de clase. Cuenta solo si envía el cuestionario del día. La fecha y la hora las pone el sistema.';
+  const FUENTE = 'Cada participante se registra en la web del curso con su DNI y el código de clase. La asistencia cuenta al enviar el cuestionario del día y, por Meet, al cargar además una captura con la cámara encendida.';
+  // Capturas de quienes participaron por Meet: se traen de Drive solo al armar el informe.
+  let capturas = [];
+  async function traerCapturas() {
+    capturas = [];
+    for (const s of D.sesiones) for (const p of D.participantes) { const c = p.s[s.id].captura; if (!c) continue;
+      const r = await (await fetch(APP, { method: 'POST', body: JSON.stringify({ accion: 'verCaptura', pase: yo.pase, archivo: c.archivo }) })).json(); if (!r.ok) throw new Error(`No se pudo abrir la captura de ${p.nombre}, ${s.nombre}.`);
+      const i = new Image(); await new Promise((ok, no) => { i.onload = ok; i.onerror = () => no(new Error(`No se pudo leer la captura de ${p.nombre}.`)); i.src = 'data:image/jpeg;base64,' + r.datos; });
+      capturas.push({ url: i.src, w: i.naturalWidth, h: i.naturalHeight, nombre: p.nombre, sesion: s.numero, fecha: s.fecha, hora: c.hora }); }
+  }
   const cierre = texto => ({ k: 'firma', texto });
   const registro = () => ({ archivo: 'Registro_de_asistencia', titulo: 'Registro de asistencia de los participantes', bloques: [
     ...aviso(), { k: 'datos', filas: [['Curso taller', CURSO], ['Programa', PROGRAMA], ['Contrato', 'N.° ' + D.contrato], ['Fechas y horario', `Del ${larga(D.sesiones[0].fecha)} al ${larga(D.sesiones[D.sesiones.length - 1].fecha)}, de ${HORARIO}`], ['Lugar', LUGAR], ['Docente', DOCENTE]] },
@@ -84,7 +95,7 @@
     const colQ = c => c.tipo === 'entrada' ? 'Entrada' : c.tipo === 'salida' ? 'Salida' : 'Repaso ' + c.sobre.replace('Sesión ', 'S'), conNota = P.some(p => p.nota.nota !== '');
     const mio = (p, t) => D.entregas.filter(e => e.codigo === p.codigo && e.trabajo === t.id), val = s => D.valoraciones.filter(v => v.sesion === s.id), hayQ = D.respuestas.length > 0;
     const sinFoto = S.filter(s => !(fotos[s.id] || []).length), avances = P.map(p => p.avance).filter(x => x !== '');
-    let nf = 0;
+    let nf = 0, nc = 0;
     return { archivo: 'Informe_de_actividades', titulo: 'Informe de actividades de la consultoría', bloques: [
       ...aviso(),
       { k: 'h1', t: '1. Datos generales' },
@@ -109,6 +120,7 @@
       { k: 'h1', t: '10. Evidencia fotográfica' },
       ...S.filter(s => (fotos[s.id] || []).length).flatMap(s => [{ k: 'h2', t: `${s.nombre}, ${conDia(s.fecha)}`, junto: true }, { k: 'fotos', items: fotos[s.id].map(f => ({ ...f, pie: `Fotografía ${++nf}. ${s.nombre}, ${corta(s.fecha)}.` })) }]),
       ...(sinFoto.length ? [{ k: 'aviso', t: `Faltan las fotografías de: ${sinFoto.map(s => s.nombre).join(', ')}.` }] : []),
+      ...(capturas.length ? [{ k: 'h2', t: 'Participación por Meet', junto: true }, { k: 'fotos', items: capturas.map(f => ({ ...f, pie: `Captura ${++nc}. ${f.nombre}. Sesión ${f.sesion}, ${corta(f.fecha)}, ${f.hora} h.` })) }] : []),
       { k: 'h1', t: '11. Anexos' }, { k: 'lista', items: ['Anexo 1. Sílabo del curso taller.', 'Anexo 2. Presentaciones y material de clase de las cinco sesiones.'] },
       cierre('Doy conformidad al contenido del presente informe.')] };
   }
@@ -136,10 +148,10 @@
           styles: { font: 'helvetica', fontSize: datos ? 9.5 : 8.2, cellPadding: datos ? 1.35 : { top: 1, bottom: 1, left: 1.4, right: 1.8 }, textColor: 20, lineColor: [185, 200, 203], lineWidth: .15, valign: 'middle', overflow: 'linebreak' },
           headStyles: { fillColor: PET, textColor: 255, fontStyle: 'bold', halign: 'center' }, footStyles: { fillColor: [236, 241, 242], textColor: 20, fontStyle: 'bold' },
           columnStyles: Object.fromEntries(w.map((v, k) => [k, { cellWidth: v, halign: !datos && q.c.includes(k) ? 'center' : 'left', fontStyle: datos && !k ? 'bold' : 'normal' }])),
-          didParseCell: c => { if (c.section === 'head') c.cell.styles.cellPadding = { top: 1.2, bottom: 1.2, left: .4, right: .4 }; if (c.section === 'foot' && !datos && q.c.includes(c.column.index)) c.cell.styles.halign = 'center'; if (c.section === 'body' && /^(F|Faltó|No|No envió)$/.test(c.cell.raw)) { c.cell.styles.fillColor = [248, 227, 219]; c.cell.styles.fontStyle = 'bold'; } } });
+          didParseCell: c => { if (c.section === 'head') c.cell.styles.cellPadding = { top: 1.2, bottom: 1.2, left: .4, right: .4 }; if (c.section === 'foot' && !datos && q.c.includes(c.column.index)) c.cell.styles.halign = 'center'; if (c.section === 'body' && /^(F|Faltó|No|No envió|Sin captura)$/.test(c.cell.raw)) { c.cell.styles.fillColor = [248, 227, 219]; c.cell.styles.fontStyle = 'bold'; } } });
         y = x.lastAutoTable.finalY + 6;
-      } else if (q.k === 'fotos') for (let k = 0; k < q.items.length; k += 2) { const par = q.items.slice(k, k + 2).map(f => { const e = Math.min(84 / f.w, 66 / f.h); return { ...f, W: f.w * e, H: f.h * e }; }), h = Math.max(...par.map(f => f.H)); cabe(h + 9);
-          par.forEach((f, j) => { x.addImage(f.url, 'JPEG', M + j * 90, y, f.W, f.H); x.setFont('helvetica', 'normal').setFontSize(8.5).setTextColor(60); x.text(f.pie, M + j * 90, y + f.H + 4); }); y += h + 9; }
+      } else if (q.k === 'fotos') for (let k = 0; k < q.items.length; k += 2) { const par = q.items.slice(k, k + 2).map(f => { const e = Math.min(84 / f.w, 66 / f.h); x.setFont('helvetica', 'normal').setFontSize(8.5); return { ...f, W: f.w * e, H: f.h * e, pies: x.splitTextToSize(f.pie, 84) }; }), h = Math.max(...par.map(f => f.H + 4 * (f.pies.length - 1))); cabe(h + 9);
+          par.forEach((f, j) => { x.addImage(f.url, 'JPEG', M + j * 90, y, f.W, f.H); x.setFont('helvetica', 'normal').setFontSize(8.5).setTextColor(60); x.text(f.pies, M + j * 90, y + f.H + 4); }); y += h + 9; }
       else if (q.k === 'firma') {
         y += 3; cabe(79); texto('Conformidad', 12.5, 5.8, 'bold', PET); y += 1; texto(q.texto, 10, 4.8); y += 3; texto(`Nuevo Chimbote, ${larga(D.hoy)}`, 10, 4.8); y += 4;
         if (firma) { const e = Math.min(62 / firma.w, 26 / firma.h); x.addImage(firma.url, 'PNG', M + 40 - firma.w * e / 2, y + 27 - firma.h * e, firma.w * e, firma.h * e); }
@@ -163,7 +175,7 @@
       children: String(t).split('\n').map(l => new W.Paragraph({ alignment: o.centro ? W.AlignmentType.CENTER : W.AlignmentType.LEFT, spacing: { after: 0 }, children: [T(l, { bold: o.negrita, color: o.color, size: o.tam || 16 })] })) });
     const tabla = q => new W.Table({ width: { size: q.w.reduce((a, v) => a + mm(v), 0), type: W.WidthType.DXA }, columnWidths: q.w.map(mm), layout: W.TableLayoutType.FIXED, rows: [
       new W.TableRow({ tableHeader: true, cantSplit: true, children: q.cab.map((t, i) => celda(t, q.w[i], { fondo: '0C343D', color: 'FFFFFF', negrita: true, centro: true })) }),
-      ...q.filas.map(f => new W.TableRow({ cantSplit: true, children: f.map((t, i) => { const mal = /^(F|Faltó|No|No envió)$/.test(t); return celda(t, q.w[i], { centro: q.c.includes(i), fondo: mal ? 'F8E3DB' : null, negrita: mal }); }) })),
+      ...q.filas.map(f => new W.TableRow({ cantSplit: true, children: f.map((t, i) => { const mal = /^(F|Faltó|No|No envió|Sin captura)$/.test(t); return celda(t, q.w[i], { centro: q.c.includes(i), fondo: mal ? 'F8E3DB' : null, negrita: mal }); }) })),
       ...(q.pie ? [new W.TableRow({ cantSplit: true, children: q.pie.map((t, i) => celda(t, q.w[i], { centro: q.c.includes(i), fondo: 'ECF1F2', negrita: true })) })] : [])] });
     const P = (t, o = {}) => new W.Paragraph({ spacing: { after: 120 }, ...o, children: [].concat(t).map(z => typeof z === 'string' ? T(z) : z) }), aire = () => new W.Paragraph({ spacing: { after: 60 }, children: [] });
     const cuerpo = [new W.Paragraph({ heading: W.HeadingLevel.TITLE, children: [T(doc.titulo)] })];
@@ -205,7 +217,7 @@
     const L = i => String.fromCharCode(65 + i), r1 = hoja('Resumen', [...cid, ...S.map(s => `${s.nombre} ${corta(s.fecha).slice(0, 5)}`), 'Asistencias', 'Porcentaje', 'Cumple 75 %', 'Nota (0 a 20)'],
       P.map((p, i) => [...id(p), ...S.map(s => p.s[s.id].estado), { formula: `COUNTIF(E${i + 2}:${L(3 + S.length)}${i + 2},"A")`, result: p.asistencias }, { formula: `${L(4 + S.length)}${i + 2}/${S.length}`, result: p.asistencias / S.length }, p.cumple, p.nota.nota]), [...wid, ...S.map(() => 11), 12, 12, 12, 12], { [5 + S.length]: '0%', [7 + S.length]: '0.0' });
     const t = r1.addRow([null, 'Presentes', null, null, ...S.map((s, i) => ({ formula: `COUNTIF(${L(4 + i)}2:${L(4 + i)}${fin},"A")`, result: D.presentes(s) }))]); t.font = { name: 'Arial', size: 10, bold: true };
-    hoja('Asistencia', ['Sesión', 'Tema', ...cid, 'Fecha', 'Hora de ingreso', 'Término del cuestionario', 'Estado'], S.flatMap(s => P.map(p => { const v = p.s[s.id]; return [s.numero, s.titulo, ...id(p), f(v.fecha || s.fecha), v.ingreso, v.termino, v.estado === 'A' ? 'Asistió' : v.sinTerminar ? 'Ingresó, no envió el cuestionario' : v.estado === 'F' ? 'Faltó' : 'Pendiente']; })), [9, 44, ...wid, 12, 12, 16, 12], { 6: FE });
+    hoja('Asistencia', ['Sesión', 'Tema', ...cid, 'Fecha', 'Modalidad', 'Hora de ingreso', 'Término del cuestionario', 'Estado', 'Captura'], S.flatMap(s => P.map(p => { const v = p.s[s.id]; return [s.numero, s.titulo, ...id(p), f(v.fecha || s.fecha), v.modo, v.ingreso, v.termino, v.estado === 'A' ? 'Asistió' : v.falta ? (v.falta === 'No envió' ? 'Ingresó, no envió el cuestionario' : 'Por Meet, sin captura') : v.estado === 'F' ? 'Faltó' : 'Pendiente', v.captura ? { text: v.captura.archivo, hyperlink: v.captura.enlace } : '']; })), [9, 44, ...wid, 12, 12, 12, 16, 20, 40], { 6: FE });
     hoja('Cuestionarios', ['Cuestionario', ...cid, 'Fecha', 'Hora', 'Aciertos', 'Preguntas', 'Porcentaje', 'Minutos', 'Cuenta para la nota'], D.respuestas.map(r => { const q = Q.find(c => c.id === r.id); return [q ? q.titulo : r.id, ...id(de(r.codigo)), f(r.fecha), r.hora, r.aciertos, r.total, r.porcentaje, r.minutos, r.repetido ? 'No, repetido' : q && q.tipo === 'entrada' ? 'No, diagnóstico' : 'Sí']; }), [36, ...wid, 12, 9, 10, 11, 12, 10, 18], { 5: FE });
     hoja('Avance', ['N.º', 'Apellidos y nombres', ...Q.map(c => c.titulo + ' (%)'), 'Avance (puntos)'], P.map(p => [p.n, p.nombre, ...Q.map(c => p.q[c.id]), p.avance]), [6, 38, ...Q.map(() => 18), 12]);
     hoja('Trabajos', ['Trabajo', ...cid, 'Fecha', 'Hora', 'Estado', 'Versión', 'Archivo', 'Revisión', 'Puntaje', 'De'], D.entregas.map(e => { const v = D.revisiones.find(z => z.codigo === e.codigo && z.trabajo === e.trabajo), w = D.trabajos.find(z => z.id === e.trabajo); return [w ? w.titulo : e.trabajo, ...id(de(e.codigo)), f(e.fecha), e.hora, e.estado, e.version, e.enlace ? { text: e.archivo, hyperlink: e.enlace } : e.archivo, v ? v.estado : 'Pendiente', v ? v.puntaje : '', v ? v.de : '']; }), [44, ...wid, 12, 9, 11, 9, 40, 12, 10, 8], { 5: FE });
@@ -232,8 +244,8 @@
   function pagina() {
     const S = D.sesiones, P = D.participantes, sinDni = P.filter(p => !p.dni), tablaVer = el('div', { className: 'p-tabla' });
     const elegir = el('select', { 'aria-label': 'Qué ver' }, el('option', { value: '' }, 'Resumen de las cinco sesiones'), ...S.map(s => el('option', { value: s.id }, `${s.nombre}, ${conDia(s.fecha)}`)));
-    const tabla = (cab, filas) => el('table', {}, el('thead', {}, el('tr', {}, ...cab.map(t => el('th', { scope: 'col' }, t)))), el('tbody', {}, ...filas.map(f => el('tr', {}, ...f.map(t => el('td', { className: /^(F|Faltó|No|No envió)$/.test(t) ? 'falto' : '' }, String(t)))))));
-    const ver = () => { const s = S.find(x => x.id === elegir.value); tablaVer.replaceChildren(s ? tabla(['N.º', 'Apellidos y nombres', 'DNI', 'Correo', 'Fecha', 'Ingreso', 'Término del cuestionario'], P.map(p => { const v = p.s[s.id]; return [p.n, p.nombre, p.dni, p.correo, v.sinTerminar ? 'No envió' : v.estado === 'F' ? 'Faltó' : corta(v.fecha), v.ingreso, v.termino]; }))
+    const tabla = (cab, filas) => el('table', {}, el('thead', {}, el('tr', {}, ...cab.map(t => el('th', { scope: 'col' }, t)))), el('tbody', {}, ...filas.map(f => el('tr', {}, ...f.map(t => el('td', { className: /^(F|Faltó|No|No envió|Sin captura)$/.test(t) ? 'falto' : '' }, t instanceof Node ? t : String(t)))))));
+    const ver = () => { const s = S.find(x => x.id === elegir.value); tablaVer.replaceChildren(s ? tabla(['N.º', 'Apellidos y nombres', 'DNI', 'Modalidad', 'Fecha', 'Ingreso', 'Término del cuestionario', 'Captura'], P.map(p => { const v = p.s[s.id]; return [p.n, p.nombre, p.dni, v.modo, v.falta || (v.estado === 'F' ? 'Faltó' : corta(v.fecha)), v.ingreso, v.termino, v.captura ? el('a', { href: v.captura.enlace, target: '_blank', rel: 'noopener' }, 'Ver') : '']; }))
       : tabla(['N.º', 'Apellidos y nombres', 'DNI', ...S.map(s => 'S' + s.numero), 'Asistencias', 'Cumple 75 %'], P.map(p => [p.n, p.nombre, p.dni, ...S.map(s => p.s[s.id].estado), `${p.asistencias} de ${S.length}`, p.cumple]))); };
     elegir.addEventListener('change', ver); ver();
 
@@ -245,7 +257,7 @@
       bt.addEventListener('click', async () => { bt.disabled = true; bt.textContent = 'Preparando…'; avisoD.replaceChildren();
         try { const [nombre, blob] = await crear({ dni: dni.value.trim(), visto: visto.checked }), a = el('a', { href: URL.createObjectURL(blob), download: `${nombre}${sufijo()}.${ext}` }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); avisoD.replaceChildren(nota('bien', b('Descargado: '), `${nombre}${sufijo()}.${ext}`)); }
         catch (e) { avisoD.replaceChildren(nota('mal', e.message)); } finally { bt.disabled = false; bt.textContent = texto; } }); return bt; };
-    const deDoc = (hacer, cual) => async op => { const q = cual(); return [q.archivo, await hacer(q, op)]; };
+    const deDoc = (hacer, cual) => async op => { if (cual === informe) await traerCapturas(); const q = cual(); return [q.archivo, await hacer(q, op)]; };
 
     raiz.replaceChildren(...[
       D.completo ? null : nota('', b('El curso todavía no termina. '), 'Puede descargar ahora para revisar el formato; los documentos saldrán marcados como preliminares.'),
@@ -257,7 +269,7 @@
       el('section', { className: 'p-tarjeta' }, el('h2', {}, 'Fotografías de las sesiones'), el('p', {}, 'Entran en el informe como evidencia fotográfica. Tampoco se envían ni se guardan.'), el('div', { className: 'p-fotos' }, ...cajas)),
       el('section', { className: 'p-tarjeta' }, el('h2', {}, 'Descargar'),
         el('h3', {}, 'Registro de asistencia'), el('p', {}, 'Resumen y una lista por sesión, con DNI, correo, fecha y hora de cada participante, y su conformidad.'), el('p', { className: 'p-sesiones' }, bajar('PDF', false, 'pdf', deDoc(hacerPDF, registro)), bajar('Word', true, 'docx', deDoc(hacerWord, registro))),
-        el('h3', {}, 'Informe de actividades'), el('p', {}, 'Todo compilado: cronograma, actividades, material, asistencia, cuestionarios, trabajos, notas, valoración, fotografías y conformidad. El sílabo y las presentaciones van como anexos.'), el('p', { className: 'p-sesiones' }, bajar('PDF', false, 'pdf', deDoc(hacerPDF, informe)), bajar('Word', true, 'docx', deDoc(hacerWord, informe))),
+        el('h3', {}, 'Informe de actividades'), el('p', {}, 'Todo compilado: cronograma, actividades, material, asistencia, cuestionarios, trabajos, notas, valoración, fotografías, capturas de quienes participaron por Meet y conformidad. El sílabo y las presentaciones van como anexos.'), el('p', { className: 'p-sesiones' }, bajar('PDF', false, 'pdf', deDoc(hacerPDF, informe)), bajar('Word', true, 'docx', deDoc(hacerWord, informe))),
         el('h3', {}, 'Todos los datos'), el('p', {}, 'Un libro de Excel con siete hojas. Los trabajos enviados están en su ', el('a', { href: D.carpeta, target: '_blank', rel: 'noopener' }, 'carpeta de Drive'), ', de donde puede bajarlos juntos.'), el('p', { className: 'p-sesiones' }, bajar('Excel', false, 'xlsx', async () => ['Datos_del_curso', await hacerExcel()])), avisoD),
     ].filter(Boolean));
   }
