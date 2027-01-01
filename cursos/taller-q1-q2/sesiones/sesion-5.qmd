@@ -29,7 +29,7 @@ Entregue el Trabajo 4 hasta el jueves 7 de enero, 21:00 h. Prepare 5 minutos de 
 
 Verificación previa al envío, cover letter, respuesta a revisores simulada, presentación y plan de envío.
 
-**Entrega:** Trabajo final, hasta el domingo 10 de enero, 20:00 h.
+**Entrega:** Trabajo final, hasta el viernes 15 de enero, 20:00 h.
 
 ::: {.callout-note collapse="true" title="Horario de la sesión"}
 | Hora | Actividad |
@@ -429,7 +429,7 @@ McClements et al. (2024) cierran su libro con diez consejos que comparto: conoce
 
 ## 5.9 Trabajo final y cierre
 
-Entregue en [Cargar trabajos](../trabajos.qmd), hasta el domingo 10 de enero a las 20:00 h:
+Entregue en [Cargar trabajos](../trabajos.qmd), hasta el viernes 15 de enero a las 20:00 h:
 
 - el manuscrito final, editado según la guía de su revista;
 - la lista de verificación, la cover letter y la carta de respuesta (plantillas P5, P6 y P7).
