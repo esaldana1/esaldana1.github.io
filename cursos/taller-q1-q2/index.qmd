@@ -37,7 +37,7 @@ Doctorandos en Ingeniería Agroindustrial, Universidad Nacional del Santa
 
 ## Sesiones
 
-| Sesión | Fecha | Preguntas | Archivos | Si no puede asistir |
+| Sesión | Fecha | Preguntas | Archivos | Si no puede asistir presencialmente |
 |---|---|---|---|---|
 | [1. Estructura, método científico y revista objetivo](sesiones/sesion-1.qmd) | lunes 4 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-1) | [Por Meet]{data-meet="S1"} |
 | [2. Redacción de cada sección del manuscrito](sesiones/sesion-2.qmd) | martes 5 de enero | [Asistencia](asistencia.qmd) | [Materiales](materiales.qmd#sesion-2) | [Por Meet]{data-meet="S2"} |
@@ -47,7 +47,7 @@ Doctorandos en Ingeniería Agroindustrial, Universidad Nacional del Santa
 
 : {tbl-colwidths="[40,17,13,13,17]"}
 
-Las clases son presenciales. El enlace de Meet es un apoyo para los inscritos que no puedan llegar.
+Las clases son presenciales. El enlace de Meet es un apoyo para los inscritos que no puedan asistir presencialmente. Quien participe por Meet debe mantener la cámara encendida y cargar cada día una captura de la clase en [Asistencia y preguntas](asistencia.qmd). Las sesiones serán grabadas y el video quedará en la página de cada sesión.
 
 **Para ingresar escriba su correo institucional.** El curso es para los becarios de la segunda promoción del doctorado. Cada sesión tiene su lección completa para leer antes o después de clase. Revise también el [sílabo](silabo.qmd), el [programa](programa.qmd) y el [calendario de entregas](calendario.qmd).
 
