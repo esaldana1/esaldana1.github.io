@@ -7,7 +7,7 @@ Son las diapositivas de cada sesión. Las respuestas de los ejercicios y de los 
 
 ## Sesión 1 {#sesion-1}
 
-Estructura, método científico y revista objetivo. 71 hojas, con dos diapositivas en cada una.
+Estructura, método científico y revista objetivo. 72 hojas, con dos diapositivas en cada una.
 
 ```{=html}
 <div class="material" data-pdf="materiales/Sesion_1_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_1_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a></p></div>

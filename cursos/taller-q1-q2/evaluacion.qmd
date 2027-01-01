@@ -106,7 +106,7 @@ Son 100 puntos en nueve criterios, abiertos en 48 aspectos que recorren lo que s
 
 ## Qué se entrega
 
-El [trabajo final](trabajos.qmd#final): manuscrito, checklist de calidad, cover letter y respuesta a revisores, hasta el domingo 10 de enero, 20:00 h. La exposición es el viernes 8 de enero. Los trabajos 1 a 4 reciben comentarios con su propia rúbrica y cuentan en el criterio de avances.
+El [trabajo final](trabajos.qmd#final): manuscrito, checklist de calidad, cover letter y respuesta a revisores, hasta el viernes 15 de enero, 20:00 h. La exposición es el viernes 8 de enero. Los trabajos 1 a 4 reciben comentarios con su propia rúbrica y cuentan en el criterio de avances.
 
 ```{=html}
 <script src="../../estilos/lecciones.js"></script>

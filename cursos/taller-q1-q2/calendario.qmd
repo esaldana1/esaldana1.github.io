@@ -31,7 +31,7 @@ toc: false
 | Trabajo 2: Conclusiones | martes 5 de enero, 22:00 h |
 | Trabajo 3: manuscrito revisado en inglés | miércoles 6 de enero, 21:00 h |
 | Trabajo 4: versión mejorada y presentación | jueves 7 de enero, 21:00 h |
-| Trabajo final | domingo 10 de enero, 20:00 h |
+| Trabajo final | viernes 15 de enero, 20:00 h |
 
 : {tbl-colwidths="[62,38]"}
 
