@@ -24,6 +24,8 @@ En la Universidade de São Paulo estudié cómo responden los consumidores a pro
 | Magíster en Ciencias, Ciencia y Tecnología de Alimentos | Universidade de São Paulo, Brasil |
 | Ingeniero agroindustrial | Universidad Nacional de Trujillo, Perú |
 
+: {tbl-colwidths="[56,44]"}
+
 En 2015 hice una pasantía en el grupo de Sensometría y Ciencia del Consumidor de la Universidad de la República, Uruguay. Trabajo en español, portugués e inglés.
 
 ## Experiencia
@@ -35,6 +37,8 @@ En 2015 hice una pasantía en el grupo de Sensometría y Ciencia del Consumidor 
 | 2013 a 2015 | Investigador de maestría | Universidade de São Paulo |
 | 2012 | Docente de práctica en Tecnología Agroindustrial | Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas |
 | 2011 | Técnico de laboratorio de Tecnología de Alimentos | Universidad Nacional de Trujillo |
+
+: {tbl-colwidths="[20,40,40]"}
 
 He asesorado 11 tesis concluidas entre 2017 y 2026, diez de pregrado y una de doctorado, en Moquegua, Trujillo y São Paulo.
 
@@ -54,6 +58,8 @@ He asesorado 11 tesis concluidas entre 2017 y 2026, diez de pregrado y una de do
 | Emociones evocadas por el consumo de carne bovina en consumidores brasileños | Universidade de São Paulo | 2017 a 2019 |
 | Del análisis sensorial clásico a las redes sociales en el desarrollo de tocino ahumado | Universidade de São Paulo | 2016 a 2019 |
 | Mortadela con grasa vegetal y marina en reemplazo de la grasa animal | Universidade de São Paulo | 2013 a 2015 |
+
+: {tbl-colwidths="[52,30,18]"}
 
 ## Solicitudes de propiedad intelectual en trámite
 

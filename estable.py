@@ -23,3 +23,15 @@ for k in range(1, 6):
         (sitio / M).mkdir(parents=True, exist_ok=True)
         (sitio / M / f'Sesion_{k}_material_de_clase.pdf').write_bytes(b''.join(x.read_bytes() for x in partes))
         print('Material de la sesión', k, 'unido')
+
+# Gráfico de publicaciones de la portada: pasa datos/publicaciones.yml a un archivo que lee estilos/obra.js.
+import json
+docs = []
+for b in re.split(r'(?m)^- (?=title:)', pathlib.Path('datos/publicaciones.yml').read_text(encoding='utf-8'))[1:]:
+    c = {k: v.strip() for k, v in re.findall(r'(?m)^\s*(title|revista|anio|categories|path):\s*(.+)$', b)}
+    limpio = lambda s: json.loads(s) if s.startswith('"') else s.strip("'")
+    docs.append({'titulo': limpio(c['title']), 'revista': limpio(c.get('revista', '')).split(',')[0], 'anio': int(limpio(c['anio'])),
+                 'temas': re.findall(r'"([^"]+)"', c.get('categories', '')), 'doi': limpio(c.get('path', ''))})
+(sitio / 'estilos').mkdir(parents=True, exist_ok=True)
+(sitio / 'estilos/publicaciones.json').write_text(json.dumps(docs, ensure_ascii=False), encoding='utf-8')
+print('Gráfico de publicaciones:', len(docs), 'documentos')

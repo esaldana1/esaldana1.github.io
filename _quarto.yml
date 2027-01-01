@@ -21,8 +21,8 @@ website:
   draft-mode: gone
   search: true
   navbar:
-    background: white
-    foreground: "#14201F"
+    background: "#2D366F"
+    foreground: "#EEF4F8"
     left:
       - text: Inicio
         href: index.qmd
