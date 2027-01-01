@@ -47,7 +47,7 @@ Doctorandos en Ingeniería Agroindustrial, Universidad Nacional del Santa
 
 : {tbl-colwidths="[40,17,13,13,17]"}
 
-Las clases son presenciales. El enlace de Meet es un apoyo para los inscritos que no puedan asistir presencialmente. Quien participe por Meet debe mantener la cámara encendida y cargar cada día una captura de la clase en [Asistencia y preguntas](asistencia.qmd). Las sesiones serán grabadas y el video quedará en la página de cada sesión.
+Las clases son presenciales. El enlace de Meet es un apoyo para los inscritos que no puedan asistir presencialmente. Quien participe por Meet debe mantener su video activado, con el rostro visible, y cargar cada día una captura de la clase en [Asistencia y preguntas](asistencia.qmd). Las sesiones serán grabadas y el video quedará en la página de cada sesión.
 
 **Para ingresar escriba su correo institucional.** El curso es para los becarios de la segunda promoción del doctorado. Cada sesión tiene su lección completa para leer antes o después de clase. Revise también el [sílabo](silabo.qmd), el [programa](programa.qmd) y el [calendario de entregas](calendario.qmd).
 

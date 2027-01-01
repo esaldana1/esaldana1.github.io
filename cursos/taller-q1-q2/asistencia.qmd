@@ -7,7 +7,7 @@ toc: false
 
 1. Escriba su DNI y el código que muestra el docente en clase, indique si asiste presencialmente o por Meet, y pulse **Marcar asistencia**. Se abre el cuestionario del día: el lunes 4, el examen de entrada; de martes a viernes, cinco preguntas sobre la clase anterior.
 2. Responda todas las preguntas y pulse **Enviar respuestas**.
-3. Solo si asiste por Meet, cargue una captura de la clase con su cámara encendida.
+3. Solo si asiste por Meet, cargue una captura de la clase en la que se vea su video activado, con su rostro y su nombre.
 
 Al completar los pasos verá el aviso «Asistencia registrada», con la fecha y la hora.
 
@@ -28,6 +28,6 @@ Al enviar ve sus aciertos y, en los repasos y el examen de salida, la respuesta 
 - Los cuatro repasos y el examen de salida forman el 20 % de la nota. Cuenta el primer envío. El examen de entrada no suma.
 - Se cuenta una asistencia por sesión. Para aprobar se necesitan al menos 4 de 5.
 - El número de aciertos no afecta su asistencia. Si estuvo en clase y no pudo enviar el cuestionario, avise al docente el mismo día.
-- Si no puede asistir presencialmente, participe por Meet con la cámara encendida. Su asistencia cuenta cuando envía el cuestionario y carga la captura del día, entre las 08:30 y las 14:00 h.
+- Si no puede asistir presencialmente, participe por Meet con el video activado y el rostro visible. Su asistencia cuenta cuando envía el cuestionario y carga la captura del día, entre las 08:30 y las 14:00 h.
 - Las sesiones serán grabadas. El video quedará en la página de cada sesión, solo para los inscritos.
 - Si asiste presencialmente, firme además el registro en papel que pasa el docente.
