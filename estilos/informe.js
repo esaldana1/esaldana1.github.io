@@ -45,7 +45,8 @@
     D.participantes.forEach((p, i) => {
       p.n = i + 1; p.s = {};
       S.forEach(s => { const a = D.asistencia.find(x => x.codigo === p.codigo && x.sesion === s.id), q = D.respuestas.filter(x => x.codigo === p.codigo && x.sesion === s.id && !x.repetido).pop();
-        p.s[s.id] = { estado: a ? 'A' : s.cerrada ? 'F' : '', fecha: a ? a.fecha : '', ingreso: a ? a.hora : '', termino: q ? q.hora : '' }; });
+        const docente = D.asistencia.some(x => x.codigo === p.codigo && x.sesion === s.id && x.docente), si = q || docente;      // cuenta al enviar el cuestionario, o si el docente la agregó
+        p.s[s.id] = { estado: si ? 'A' : s.cerrada ? 'F' : '', fecha: q ? q.fecha : a ? a.fecha : '', ingreso: a ? a.hora : '', termino: q ? q.hora : docente ? 'Docente' : '', sinTerminar: !si && !!a }; });
       p.asistencias = S.filter(s => p.s[s.id].estado === 'A').length; p.faltas = S.filter(s => p.s[s.id].estado === 'F').length;
       p.cumple = p.faltas > faltasMax ? 'No' : S.length - p.asistencias <= faltasMax ? 'Sí' : 'En curso';
       p.q = {}; D.cuestionarios.forEach(c => { const r = D.respuestas.find(x => x.codigo === p.codigo && x.id === c.id && !x.repetido); p.q[c.id] = r ? r.porcentaje : ''; });
@@ -70,9 +71,9 @@
       ...S.flatMap(s => [{ k: h, t: `${s.nombre}. ${s.titulo}`, junto: true, salto: true },
         { k: 'p', t: `${mayus(conDia(s.fecha))}, ${HORARIO}. ` + (s.cerrada || D.presentes(s) ? `Asistieron ${D.presentes(s)} de ${P.length} participantes.` : 'Sesión pendiente.'), junto: true },
         { k: 'tabla', cab: ['N.º', 'Apellidos y nombres', 'DNI', 'Correo', 'Fecha', 'Ingreso', 'Término del cuestionario'], w: [8, 58, 17, 36, 19, 14, 22], c: [0, 4, 5, 6],
-          filas: P.map(p => { const x = p.s[s.id]; return [p.n, p.nombre, p.dni, p.correo, x.estado === 'F' ? 'Faltó' : corta(x.fecha), x.ingreso, x.termino]; }) }]) ];
+          filas: P.map(p => { const x = p.s[s.id]; return [p.n, p.nombre, p.dni, p.correo, x.sinTerminar ? 'No envió' : x.estado === 'F' ? 'Faltó' : corta(x.fecha), x.ingreso, x.termino]; }) }]) ];
   };
-  const FUENTE = 'Cada participante registra su asistencia en la página web del curso, con su correo institucional, su DNI y el código que se da en clase, y responde el cuestionario del día. La fecha y la hora las pone el sistema.';
+  const FUENTE = 'Cada participante registra su asistencia en la página web del curso, con su correo institucional, su DNI y el código de clase. Cuenta solo si envía el cuestionario del día. La fecha y la hora las pone el sistema.';
   const cierre = texto => ({ k: 'firma', texto });
   const registro = () => ({ archivo: 'Registro_de_asistencia', titulo: 'Registro de asistencia de los participantes', bloques: [
     ...aviso(), { k: 'datos', filas: [['Curso taller', CURSO], ['Programa', PROGRAMA], ['Contrato', 'N.° ' + D.contrato], ['Fechas y horario', `Del ${larga(D.sesiones[0].fecha)} al ${larga(D.sesiones[D.sesiones.length - 1].fecha)}, de ${HORARIO}`], ['Lugar', LUGAR], ['Docente', DOCENTE]] },
@@ -135,7 +136,7 @@
           styles: { font: 'helvetica', fontSize: datos ? 9.5 : 8.2, cellPadding: datos ? 1.35 : { top: 1, bottom: 1, left: 1.4, right: 1.8 }, textColor: 20, lineColor: [185, 200, 203], lineWidth: .15, valign: 'middle', overflow: 'linebreak' },
           headStyles: { fillColor: PET, textColor: 255, fontStyle: 'bold', halign: 'center' }, footStyles: { fillColor: [236, 241, 242], textColor: 20, fontStyle: 'bold' },
           columnStyles: Object.fromEntries(w.map((v, k) => [k, { cellWidth: v, halign: !datos && q.c.includes(k) ? 'center' : 'left', fontStyle: datos && !k ? 'bold' : 'normal' }])),
-          didParseCell: c => { if (c.section === 'head') c.cell.styles.cellPadding = { top: 1.2, bottom: 1.2, left: .4, right: .4 }; if (c.section === 'foot' && !datos && q.c.includes(c.column.index)) c.cell.styles.halign = 'center'; if (c.section === 'body' && /^(F|Faltó|No)$/.test(c.cell.raw)) { c.cell.styles.fillColor = [248, 227, 219]; c.cell.styles.fontStyle = 'bold'; } } });
+          didParseCell: c => { if (c.section === 'head') c.cell.styles.cellPadding = { top: 1.2, bottom: 1.2, left: .4, right: .4 }; if (c.section === 'foot' && !datos && q.c.includes(c.column.index)) c.cell.styles.halign = 'center'; if (c.section === 'body' && /^(F|Faltó|No|No envió)$/.test(c.cell.raw)) { c.cell.styles.fillColor = [248, 227, 219]; c.cell.styles.fontStyle = 'bold'; } } });
         y = x.lastAutoTable.finalY + 6;
       } else if (q.k === 'fotos') for (let k = 0; k < q.items.length; k += 2) { const par = q.items.slice(k, k + 2).map(f => { const e = Math.min(84 / f.w, 66 / f.h); return { ...f, W: f.w * e, H: f.h * e }; }), h = Math.max(...par.map(f => f.H)); cabe(h + 9);
           par.forEach((f, j) => { x.addImage(f.url, 'JPEG', M + j * 90, y, f.W, f.H); x.setFont('helvetica', 'normal').setFontSize(8.5).setTextColor(60); x.text(f.pie, M + j * 90, y + f.H + 4); }); y += h + 9; }
@@ -162,7 +163,7 @@
       children: String(t).split('\n').map(l => new W.Paragraph({ alignment: o.centro ? W.AlignmentType.CENTER : W.AlignmentType.LEFT, spacing: { after: 0 }, children: [T(l, { bold: o.negrita, color: o.color, size: o.tam || 16 })] })) });
     const tabla = q => new W.Table({ width: { size: q.w.reduce((a, v) => a + mm(v), 0), type: W.WidthType.DXA }, columnWidths: q.w.map(mm), layout: W.TableLayoutType.FIXED, rows: [
       new W.TableRow({ tableHeader: true, cantSplit: true, children: q.cab.map((t, i) => celda(t, q.w[i], { fondo: '0C343D', color: 'FFFFFF', negrita: true, centro: true })) }),
-      ...q.filas.map(f => new W.TableRow({ cantSplit: true, children: f.map((t, i) => { const mal = /^(F|Faltó|No)$/.test(t); return celda(t, q.w[i], { centro: q.c.includes(i), fondo: mal ? 'F8E3DB' : null, negrita: mal }); }) })),
+      ...q.filas.map(f => new W.TableRow({ cantSplit: true, children: f.map((t, i) => { const mal = /^(F|Faltó|No|No envió)$/.test(t); return celda(t, q.w[i], { centro: q.c.includes(i), fondo: mal ? 'F8E3DB' : null, negrita: mal }); }) })),
       ...(q.pie ? [new W.TableRow({ cantSplit: true, children: q.pie.map((t, i) => celda(t, q.w[i], { centro: q.c.includes(i), fondo: 'ECF1F2', negrita: true })) })] : [])] });
     const P = (t, o = {}) => new W.Paragraph({ spacing: { after: 120 }, ...o, children: [].concat(t).map(z => typeof z === 'string' ? T(z) : z) }), aire = () => new W.Paragraph({ spacing: { after: 60 }, children: [] });
     const cuerpo = [new W.Paragraph({ heading: W.HeadingLevel.TITLE, children: [T(doc.titulo)] })];
@@ -204,7 +205,7 @@
     const L = i => String.fromCharCode(65 + i), r1 = hoja('Resumen', [...cid, ...S.map(s => `${s.nombre} ${corta(s.fecha).slice(0, 5)}`), 'Asistencias', 'Porcentaje', 'Cumple 75 %', 'Nota (0 a 20)'],
       P.map((p, i) => [...id(p), ...S.map(s => p.s[s.id].estado), { formula: `COUNTIF(E${i + 2}:${L(3 + S.length)}${i + 2},"A")`, result: p.asistencias }, { formula: `${L(4 + S.length)}${i + 2}/${S.length}`, result: p.asistencias / S.length }, p.cumple, p.nota.nota]), [...wid, ...S.map(() => 11), 12, 12, 12, 12], { [5 + S.length]: '0%', [7 + S.length]: '0.0' });
     const t = r1.addRow([null, 'Presentes', null, null, ...S.map((s, i) => ({ formula: `COUNTIF(${L(4 + i)}2:${L(4 + i)}${fin},"A")`, result: D.presentes(s) }))]); t.font = { name: 'Arial', size: 10, bold: true };
-    hoja('Asistencia', ['Sesión', 'Tema', ...cid, 'Fecha', 'Hora de ingreso', 'Término del cuestionario', 'Estado'], S.flatMap(s => P.map(p => { const v = p.s[s.id]; return [s.numero, s.titulo, ...id(p), f(v.fecha || s.fecha), v.ingreso, v.termino, v.estado === 'A' ? 'Asistió' : v.estado === 'F' ? 'Faltó' : 'Pendiente']; })), [9, 44, ...wid, 12, 12, 16, 12], { 6: FE });
+    hoja('Asistencia', ['Sesión', 'Tema', ...cid, 'Fecha', 'Hora de ingreso', 'Término del cuestionario', 'Estado'], S.flatMap(s => P.map(p => { const v = p.s[s.id]; return [s.numero, s.titulo, ...id(p), f(v.fecha || s.fecha), v.ingreso, v.termino, v.estado === 'A' ? 'Asistió' : v.sinTerminar ? 'Ingresó, no envió el cuestionario' : v.estado === 'F' ? 'Faltó' : 'Pendiente']; })), [9, 44, ...wid, 12, 12, 16, 12], { 6: FE });
     hoja('Cuestionarios', ['Cuestionario', ...cid, 'Fecha', 'Hora', 'Aciertos', 'Preguntas', 'Porcentaje', 'Minutos', 'Cuenta para la nota'], D.respuestas.map(r => { const q = Q.find(c => c.id === r.id); return [q ? q.titulo : r.id, ...id(de(r.codigo)), f(r.fecha), r.hora, r.aciertos, r.total, r.porcentaje, r.minutos, r.repetido ? 'No, repetido' : q && q.tipo === 'entrada' ? 'No, diagnóstico' : 'Sí']; }), [36, ...wid, 12, 9, 10, 11, 12, 10, 18], { 5: FE });
     hoja('Avance', ['N.º', 'Apellidos y nombres', ...Q.map(c => c.titulo + ' (%)'), 'Avance (puntos)'], P.map(p => [p.n, p.nombre, ...Q.map(c => p.q[c.id]), p.avance]), [6, 38, ...Q.map(() => 18), 12]);
     hoja('Trabajos', ['Trabajo', ...cid, 'Fecha', 'Hora', 'Estado', 'Versión', 'Archivo', 'Revisión', 'Puntaje', 'De'], D.entregas.map(e => { const v = D.revisiones.find(z => z.codigo === e.codigo && z.trabajo === e.trabajo), w = D.trabajos.find(z => z.id === e.trabajo); return [w ? w.titulo : e.trabajo, ...id(de(e.codigo)), f(e.fecha), e.hora, e.estado, e.version, e.enlace ? { text: e.archivo, hyperlink: e.enlace } : e.archivo, v ? v.estado : 'Pendiente', v ? v.puntaje : '', v ? v.de : '']; }), [44, ...wid, 12, 9, 11, 9, 40, 12, 10, 8], { 5: FE });
@@ -231,8 +232,8 @@
   function pagina() {
     const S = D.sesiones, P = D.participantes, sinDni = P.filter(p => !p.dni), tablaVer = el('div', { className: 'p-tabla' });
     const elegir = el('select', { 'aria-label': 'Qué ver' }, el('option', { value: '' }, 'Resumen de las cinco sesiones'), ...S.map(s => el('option', { value: s.id }, `${s.nombre}, ${conDia(s.fecha)}`)));
-    const tabla = (cab, filas) => el('table', {}, el('thead', {}, el('tr', {}, ...cab.map(t => el('th', { scope: 'col' }, t)))), el('tbody', {}, ...filas.map(f => el('tr', {}, ...f.map(t => el('td', { className: /^(F|Faltó|No)$/.test(t) ? 'falto' : '' }, String(t)))))));
-    const ver = () => { const s = S.find(x => x.id === elegir.value); tablaVer.replaceChildren(s ? tabla(['N.º', 'Apellidos y nombres', 'DNI', 'Correo', 'Fecha', 'Ingreso', 'Término del cuestionario'], P.map(p => { const v = p.s[s.id]; return [p.n, p.nombre, p.dni, p.correo, v.estado === 'F' ? 'Faltó' : corta(v.fecha), v.ingreso, v.termino]; }))
+    const tabla = (cab, filas) => el('table', {}, el('thead', {}, el('tr', {}, ...cab.map(t => el('th', { scope: 'col' }, t)))), el('tbody', {}, ...filas.map(f => el('tr', {}, ...f.map(t => el('td', { className: /^(F|Faltó|No|No envió)$/.test(t) ? 'falto' : '' }, String(t)))))));
+    const ver = () => { const s = S.find(x => x.id === elegir.value); tablaVer.replaceChildren(s ? tabla(['N.º', 'Apellidos y nombres', 'DNI', 'Correo', 'Fecha', 'Ingreso', 'Término del cuestionario'], P.map(p => { const v = p.s[s.id]; return [p.n, p.nombre, p.dni, p.correo, v.sinTerminar ? 'No envió' : v.estado === 'F' ? 'Faltó' : corta(v.fecha), v.ingreso, v.termino]; }))
       : tabla(['N.º', 'Apellidos y nombres', 'DNI', ...S.map(s => 'S' + s.numero), 'Asistencias', 'Cumple 75 %'], P.map(p => [p.n, p.nombre, p.dni, ...S.map(s => p.s[s.id].estado), `${p.asistencias} de ${S.length}`, p.cumple]))); };
     elegir.addEventListener('change', ver); ver();
 

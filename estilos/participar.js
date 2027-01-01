@@ -52,11 +52,12 @@
 
   function abrir(p, codigo) {
     const listo = p.cuestionarios.find(c => c.preguntas && !c.respondido);
-    const cab = el('div', { className: 'p-tarjeta' }, nota('bien', b(p.ensayo ? 'Ensayo: no se guarda nada.' : p.estado === 'previa' ? 'Su asistencia ya estaba registrada.' : 'Asistencia registrada.'), ` ${p.nombre}, ${p.dni ? `DNI ${p.dni}, ` : ''}Sesión ${p.sesion}, ${p.hora} h.`),
+    const cab = el('div', { className: 'p-tarjeta' }, p.ensayo ? nota('bien', b('Ensayo: no se guarda nada.'), ` Sesión ${p.sesion}.`) : p.cuestionarios.some(c => c.respondido) ? nota('bien', b('Su asistencia ya está registrada.'), ` ${p.nombre}, DNI ${p.dni}, Sesión ${p.sesion}.`)
+      : nota('', b('Falta un paso. '), `${p.nombre}, DNI ${p.dni}. Su asistencia a la Sesión ${p.sesion} se registrará cuando termine y envíe el cuestionario.`),
       ...p.cuestionarios.filter(c => c.respondido).map(c => el('p', { className: 'p-ayuda' }, `${c.titulo}: ya lo respondió.`)),
       ...p.cuestionarios.filter(c => c.abre).map(c => el('p', { className: 'p-ayuda' }, `${c.titulo}: se abre hoy a las ${c.abre} h, en esta misma página.`)));
     if (yo.pase) cab.append(el('button', { type: 'button', className: 'p-boton', on: { click: panelDocente } }, 'Elegir otra sesión'));
-    raiz.replaceChildren(cab); if (listo) preguntar(p, listo, codigo);
+    raiz.replaceChildren(cab); cab.dataset.cab = 1; if (listo) preguntar(p, listo, codigo);
     raiz.scrollIntoView({ block: 'start' });
   }
 
@@ -71,7 +72,7 @@
     const enviar = async ev => { ev.preventDefault(); const sin = orden.map((i, k) => resp[i] === null ? k + 1 : 0).filter(Boolean);
       if (sin.length) { aviso.replaceChildren(nota('mal', `Falta responder ${sin.length > 1 ? 'las preguntas' : 'la pregunta'} ${sin.join(', ')}.`)); return; }
       enviando = true; boton.disabled = true; boton.textContent = 'Enviando…'; aviso.replaceChildren();
-      try { const r = await pedir('responder', { cuestionario: c.id, codigo, sesion: ensayo, respuestas: resp, orden }); clearInterval(tic); c.respondido = true; f.replaceWith(resultado(p, r, c, resp, orden, codigo)); raiz.scrollIntoView({ block: 'start' }); }
+      try { const r = await pedir('responder', { cuestionario: c.id, codigo, sesion: ensayo, respuestas: resp, orden }); clearInterval(tic); c.respondido = true; const cab = raiz.querySelector('[data-cab]'); if (cab && !p.ensayo) { cab.querySelector('.p-nota').remove(); if (!cab.childElementCount) cab.remove(); } f.replaceWith(resultado(p, r, c, resp, orden, codigo)); raiz.scrollIntoView({ block: 'start' }); }
       catch (e) { enviando = false; correr(); aviso.replaceChildren(nota('mal', e.message)); } };
     const f = el('form', { className: 'p-tarjeta', noValidate: true, on: { submit: enviar } }, el('h2', {}, c.titulo),
       el('p', { className: 'p-ayuda' }, `Responda sin consultar materiales. Son ${resp.length} preguntas; tome unos ${c.minutos} minutos. Si necesita más, no se cierra.` + (c.tipo === 'salida' ? ' Son las mismas del examen de entrada, para medir su avance.' : '')),
@@ -83,7 +84,7 @@
 
   function resultado(p, r, c, resp, orden, codigo) {
     const sig = p.cuestionarios.find(x => x.preguntas && !x.respondido);
-    const caja = el('div', { className: 'p-tarjeta' }, el('h2', {}, r.titulo), el('p', { className: 'p-nota-grande' }, b(String(r.aciertos)), ` de ${r.total} correctas (${dec(r.porcentaje)} %)`),
+    const caja = el('div', { className: 'p-tarjeta' }, r.asistencia ? nota('bien', b('Asistencia registrada. '), `Sesión ${r.sesion}, ${r.hora} h.`) : null, el('h2', {}, r.titulo), el('p', { className: 'p-nota-grande' }, b(String(r.aciertos)), ` de ${r.total} correctas (${dec(r.porcentaje)} %)`),
       r.tipo === 'entrada' ? el('p', {}, 'Este es su punto de partida. No suma nota. Las respuestas correctas las verá en el examen de salida, en la Sesión 5.') : null,
       r.tipo === 'salida' && r.entrada !== undefined ? nota('bien', `Entrada: ${dec(r.entrada)} %. Salida: ${dec(r.porcentaje)} %. Avance: ${r.ganancia >= 0 ? '+' : ''}${dec(r.ganancia)} puntos.`) : null,
       ...(r.claves ? orden.map((i, k) => { const q = r.claves[i], suya = c.preguntas[i].opciones[resp[i]];
