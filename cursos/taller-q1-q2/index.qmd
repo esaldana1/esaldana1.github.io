@@ -28,7 +28,7 @@ Doctorandos en Ingeniería Agroindustrial, Universidad Nacional del Santa
 
 ::: {.accesos}
 [**Mi ficha**<br>Su tema de tesis, una sola vez.](inscripcion.qmd)
-[**Asistencia y preguntas**<br>Al inicio de cada sesión, con el código que da el docente.](asistencia.qmd)
+[**Asistencia y preguntas**<br>Con el código que da el docente. Se registra al enviar el cuestionario del día.](asistencia.qmd)
 [**Plantilla del manuscrito**<br>Escriba cada sección con las recomendaciones al lado.](manuscrito.qmd)
 [**Cargar trabajos**<br>Elija el trabajo, vea su rúbrica y suba el archivo.](trabajos.qmd)
 [**Material de clase**<br>Las diapositivas de cada sesión y las plantillas.](materiales.qmd)

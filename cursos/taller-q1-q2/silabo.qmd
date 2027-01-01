@@ -228,7 +228,7 @@ Rúbrica del trabajo. Niveles: Logrado 100 %, En proceso 60 %, Inicial 30 %, No 
 : {tbl-colwidths="[27,62,11]"}
 
 - **Requisito de aprobación.** Asistencia mínima del 75 % (al menos 4 de las 5 sesiones).
-- **Control de asistencia.** Registro firmado en cada una de las cinco sesiones. Cada participante marca además su asistencia en la página web del curso, con su correo institucional y el código que se da en clase; en ese momento se abren las preguntas del día.
+- **Control de asistencia.** Registro firmado en cada una de las cinco sesiones. Cada participante marca además su asistencia en la página web del curso, con su correo institucional y el código que se da en clase, y responde el cuestionario del día. La asistencia en la página se registra al terminar y enviar ese cuestionario.
 - **Cuestionarios.** Los cuatro repasos y el examen de salida forman el 20 % de la nota; cuenta el primer envío y uno sin responder vale 0. La diferencia entre el examen de salida y el de entrada se informa como indicador de aprendizaje del grupo.
 - **Certificación.** La entidad otorgará constancia o certificado a los participantes que cumplan los requisitos establecidos.
 

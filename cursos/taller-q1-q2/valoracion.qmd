@@ -3,7 +3,7 @@ title: "Valoración de la sesión"
 toc: false
 ---
 
-Complétela al cierre de cada sesión, en dos minutos. Si hoy no pudo marcar su asistencia al inicio, aquí también queda registrada.
+Complétela al cierre de cada sesión, en dos minutos. No reemplaza la asistencia, que se registra al enviar el cuestionario del día.
 
 ```{=html}
 <div data-participar="valoracion"></div>
