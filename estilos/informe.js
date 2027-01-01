@@ -75,7 +75,7 @@
         { k: 'tabla', cab: ['N.º', 'Apellidos y nombres', 'DNI', 'Correo', 'Modalidad', 'Fecha', 'Ingreso', 'Término del cuestionario'], w: [8, 46, 16.5, 36.5, 17, 18.5, 12, 19.5], c: [0, 4, 5, 6, 7],
           filas: P.map(p => { const x = p.s[s.id]; return [p.n, p.nombre, p.dni, p.correo, x.modo, x.falta || (x.estado === 'F' ? 'Faltó' : corta(x.fecha)), x.ingreso, x.termino]; }) }]) ];
   };
-  const FUENTE = 'Cada participante se registra en la web del curso con su DNI y el código de clase. La asistencia cuenta al enviar el cuestionario del día y, por Meet, al cargar además una captura con la cámara encendida.';
+  const FUENTE = 'Cada participante se registra en la web del curso con su DNI y el código de clase. La asistencia cuenta al enviar el cuestionario del día y, por Meet, al cargar además una captura con su video activado.';
   // Capturas de quienes participaron por Meet: se traen de Drive solo al armar el informe.
   let capturas = [];
   async function traerCapturas() {
