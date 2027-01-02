@@ -3,54 +3,54 @@ title: "Material de clase"
 toc: true
 ---
 
-Son las diapositivas de cada sesión. Las respuestas de los ejercicios y de los cuestionarios están difuminadas: se resuelven en clase.
+Son las diapositivas de cada sesión. En «Diapositivas explicadas» encuentra cada lámina con su interpretación. Las respuestas de los ejercicios y de los cuestionarios están difuminadas: se resuelven en clase.
 
 ## Sesión 1 {#sesion-1}
 
-Estructura, método científico y revista objetivo. 72 hojas, con dos diapositivas en cada una.
+Estructura, método científico y revista objetivo. 77 hojas, con dos diapositivas en cada una.
 
 ```{=html}
-<div class="material" data-pdf="materiales/Sesion_1_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_1_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a></p></div>
+<div class="material" data-pdf="materiales/Sesion_1_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_1_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a> <a class="boton claro" href="sesiones/diapositivas-1.html">Diapositivas explicadas</a></p></div>
 ```
 
 Plantilla: [P1. Planificación del artículo y revista objetivo](materiales/plantillas/P1_Planificacion_y_revista_objetivo.docx).
 
 ## Sesión 2 {#sesion-2}
 
-Redacción de cada sección del manuscrito. 72 hojas, con dos diapositivas en cada una.
+Redacción de cada sección del manuscrito. 73 hojas, con dos diapositivas en cada una.
 
 ```{=html}
-<div class="material" data-pdf="materiales/Sesion_2_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_2_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a></p></div>
+<div class="material" data-pdf="materiales/Sesion_2_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_2_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a> <a class="boton claro" href="sesiones/diapositivas-2.html">Diapositivas explicadas</a></p></div>
 ```
 
 Plantilla: [P2. Manuscrito en inglés](materiales/plantillas/P2_Manuscrito_en_ingles.docx). También puede escribir en la [plantilla en línea](manuscrito.qmd).
 
 ## Sesión 3 {#sesion-3}
 
-Redacción en inglés y revisión con herramientas. 47 hojas, con dos diapositivas en cada una.
+Redacción en inglés y revisión con herramientas. 48 hojas, con dos diapositivas en cada una.
 
 ```{=html}
-<div class="material" data-pdf="materiales/Sesion_3_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_3_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a></p></div>
+<div class="material" data-pdf="materiales/Sesion_3_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_3_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a> <a class="boton claro" href="sesiones/diapositivas-3.html">Diapositivas explicadas</a></p></div>
 ```
 
 Plantilla: [P3. Revisión del inglés y uso de IA](materiales/plantillas/P3_Revision_del_ingles_y_uso_de_IA.docx).
 
 ## Sesión 4 {#sesion-4}
 
-Revisión técnica, datos, figuras y retroalimentación. 77 hojas, con dos diapositivas en cada una.
+Revisión técnica, datos, figuras y retroalimentación. 78 hojas, con dos diapositivas en cada una.
 
 ```{=html}
-<div class="material" data-pdf="materiales/Sesion_4_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_4_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a></p></div>
+<div class="material" data-pdf="materiales/Sesion_4_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_4_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a> <a class="boton claro" href="sesiones/diapositivas-4.html">Diapositivas explicadas</a></p></div>
 ```
 
 Plantillas: [P4. Título, resumen, figuras y resumen gráfico](materiales/plantillas/P4_Titulo_resumen_figuras_y_resumen_grafico.docx), [P7. Checklist, revisión por pares y plan de corrección](materiales/plantillas/P7_Checklist_revision_por_pares_y_plan_de_correccion.docx).
 
 ## Sesión 5 {#sesion-5}
 
-Simulación de envío y trabajos finales. 35 hojas, con dos diapositivas en cada una.
+Simulación de envío y trabajos finales. 36 hojas, con dos diapositivas en cada una.
 
 ```{=html}
-<div class="material" data-pdf="materiales/Sesion_5_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_5_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a></p></div>
+<div class="material" data-pdf="materiales/Sesion_5_material_de_clase.pdf"><p class="acciones"><button type="button" class="p-boton">Ver aquí</button> <a class="boton claro" href="materiales/Sesion_5_material_de_clase.pdf" target="_blank" rel="noopener">Abrir en otra pestaña</a> <a class="boton claro" href="sesiones/diapositivas-5.html">Diapositivas explicadas</a></p></div>
 ```
 
 Plantillas: [P5. Cover letter, declaraciones y plan de envío](materiales/plantillas/P5_Cover_letter_declaraciones_y_plan_de_envio.docx), [P6. Respuesta a revisores](materiales/plantillas/P6_Respuesta_a_revisores.docx), [P8. Presentación de 5 minutos](materiales/plantillas/P8_Presentacion_de_5_minutos.pptx).
