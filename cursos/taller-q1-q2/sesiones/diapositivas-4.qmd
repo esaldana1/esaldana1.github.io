@@ -53,6 +53,8 @@ Los siete artículos de donde salen los ejemplos de hoy. Se usan por partes. De 
 
 Tercera aplicación de la rúbrica, ahora sobre el manuscrito completo. Compare los tres momentos. Un criterio que subió confirma que el trabajo de la semana sirvió; uno que se quedó igual será una de sus prioridades de hoy.
 
+**Cómo usar los tres momentos.** Dibuje una línea por criterio con tres puntos, que son el primer día, las secciones sueltas y el manuscrito completo. Una línea que sube y luego baja suele indicar que la sección estaba bien por separado, pero perdió coherencia al unirse con las demás. En ese caso el problema está en las conexiones y no en el contenido.
+
 
 ## 1. Título
 
@@ -65,11 +67,25 @@ Letchford et al. (2015) compararon revistas y vieron que las que publican títul
 
 **Cómo leerlo.** Es una **asociación entre revistas**, no una prueba de que acortar su título le dará más citas. Aun así, el consejo es razonable, porque un título corto se entiende más rápido.
 
+**Por qué la cautela.** Las revistas con títulos cortos pueden ser también las más prestigiosas, y esa sería la verdadera causa de las citas. Es un ejemplo perfecto de la lámina 84, donde una tercera variable explica la relación entre otras dos.
+
+Lo que sí depende de usted es la claridad. Un lector que recorre una lista de cincuenta resultados dedica uno o dos segundos a cada título. Si en ese tiempo no entiende de qué trata, pasa al siguiente.
+
 ### Seis reglas para el título {#d14}
 
 ![Diapositiva 14](diapositivas/s4/014.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 14: Seis reglas para el título"}
 
 Seis criterios para juzgar un título. Los dos que más lo cambian son el **orden**, con las palabras de peso al inicio, y el **tipo**, conclusivo si el hallazgo es claro. El último pone el freno. El título no puede prometer más que los datos.
+
+**Tres tipos de título, con el mismo estudio**
+
+- **Descriptivo.** *Effect of cañihua flour on cookie hardness.* Dice el tema, no el resultado.
+- **Conclusivo.** *Cañihua flour increases cookie hardness by limiting dough expansion.* Dice qué se encontró y por qué.
+- **Con dos puntos.** *Cañihua in cookies: how fibre shapes hardness.* Separa el tema del enfoque.
+
+El conclusivo es el más informativo, pero exige que el hallazgo sea sólido. Si sus datos muestran una tendencia sin confirmar, elija el descriptivo.
+
+**Palabras que casi siempre sobran.** *A study on*, *investigation of*, *evaluation of the effect of*, *novel*, *some aspects of*.
 
 ### El protagonista va primero, y la revista decide quién es {#d15}
 
@@ -79,11 +95,15 @@ Un mismo estudio de galletas aparece con tres títulos. En el primero manda el *
 
 **Interpretación.** Lo que va primero es lo que usted resalta, y el alcance de la revista decide qué conviene resaltar. Abajo está el caso real. *Food Research International* exige explicar el mecanismo, y por eso el título publicado empieza con *Composition-driven restructuring*. Los otros tres son ilustrativos. En la [lección](sesion-4.qmd#quién-es-el-protagonista) se explica cómo elegir al suyo.
 
+**Cómo encontrar a su protagonista.** Pregúntese qué quitaría para que el estudio dejara de tener sentido. Si al cambiar la cañihua por otro grano el trabajo sigue siendo interesante, el protagonista no es la cañihua, sino el fenómeno. Después mire los últimos veinte títulos de su revista y subraye la primera palabra de cada uno. Verá qué le interesa destacar a esa comunidad.
+
 ### Título: claridad frente a complejidad innecesaria {#d16}
 
 ![Diapositiva 16](diapositivas/s4/016.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 16: Título: claridad frente a complejidad innecesaria"}
 
 El título largo dice qué se hizo y dónde. El corto dice **qué se encontró**, en siete palabras. La procedencia del grano no desaparece; se muda a Métodos, donde el lector la espera.
+
+**El mismo ejercicio con un producto andino, ilustrativo.** «Efecto de la sustitución parcial de harina de trigo por harina de kiwicha sobre las propiedades texturales y sensoriales de un pan elaborado en la ciudad de Chimbote» tiene más de veinte palabras y ningún resultado. «La kiwicha reduce el volumen del pan, pero conserva su aceptación hasta 15 %» tiene trece y cuenta la historia completa.
 
 ### Ejercicio 1: clasificación de títulos publicados {#d17}
 
@@ -99,6 +119,8 @@ Tres títulos publicados para clasificar. Pregúntese si cada uno anuncia un tem
 
 El modelo escribe tres versiones y elige la conclusiva. Haga las tres antes de decidir. Escribir una que no usará ayuda a ver por qué la otra es mejor.
 
+**Cómo elegir entre las tres versiones.** Lea cada una a alguien que no conoce su estudio y pregúntele qué cree que encontró. La que provoque la respuesta más cercana a su hallazgo es la mejor. Cuente también las palabras y compruebe que los dos términos más importantes estén entre las primeras siete.
+
 
 ## 2. Resumen
 
@@ -108,6 +130,16 @@ El modelo escribe tres versiones y elige la conclusiva. Haga las tres antes de d
 ![Diapositiva 20](diapositivas/s4/020.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 20: El resumen en cinco movimientos"}
 
 Los cinco movimientos del resumen, con una o dos oraciones cada uno. Piense en ellos como el artículo en miniatura. Quien solo lea el resumen debe saber qué se hizo y qué se encontró.
+
+**El resumen como cinco respuestas**
+
+1. **Contexto.** ¿Cuál es el problema? Una oración.
+2. **Objetivo.** ¿Qué se buscó? Una oración.
+3. **Métodos.** ¿Qué se hizo, con cuántas muestras? Una o dos oraciones.
+4. **Resultados.** ¿Qué se encontró, con números? Tres o cuatro oraciones.
+5. **Importancia.** ¿Para qué sirve? Una oración.
+
+Suman entre siete y nueve oraciones, que caben en unas 200 palabras. El resumen se publica separado del artículo, así que no debe remitir a tablas ni llevar citas, salvo que la revista lo permita.
 
 ### Ejercicio 2: ordene los movimientos del resumen {#d21}
 
@@ -123,17 +155,27 @@ Cinco oraciones desordenadas y su solución, que está difuminada. Busque primer
 
 Un resumen publicado con cada movimiento en un color. Mida cuánto ocupa cada uno. Los **resultados** se llevan dos tercios. El error más común es el contrario, gastar la mitad en presentar el tema.
 
+**Mida el suyo.** Cuente las palabras de cada movimiento y divida entre el total. Un reparto razonable es cerca de 10 % para contexto, 10 % para objetivo, 15 % para métodos, 50 a 60 % para resultados y 10 % para importancia. Son valores orientativos. Si el contexto pasa de 30 %, recórtelo sin dudar, porque esa parte ya está en la Introducción.
+
 ### Del resultado cualitativo al cuantitativo {#d24}
 
 ![Diapositiva 24](diapositivas/s4/024.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 24: Del resultado cualitativo al cuantitativo"}
 
 «Más alto» y «más oscuro» obligan al lector a buscar el artículo. La segunda versión da la magnitud, de 1,03 a 3,96 mg GAE/g. Un número vale más que un adjetivo y ocupa casi lo mismo.
 
+**Cómo elegir los números.** No ponga todos. Elija los dos o tres que responden al objetivo y dé siempre el valor de comparación. «3,96 mg GAE/g» por sí solo no informa. «3,96 frente a 1,03 mg GAE/g en el control» sí.
+
+**Factor o porcentaje.** De 10 a 30 hay tres veces el valor inicial y un aumento de 200 %. Son dos maneras correctas de decirlo, pero «tres veces el valor» y «tres veces más» no significan lo mismo. Compruebe siempre ese tipo de expresión con la calculadora, porque los revisores lo hacen.
+
 ### Datos cuantitativos en el resumen {#d25}
 
 ![Diapositiva 25](diapositivas/s4/025.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 25: Datos cuantitativos en el resumen"}
 
 Cuatro pares de valores, control frente a reformulada, en barras. Con ellos se entiende el estudio completo. Los fenoles casi se cuadruplican, la capacidad antioxidante se duplica y el color se oscurece mucho. El beneficio y el costo aparecen juntos.
+
+**Lo que enseña este conjunto.** Tres de los cuatro valores mejoran y uno empeora desde el punto de vista del consumidor, porque una galleta mucho más oscura puede gustar menos. Un resumen equilibrado incluye ambos lados.
+
+Haga esta figura con sus resultados antes de escribir el resumen. Los cuatro pares que elija serán los números que debe citar.
 
 ### Modelo del docente: Resumen en cinco movimientos {#d26}
 
@@ -153,17 +195,29 @@ Modelo y actividad. Escriba una oración por movimiento antes de preocuparse por
 
 Tres piezas que acompañan al resumen y cumplen funciones distintas. Los *highlights* dan el hallazgo en una línea, las palabras clave hacen que lo encuentren y el resumen gráfico llama la atención. Ninguna repite a las otras.
 
+**Diferencias que conviene recordar.** Los *highlights* los lee quien ya abrió la página del artículo. Las palabras clave no las lee nadie, pero las usan los buscadores. El resumen gráfico lo ve quien pasa por redes o por la lista de la revista.
+
+Por eso se escriben con criterios distintos. Un highlight necesita un verbo y un resultado. Una palabra clave necesita ser el término que otros escriben al buscar. Una imagen necesita entenderse sin texto.
+
 ### Palabras clave: un término por cada pregunta {#d29}
 
 ![Diapositiva 29](diapositivas/s4/029.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 29: Palabras clave: un término por cada pregunta"}
 
 Cada palabra clave responde a una pregunta diferente. Así se cubren los caminos por los que alguien buscaría su trabajo. Pruebe cada término en Scopus. Si da muy pocos resultados, nadie lo usa; si da demasiados, su artículo se pierde entre ellos.
 
+**Un ejemplo de mala elección.** *Cookies, food, quality, cañihua, analysis*. Las dos primeras son demasiado amplias, *quality* y *analysis* no describen nada y *cañihua* tal vez ya está en el título. **Una mejor** sería *Chenopodium pallidicaule, seed germination, texture profile, gluten dilution, Andean grains*. Cada una abre una puerta distinta.
+
+Revise si su revista entrega una lista cerrada de términos. Algunas la tienen y no aceptan otros.
+
 ### Demostración de la novedad frente al estado del arte {#d30}
 
 ![Diapositiva 30](diapositivas/s4/030.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 30: Demostración de la novedad frente al estado del arte"}
 
 Tres pasos para hablar de novedad. Buscar, nombrar el vacío y ser prudente. El orden importa. *To our knowledge* solo es honesto si antes hubo una búsqueda que lo respalde.
+
+**Cómo documentar la búsqueda.** Guarde la base, la cadena exacta, la fecha y el número de resultados. Anote los tres estudios más parecidos al suyo y una frase que diga en qué se diferencian. Si un revisor escribe «esto ya se hizo», podrá responder en diez minutos.
+
+**Tres grados de afirmación.** *No study has* es absoluto y peligroso. *To our knowledge, no study has* reconoce el límite de la búsqueda. *Few studies have* es la más segura y casi siempre suficiente.
 
 ### Un solo artículo, cuatro novedades {#d31}
 
@@ -172,6 +226,10 @@ Tres pasos para hablar de novedad. Buscar, nombrar el vacío y ser prudente. El 
 A la izquierda está el método que existía, con un solo peso de muestra, dilución, entre 30 y 120 minutos y un parámetro empírico. A la derecha, el que propusieron Condezo-Hoyos et al. (2015), sin dilución, con unos 45 pesos, en 10 minutos y con un parámetro teórico.
 
 **Interpretación.** No hay una novedad, sino **cuatro**, y cada una responde a una debilidad concreta del método anterior. La nota del centro agrega otra lección. Se logró con una punta de micropipeta y no con un equipo costoso. Haga la misma tabla con su trabajo. Liste las debilidades de lo que existe y marque cuáles resuelve usted. Los gráficos son esquemáticos.
+
+**De dónde puede salir una novedad.** Un material distinto, un método mejor, una condición no probada, una variable que nadie midió, una explicación que faltaba o una aplicación nueva. No hace falta tenerlas todas.
+
+El método que se muestra en la lámina resolvió debilidades concretas, como el tiempo, la dilución y el uso de un solo punto. Esa es la manera más convincente de presentar una contribución, porque el lector ya conocía el problema y entiende de inmediato qué gana con la solución.
 
 
 ## 4. Análisis de datos: ruta y lecturas
@@ -184,6 +242,10 @@ A la izquierda está el método que existía, con un solo peso de muestra, diluc
 El mapa del módulo. Va de la A a la G y cada letra se apoya en la anterior. Si no sabe cuánto vale su n, la parte A, ninguna prueba de la parte D tendrá sentido.
 
 Los tres niveles del recuadro inferior dicen cuántas variables se miran a la vez. **Univariado** compara muestras en una respuesta, **bivariado** relaciona dos y **multivariado** las mira todas juntas.
+
+**Cómo estudiar este módulo.** Lea las partes A, B y C con calma, porque sirven para cualquier artículo. De las partes D, E, F y G, empiece por la que corresponde a sus datos. Si comparó formulaciones, la D. Si relacionó dos medidas, la E. Si tiene muchas variables por muestra, la F. Si trabajó con consumidores, la G.
+
+Tenga a la mano su hoja de datos y conteste cada lámina con un ejemplo propio.
 
 ### Lecturas clave del módulo, por parte {#d34}
 
@@ -203,17 +265,23 @@ Renard (2021) no es un artículo de investigación, sino una guía escrita por u
 
 Ella explica por qué se repiten esos errores. El programa da un número en segundos, pero no comprueba si la prueba correspondía. Esa tarea sigue siendo del autor.
 
+**Otras ideas de la autora que conviene conservar.** Un resultado sin explicación no se vuelve importante por tener un valor p pequeño. Cuando se estudia un efecto continuo, como tiempo o temperatura, vale más medir muchos puntos que repetir muchas veces unos pocos. Y los promedios de una tabla esconden cosas que un gráfico muestra de inmediato.
+
 ### Lectura clave 2: observaciones sobre el uso de la estadística {#d38}
 
 ![Diapositiva 38](diapositivas/s4/038.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 38: Lectura clave 2: observaciones sobre el uso de la estadística"}
 
 Granato et al. (2014) ordenan las pruebas más usadas en alimentos. Su punto de partida son dos preguntas que se hacen **antes** de comparar medias, que son si los datos siguen una distribución normal y si las varianzas son parecidas. De las respuestas sale todo lo demás. El árbol de la lámina 77 es la figura 7 de ese artículo.
 
+**Dos características que explican.** La **normalidad** indica que los valores se agrupan alrededor de la media en forma de campana, con pocos en los extremos. La **homocedasticidad** indica que los grupos comparados tienen una dispersión parecida. Si un tratamiento varía mucho más que otro, una prueba clásica puede señalar diferencias que no existen o esconder las que sí.
+
 ### Lectura clave 3: uso crítico del análisis multivariado {#d39}
 
 ![Diapositiva 39](diapositivas/s4/039.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 39: Lectura clave 3: uso crítico del análisis multivariado"}
 
 Granato et al. (2018) hacen una crítica al uso automático del PCA y de los conglomerados para relacionar compuestos bioactivos con actividad antioxidante. Muestran un ejemplo con jugos donde una simple tabla de **correlaciones** lleva a la misma conclusión que el PCA. Si el objetivo es asociar dos cosas, dicen, calcule la correlación. Reserve el PCA para datos numerosos y complejos.
+
+**Qué hacen ambos métodos.** El **PCA** resume muchas variables en pocos ejes y dibuja las muestras en un plano. El **análisis de conglomerados** las une en grupos según cuánto se parecen. Ninguno tiene una hipótesis ni da un valor p. Por eso se llaman exploratorios. Ayudan a **hacer** preguntas y no a responderlas.
 
 
 ## 5. Parte A. Diseño y repeticiones
@@ -233,6 +301,10 @@ El libro advierte sobre una confusión muy común. Muchos investigadores creen q
 
 La **probabilidad** dice cuánto puede confiar en ese salto.
 
+**Población y muestra.** La población son todas las galletas que se podrían producir con esa fórmula. La muestra son las que usted midió. La estadística inferencial usa la segunda para hablar de la primera, siempre con un margen de duda.
+
+De ahí sale una consecuencia práctica. Sus conclusiones valen para la población de la que tomó la muestra. Si usó un solo lote de quinua de una sola zona, no puede hablar de «la quinua».
+
 ### Réplica verdadera frente a medición repetida {#d42}
 
 ![Diapositiva 42](diapositivas/s4/042.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 42: Réplica verdadera frente a medición repetida"}
@@ -240,6 +312,10 @@ La **probabilidad** dice cuánto puede confiar en ese salto.
 Las dos columnas tienen tres números, pero no significan lo mismo. Tres tandas hechas en días distintos son n = 3 y muestran cuánto varía el **proceso**. Una tanda medida tres veces es n = 1 y solo muestra cuánto varía la **medición**.
 
 Renard (2021) agrega un motivo. El muestreo suele aportar mucha más variación que el análisis, así que repetir la lectura no compensa haber tomado una sola muestra.
+
+**Cómo saber cuál tiene usted.** Pregunte qué tendría que repetir desde cero para obtener otro dato. Si basta con volver a colocar la cubeta en el equipo, es una réplica de medición. Si debe volver a pesar harina, amasar y hornear, es una repetición verdadera.
+
+Las réplicas de medición no sobran. Se promedian y ese promedio es **un** dato por lote. Informe ambas cantidades en Métodos.
 
 ### Repeticiones verdaderas: el n es el número de unidades independientes {#d43}
 
@@ -249,6 +325,13 @@ Nunes et al. (2015) lo explican con cerveza. Si se elabora una sola y se mide el
 
 **Por qué tres y no dos.** En el cálculo del intervalo de confianza interviene un valor, la *t* de Student, que depende de n. Vale 12,71 con dos repeticiones, 4,30 con tres, 3,18 con cuatro y 2,78 con cinco. El salto de dos a tres es enorme; después la ganancia es cada vez menor.
 
+**Cuándo n no es lo que parece**
+
+- Diez galletas de una misma hornada, n = 1 hornada.
+- Tres hornadas con diez galletas cada una, n = 3.
+- Un extracto leído en tres pozos de la microplaca, n = 1.
+- Cien consumidores que prueban cuatro galletas de una sola tanda. Hay cien opiniones, pero una sola tanda de producto. Dígalo como limitación.
+
 ### Determinación del número de repeticiones {#d44}
 
 ![Diapositiva 44](diapositivas/s4/044.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 44: Determinación del número de repeticiones"}
@@ -257,6 +340,10 @@ La fórmula relaciona la variación de los datos con la precisión que usted bus
 
 **Interpretación.** El número de repeticiones no es una costumbre, se calcula. Mejorar la técnica ahorra repeticiones, porque baja la desviación. Estímela con un ensayo preliminar y, aunque el cálculo dé 2, use al menos tres. El ejemplo del pan es ilustrativo.
 
+**El cálculo paso a paso.** Con σ = 0,4 y una precisión deseada de 0,3, se multiplica 1,96 × 0,4 = 0,784. Se divide entre 0,3 y resulta 2,61. Al elevarlo al cuadrado da 6,8, que se redondea hacia arriba a 7. Con σ = 0,2 el resultado es 1,7, es decir, 2.
+
+Fíjese en que la desviación está elevada al cuadrado. Reducirla a la mitad no reduce las repeticiones a la mitad, sino a la cuarta parte. Cuidar el procedimiento es la forma más barata de ganar precisión.
+
 ### Exactitud y precisión {#d45}
 
 ![Diapositiva 45](diapositivas/s4/045.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 45: Exactitud y precisión"}
@@ -264,6 +351,10 @@ La fórmula relaciona la variación de los datos con la precisión que usted bus
 Es la idea de la figura 5.5 del libro. El centro del blanco es el valor verdadero. **Exacto** es caer cerca del centro y **preciso** es que los tiros queden juntos.
 
 **El caso peligroso es el tercero.** Todos los tiros están juntos, pero lejos del centro. La desviación sale pequeña y el resultado, equivocado, como ocurre con una pipeta o una balanza sin calibrar. La precisión se ve en sus datos; la exactitud, no, porque el valor verdadero casi nunca se conoce.
+
+**Cómo comprobar cada una.** La **precisión** se comprueba repitiendo y mirando la desviación. La **exactitud** se comprueba midiendo algo cuyo valor se conoce, como un material de referencia, un patrón o una muestra a la que se agregó una cantidad exacta del compuesto.
+
+Un laboratorio que solo repite puede tener siempre el mismo valor equivocado y sentirse muy seguro de él.
 
 ### Tres fuentes de error en los datos {#d46}
 
@@ -277,6 +368,10 @@ El libro separa tres fuentes de error, y cada una tiene su remedio.
 
 El ejemplo del pie es de la tesis de McClements. Al medir la velocidad del ultrasonido, el tiempo tenía un error menor de 0,01 % y la distancia, cerca de 1 %. Comprar un cronómetro mejor no habría servido de nada. **Mejore primero el paso que más error aporta.**
 
+**La prueba Q en pocas palabras.** Se calcula la distancia entre el valor sospechoso y su vecino más cercano, y se divide entre el rango total de los datos. Si el resultado supera el valor de una tabla, que depende de cuántos datos hay, se puede descartar. Solo se usa una vez por conjunto y se declara en Métodos.
+
+Antes de aplicarla busque la causa. Un dato raro con una anotación en el cuaderno, como «se derramó parte de la muestra», se elimina por esa razón y no por la estadística.
+
 ### Supuestos de la inferencia que los datos de alimentos rara vez cumplen {#d47}
 
 ![Diapositiva 47](diapositivas/s4/047.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 47: Supuestos de la inferencia que los datos de alimentos rara vez cumplen"}
@@ -288,6 +383,10 @@ Renard (2021) señala tres supuestos que la estadística clásica da por ciertos
 - **Normalidad.** Los datos sensoriales y microbiológicos casi siempre se desvían.
 
 El cuarto recuadro es una cuenta. Si prueba 14 parámetros con p < 0,05, la probabilidad de encontrar al menos un «efecto» por puro azar supera el 50 %.
+
+**Qué hacer si sus datos no cumplen los supuestos.** Con datos en el tiempo, ajuste una curva y compare sus parámetros en lugar de comparar cada día por separado. Con datos sensoriales, use pruebas pensadas para ellos. Con muchas variables, decida **antes** cuáles son las principales y trate las demás como exploratorias, diciéndolo así en el texto.
+
+Con triplicados la comprobación formal de los supuestos tiene poco valor. Mire los datos en un gráfico, apóyese en el diseño y sea prudente al concluir.
 
 
 ## 6. Parte B. Naturaleza del dato
@@ -301,6 +400,10 @@ El cuarto recuadro es una cuenta. Si prueba 14 parámetros con p < 0,05, la prob
 
 Clasifican las variables en cuatro familias. Lo que decide es qué representa el dato, no cómo está escrito. Un código de variedad, como 1, 2 y 3, sigue siendo nominal aunque sea un número. Tampoco un puntaje de satisfacción es una medida continua, porque la distancia entre 1 y 2 no tiene por qué ser la misma que entre 4 y 5.
 
+**Por qué importa tanto la clasificación.** De ella depende qué operaciones tienen sentido. Con una variable **nominal** solo se puede contar. Con una **ordinal** se puede contar y ordenar. Con una **discreta** se cuenta y se promedia con cuidado. Con una **continua** se pueden hacer todas las operaciones.
+
+Promediar códigos de variedad, 1, 2 y 3, da un número, pero no significa nada. El programa no le avisará.
+
 ### La naturaleza del dato decide el resumen, el gráfico y la prueba {#d50}
 
 ![Diapositiva 50](diapositivas/s4/050.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 50: La naturaleza del dato decide el resumen, el gráfico y la prueba"}
@@ -308,6 +411,10 @@ Clasifican las variables en cuatro familias. Lo que decide es qué representa el
 Es la tabla más útil del módulo. Ubique su variable en la primera columna y lea hacia la derecha. Ahí está cómo resumirla, qué gráfico usar y qué prueba corresponde.
 
 La fila de conteos recoge una recomendación de Granato et al. (2014). Los recuentos de colonias no son normales y se **transforman** antes de analizarlos, con logaritmo si son recuentos en placa o con raíz cuadrada si siguen una distribución de Poisson.
+
+**Recorra la tabla con tres casos.** *Dureza de cuatro galletas.* Es continua, se resume con media y desviación, se grafica con puntos y se compara con ANOVA. *Recuento de mohos.* Es un conteo, se transforma a logaritmo antes de promediar. *Aceptación en 9 puntos.* En sentido estricto es ordinal; en la práctica muchas revistas aceptan un ANOVA con el consumidor como bloque cuando hay suficientes participantes, y otras piden Friedman.
+
+El último caso muestra que la tabla orienta, pero la costumbre de su área también pesa. Mire qué hacen los artículos recientes de su revista.
 
 
 ## 7. Parte C. Descripción y presentación
@@ -325,11 +432,19 @@ Compare los paneles de 20 y 59. La **DE** es casi igual, mientras que el **IC** 
 
 **Interpretación.** Son respuestas a dos preguntas distintas. La DE dice cuánto se dispersan los vinos alrededor de su media, y los vinos no varían menos porque se midan más. El EE y el IC dicen cuán lejos puede estar la media que usted calculó de la verdadera, y eso sí mejora con más datos. El libro insiste en no confundirlas. Elegir el EE solo porque la barra se ve más corta, sin decirlo, engaña al lector.
 
+**Cómo se relacionan las tres.** El **error estándar** es la desviación dividida entre la raíz de n. El **intervalo de confianza** es el error estándar multiplicado por un valor que depende de n. Por eso las tres se calculan con los mismos datos.
+
+**Cuál usar.** Si quiere mostrar cuánto varía el producto, la DE. Si quiere comparar medias, el IC. En ambos casos escriba en la leyenda cuál es y cuánto vale n. Un «12,5 ± 0,4» sin esa aclaración no se puede interpretar.
+
 ### Coeficiente de variación: compare la variabilidad relativa {#d53}
 
 ![Diapositiva 53](diapositivas/s4/053.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 53: Coeficiente de variación: compare la variabilidad relativa"}
 
 El CV divide la desviación entre la media y la expresa en porcentaje. El ejemplo es del libro. Un resultado de 0,2 ± 0,1 tiene una desviación pequeña en valor absoluto, pero varía 50 %. Uno de 100 ± 1 varía solo 1 %. Úselo para comparar la repetibilidad de medidas con magnitudes muy diferentes, como fenoles y humedad.
+
+**Valores de referencia, orientativos.** En un análisis químico bien controlado el CV suele quedar por debajo de 5 %. En textura de productos horneados, 10 o 15 % es habitual, porque el producto mismo es irregular. En datos sensoriales puede ser mucho mayor.
+
+**Cuándo no usarlo.** Si la media está cerca de cero, el CV se dispara y pierde sentido. Tampoco sirve en escalas con un cero arbitrario, como la temperatura en grados Celsius o el parámetro a\*, que puede ser negativo.
 
 ### Barras de error: ocho reglas {#d54}
 
@@ -349,6 +464,10 @@ Reproduce la idea de la figura 5.3 del libro. La media verdadera es 100 y las cu
 
 El último recuadro lleva la misma idea a una tendencia. En lugar de una barra por punto, una **banda** sombreada alrededor de la curva muestra la incertidumbre en todo el rango.
 
+**Qué significa 95 % de confianza.** Si repitiera el experimento cien veces y calculara un intervalo cada vez, unos 95 de esos intervalos contendrían la media verdadera. No significa que haya 95 % de probabilidad de que su resultado sea correcto, aunque con frecuencia se diga así.
+
+**Cómo escribirlo.** «La dureza fue de 48 N (IC 95 %, 44 a 52)». El lector sabe de inmediato cuán segura es esa media.
+
 ### Decimales: la incertidumbre define las cifras {#d56}
 
 ![Diapositiva 56](diapositivas/s4/056.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 56: Decimales: la incertidumbre define las cifras"}
@@ -362,6 +481,10 @@ Los decimales prometen una precisión que quizá no existe. Las dos láminas mue
 
 Ambas comparten el principio. **La incertidumbre decide cuántas cifras se muestran.** Siga la guía de su revista y use la misma regla en todo el artículo. Redondee solo al final, no durante los cálculos.
 
+**Cómo redondear paso a paso.** Mire primero la desviación. Decida cuántas cifras conservará. Redondéela. Cuente sus decimales. Exprese la media con los mismos decimales. Con 5342,20 ± 32,91, la desviación pasa a 33, que no tiene decimales, y la media queda en 5342.
+
+**Un error típico de las hojas de cálculo.** Copiar 25,3333 porque así aparece en la celda. El equipo mide con un decimal; las otras tres cifras las inventó la división.
+
 ### Propagación de errores: el error del resultado calculado {#d58}
 
 ![Diapositiva 58](diapositivas/s4/058.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 58: Propagación de errores: el error del resultado calculado"}
@@ -370,11 +493,17 @@ Es el ejemplo del libro. Se extrajeron 3,1 ± 0,3 g de proteína de 10,5 ± 0,7 
 
 **El cálculo, paso a paso.** El error relativo de la proteína es 0,3/3,1 = 0,097 y el de la muestra, 0,7/10,5 = 0,067. Se elevan al cuadrado, se suman y se saca la raíz, lo que da 0,118. Multiplicado por 29,5 resulta 3,5. El contenido es **29,5 ± 3,5 %**. Informar solo el error de la última medición lo habría subestimado. Si su fórmula mezcla restas y divisiones, resuelva primero las restas.
 
+**Por qué se suman los cuadrados.** Los errores aleatorios no siempre van en la misma dirección. Uno puede aumentar el resultado y otro reducirlo. Sumarlos directamente exageraría; elevarlos al cuadrado, sumar y sacar la raíz refleja esa compensación parcial.
+
+**Dónde se aplica en alimentos.** Rendimiento de extracción, retención de un compuesto después de hornear, porcentaje de hidrólisis, humedad por diferencia de peso. Siempre que el valor final salga de dividir o restar dos mediciones, hay que propagar el error o calcular el valor por repetición y luego promediar. El segundo camino es más simple y suele ser suficiente.
+
 ### Tipos de representación gráfica {#d59}
 
 ![Diapositiva 59](diapositivas/s4/059.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 59: Tipos de representación gráfica"}
 
 Seis gráficos y la pregunta que responde cada uno. Antes de elegir, escriba su pregunta. «¿Cuál es mayor?» pide puntos o cajas, «¿cómo cambia en el tiempo?» pide una curva, «¿van juntas?» pide una dispersión, «¿cómo se reparten los valores?» pide un histograma y «¿cuánto cambió frente al control?» pide barras divergentes. El tipo de variable del eje horizontal hace el resto.
+
+**Lo que cada gráfico esconde.** Las barras esconden la distribución. Las cajas esconden cuántos datos hay. La dispersión puede esconder que los puntos pertenecen a grupos distintos. El histograma cambia de forma según el ancho de las columnas. Conocer el punto débil de cada uno ayuda a elegir y a complementar, por ejemplo poniendo puntos sobre las cajas.
 
 ### Gráfico de líneas o de dispersión: cuidado con el eje x {#d60}
 
@@ -394,11 +523,15 @@ Es la figura 1 de Renard (2021). Cada fila tiene los mismos datos, mal presentad
 - **C y D.** Un seguimiento en el tiempo. Ahí el orden sí importa y corresponde un gráfico x–y con los puntos unidos.
 - **E y F.** Muchas curvas que solo se distinguen por el color y con letra pequeña. La versión corregida usa símbolos distintos, líneas más gruesas y etiquetas grandes. Muchos lectores imprimen en gris, y entre el 5 y el 10 % de los hombres no distingue bien los colores.
 
+**Una regla para recordar las tres filas.** Mire primero el eje horizontal. Si sus valores se pueden desordenar, use barras o puntos. Si tienen un orden y una distancia, use x–y. Después mire la figura en blanco y negro y reducida a la mitad. Si aún distingue las series y lee los números, está lista.
+
 ### ¿Qué gráfico representa mejor este dato? {#d62}
 
 ![Diapositiva 62](diapositivas/s4/062.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 62: ¿Qué gráfico representa mejor este dato?"}
 
 El amargor de seis chocolates, evaluado por 29 panelistas, en cuatro versiones. La torta no corresponde, porque el amargor no es parte de un total. Las barras ocultan a los panelistas. Las cajas resumen bien y dejan ver si los datos están cargados hacia un lado. Los puntos ordenados por su media muestran todo y se leen de un vistazo.
+
+**Cómo leer una caja.** La línea central es la **mediana**, el valor que deja la mitad de los datos a cada lado. La caja abarca la mitad central de los datos. Los bigotes llegan hasta los valores que no se consideran extremos, y los puntos sueltos son los que quedan fuera. Una caja larga indica mucha variación. Una mediana pegada a un borde indica que los datos están cargados hacia un lado.
 
 ### Aplicación: barras o gráfico x–y con cereales andinos {#d63}
 
@@ -414,11 +547,19 @@ Aplica la misma regla a granos andinos. A la izquierda, cuatro variedades de qui
 
 Cuatro barras idénticas, todas con media 50, esconden cuatro historias. La A es pareja, la B está dividida en dos grupos, la C tiene un valor extremo y la D tiene solo tres datos. La idea es de Weissgerber et al. (2015). Con pocas muestras, **muestre los puntos**.
 
+**Qué conclusión equivocada saldría de cada barra.** En B, decir que el valor típico es 50 es falso, porque ningún dato está ahí; hay dos grupos, quizá dos lotes distintos. En C, un solo dato de 99 levanta la media de todos los demás, que están cerca de 43. En D, tres puntos muy separados no permiten asegurar casi nada.
+
+Cada situación pide una acción distinta. En B, buscar qué separa los grupos. En C, revisar el cuaderno. En D, repetir más.
+
 ### Barras divergentes para sintetizar 476 estudios {#d65}
 
 ![Diapositiva 65](diapositivas/s4/065.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 65: Barras divergentes para sintetizar 476 estudios"}
 
 El eje central es el control. Lo que aumenta sale a un lado y lo que disminuye, al otro. En segundos se ve que la nutrición sube y que el color y el volumen bajan. Úselo cuando quiera mostrar **cambio** y no valores absolutos.
+
+**Cómo construir la suya.** Calcule para cada variable el cambio, que es (tratamiento − control) / control × 100. Ordene las barras por tamaño y no por orden alfabético. Use un color para lo favorable y otro para lo desfavorable, y aclare que aumentar no siempre es mejorar. Un aumento de dureza puede ser malo en un pan y bueno en una galleta.
+
+Aquí cada valor es la **mediana** de muchos estudios, así que la figura resume una tendencia y no predice lo que pasará en un producto concreto.
 
 ### ¿Cuándo poner etiquetas? {#d66}
 
@@ -432,11 +573,19 @@ A la izquierda, pocas barras con su número, porque alguien los va a citar. A la
 
 La misma información con 18 líneas y con una sola idea. A la izquierda el lector no sabe dónde mirar; a la derecha entiende que el jugo 2 es el más dulce durante todo el consumo. Lo que se quitó no se pierde, va al material suplementario.
 
+**Cómo reducir una figura propia.** Escriba la idea en una oración. Ponga en gris todo lo que no la sostiene. Deje en color una o dos series. Borre la leyenda y escriba el nombre junto a la línea. Si tiene tres ideas, haga tres paneles pequeños, cada uno con la suya.
+
+El gris no es relleno. Muestra el contexto sin competir por la atención.
+
 ### El mismo resultado, antes y después de corregirlo {#d68}
 
 ![Diapositiva 68](diapositivas/s4/068.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 68: El mismo resultado, antes y después de corregirlo"}
 
 Busque los errores de la izquierda antes de leer. El eje empieza en 2, así que el chocolate 3 desaparece. Los colores no informan nada y nadie dice qué son las barras. La versión corregida usa los mismos datos. El eje empieza en cero, cada punto gris es una evaluación, la barra es el IC de 95 % y las letras de Tukey indican qué chocolates difieren. Renard lo resume bien. Las hojas de cálculo se hicieron para los negocios, no para la ciencia, y el gráfico que proponen rara vez es el adecuado.
+
+**Un eje que no empieza en cero.** En un gráfico de barras, la altura **es** el valor. Cortar el eje en 2 hace que una diferencia de 5 a 7, que es de 40 %, se vea como si fuera de 67 %. En un gráfico de puntos o de líneas sí se puede acercar el eje, porque lo que se lee es la posición y no la altura.
+
+Compare también lo que se añadió. La versión corregida tiene más información que la original y aun así se lee más rápido, porque se eliminó lo que no informaba.
 
 ### Ejercicio 3: selección del tipo de gráfico {#d69}
 
@@ -456,6 +605,10 @@ Es la figura 3 de Renard (2021), la misma tabla antes y después. Hay tres cambi
 
 Si su tabla es un seguimiento en el tiempo, no la mejore. Conviértala en gráfico.
 
+**Qué es la desviación agrupada y cómo se calcula.** Se elevan al cuadrado las desviaciones de cada muestra, se promedian y se saca la raíz. Así, con desviaciones de 0,21, 0,35 y 0,18 se obtiene √((0,0441 + 0,1225 + 0,0324) / 3) = 0,26. Ese cálculo simple vale cuando todas las muestras tienen el mismo número de repeticiones.
+
+Es el mismo valor que aparece en la columna de proteína de la lámina siguiente. Compruébelo con las otras dos columnas.
+
 ### Orientación de la tabla y letras de significancia {#d71}
 
 ![Diapositiva 71](diapositivas/s4/071.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 71: Orientación de la tabla y letras de significancia"}
@@ -472,11 +625,19 @@ Renard prefiere no usar letras de significancia. Si su revista las pide, póngal
 
 Las letras resumen muchas comparaciones. Dos variedades que **comparten** una letra no difieren. «ab» comparte con «a» y con «b», así que no se distingue de ninguna. En el ejemplo, solo D difiere de A y de C. El libro usa el mismo sistema para mostrar a partir de qué dosis de vitamina D cambia el nivel en la sangre.
 
+**Cómo escribirlo en el texto.** No describa las letras. Escriba «la variedad D fue más productiva que A y C; B tuvo un valor intermedio que no se distinguió de ninguna». Las letras son para la figura; las palabras dicen qué significan.
+
+**Una costumbre que evita confusiones.** Asigne *a* a la media más alta y siga en orden descendente. Algunos programas lo hacen al revés, así que revise antes de copiar.
+
 ### Color: un solo sistema de coordenadas {#d73}
 
 ![Diapositiva 73](diapositivas/s4/073.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 73: Color: un solo sistema de coordenadas"}
 
 Es la figura 4 de Renard (2021). El color de un alimento es un punto en un plano y hay dos maneras de dar su posición. Con a\* y b\*, como en un mapa con ejes, o con C\* y h, es decir, distancia al centro y ángulo. Son **el mismo punto**. Uno se calcula a partir del otro, como muestran las fórmulas. Informar los cinco valores cuenta dos veces lo mismo y alarga la tabla. Elija uno de los dos sistemas.
+
+**Qué significa cada parámetro.** *L\** va de negro (0) a blanco (100). *a\** va de verde a rojo y *b\**, de azul a amarillo. *C\** es la intensidad, es decir, qué tan lejos está del gris. *h* es el ángulo que da el nombre del color, donde 0° es rojo y 90° es amarillo.
+
+Si sus lectores piensan en «amarillento» o «rojizo», use *L\*, a\*, b\**. Si quiere hablar de tono e intensidad, use *L\*, C\*, h*. Para saber si la diferencia se nota a simple vista puede calcular **ΔE**, la distancia entre dos colores.
 
 
 ## 8. Parte D. Análisis univariado
@@ -499,6 +660,10 @@ Son los datos de la tabla 5.1 del libro, inventados para enseñar. Cuatro person
 
 En el primer caso no escriba «aumentó». Tampoco escriba «no tiene efecto». El libro dice lo que corresponde, que es hacer más repeticiones para reducir el error.
 
+**Qué es la hipótesis nula.** Es la suposición de que no hay diferencia entre tratamientos. La prueba calcula qué tan raro sería ver sus datos si esa suposición fuera cierta. Eso es el **valor p**. Un p de 0,16 dice que una diferencia como esa aparecería por azar en unos 16 de cada 100 experimentos sin efecto real, lo cual no es raro. Un p de 0,001 dice que aparecería en uno de cada mil.
+
+El valor p **no** es la probabilidad de que su hipótesis sea verdadera, y tampoco mide el tamaño del efecto.
+
 ### Selección de la prueba estadística {#d76}
 
 ![Diapositiva 76](diapositivas/s4/076.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 76: Selección de la prueba estadística"}
@@ -513,6 +678,10 @@ Es la figura 7 de Granato et al. (2014). Siga una rama completa con un caso. Com
 
 **Un detalle que confunde.** En las pruebas de supuestos se espera un p **alto**, porque la hipótesis nula dice que los datos son normales o que las varianzas son iguales. En el ANOVA se busca lo contrario. Los autores recomiendan transformar antes que pasar a una prueba no paramétrica, porque esta última detecta menos diferencias.
 
+**Qué hace el ANOVA.** Compara dos variaciones, la que hay **entre** los tratamientos y la que hay **dentro** de cada uno. El cociente se llama F. Si los tratamientos se separan mucho más de lo que varían sus repeticiones, F es grande y p, pequeño. El ANOVA avisa que **alguna** media es distinta, pero no dice cuál. Para eso está la comparación posterior.
+
+**Por qué no hacer muchas pruebas t.** Con siete muestras habría que hacer 21 comparaciones, y cada una tiene su 5 % de riesgo de error. La probabilidad de equivocarse al menos una vez se vuelve muy alta. Granato et al. (2014) cuentan que recibieron un manuscrito con justamente ese error.
+
 ### Cuatro decisiones que cambian el valor p {#d78}
 
 ![Diapositiva 78](diapositivas/s4/078.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 78: Cuatro decisiones que cambian el valor p"}
@@ -523,6 +692,10 @@ Ahí se separa el camino. El ANOVA clásico, que no correspondía, da F = 13,77.
 
 **Interpretación.** Use la misma prueba en todo el estudio y declare en Métodos el tipo de ANOVA, el programa y su versión. Dos programas pueden calcular Levene de manera distinta, uno con la media y otro con la mediana.
 
+**Otra lección escondida en esos nueve datos.** El tercer jugo tiene los valores 11,25, 11,09 y 12,20. El último se aleja de los otros dos y es el responsable de que las varianzas parezcan distintas. Antes de discutir qué prueba usar, convendría mirar ese dato y revisar el cuaderno.
+
+La estadística no sustituye a la pregunta más simple, que es si los números tienen sentido.
+
 ### La prueba post hoc también cambia la conclusión {#d79}
 
 ![Diapositiva 79](diapositivas/s4/079.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 79: La prueba post hoc también cambia la conclusión"}
@@ -531,6 +704,15 @@ Otro ejemplo de Nunes et al. (2015), con la capacidad de tres extractos para que
 
 **Qué hay detrás.** Es un equilibrio entre dos errores. Fisher y Duncan encuentran más diferencias, pero a veces señalan alguna que no existe. Tukey es más cauto y a veces no ve una que sí existe. Granato et al. (2014) y Nunes et al. (2015) se inclinan por Fisher o Duncan en alimentos y comentan que Tukey se usa más por costumbre que por su capacidad para discriminar. Otros autores lo prefieren por prudencia. Lo que no se puede hacer es probar todas y quedarse con la que conviene. **Elija antes de ver los resultados y justifique.**
 
+**Una guía para justificar su elección**
+
+- **Tukey.** Compara todas las medias entre sí y controla el error del conjunto. Es la opción prudente.
+- **Fisher (DMS) o Duncan.** Detectan diferencias pequeñas con más facilidad. Aceptan más riesgo de falsos positivos.
+- **Dunnett.** Compara cada tratamiento solo con el control.
+- **Scheffé o Bonferroni.** Son los más estrictos. Convienen con pocas comparaciones planeadas.
+
+En Métodos basta una oración. «Las medias se compararon con la prueba de Tukey (p < 0,05) para controlar el error en todas las comparaciones por pares».
+
 ### Valores p: informe el valor exacto y su relevancia {#d80}
 
 ![Diapositiva 80](diapositivas/s4/080.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 80: Valores p: informe el valor exacto y su relevancia"}
@@ -538,6 +720,10 @@ Otro ejemplo de Nunes et al. (2015), con la capacidad de tres extractos para que
 La primera frase solo dice que hubo efecto. La segunda da el valor p, la magnitud y su importancia. Una diferencia de 4 N es significativa, pero un consumidor no la notaría.
 
 Renard (2021) usa otro ejemplo. Aumentar un rendimiento en 5 % puede ser estadísticamente significativo y no justificar el tiempo ni la energía que exige en la industria. El valor p es una evidencia entre varias, junto con el mecanismo, la calidad del diseño y el costo. Repórtelo exacto, no como «p < 0,05». **Significativo no es lo mismo que importante.**
+
+**El tamaño del efecto.** Además del valor p, diga cuánto cambió en unidades que el lector entienda, o en porcentaje. Con muchas repeticiones cualquier diferencia minúscula resulta significativa. Con pocas, una diferencia enorme puede no serlo. Solo la magnitud permite juzgar si importa.
+
+Renard (2021) recuerda que la asociación estadounidense de estadística recomendó abandonar la expresión «estadísticamente significativo». La mayoría de revistas todavía la usa, pero conviene acompañarla siempre del valor exacto.
 
 ### Ejercicio 4: diagnóstico de reportes estadísticos {#d81}
 
@@ -559,6 +745,10 @@ Cuatro nubes de puntos con distintos r. Cuando r es 0,86 la nube se parece a una
 
 Un r cercano a cero tampoco significa que no haya relación. Granato et al. (2014) recuerdan que puede haber una relación **curva** o un valor extremo que la esconde. Mire siempre la nube antes que el número.
 
+**Qué mide r y qué no.** Mide qué tan cerca están los puntos de una **línea recta**. No mide cuánto aumenta una variable cuando la otra crece, que es la pendiente. Dos relaciones con pendientes muy distintas pueden tener el mismo r.
+
+**r y R².** El segundo es el cuadrado del primero. Con r = 0,55, R² es 0,30, es decir, una variable explica 30 % de la variación de la otra. El 70 % restante se debe a otras causas. Ese cálculo ayuda a no exagerar una correlación moderada.
+
 ### Correlación no es causalidad {#d84}
 
 ![Diapositiva 84](diapositivas/s4/084.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 84: Correlación no es causalidad"}
@@ -566,6 +756,10 @@ Un r cercano a cero tampoco significa que no haya relación. Granato et al. (201
 A la izquierda, todos los vinos juntos muestran una relación clara. A la derecha, separados por cultivar, la relación desaparece en dos de ellos (r = −0,03 y 0,01) y en el tercero incluso se invierte, aunque es débil (r = −0,29). El cultivar es una **variable oculta** que mueve a las dos.
 
 El libro lo cuenta con el salmón. Las personas que comen más salmón viven más. Puede ser por sus grasas omega-3, pero también porque el salmón es caro y quien puede comprarlo suele tener mejor atención de salud. Para hablar de **causa** hace falta un mecanismo razonable y un experimento que lo ponga a prueba. Mientras tanto, escriba «se asocia con».
+
+**Cómo buscar la variable oculta.** Coloree los puntos por lote, variedad, fecha u operador y mire si los colores se separan. Si lo hacen, analice cada grupo por su cuenta. Hágalo antes de calcular el coeficiente, porque después es fácil enamorarse de un r alto.
+
+**Tres explicaciones posibles cuando dos variables se mueven juntas.** La primera causa la segunda, la segunda causa la primera, o una tercera causa ambas. Con datos observacionales no se puede saber cuál es la correcta.
 
 ### Un mismo r, tres situaciones distintas {#d85}
 
@@ -587,6 +781,10 @@ Es la figura 9 de Granato et al. (2014). Primero se comprueba la normalidad de c
 
 El ejemplo es del artículo. Una variable no era normal (p = 0,017), así que se informa ρ = 0,753 y no r = 0,660. La diferencia de fuerza y de significancia es suficiente para cambiar lo que se concluye.
 
+**En qué se diferencian al calcularlos.** Pearson usa los valores. Spearman los reemplaza por su posición, el menor es 1, el siguiente 2, y así. Por eso un dato extremo altera mucho a Pearson y casi nada a Spearman. Si una relación siempre crece, pero en curva, Spearman puede dar un valor muy alto y Pearson uno menor.
+
+Calcular ambos y ver que difieren mucho es una buena señal para volver a mirar el gráfico.
+
 ### Intensidad de la correlación: dos escalas y ningún consenso {#d87}
 
 ![Diapositiva 87](diapositivas/s4/087.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 87: Intensidad de la correlación: dos escalas y ningún consenso"}
@@ -603,6 +801,10 @@ Es un ejemplo de Nunes et al. (2015) con cinco jugos de manzana medidos por trip
 
 **Qué pasó.** Al promediar se borra la variación entre lecturas y los puntos parecen más alineados. Los autores consideran más realista usar todas las réplicas. Sea cual sea su elección, escriba **con qué datos** calculó el coeficiente.
 
+**Un tercer camino que evita el dilema.** Informe la correlación con las medias, porque cada jugo es una muestra independiente, y acompáñela del gráfico con todas las lecturas. El lector verá tanto la tendencia como la variación. Lo que no debe hacer es presentar n = 15 como si fueran quince jugos distintos, porque son cinco.
+
+Los autores prefieren usar todas las réplicas y su ejemplo muestra por qué el dato cambia. Sea cual sea su elección, declárela.
+
 ### Cuándo un modelo de regresión es adecuado {#d89}
 
 ![Diapositiva 89](diapositivas/s4/089.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 89: Cuándo un modelo de regresión es adecuado"}
@@ -610,6 +812,16 @@ Es un ejemplo de Nunes et al. (2015) con cinco jugos de manzana medidos por trip
 Resume los criterios de Granato et al. (2014) para aceptar un modelo. La fila que más se malinterpreta es la del R². Un valor mayor de 0,90 **no** basta; solo autoriza a seguir revisando. Un R² menor de 0,70 indica que el modelo no es bueno, salvo en datos sensoriales, donde los autores aceptan valores desde 0,60.
 
 Para comparar dos modelos use el R² **ajustado**. El R² común siempre sube cuando se agregan términos, aunque no sirvan de nada.
+
+**Cada criterio en palabras sencillas**
+
+- **Parámetros precisos.** Si la pendiente es 2,0 ± 1,9, casi no se sabe cuánto vale.
+- **Parámetros significativos.** Un término que no aporta se elimina y el modelo queda más simple.
+- **Falta de ajuste no significativa.** La forma de la curva corresponde a los datos.
+- **Residuos.** Se reparten al azar alrededor de cero.
+- **R² ajustado.** Descuenta la ventaja de tener más términos.
+
+Cumplir solo uno no basta. Un polinomio de alto grado puede pasar por todos los puntos y predecir muy mal entre ellos.
 
 ### Regresión: el R² no basta {#d90}
 
@@ -629,6 +841,10 @@ Es la figura 5 de Nunes et al. (2015). Compara valores reales y predichos por cu
 
 **Interpretación.** El R² dice si los puntos siguen una línea; el RMSE, si la predicción sirve. Informe los dos y muestre el gráfico.
 
+**Cómo se interpreta el RMSE en la práctica.** Si un modelo predice humedad con un RMSE de 0,6 puntos y sus muestras van de 2 a 15 %, es útil. Si van de 9 a 10 %, no sirve, porque el error es casi tan grande como la diferencia entre muestras. Compare siempre el RMSE con el rango de sus datos.
+
+**Validación.** Un modelo debe probarse con muestras que no se usaron para construirlo. De lo contrario, solo demuestra que recuerda los datos que ya vio.
+
 ### Modele la tendencia: las constantes resumen el efecto {#d92}
 
 ![Diapositiva 92](diapositivas/s4/092.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 92: Modele la tendencia: las constantes resumen el efecto"}
@@ -638,6 +854,10 @@ La tabla compara tres modelos del libro. El **lineal** sirve si la respuesta cam
 El ejemplo es la figura 5.8. La vitamina D sigue una curva exponencial, con R² = 0,995 y una constante *k* de 0,067 por minuto.
 
 **Para qué sirve esa constante.** Resume toda la curva en un número. Si repite el ensayo a tres temperaturas, tendrá tres valores de *k* y podrá decir cuánto más rápido se pierde la vitamina al calentar. Es mucho más informativo que comparar la concentración minuto por minuto.
+
+**Cómo leer k.** Con k = 0,067 por minuto, en cada minuto se pierde cerca de 6,5 % de lo que queda. El tiempo para perder la mitad se calcula dividiendo 0,693 entre k y resulta en unos 10 minutos. Ese número, la **vida media**, se entiende mejor que la constante y conviene darlo en el texto.
+
+Comparar las constantes entre tratamientos aprovecha todos los puntos de la curva. Comparar solo el último día desperdicia el resto.
 
 
 ## 10. Parte F. Análisis multivariado
@@ -653,6 +873,17 @@ Tres preguntas y tres familias de métodos. **Explorar** si no sabe qué grupos 
 
 Cada familia se evalúa de manera distinta. Un modelo de clasificación se juzga por el porcentaje de muestras bien clasificadas. Nunes et al. (2015) explican por qué el RMSE no sirve ahí. Confundir la clase 1 con la 3 no es «más error» que confundirla con la 2, porque los números de las clases son solo etiquetas.
 
+**Las siglas, en una línea cada una**
+
+- **PCA.** Resume variables y dibuja muestras.
+- **HCA.** Agrupa por parecido en un árbol.
+- **LDA y PLS-DA.** Aprenden de grupos conocidos para clasificar muestras nuevas.
+- **SIMCA.** Construye un modelo para cada clase y dice si la muestra pertenece a ella.
+- **k-NN.** Clasifica según los vecinos más cercanos.
+- **PLS.** Predice un valor numérico a partir de muchas variables relacionadas, como un espectro.
+
+Un ejemplo. Si tiene espectros de harinas puras y adulteradas, el PCA muestra si se separan, PLS-DA las clasifica y PLS estima el porcentaje de adulteración.
+
 ### PCA y conglomerados: reglas para usarlos con criterio {#d95}
 
 ![Diapositiva 95](diapositivas/s4/095.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 95: PCA y conglomerados: reglas para usarlos con criterio"}
@@ -660,6 +891,10 @@ Cada familia se evalúa de manera distinta. Un modelo de clasificación se juzga
 Reúne reglas de Granato et al. (2018) y Nunes et al. (2015). El criterio de Kaiser conserva los componentes con valor propio mayor que 1. La prueba de Bartlett dice si las variables están relacionadas; si no lo están, el PCA no tiene nada que resumir. Las variables con cargas menores de 0,60 aportan poco. Con menos de cinco muestras o de cinco variables, las conclusiones no son confiables.
 
 Lea la regla del **corte**. El mismo dendrograma da 2 grupos si se corta a una distancia de 15, 3 si se corta a 5 y 6 si se corta a 1,5, y también cambia con la distancia y el método de unión. Los grupos no están en los datos esperando; en parte los decide usted, así que explique su criterio.
+
+**Cómo leer un dendrograma.** Cada rama termina en una muestra. La altura a la que dos ramas se unen indica su distancia, así que las que se unen abajo se parecen más. Trace una línea horizontal; el número de ramas que corta es el número de grupos.
+
+Nunes et al. (2015) analizaron los mismos siete productos con cuatro combinaciones de distancia y unión y obtuvieron cuatro árboles distintos. En la práctica, la distancia euclidiana con el método de Ward es una elección frecuente. Declare siempre ambas.
 
 ### PCA: decisiones que el revisor verifica {#d96}
 
@@ -673,6 +908,17 @@ El mismo PCA de vinos, sin autoescalar y autoescalado. En el primero, un solo co
 - **El número de muestras.** Con cuatro muestras solo hay tres dimensiones, tenga las variables que tenga.
 - **El biplot.** Muestras y variables usan escalas distintas. Interprete hacia dónde apuntan las flechas, no qué punto está cerca de cuál.
 
+**Cómo leer un PCA paso a paso**
+
+1. Mire qué porcentaje explica cada eje. Súmelos.
+2. Busque qué muestras quedan juntas y cuáles separadas, primero a lo largo del eje horizontal, que es el que más pesa.
+3. Mire qué variables tienen cargas altas en ese eje. Son las que separan a las muestras.
+4. Vuelva a los datos originales y compruebe que esas variables realmente difieren.
+
+El cuarto paso se omite con frecuencia y es el que evita interpretar un dibujo sin respaldo.
+
+**Autoescalar** es restar la media y dividir entre la desviación. Todas las variables quedan con el mismo peso. No conviene en espectros, porque también agranda el ruido.
+
 ### Análisis multivariado: uso crítico del PCA y del análisis de conglomerados {#d97}
 
 ![Diapositiva 97](diapositivas/s4/097.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 97: Análisis multivariado: uso crítico del PCA y del análisis de conglomerados"}
@@ -680,6 +926,10 @@ El mismo PCA de vinos, sin autoescalar y autoescalado. En el primero, un solo co
 Contrasta dos usos. En el primero, con seis formulaciones, el autor ve puntos alejados y los llama atípicos, y ve flechas juntas y habla de causa. El PCA no permite ninguna de las dos cosas.
 
 Granato et al. (2018) critican un caso parecido, un estudio que afirmó haber «clasificado» pólenes por su origen con diez muestras en total. Con tan pocas, una correlación con su gráfico dice lo mismo y se entiende mejor. El ejemplo de las galletas es ilustrativo.
+
+**Qué hacer con seis formulaciones.** Una tabla con las medias, un gráfico de dispersión entre fenoles y capacidad antioxidante y un coeficiente con su valor p dicen todo lo que el PCA diría, y cualquier lector lo entiende.
+
+**Para llamar atípica a una muestra** hace falta un criterio, como una prueba estadística o una causa conocida. Estar lejos en el mapa puede significar simplemente que esa formulación es diferente, que es lo que usted quería lograr.
 
 ### Vocabulario: explorar no es clasificar {#d98}
 
@@ -699,11 +949,17 @@ Cambiar dos verbos corrige la frase. El PCA no **clasificó** ni **discriminó**
 
 Seis decisiones que se toman antes de convocar a nadie. Ninguna se puede arreglar después. Si todos probaron las muestras en el mismo orden, el efecto del orden quedó mezclado con el producto para siempre.
 
+**Las seis decisiones con un ejemplo.** *Objetivo.* Saber si gusta una galleta con cañihua. *Participantes.* Consumidores habituales de galletas, unas cien personas. *Muestras.* Cuatro formulaciones, codificadas con tres dígitos. *Orden.* Balanceado con un cuadrado de Williams. *Método.* Escala hedónica y CATA. *Análisis.* ANOVA con consumidor como bloque y Q de Cochran.
+
+Si el objetivo fuera describir la intensidad del amargor, cambiarían los participantes. Harían falta entre ocho y doce panelistas entrenados, no cien consumidores.
+
 ### Análisis sensorial: qué cuidar y qué evitar {#d101}
 
 ![Diapositiva 101](diapositivas/s4/101.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 101: Análisis sensorial: qué cuidar y qué evitar"}
 
 Dos columnas, lo que se cuida y lo que se evita. Fíjese en la segunda fila. Promediar a los consumidores borra sus diferencias; incluirlos como bloque las aprovecha.
+
+**Por qué no promediar consumidores.** Imagine que a la mitad le encanta una galleta y a la otra mitad le disgusta. El promedio dirá «indiferente», que no describe a nadie. Explorar **segmentos** muestra que hay dos públicos con gustos opuestos, y eso le sirve mucho más a quien quiere vender el producto.
 
 ### Datos CATA: se analizan frecuencias, no promedios {#d102}
 
@@ -712,6 +968,10 @@ Dos columnas, lo que se cuida y lo que se evita. Fíjese en la segunda fila. Pro
 Cada punto es un jugo y su posición indica qué porcentaje de personas marcó ese atributo. No es una intensidad, es una **frecuencia**. Cada consumidor responde sí o no, y por eso no corresponde un ANOVA, sino la prueba Q de Cochran, que se aplica a un atributo por vez.
 
 En el ejemplo, los jugos difieren en cuatro atributos y coinciden en acidez y astringencia. Meyners et al. (2013) dan dos consejos más. Haga primero una prueba global, para no celebrar una diferencia que salió por azar entre treinta atributos. Y revise cuántos consumidores aportan información, porque quien marcó un atributo en todos los productos, o en ninguno, no ayuda a distinguirlos.
+
+**Cómo leer el gráfico.** Cada fila es un atributo. La barra gris une el jugo con menos menciones y el que tiene más. Cuanto más larga, más se diferencian los jugos en ese atributo. *Sabor a naranja* va de 12 a 72 % y por eso separa muy bien; *ácido* va de 40 a 54 % y no separa.
+
+**Qué escribir.** «El 72 % de los consumidores marcó sabor a naranja en el jugo 2, frente a 12 % en el jugo 4 (p < 0,001)». No escriba que un jugo fue «más intenso», porque nadie midió intensidad.
 
 
 ## 12. Síntesis y figuras científicas
@@ -723,11 +983,15 @@ En el ejemplo, los jugos difieren en cuatro atributos y coinciden en acidez y as
 
 Reúne cuatro consejos de Renard (2021). Graficar antes de probar, informar el p exacto, acompañar la correlación con su gráfico y recordar que el PCA **no es un modelo**, sino una manera de ver muchas variables a la vez. Si alguno no le resulta claro, vuelva a las láminas 62, 80, 85 y 96, donde se explica con datos.
 
+**Ponga los cuatro consejos en una sola hoja de control.** Antes de analizar, grafique. Al informar, dé el valor exacto y la magnitud. Con una correlación, muestre los puntos. Con un PCA, diga que explora. Cumplirlos no requiere más laboratorio, solo una hora con sus datos.
+
 ### Tablas, gráficos y decimales según una editora de LWT {#d105}
 
 ![Diapositiva 105](diapositivas/s4/105.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 105: Tablas, gráficos y decimales según una editora de LWT"}
 
 La segunda parte de sus consejos, sobre presentación. Cada recuadro tiene su lámina. El tipo de gráfico está en la 61, el formato de tabla en la 70, los decimales en la 56 y el color en la 73. Renard cierra su artículo con una frase que conviene tener presente. Nadie está obligado a leer su trabajo, así que hacerlo claro es tarea del autor.
+
+**Cuál corregir primero.** Empiece por el tipo de gráfico, porque un error ahí cambia la interpretación. Siga con las barras de error y su leyenda. Después la orientación de la tabla y al final los decimales. Ese orden va de lo que puede engañar al lector a lo que solo le molesta.
 
 ### Observaciones sobre el uso de la estadística en ciencia de alimentos {#d106}
 
@@ -747,6 +1011,10 @@ Seis pares de qué hacer y qué evitar. Ponga sus figuras al lado y recorra la l
 
 La ruta de una figura, del mensaje a la leyenda. El primer paso no usa ningún programa. Si no puede escribir el mensaje en una oración, todavía no es momento de dibujar.
 
+**Resolución y formato.** Un archivo **vectorial**, como PDF, SVG o EPS, guarda líneas y textos y se puede agrandar sin perder nitidez. Uno de **mapa de bits**, como TIFF, PNG o JPG, guarda puntos y se ve borroso si se agranda. Para gráficos use vectorial. Para fotografías, TIFF con la resolución que pida la revista.
+
+Pegar un gráfico en Word y exportarlo desde ahí suele reducir la calidad. Exporte directamente del programa donde lo hizo.
+
 ### Herramientas para figuras científicas {#d109}
 
 ![Diapositiva 109](diapositivas/s4/109.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 109: Herramientas para figuras científicas"}
@@ -759,11 +1027,15 @@ Cada herramienta sirve para algo distinto. R o Prism para **datos**, BioRender p
 
 La misma tabla del miércoles, aplicada a sus figuras. La fila que no admite discusión es la de la imagen primaria. Una micrografía no se crea ni se modifica con IA, tampoco su brillo.
 
+**La diferencia entre explicar y probar.** Un diagrama del proceso explica, y nadie lo usa como evidencia. Una micrografía prueba que la estructura cambió. Modificar la primera es diseño; modificar la segunda es alterar un dato. Si duda en qué grupo está una imagen, pregúntese si su conclusión se apoya en ella. Si la respuesta es sí, no la toque.
+
 ### Figuras con BioRender: criterios científicos y profesionales {#d111}
 
 ![Diapositiva 111](diapositivas/s4/111.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 111: Figuras con BioRender: criterios científicos y profesionales"}
 
 Cuatro criterios para que un esquema se vea profesional. La **exactitud** va primero. Si su estudio es de cañihua y el ícono muestra trigo, la figura ya dice algo falso.
+
+**Consistencia visual.** Use los mismos colores para los mismos tratamientos en todo el artículo. Si el control es gris en la figura 1, que sea gris en la figura 5. Use una sola tipografía y no más de tres tamaños. Alinee los elementos a una cuadrícula. Son detalles que el lector no nombra, pero que le transmiten cuidado.
 
 ### BioRender: licencia de publicación y cita {#d112}
 
@@ -781,11 +1053,15 @@ Las condiciones para publicar una figura de BioRender y cómo se escribe su leye
 
 Muestran el camino de una figura, desde la hoja de papel hasta el programa. La IA aparece solo en el medio y **como crítica**. La segunda lámina trae la indicación lista para copiar. Si la herramienta entiende mal su boceto, el problema suele estar en el boceto.
 
+**Por qué empezar a mano.** El papel no ofrece plantillas ni efectos, así que obliga a pensar en el contenido. Un boceto de cinco minutos muestra si falta un paso o si hay demasiados. Cambiar una flecha con lápiz toma un segundo; cambiarla en el programa, varios minutos.
+
 ### Figura burda frente a figura cuidada {#d116}
 
 ![Diapositiva 116](diapositivas/s4/116.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 116: Figura burda frente a figura cuidada"}
 
 Encuentre los cinco problemas de la izquierda. Una espiga que no es cañihua, texto sin condiciones, flechas de muchos tipos, un ADN que no viene al caso y brillos sin significado. A la derecha cada elemento informa algo. Cuidar una figura es, sobre todo, **quitar**.
+
+**Cinco preguntas para revisar la suya.** ¿Qué elemento podría borrar sin perder nada? ¿Cada color significa algo? ¿Todas las flechas quieren decir lo mismo? ¿El material dibujado se parece al real? ¿Hay algún texto que solo entiende el autor? Empiece por la primera; casi siempre hay dos o tres adornos que sobran.
 
 ### Construcción de una figura en BioRender, paso a paso {#d117}
 
@@ -799,6 +1075,10 @@ Seis pasos para construirla. El segundo se olvida casi siempre. Defina el ancho 
 
 Una figura mecanística se lee por capas. Qué se hizo, qué cambió en el material y qué pasó con el producto. En el ejemplo, la germinación abre dos caminos, uno hacia la capacidad antioxidante y otro hacia la dureza. Así el lector ve el beneficio y el costo de una sola mirada.
 
+**Cómo construir la suya.** Tome su conclusión principal y pregunte qué tuvo que pasar antes para que ocurriera. Escriba esa causa. Repita hasta llegar al tratamiento. Ordene las causas de arriba hacia abajo. Al lado de cada flecha anote el dato o la cita que la respalda.
+
+Distinga con el trazo lo que midió de lo que supone. Una línea continua para lo demostrado y una punteada para lo propuesto es una convención que los revisores agradecen.
+
 ### Figura mecanística publicada: se construye por pasos {#d119}
 
 ![Diapositiva 119](diapositivas/s4/119.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 119: Figura mecanística publicada: se construye por pasos"}
@@ -808,6 +1088,8 @@ Una figura mecanística se lee por capas. Qué se hizo, qué cambió en el mater
 ![Diapositiva 121. La leyenda de la figura mecanística](diapositivas/s4/121.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 121: La leyenda de la figura mecanística"}
 
 Recorren una figura publicada por el grupo, desde su construcción hasta su leyenda. Una secuencia numerada guía el ojo, el verde marca la ganancia, el rojo y el ámbar el costo, y cada elemento lleva un dato del estudio. La leyenda dice de dónde sale cada valor. Una figura mecanística sin datos ni citas es solo una opinión dibujada.
+
+**Cómo leerla por partes.** Siga los números y no los colores en la primera vuelta. En la segunda, mire solo lo verde y tendrá los beneficios. En la tercera, solo lo rojo y ámbar y tendrá los costos. En la cuarta, lea los recuadros punteados, donde están las causas. Una figura bien organizada permite esas lecturas separadas sin confundirse.
 
 ### SiliCoDraw: una alternativa gratuita y abierta a BioRender {#d122}
 
@@ -849,11 +1131,15 @@ El mismo análisis en dos herramientas dio idéntico resultado. Eso valida este 
 
 Comparan tres caminos para una figura. La imagen generada es rápida, pero no se edita y muchas revistas no la aceptan. BioRender es completo y cobra por publicar. SiliCoDraw es gratuito y pide más trabajo. La calidad la pone el boceto.
 
+**Cómo decidir en tres preguntas.** ¿La figura irá en una revista? Entonces descarte la imagen generada. ¿Necesita muchos íconos biológicos precisos y tiene presupuesto? BioRender. ¿Puede dedicar un poco más de tiempo y prefiere no pagar? SiliCoDraw o Inkscape. En cualquiera de los casos, el boceto viene primero.
+
 ### Revisión de una figura antes del envío {#d130}
 
 ![Diapositiva 130](diapositivas/s4/130.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 130: Revisión de una figura antes del envío"}
 
 Siete preguntas con su remedio. Hágalas con la figura reducida al ancho real de la columna. Lo que se ve bien en una pantalla grande puede ser ilegible en la página impresa.
+
+**La prueba de la impresión.** Imprima la figura en blanco y negro al ancho de una columna, unos 9 cm. Colóquela a la distancia normal de lectura. Si no distingue las series o no lee los números, tampoco podrá el revisor que la imprima. Es la prueba más barata y la que más problemas encuentra.
 
 ### Paletas de color accesibles {#d131}
 
@@ -861,11 +1147,15 @@ Siete preguntas con su remedio. Hágalas con la figura reducida al ancho real de
 
 Arriba, los colores originales; abajo, cómo los ve una persona con deuteranopía. Cuente cuántas líneas se distinguen. La paleta de Okabe e Ito conserva la diferencia (Wong, 2011). Sume formas o tipos de línea por si alguien imprime en gris.
 
+**Cómo usar una paleta accesible.** Copie los códigos en su programa y guárdelos como paleta propia. Use el negro y el gris para el control. Evite juntar rojo y verde como únicos diferenciadores. Cuando haya más de cinco series, el color deja de ser suficiente y conviene separar en paneles.
+
 ### Características del resumen gráfico {#d132}
 
 ![Diapositiva 132](diapositivas/s4/132.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 132: Características del resumen gráfico"}
 
 El resumen gráfico se prueba en **miniatura**. ScienceDirect lo muestra en 500 × 200 píxeles. Redúzcalo a ese tamaño en su pantalla. Si no se entiende, tiene demasiadas cosas.
+
+**Qué debe contener.** El problema o la muestra a la izquierda, la intervención en el centro y el resultado a la derecha, con una sola cifra destacada. No lleva ejes, ni leyendas largas, ni el título del artículo. Piense en él como en una señal de tránsito, que se entiende de un vistazo o no sirve.
 
 ### Modelo del docente: Diseño del resumen gráfico {#d133}
 
@@ -885,6 +1175,8 @@ El modelo describe tres paneles, que son problema, enfoque y resultado. En la ac
 
 Los cuatro pasos de la clínica. La reunión dura siete minutos, así que llegue con una pregunta preparada. Mientras espera, avance los *highlights* y la novedad.
 
+**Cómo preparar sus siete minutos.** Lleve una sola pregunta escrita, la página abierta y una idea de lo que usted haría. «¿Está bien mi discusión?» no se puede contestar en siete minutos. «En la línea 240 propongo que la fibra retiene agua, ¿basta con una cita o necesito medirla?» sí.
+
 ### Modelo del docente: Highlights y palabras clave {#d137}
 
 ![Diapositiva 137](diapositivas/s4/137.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 137: Modelo del docente: Highlights y palabras clave"}
@@ -893,11 +1185,15 @@ Los cuatro pasos de la clínica. La reunión dura siete minutos, así que llegue
 
 Modelo y actividad de *highlights* y palabras clave. Cuente los caracteres con espacios. En Elsevier el límite es 85, y el formulario no acepta uno más.
 
+**De resultado a highlight.** Parta de la oración de resultados y recorte. *Germination for 48 h increased total phenolics by 60 % compared with raw grain* tiene 78 caracteres y funciona sola. Quite los métodos y deje el efecto. Si necesita dos líneas, son dos highlights. Las cifras del ejemplo son ilustrativas.
+
 ### La ficha que recibirá en su reunión {#d138}
 
 ![Diapositiva 138](diapositivas/s4/138.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 138: La ficha que recibirá en su reunión"}
 
 Un ejemplo de la ficha que recibirá. Cada prioridad indica la **línea**, el problema y la acción. Con ese mismo formato va a comentar el manuscrito de su compañero.
+
+**Cómo leer su ficha.** Empiece por las fortalezas, porque indican qué no debe tocar. Después ordene las prioridades según lo que exigen. Unas se resuelven reescribiendo, otras revisando datos que ya tiene y otras con trabajo nuevo. Las primeras pueden quedar listas hoy mismo.
 
 ### Modelo del docente: Declaración de novedad {#d140}
 
@@ -907,6 +1203,8 @@ Un ejemplo de la ficha que recibirá. Cada prioridad indica la **línea**, el pr
 
 La declaración de novedad en tres oraciones, que son lo que se sabe, lo que falta y lo que aporta. La cuarta fila es la que la vuelve creíble, la **búsqueda** con su fecha. Si alguien la repite, debe llegar a lo mismo.
 
+**La declaración completa, con contenido ilustrativo.** «Se sabe que la germinación aumenta los fenoles de la cañihua (Autor, año). Se desconoce si ese aumento se conserva después del horneado. Este estudio muestra que se conserva cerca de la mitad y que depende del tiempo de germinación». Cada oración responde a la anterior, y la tercera contiene un resultado y no solo una intención.
+
 ### Modelo del docente: Plan de corrección {#d142}
 
 ![Diapositiva 142](diapositivas/s4/142.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 142: Modelo del docente: Plan de corrección"}
@@ -915,17 +1213,25 @@ La declaración de novedad en tres oraciones, que son lo que se sabe, lo que fal
 
 Convierten comentarios en acciones. «Mejorar la discusión» no es una acción. «Agregar en la línea 240 la causa probable con dos citas, hoy», sí. Marque qué prioridades exigen datos nuevos, porque esas necesitan otro plazo.
 
+**Cómo clasificar las correcciones.** Haga cuatro columnas, que son comentario, acción, tipo y fecha. En tipo escriba *texto*, *análisis* o *laboratorio*. Resuelva primero todo lo de texto. Deje para el final lo de laboratorio y decida si es indispensable o si puede declararse como limitación.
+
 ### Checklist de calidad del manuscrito {#d144}
 
 ![Diapositiva 144](diapositivas/s4/144.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 144: Checklist de calidad del manuscrito"}
 
 Siete preguntas para el manuscrito completo. Respóndalas señalando la línea donde está la evidencia. Si no encuentra la línea, la respuesta es no.
 
+**Cómo responder con honestidad.** Pida a otra persona que conteste las siete preguntas sobre su manuscrito, sin hablar con usted. Compare las respuestas. Donde usted marcó que sí y ella que no, la información está en su cabeza, pero no en el papel.
+
 ### Declaración de limitaciones {#d145}
 
 ![Diapositiva 145](diapositivas/s4/145.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 145: Declaración de limitaciones"}
 
 Una limitación bien escrita dice hasta dónde llegan los datos y qué haría falta para ir más lejos. Layme-Panti et al. (2026) lo hacen con naturalidad. Aclaran que sus hallazgos valen para las muestras evaluadas y piden validarlos con otros lotes.
+
+**Plantilla de limitación.** «Este estudio se realizó con [alcance], por lo que los resultados no deben extenderse a [lo que queda fuera]. Estudios futuros deberían [qué falta] para confirmar [qué afirmación]».
+
+Elija una o dos limitaciones que de verdad afecten la interpretación. Una lista de seis transmite inseguridad, y ninguna transmite descuido.
 
 ### Modelo del docente: Revisión por pares con checklist {#d146}
 
@@ -936,6 +1242,10 @@ Una limitación bien escrita dice hasta dónde llegan los datos y qué haría fa
 ![Diapositiva 148. Redacción de comentarios de revisión](diapositivas/s4/148.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 148: Redacción de comentarios de revisión"}
 
 Modelo, actividad y redacción de comentarios como revisor. Compare *The discussion is poor* con un comentario que señala la línea y sugiere qué agregar. El segundo ayuda. Escriba a su compañero el comentario que a usted le gustaría recibir.
+
+**Comentarios mayores y menores.** Un comentario **mayor** afecta la validez de las conclusiones, como la falta de repeticiones, un control ausente o una interpretación que los datos no sostienen. Uno **menor** afecta la claridad, como una sigla sin definir o una unidad equivocada.
+
+Empiece su informe con dos oraciones que resuman el estudio. Así el autor ve que lo entendió, y usted se asegura de ello.
 
 ### Si usa IA cuando revisa el manuscrito de otro autor {#d149}
 

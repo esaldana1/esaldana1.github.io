@@ -23,6 +23,8 @@ Las respuestas de los ejercicios y de los cuestionarios están difuminadas porqu
 
 Cinco objetivos que siguen el camino real de un envío, desde reunir los archivos hasta fijar la fecha. El último es el que da sentido al curso. Un manuscrito terminado que no se envía no es un artículo.
 
+**Qué debe quedar listo hoy.** Una lista de archivos, una carta, las declaraciones y una fecha. Con esas cuatro cosas el envío toma una tarde. Sin ellas, el manuscrito puede quedarse meses en una carpeta esperando «un momento tranquilo» que no llega.
+
 ### Ubicación de la sesión en el curso {#d5}
 
 ![Diapositiva 5](diapositivas/s5/005.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 5: Ubicación de la sesión en el curso"}
@@ -55,11 +57,19 @@ Los dos artículos que sirven de ejemplo. Uno muestra las declaraciones y los do
 
 Cinco pasos desde el envío hasta la respuesta. El segundo es el filtro que más se subestima. El editor puede cerrar el proceso sin que ningún especialista lea el trabajo, así que la carta, el título y el resumen pesan tanto como los datos.
 
+**Qué ocurre en cada paso.** Primero una persona de la oficina editorial comprueba que estén todos los archivos. Después el editor en jefe asigna el trabajo a un editor asociado o lo rechaza. El editor asociado busca revisores, y esa búsqueda es la que más demora, porque muchos no aceptan. Los revisores envían sus informes y el editor decide.
+
+**Qué significan los estados del sistema.** *With editor* indica que aún no salió a revisión. *Under review* indica que al menos un revisor aceptó. *Required reviews complete* anuncia que la decisión está cerca. Si pasan más de tres meses sin cambios, es correcto escribir un mensaje breve y amable.
+
 ### Decisiones editoriales {#d12}
 
 ![Diapositiva 12](diapositivas/s5/012.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 12: Decisiones editoriales"}
 
 Las cuatro decisiones posibles. Aceptar a la primera es raro. Una **revisión mayor** es una buena noticia, porque el editor está diciendo que quiere el artículo si usted resuelve los comentarios. Responda dentro del plazo o pida una extensión antes de que venza.
+
+**Cómo leer una carta de decisión.** Busque primero la frase del editor, no los informes. Ahí dice qué espera. Si escribe *we invite you to revise*, hay interés. Si escribe *we would consider a new submission*, es un rechazo con la puerta abierta.
+
+Espere un día antes de contestar. La primera lectura siempre parece peor de lo que es. En la segunda verá que muchos comentarios se resuelven con una oración.
 
 ### Tiempo hasta la decisión editorial {#d13}
 
@@ -69,6 +79,8 @@ Las barras comparan cuánto se tarda en recibir un rechazo. Tres días si lo dec
 
 **Interpretación.** El rechazo rápido es barato. Permite corregir y enviar a la siguiente revista esa misma semana. El caro es el que llega después de tres meses por haber elegido mal el destino.
 
+**Qué es una mediana.** Es el valor que deja la mitad de los casos por debajo y la mitad por encima. Que la mediana del rechazo editorial sea de 3 días significa que la mitad de esos rechazos llegó en 3 días o menos. Estos tiempos provienen del conjunto que analizaron los autores y cambian de una revista a otra, así que consulte los que publica la suya.
+
 ### ¿Rechazado? Mire en qué filtro se detuvo {#d14}
 
 ![Diapositiva 14](diapositivas/s5/014.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 14: ¿Rechazado? Mire en qué filtro se detuvo"}
@@ -77,11 +89,19 @@ El manuscrito atraviesa tres filtros. Los dos primeros, **alcance** y **novedad*
 
 **Interpretación.** El motivo del rechazo decide el siguiente paso. Si fue por alcance, el trabajo sirve y solo cambió el lugar. Si fue por novedad, otra revista del mismo nivel opinará parecido, así que hay que replantear el aporte. Si llegó a los revisores, la idea ya convenció. Corrija y reenvíe. La cantidad de hojas del dibujo es ilustrativa. Más en la [lección](sesion-5.qmd#si-lo-rechazan-mire-en-qué-filtro-se-detuvo).
 
+**Cómo saber en qué filtro se detuvo.** Si la carta llegó en pocos días y menciona *scope* o *more suitable for another journal*, fue el primero. Si habla de *novelty*, *limited advance* o *incremental*, fue el segundo. Si trae informes de revisores, pasó los dos primeros.
+
+**Qué hacer el mismo día.** Con un rechazo por alcance, cambie la carta y el formato y envíe a la segunda revista de su lista. Con uno por novedad, vuelva a su declaración de tres oraciones. Con uno técnico, use los informes gratuitos que acaba de recibir para mejorar el manuscrito antes de enviarlo a cualquier otro lugar.
+
 ### Criterios de evaluación de los revisores {#d15}
 
 ![Diapositiva 15](diapositivas/s5/015.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 15: Criterios de evaluación de los revisores"}
 
 Los cinco criterios con los que lo van a evaluar. Póngase en el lugar del revisor y califique su manuscrito. El que salga más bajo es el que debe atender antes de enviar.
+
+**Las preguntas que se hace un revisor.** ¿Esto interesa a los lectores de la revista? ¿Qué sé ahora que no sabía antes? ¿Confiaría en estos datos para mi propio trabajo? ¿Las conclusiones dicen más de lo que muestran las tablas? ¿Pude leerlo sin esfuerzo?
+
+Responda usted mismo con una nota del 1 al 5. Si la tercera pregunta recibe menos de 4, revise Métodos antes que cualquier otra sección.
 
 
 ## 2. Qué se envía
@@ -97,17 +117,29 @@ La primera lista reúne **archivos** y la segunda, **declaraciones**. Use la col
 
 El punto que no admite demora es el comité de ética. La aprobación se obtiene antes de la evaluación sensorial, nunca después.
 
+**Cómo organizar los archivos.** Cree una carpeta «Envío_1_revista» y guarde ahí solo las versiones finales, con nombres claros, como *01_cover_letter*, *02_title_page*, *03_manuscript*. Si la revista usa doble anonimato, prepare el manuscrito sin nombres, sin agradecimientos y sin referencias del tipo «en nuestro estudio anterior».
+
+**Conflicto de intereses** no quiere decir que haya algo malo. Quiere decir que existe una relación que el lector debe conocer, por ejemplo que una empresa donó los insumos.
+
 ### Disponibilidad de datos: qué depositar y cómo declararlo {#d18}
 
 ![Diapositiva 18](diapositivas/s5/018.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 18: Disponibilidad de datos: qué depositar y cómo declararlo"}
 
 Traduce los principios FAIR a decisiones prácticas. Un repositorio con DOI, acceso claro, formato abierto y un README que explique las columnas. Hágase una pregunta. Si alguien abre su archivo dentro de cinco años, ¿entendería qué es cada variable? No deposite datos que identifiquen a los participantes.
 
+**Qué poner en el README.** Título del estudio, autores y fecha. Una línea por archivo, diciendo qué contiene. Una línea por columna, con su nombre, su unidad y su significado. Cómo se codificaron los datos faltantes. Y el número de repeticiones. Con esa página, otra persona puede usar sus datos sin escribirle.
+
+**Ventaja para usted.** El repositorio asigna un DOI a los datos, que también pueden citarse. Además, responder a un revisor que pide los datos originales toma un minuto.
+
 ### Revisores sugeridos y envío final {#d19}
 
 ![Diapositiva 19](diapositivas/s5/019.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 19: Revisores sugeridos y envío final"}
 
 Cinco pasos del final del proceso. El tercero evita el error más común. El sistema arma un PDF con todos sus archivos y ahí aparecen las figuras cortadas y los símbolos perdidos. Léalo completo y **guárdelo**, porque los revisores citarán sus números de línea. Sobre los revisores sugeridos, tenga sus nombres listos, aunque algunas revistas ya no los piden.
+
+**Cómo elegir revisores sugeridos.** Busque entre los autores que más cita a quienes publicaron sobre el tema en los últimos tres años. Evite a quienes hayan firmado con usted o trabajen en su institución. Combine países y grupos. Use el correo institucional, porque una dirección gratuita despierta sospechas.
+
+También puede pedir que se excluya a alguien con quien haya un conflicto real. Use esa opción con moderación y explique el motivo en una línea.
 
 ### Plataformas de envío: dónde y en qué orden se hace {#d20}
 
@@ -116,6 +148,10 @@ Cinco pasos del final del proceso. El tercero evita el error más común. El sis
 Las plataformas cambian de una editorial a otra, pero los seis pasos son los mismos. Entre siempre desde el botón de envío de la página de la revista.
 
 **La novedad.** Elsevier está cambiando su formulario. El nuevo lee el título, el resumen y las palabras clave directamente de su archivo de Word. Revise lo que extrajo antes de avanzar, porque un título mal leído queda registrado así. Si la revista usa doble anonimato, borre también su nombre de las propiedades del archivo.
+
+**Antes de sentarse a enviar.** Tenga a la mano el ORCID de todos los autores, sus correos institucionales, el número de palabras, los datos del financiamiento y los nombres de los revisores sugeridos. El formulario puede cerrar la sesión si se demora, así que guarde en cada paso.
+
+Cuando termine, todos los autores recibirán un correo. Avíseles antes, porque algunas revistas piden que cada uno confirme su participación.
 
 ### Así se declara la aprobación ética en un artículo publicado {#d21}
 
@@ -141,6 +177,22 @@ El modelo muestra una lista completa antes de entrar al sistema. Haga la suya co
 
 La carta tiene seis partes, pero solo dos argumentan, el **aporte** y la **pertinencia**. Las demás son formalidades. Dedique su tiempo a esas dos y cuide el nombre del editor y de la revista. Un nombre equivocado delata una carta reciclada.
 
+**La carta completa, con contenido ilustrativo**
+
+> *Dear Dr. [Name],*
+>
+> *We submit the manuscript "Germination reduces the bitterness of cañihua cookies" for consideration as a research article in [Journal].*
+>
+> *Cañihua is rich in protein, but its bitterness limits its use in baked products. We show that 48 h of germination reduced bitter dominance from 40 to 15 % without increasing hardness.*
+>
+> *These results will interest your readers working on the sensory quality of cereal products, a topic addressed in recent issues of the journal.*
+>
+> *The manuscript is original, is not under consideration elsewhere, and has been approved by all authors.*
+>
+> *Sincerely, [Name, affiliation, e-mail]*
+
+Cuente los párrafos. El segundo lleva el problema y el dato; el tercero, la razón para enviarlo **a esa** revista. El resto ocupa lo mínimo.
+
 ### La carta no repite el resumen {#d25}
 
 ![Diapositiva 25](diapositivas/s5/025.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 25: La carta no repite el resumen"}
@@ -148,6 +200,13 @@ La carta tiene seis partes, pero solo dos argumentan, el **aporte** y la **perti
 A la izquierda, lo que dice el resumen. A la derecha, lo que dice la carta. El resumen cuenta **qué se hizo**; la carta explica **por qué importa aquí**. El editor lee ambos uno tras otro y los compara.
 
 **Interpretación.** Los dos deben dar el mismo mensaje con palabras distintas. Si la carta promete «por primera vez» y el resumen no lo muestra, se pierde la confianza. El consejo viene del profesor M. Ashokkumar, editor jefe de *Ultrasonics Sonochemistry*, que contó dedicar unos 15 minutos a cada artículo. Hay un ejemplo de carta y resumen en la [lección](sesion-5.qmd#la-carta-no-repite-el-resumen).
+
+**La misma información, dos funciones, con datos ilustrativos**
+
+- **En el resumen.** «La dominancia del amargor bajó de 40 a 15 % tras 48 h de germinación (p < 0,001)».
+- **En la carta.** «Un proceso sencillo y de bajo costo elimina la principal barrera para usar cañihua en panificación».
+
+La primera informa el resultado. La segunda dice por qué le importa a quien lee esa revista. Si puede intercambiar las dos oraciones sin que se note, una de ellas está mal escrita.
 
 ### Modelo del docente: Redacción de la cover letter {#d26}
 
@@ -167,11 +226,19 @@ El modelo es una carta breve con un dato, 18,1 frente a 9,7 mg/100 g. Ese númer
 
 La taxonomía CRediT reemplaza la pregunta «¿quién es autor?» por «¿qué hizo cada uno?» (Brand et al., 2015). Un mismo autor puede tener varios roles. Acuérdenlos entre todos antes del envío; algunos formularios ya los piden dentro del sistema.
 
+**Cómo repartir los roles sin conflictos.** Haga una tabla con los autores en filas y los roles en columnas. Pida a cada uno que marque los suyos. Compare y conversen las diferencias. Hacerlo por escrito, antes de redactar, evita discusiones cuando el artículo ya está listo.
+
+Un autor sin ninguna marca no cumple los criterios y pasa a los agradecimientos.
+
 ### Firma científica y afiliación: que sus citas no se pierdan {#d29}
 
 ![Diapositiva 29](diapositivas/s5/029.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 29: Firma científica y afiliación: que sus citas no se pierdan"}
 
 El nombre con el que firma es el que usarán las bases de datos toda su carrera. Compare los dos ejemplos. Sin guion, Rosa Quispe Mamani queda como *Mamani, R. Q.* y sus citas se reparten entre dos perfiles. Una los apellidos con guion y regístrelo en ORCID.
+
+**Qué hacer si ya publicó con dos formas.** Cree su perfil de ORCID y agregue todas las variantes. En Scopus busque su nombre y, si aparecen dos perfiles, solicite la unificación con la herramienta que ofrece la propia base. Desde ahora use una sola forma en artículos, ponencias, tesis y perfiles.
+
+Las tildes y la ñ pueden perderse en algunas bases. Compruebe cómo aparece su nombre en el PDF de prueba.
 
 ### Criterios de autoría {#d30}
 
@@ -179,11 +246,15 @@ El nombre con el que firma es el que usarán las bases de datos toda su carrera.
 
 Tres columnas que separan autores, colaboradores y orden. Lo que se discute más es el segundo. Dirigir la institución o conseguir el dinero no da autoría por sí solo. Esos aportes se agradecen.
 
+**Cómo conversar el orden con su equipo.** Háblelo al inicio del proyecto y vuelva a hablarlo antes de enviar, porque las contribuciones cambian. El **primer autor** suele ser quien hizo la mayor parte del trabajo y redactó. El **autor de correspondencia** responde a la revista y a los lectores, a veces durante años. El último lugar suele reservarse a quien dirigió, aunque la costumbre varía según el área.
+
 ### ¿Quién es autor? Los cuatro criterios se cumplen juntos {#d31}
 
 ![Diapositiva 31](diapositivas/s5/031.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 31: ¿Quién es autor? Los cuatro criterios se cumplen juntos"}
 
 Los cuatro criterios del ICMJE se cumplen **juntos**. Aportar, escribir o revisar, aprobar y responder. El cuarto es el que excluye a la IA. Una herramienta no puede responder por un error.
+
+**Dos prácticas que se deben evitar.** La autoría **de regalo** incluye a alguien que no contribuyó, por cortesía o jerarquía. La autoría **fantasma** omite a quien sí lo hizo. Ambas son faltas de integridad. Si alguien pide figurar sin cumplir los criterios, mostrarle la política de la revista resuelve la mayoría de los casos sin discusión.
 
 ### Ejercicio 1: selección y orden de los autores {#d32}
 
@@ -199,6 +270,15 @@ Aplique los cuatro criterios a cada integrante del equipo. Hay casos pensados pa
 
 El modelo muestra declaraciones publicadas, con roles, códigos de financiamiento y conflictos. Al escribir las suyas, copie el código del proyecto tal como figura en el contrato. Un dígito errado complica después la rendición del proyecto.
 
+**Modelos breves para adaptar**
+
+- **Conflicto.** *The authors declare no competing interests.*
+- **Financiamiento.** *This work was supported by [entity] (grant number [code]).*
+- **Agradecimiento.** *We thank [name] for technical assistance with [task].*
+- **Datos.** *Data are available at [repository], [DOI].*
+
+Pida permiso a las personas a quienes agradece. Algunas revistas lo exigen, porque su mención podría interpretarse como un respaldo al contenido.
+
 
 ## 5. Responder a los revisores
 
@@ -209,6 +289,14 @@ El modelo muestra declaraciones publicadas, con roles, códigos de financiamient
 
 Cuatro pasos con un mismo objetivo, que el editor pueda verificar cada cambio **sin buscarlo** (Noble, 2017). Por eso se copia el comentario completo, se responde debajo y se indica página y línea.
 
+**El formato que facilita la vida del editor**
+
+> **Reviewer 1, comment 3.** *The authors should explain how samples were randomized.*
+>
+> **Response.** *We thank the reviewer. The baking order was randomized within each batch using R. This information was added to Section 2.3 (page 6, lines 132–134).*
+
+Diferencie el comentario y la respuesta con negrita, sangría o color. Copie en la respuesta la oración nueva cuando sea corta. Revise que los números de línea correspondan a la versión que envía y no a la anterior.
+
 ### Tipos de respuesta a un comentario {#d36}
 
 ![Diapositiva 36](diapositivas/s5/036.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 36: Tipos de respuesta a un comentario"}
@@ -216,6 +304,10 @@ Cuatro pasos con un mismo objetivo, que el editor pueda verificar cada cambio **
 Todo comentario cae en una de tres ramas. Está de acuerdo y basta corregir, está de acuerdo y hace falta un ensayo, o no está de acuerdo. En las tres se responde.
 
 La parte inferior se prepara **meses antes**. Fotografiar cada ensayo no cuesta nada y permite contestar dudas que el texto no cubre. Declarar el límite de su técnica reduce la posibilidad de que le pidan un equipo que no tiene.
+
+**Cómo clasificar en diez minutos.** Numere todos los comentarios. Escriba al lado T si se resuelve con texto, A si pide un análisis con los datos que ya tiene, E si pide un experimento y D si no está de acuerdo. Empiece por los T y los A, que suelen ser la mayoría. Lleve los E y los D a una reunión con sus coautores.
+
+Cuando un ensayo no se pueda hacer, explique el motivo, agregue la limitación al manuscrito y ofrezca la evidencia más cercana que tenga.
 
 ### Discrepancia cortés: cuando el revisor se equivoca {#d37}
 
@@ -225,11 +317,17 @@ Un revisor pidió informar la velocidad en rpm. El dibujo muestra por qué no co
 
 **Interpretación.** El revisor se equivocaba, y aun así la respuesta agradece, argumenta y ofrece una mejora, que es agregar el radio y la velocidad. No todo lo que pide un revisor es obligatorio, pero **todo se responde**. En la [lección](sesion-5.qmd#discrepar-con-cortesía) puede ver el cálculo.
 
+**Cómo se calcula la fuerza.** La fórmula es RCF = 1,118 × 10⁻⁵ × r × rpm², con el radio en centímetros. Con 8 cm y 5000 rpm da cerca de 2236; con 17 cm, 4752. El radio cambió de 8 a 17 y la fuerza creció en la misma proporción.
+
+**La estructura de una buena discrepancia** tiene cuatro pasos, que son agradecer, decir con claridad qué se mantuvo, dar la razón con un dato o una cita y ofrecer algo que mejore el texto. El cuarto paso transforma un «no» en una colaboración.
+
 ### Cómo se envía la versión corregida {#d38}
 
 ![Diapositiva 38](diapositivas/s5/038.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 38: Cómo se envía la versión corregida"}
 
 Cuatro archivos para la versión corregida. La marcada es para el revisor y la limpia, para la editorial. Enviar solo una de las dos obliga a pedir la otra. Si el rechazo le parece injusto, puede apelar, pero con argumentos y no con molestia.
+
+**Antes de reenviar.** Compruebe que cada cambio anunciado en la carta esté realmente en el manuscrito. Es un error frecuente y deja muy mala impresión. Lea la versión limpia de principio a fin, porque las correcciones parciales suelen dejar frases repetidas o figuras mal numeradas.
 
 ### IA para preparar la respuesta a los revisores {#d39}
 
@@ -255,6 +353,10 @@ El modelo responde un comentario en tres oraciones, con agradecimiento, razón y
 
 Cuatro diapositivas para cinco minutos. La tercera es la más importante para esta clase, los **tres cambios** que hizo durante el curso. Muestre el antes y el después.
 
+**Cómo repartir los cinco minutos.** Treinta segundos para el título y la revista. Un minuto y medio para la brecha y el aporte. Dos minutos para los tres cambios. Un minuto para lo que sigue. Ensáyelo con un cronómetro al menos dos veces.
+
+**Qué cambios mostrar.** Elija los que enseñan algo al resto. «Corregí las tildes» no aporta. «Descubrí que mi n era 1 y replanteé el análisis» ayuda a todos.
+
 ### Curva de atención del público {#d44}
 
 ![Diapositiva 44](diapositivas/s5/044.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 44: Curva de atención del público"}
@@ -262,6 +364,8 @@ Cuatro diapositivas para cinco minutos. La tercera es la más importante para es
 La curva gris muestra la atención en una charla corrida. Empieza alta, cae y se recupera al final. La otra muestra qué pasa si divide la charla en temas. La atención sube cada vez que empieza uno nuevo.
 
 **Interpretación.** Su mensaje debe ir al inicio y al final, donde el público escucha mejor. El gráfico es un esquema, no datos medidos en su audiencia.
+
+**Cómo recuperar la atención.** Cada vez que cambie de tema, haga una pausa, diga en una frase qué va a mostrar y por qué importa. Cambiar de imagen, hacer una pregunta o contar un caso breve produce el mismo efecto. En una charla de cinco minutos bastan dos momentos así.
 
 ### Estructura narrativa Y, Pero, Por lo tanto {#d45}
 
@@ -275,11 +379,15 @@ La misma estructura del miércoles, ahora para hablar. El «pero» despierta el 
 
 Reglas prácticas de diseño. La más útil es la primera. Una o dos diapositivas por minuto, y terminar antes. Una exposición que se pasa de tiempo pierde su final, que es donde estaba el mensaje.
 
+**Una prueba para cada diapositiva.** Mírela tres segundos y aparte la vista. ¿Qué recuerda? Si no es el mensaje, sobra texto. Para verificar el tamaño de letra, aléjese dos metros de la pantalla de su computadora. Lo que no lea ahí, tampoco lo leerá la última fila.
+
 ### Cómo responder las preguntas {#d47}
 
 ![Diapositiva 47](diapositivas/s5/047.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 47: Cómo responder las preguntas"}
 
 Cuatro situaciones frecuentes. No saber una respuesta no lo desacredita; inventarla, sí. Diga que no lo sabe y cómo lo averiguaría. Eso también demuestra dominio.
+
+**Frases que ayudan.** «Si entendí bien, usted pregunta por…» gana tiempo y evita responder otra cosa. «No lo medimos; lo comprobaría con…» es honesto y muestra criterio. «Es una buena observación, la incluiré como limitación» convierte una crítica en una mejora. Respuestas de treinta segundos dejan espacio a más preguntas.
 
 ### Modelo del docente: Presentación final {#d48}
 
@@ -299,6 +407,8 @@ Modelo, actividad y rúbrica de la exposición. El aporte y los cambios suman el
 
 Enseñan a comentar como un buen revisor. Una fortaleza y una sugerencia **que se pueda ejecutar**. «Mejorar la discusión» no ayuda; «agregar el mecanismo de endurecimiento con dos citas», sí.
 
+**Una fórmula para comentar.** Diga qué funcionó, dónde está el problema, por qué importa y qué haría usted. «El diseño está muy claro. En la figura 2 falta decir qué es la barra de error. Sin eso no se puede saber si las medias difieren. Yo agregaría la DE y el n en la leyenda». Cuatro oraciones que cualquiera puede aplicar.
+
 ### Cronograma de cuatro semanas hasta el envío {#d53}
 
 ![Diapositiva 53](diapositivas/s5/053.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 53: Cronograma de cuatro semanas hasta el envío"}
@@ -308,6 +418,10 @@ Enseñan a comentar como un buen revisor. Una fortaleza y una sugerencia **que s
 ![Diapositiva 55. Actividad 5.7: Plan de envío](diapositivas/s5/055.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 55: Actividad 5.7: Plan de envío"}
 
 Cuatro semanas desde hoy hasta el envío, con un modelo y una actividad. La clave es la segunda semana, la lectura de un coautor que no estuvo en el laboratorio. Él verá lo que usted ya no ve. Diga su fecha en voz alta; cuesta más incumplirla.
+
+**Qué puede salir mal y cómo prevenirlo.** El coautor no responde. Dele una fecha y acuerde qué ocurre si no contesta. Falta un dato. Decida hoy si lo mide o lo declara como limitación. El inglés necesita revisión. Programe ese paso en la tercera semana y no el último día.
+
+Escriba la fecha de envío en el calendario de todos los autores. Una fecha compartida se cumple más que una promesa.
 
 
 ## 7. Trabajo final
@@ -321,6 +435,8 @@ Cuatro semanas desde hoy hasta el envío, con un modelo y una actividad. La clav
 
 Lo que se entrega el 15 de enero y cómo se califica. Lea la rúbrica por puntos. Métodos, Resultados y Discusión valen 15 cada uno, casi la mitad del total. La rúbrica completa, con sus aspectos, está en [evaluación](../evaluacion.qmd).
 
+**Cómo prepararse para la entrega final.** Compare su manuscrito con la rúbrica, criterio por criterio, y anote el puntaje que usted se daría. Empiece a corregir por el criterio que más puntos pierde y no por el que más le gusta. Verifique que el manuscrito refleje los cambios pedidos en su ficha, porque ese avance también se evalúa.
+
 
 ## 8. Después de la aceptación
 
@@ -331,11 +447,17 @@ Lo que se entrega el 15 de enero y cómo se califica. Lea la rúbrica por puntos
 
 La aceptación no es el final. Quedan las pruebas de imprenta, la publicación en línea y la difusión. El aviso del pie vale para el día siguiente. En cuanto publique, empezarán a llegar invitaciones de revistas poco confiables.
 
+**Cuánto tarda cada etapa.** Las pruebas suelen llegar entre una y tres semanas después de la aceptación, y el plazo para devolverlas es corto, con frecuencia de 48 horas. Revise el correo a diario en ese período. El DOI se activa cuando el artículo aparece en línea, y desde ese momento ya se puede citar, aunque todavía no tenga volumen ni páginas.
+
 ### Pruebas de imprenta y difusión del artículo {#d60}
 
 ![Diapositiva 60](diapositivas/s5/060.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 60: Pruebas de imprenta y difusión del artículo"}
 
 Las pruebas de imprenta son su última oportunidad. Revise primero los **nombres y afiliaciones**, porque un error ahí separa el artículo de su perfil. Luego comparta el enlace de acceso gratuito mientras dure.
+
+**Lista para revisar las pruebas.** Nombres, afiliaciones y correo. Símbolos especiales, como μ, °C y ±. Decimales en las tablas. Orden y calidad de las figuras. Números de proyecto. Citas con letras, como 2020a. Responda todas las consultas del editor, incluso las que parecen obvias.
+
+**Cómo difundir sin infringir derechos.** Lea qué versión permite compartir la editorial. Casi siempre se puede publicar el enlace, el resumen y, tras un período, la versión aceptada sin el diseño de la revista.
 
 ### Del artículo al congreso: el resumen {#d61}
 
@@ -343,11 +465,15 @@ Las pruebas de imprenta son su última oportunidad. Revise primero los **nombres
 
 Convierte el artículo en un resumen de congreso. Un póster admite resultados preliminares; una charla pide resultados sólidos. Aplique a los congresos la misma desconfianza que a las revistas.
 
+**Del resumen del artículo al del congreso.** Agregue una oración de contexto, porque el público es más variado. Elimine detalles de métodos. Deje un solo hallazgo principal. Termine con una idea que invite a conversar. Si los resultados aún son parciales, dígalo; nadie espera un estudio cerrado en un póster.
+
 ### El póster científico: formato y extensión {#d62}
 
 ![Diapositiva 62](diapositivas/s5/062.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 62: El póster científico: formato y extensión"}
 
 La tabla reparte palabras y tamaños de letra. Sume la columna de palabras y verá lo poco que cabe. Un póster no es un artículo impreso en grande. Es una imagen que invita a conversar, y por eso se lee a un metro.
+
+**Cómo organizar el póster.** Coloque el hallazgo en letras grandes en el centro o en la parte superior, como si fuera un titular. Ponga dos o tres figuras alrededor. Reduzca Métodos a un diagrama. Deje espacio en blanco. Prepare una explicación de un minuto y otra de tres, según el interés de quien se acerque.
 
 ### Networking: presentación de 30 segundos {#d63}
 
@@ -355,11 +481,17 @@ La tabla reparte palabras y tamaños de letra. Sume la columna de palabras y ver
 
 Una presentación de medio minuto con cuatro piezas, que son quién es, qué investiga, para qué sirve y qué le gustaría conversar. Apréndala y luego dígala a su manera.
 
+**Un ejemplo completo, ilustrativo.** «Mucho gusto, soy Rosa Quispe, doctorando de la Universidad Nacional del Santa. Estudio cómo quitar el amargor de la cañihua para usarla en galletas escolares. Vi que usted trabaja con germinación de quinua y me gustaría saber cómo controla la humedad». La última frase demuestra que conoce el trabajo de la otra persona, y eso abre la conversación.
+
 ### Del artículo a la propuesta de financiamiento {#d64}
 
 ![Diapositiva 64](diapositivas/s5/064.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 64: Del artículo a la propuesta de financiamiento"}
 
 Cada sección de una propuesta tiene su origen en el artículo. La hipótesis, la justificación y los estudios preliminares ya están escritos. Cuide que los objetivos específicos **no dependan uno del otro**, porque si el primero falla se caen los demás.
+
+**Por qué los objetivos deben ser independientes.** Suponga que el objetivo 1 es obtener un extracto y el 2, probarlo en galletas. Si el extracto no se logra, el segundo desaparece y el proyecto se queda sin resultados. Una alternativa es que el segundo use también un extracto comercial, de modo que ambos puedan avanzar.
+
+Los evaluadores leen decenas de propuestas. En las dos primeras páginas quieren encontrar el problema, la idea, el plan y el beneficio.
 
 ### Cada artículo construye su currículum {#d65}
 
@@ -367,17 +499,23 @@ Cada sección de una propuesta tiene su origen en el artículo. La hipótesis, l
 
 Qué registrar y cómo. Hágalo el mismo día en que ocurre. Reconstruir un año de actividades cuando vence una convocatoria es cuando se olvidan las cosas.
 
+**Un hábito de cinco minutos.** Cree un archivo «CV completo» y agregue cada actividad el mismo día, con fecha, lugar y el enlace o la constancia. Cuando necesite un currículum corto, copie de ahí solo lo que pide la convocatoria. Actualice también ORCID, que muchas plataformas leen de forma automática.
+
 ### Diez consejos para ser un investigador exitoso {#d66}
 
 ![Diapositiva 66](diapositivas/s5/066.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 66: Diez consejos para ser un investigador exitoso"}
 
 Diez consejos de cierre. Vuelva a la autoevaluación de habilidades del primer día y elija **uno** para el próximo mes. Uno que se cumple vale más que diez que se recuerdan.
 
+**Cómo convertir un consejo en una acción.** «Administre bien su tiempo» no se puede cumplir. «Escribiré los martes y jueves de 7 a 8:30» sí. Elija su consejo, escriba la acción, el día y la hora, y cuénteselo a alguien. El **bienestar** está en la lista por una razón. Un doctorado dura años, y nadie escribe bien cuando está agotado.
+
 ### Examen de salida: ¿cuánto avanzó? {#d67}
 
 ![Diapositiva 67](diapositivas/s5/067.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 67: Examen de salida: ¿cuánto avanzó?"}
 
 El examen de salida repite las preguntas del primer día. Al enviarlo verá su avance y las respuestas correctas. Con eso termina el curso y empieza la parte que depende de usted, que es enviar el artículo.
+
+**Cómo leer su resultado.** Compare los dos puntajes y, sobre todo, las preguntas en las que volvió a equivocarse. Cada una corresponde a una sesión. Regrese a la guía de esa sesión y lea la lámina correspondiente antes de terminar su manuscrito. El avance que importa no está en el número, sino en lo que ahora reconoce en su propio texto.
 
 
 ## Referencias

@@ -23,6 +23,8 @@ Las respuestas de los ejercicios y de los cuestionarios están difuminadas porqu
 
 Cinco objetivos, uno por sección del manuscrito. Note los verbos que acompañan a cada una. Métodos se hace **reproducible**, Resultados se ordena por **jerarquía**, la Discusión **compara y explica**, la Introducción llega a una **brecha precisa** y la Conclusión **responde** al objetivo. Si al terminar el día cada sección cumple su verbo, la sesión funcionó.
 
+Los cinco verbos también sirven para corregir. Cuando un compañero le diga que una sección «no convence», pregúntese cuál de ellos falta. Una Discusión que solo describe no explica. Una Introducción que enumera no llega a la brecha. Nombrar la función ausente es más útil que volver a leer el texto entero buscando qué está mal.
+
 ### Ubicación de la sesión en el curso {#d5}
 
 ![Diapositiva 5](diapositivas/s2/005.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 5: Ubicación de la sesión en el curso"}
@@ -53,6 +55,8 @@ Hoy se entregan cinco archivos, uno por sección. La separación tiene un motivo
 
 Son los artículos que se citan durante la sesión. El principal es Selani et al. (2016). Los demás aportan una pieza concreta, como el uso de figuras en la Introducción (Castanha et al., 2017), la redacción de una conclusión (Tique et al., 2026) o los criterios de una editora sobre tablas y gráficos (Renard, 2021).
 
+Tenga abierto el artículo de Selani et al. (2016) durante toda la clase. Cuando la lámina muestre un fragmento, ubíquelo en la página original y mire qué hay antes y después. Una frase aislada enseña vocabulario; una frase en su lugar enseña **estructura**.
+
 
 ## 1. Estructura del manuscrito
 
@@ -63,11 +67,25 @@ Son los artículos que se citan durante la sesión. El principal es Selani et al
 
 Toda la sesión usa **un solo artículo**. Así verá cómo encajan las secciones entre sí, algo que se pierde cuando cada ejemplo viene de un trabajo distinto. El segundo recuadro trae una lección adicional. El mismo experimento dio lugar a dos artículos, y es legítimo porque cada uno responde a una pregunta diferente.
 
+**Cómo se reparte un experimento en dos artículos sin duplicar.** El primero estudió los lípidos, es decir, colesterol, ácidos grasos y oxidación. El segundo, las propiedades fisicoquímicas y sensoriales. Comparten las hamburguesas y la descripción del proceso, pero cada uno tiene su pregunta, sus tablas y su conclusión, y se citan entre sí.
+
+La prueba para saber si su caso es legítimo consiste en leer solo los objetivos. Si son distintos y cada uno interesa a alguien por separado, puede haber dos artículos.
+
 ### Pregunta que responde cada sección del artículo {#d14}
 
 ![Diapositiva 14](diapositivas/s2/014.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 14: Pregunta que responde cada sección del artículo"}
 
 Cada sección responde a una sola pregunta. Úsela como filtro. Si una frase de Resultados explica *por qué* ocurrió algo, está en el lugar equivocado y debe ir a la Discusión. La tercera columna indica el tiempo verbal en inglés, que cambia con la función de cada sección.
+
+**Una misma idea en cada sección, con datos ilustrativos**
+
+- **Introducción.** *Fibre is known to modify dough hydration.* Es conocimiento aceptado, en presente.
+- **Métodos.** *Hardness was measured 24 h after baking.* Es algo que se hizo, en pasado.
+- **Resultados.** *Hardness increased from 32 to 48 N.* Es algo que se encontró, en pasado.
+- **Discusión.** *This increase suggests that fibre competes for water.* Es lo que significa, en presente.
+- **Conclusiones.** *Germinated cañihua can replace up to 20 % of wheat flour.* Es lo que aporta, en presente.
+
+Lea cinco frases de su borrador y diga de qué sección son sin mirar el título. Si duda, la frase mezcla funciones.
 
 ### Orden de redacción frente a orden de publicación {#d15}
 
@@ -77,11 +95,19 @@ Compara el orden en que se escribe con el orden en que se lee. Se empieza por M�
 
 El orden de las secciones intermedias admite variantes. Lo que no cambia es el principio de **empezar por lo que ya está hecho y terminar por lo que resume**.
 
+Redactar Métodos primero tiene otra ventaja. Al describir el procedimiento se recuerda qué se midió y en qué orden, y eso da la lista de subsecciones de Resultados casi sin esfuerzo.
+
+**Un ritmo posible.** Un bloque de noventa minutos para Métodos, dos para Resultados con sus figuras, dos para la Discusión y uno para la Introducción. No corrija el estilo en la primera vuelta. Escribir y corregir al mismo tiempo es lo que más frena.
+
 ### Antes de redactar: organice sus datos y archivos {#d16}
 
 ![Diapositiva 16](diapositivas/s2/016.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 16: Antes de redactar: organice sus datos y archivos"}
 
 Cuatro hábitos que evitan perder datos y tiempo. El más útil para responder a revisores es el primero. Con una hoja por figura, cuando le pidan rehacer la figura 3 dentro de ocho meses, sabrá exactamente dónde están los números.
+
+**Los otros tres hábitos.** Guardar los esquemas y fotografías en un archivo aparte permite reutilizarlos en la tesis o en una ponencia sin buscarlos en el texto. Una carpeta por artículo evita mezclar datos de dos estudios. Las versiones con iniciales, como «EMS 1», dicen quién hizo el último cambio cuando hay varios coautores.
+
+Nunca trabaje con un archivo llamado «final». Siempre habrá un «final 2». Use la fecha o un número correlativo.
 
 ### Anatomía de la primera página del artículo base {#d17}
 
@@ -89,17 +115,27 @@ Cuatro hábitos que evitan perder datos y tiempo. El más útil para responder a
 
 La primera página ya contiene información valiosa. El título nombra ingredientes, producto y respuestas. El asterisco identifica a quien responde por el trabajo. Y el historial editorial muestra un ciclo real de revisión, casi seis meses entre el envío y la aceptación. Úselo para planificar su propio calendario.
 
+**Qué más se aprende de esa página.** El resumen tiene menos de 200 palabras en muchas revistas y repite en pequeño la estructura del artículo. Las cinco palabras clave no copian todas las del título, sino que agregan otras para que la búsqueda lo encuentre. Y las afiliaciones indican a qué institución se le reconoce el trabajo, por lo que deben escribirse con su nombre oficial.
+
+Haga este examen con la primera página de un artículo de su revista objetivo. En cinco minutos tendrá un modelo de título, de resumen y de palabras clave.
+
 ### Ejercicio 1: ¿a qué sección pertenece cada frase? {#d18}
 
 ![Diapositiva 18](diapositivas/s2/018.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 18: Ejercicio 1: ¿a qué sección pertenece cada frase?"}
 
 Lea cada frase y pregúntese qué **función** cumple. Un dato con significancia, una descripción de lo que se hizo, una carencia en la literatura y una explicación pertenecen a cuatro secciones distintas. Las respuestas se comentan en clase.
 
+**Pistas de lenguaje.** Las palabras *significantly higher* y un nombre de tratamiento anuncian un dato. *Was*, *were* y un verbo de acción anuncian un procedimiento. *Few studies* anuncia una carencia. *This may be due to* anuncia una explicación. Con esas señales puede clasificar casi cualquier oración en inglés sin conocer el tema.
+
 ### Taller de redacción 1: esqueleto del manuscrito {#d19}
 
 ![Diapositiva 19](diapositivas/s2/019.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 19: Taller de redacción 1: esqueleto del manuscrito"}
 
 Es la lista de piezas del esqueleto con su ejemplo. La fila decisiva es la tercera. Las subsecciones de Resultados repiten las de Métodos **con el mismo nombre y en el mismo orden**, y con eso el lector nunca se pierde.
+
+**Por qué conviene el mismo nombre y el mismo orden.** El lector que duda de un resultado busca cómo se midió. Si en Métodos la subsección se llama «Textura» y en Resultados «Propiedades mecánicas», no sabe si son lo mismo. Con nombres idénticos, va y vuelve sin perderse.
+
+La simetría no obliga a respetar el orden del laboratorio. Ordene ambas secciones según la importancia para la pregunta y mantenga esa secuencia en las dos.
 
 ### Modelo del docente: Esqueleto del manuscrito {#d20}
 
@@ -108,6 +144,15 @@ Es la lista de piezas del esqueleto con su ejemplo. La fila decisiva es la terce
 ![Diapositiva 21. Actividad 2.1: Esqueleto del manuscrito](diapositivas/s2/021.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 21: Actividad 2.1: Esqueleto del manuscrito"}
 
 El modelo muestra el esqueleto completo del artículo base, sin una sola oración redactada. Haga lo mismo con el suyo. Un esqueleto terminado revela los huecos antes de escribir, por ejemplo un análisis que aparece en Métodos y no tiene resultados, o una figura sin método que la respalde.
+
+**Qué revisar cuando termine el suyo**
+
+1. Cada análisis de Métodos tiene un resultado.
+2. Cada figura prevista responde a una parte de la hipótesis.
+3. El número de figuras y tablas no supera el máximo de la revista.
+4. Los subtítulos, leídos uno tras otro, cuentan la historia del estudio.
+
+La cuarta prueba es la más exigente. Si los subtítulos parecen un catálogo de equipos, cambie los nombres o el orden.
 
 
 ## 2. Materiales y métodos
@@ -121,17 +166,32 @@ Manuel pide una receta, la sigue y no obtiene lo mismo. Mientras lee el diálogo
 
 **Interpretación.** A los autores nos pasa igual. Después de meses en el laboratorio, lo obvio para nosotros es invisible para el lector.
 
+Use el diálogo como ensayo general. Elija un procedimiento suyo y dícteselo a alguien que no sea de su laboratorio. Anote cada pregunta que le haga. Esa lista de preguntas es la lista exacta de datos que faltan en su sección.
+
 ### ¿Por qué el postre no salió igual al de Nanci? {#d24}
 
 ![Diapositiva 24](diapositivas/s2/024.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 24: ¿Por qué el postre no salió igual al de Nanci?"}
 
 Traduce el cuento. El tamaño de los plátanos es la materia prima, la cantidad de azúcar es la formulación, la temperatura del aceite es la condición del proceso y la cantidad de mezcla es la porción. Son exactamente los datos que un revisor busca en Materiales y métodos.
 
+**De la cocina al laboratorio**
+
+- «Plátanos medianos» equivale a no decir la variedad ni el grado de madurez de la fruta.
+- «Un poco de azúcar» equivale a no dar la formulación.
+- «Aceite caliente» equivale a no indicar temperatura ni tiempo.
+- «Una porción» equivale a no informar masa ni dimensiones.
+
+En un alimento, pequeñas diferencias en cualquiera de estos puntos cambian la textura, el color y la composición. Por eso un resultado distinto no siempre significa que alguien se equivocó. Puede que simplemente trabajaran con condiciones que nadie declaró.
+
 ### ¿Por qué es tan importante la metodología? {#d25}
 
 ![Diapositiva 25](diapositivas/s2/025.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 25: ¿Por qué es tan importante la metodología?"}
 
 El recorrido va de un laboratorio que publica a otro que repite el estudio sin hablar con los autores. Ese es el propósito de la sección. Cuando el segundo grupo obtiene un resultado parecido, el hallazgo se fortalece y el artículo se cita. Si no puede repetirlo, el trabajo pierde valor como referencia.
+
+Conviene separar dos términos que se confunden. **Repetibilidad** es obtener valores parecidos en el mismo laboratorio, con el mismo equipo y operador. **Reproducibilidad** es obtenerlos en otro lugar, con otras personas. La primera depende de su cuidado; la segunda, de lo bien que escribió.
+
+Un buen ejercicio es imaginar que el laboratorio B está en otro país y no consigue la misma marca de reactivo. ¿Tiene su texto la pureza y la concentración necesarias para buscar un equivalente?
 
 ### Si el método falla, cae todo el artículo {#d26}
 
@@ -143,6 +203,14 @@ Abajo, las piezas de dominó caen una tras otra. Si el método midió algo disti
 
 **Interpretación.** El ensayo no está mal; está mal leerlo como «fenoles» sin más. Everette et al. (2010) probaron más de 80 compuestos y recomiendan interpretarlo como capacidad antioxidante total. Hágale a cada método tres preguntas, que son si es específico, si tiene controles y cuál es su límite. Más detalle en la [lección](sesion-2.qmd#si-el-método-falla-cae-todo-el-artículo).
 
+**Las tres preguntas aplicadas a otros métodos**
+
+- **Proteína por Kjeldahl.** Mide nitrógeno, no proteína. El nitrógeno de otras moléculas también se cuenta, y el resultado depende del factor de conversión que se use.
+- **DPPH.** Mide la capacidad de ceder electrones o hidrógeno en un solvente orgánico. No demuestra un efecto antioxidante en el cuerpo.
+- **Textura instrumental.** Mide fuerza. Para hablar de la dureza percibida hace falta un panel.
+
+Ninguno de estos métodos es malo. Lo que se pide es **nombrar** lo que realmente miden. Escriba «fenoles totales estimados por Folin-Ciocalteu» y estará protegido.
+
 ### Vaya al método original {#d27}
 
 ![Diapositiva 27](diapositivas/s2/027.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 27: Vaya al método original"}
@@ -151,11 +219,19 @@ El protocolo original decía 2 h a 25 °C. Quien lo citó cambió el tiempo, el 
 
 **Interpretación.** Es el efecto de citar a quien citó. Standvoss et al. (2024) siguieron este tipo de citas y encontraron cadenas donde la descripción completa no aparecía en ningún lado. La flecha inferior propone la solución, que es saltar la cadena, **leer el original y citarlo**. Los tiempos del dibujo son ilustrativos.
 
+**Cómo encontrar el original en tres pasos.** Abra el artículo que usted iba a citar y busque qué referencia da para el método. Abra esa referencia y repita. Deténgase cuando un trabajo describa el procedimiento completo sin remitir a otro.
+
+Anote en una tabla qué hizo el original y qué hizo usted en cada condición, es decir, tiempo, temperatura, concentración, volumen y blanco. Las diferencias que aparezcan son las modificaciones que debe declarar.
+
 ### Reglas para redactar Materiales y métodos {#d28}
 
 ![Diapositiva 28](diapositivas/s2/028.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 28: Reglas para redactar Materiales y métodos"}
 
 Resume las cuatro reglas que las láminas siguientes muestran con ejemplos. Todas persiguen lo mismo, que el lector encuentre el procedimiento sin obstáculos.
+
+**Una quinta regla que conviene agregar.** Respete el orden cronológico dentro de cada subsección. El lector sigue el procedimiento como si lo estuviera haciendo. Una frase como «antes de lo anterior, la muestra se había congelado» lo obliga a retroceder.
+
+Y una advertencia sobre la segunda regla. Algunas revistas aceptan hoy la primera persona, *we measured*. Mire dos artículos recientes de la suya y siga esa costumbre.
 
 ### Métodos: diferencias con la redacción de la tesis {#d29}
 
@@ -163,17 +239,29 @@ Resume las cuatro reglas que las láminas siguientes muestran con ejemplos. Toda
 
 La versión deficiente es una lista de compras. La adecuada mete cada material dentro de la acción en la que se usó. El vaso de precipitados desaparece, porque no cambia el resultado. El molino se queda con su fabricante, porque sí puede cambiarlo.
 
+**Cómo decidir si un material se nombra.** Pregúntese si cambiarlo podría cambiar el resultado. La marca del vaso no lo cambia. El tipo de molino y la abertura del tamiz sí, porque determinan el tamaño de partícula, y el tamaño de partícula afecta la absorción de agua.
+
+El nombre científico se escribe completo la primera vez, con género, especie y autor, como *Chenopodium quinoa* Willd. Después basta *C. quinoa* o «quinua».
+
 ### Métodos: tiempo verbal y voz {#d30}
 
 ![Diapositiva 30](diapositivas/s2/030.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 30: Métodos: tiempo verbal y voz"}
 
 El error es doble. «Usaremos» está en futuro, como en un proyecto, y «nosotros» pone la atención en las personas. Métodos informa de algo terminado, así que va en pasado y centrado en el procedimiento.
 
+**La misma frase en inglés.** *Fifty grams of cañihua flour were ground in a hammer mill (IKA, Germany).* Note dos detalles. La oración no empieza con una cifra, sino con la palabra escrita, y el fabricante va entre paréntesis con su país.
+
+La voz pasiva es aceptable aquí porque interesa la harina y no quién la molió. En la Introducción y en la Discusión, en cambio, la voz activa suele ser más clara.
+
 ### Métodos: detalle y concisión {#d31}
 
 ![Diapositiva 31](diapositivas/s2/031.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 31: Métodos: detalle y concisión"}
 
 Pesar 2 g y secar a 105 °C es un método conocido. Contarlo paso a paso ocupa espacio sin aportar. Basta nombrar el método y citarlo. Reserve los detalles para lo que es **nuevo o distinto** en su trabajo.
+
+**Hay un punto intermedio.** Si el método es conocido, pero existen variantes, cite y agregue la condición que las distingue. «La humedad se determinó por secado en estufa a 105 °C hasta peso constante (AOAC, 2015)» ocupa una línea y elimina la duda.
+
+Verifique también el número del método oficial. Las normas AOAC tienen un código para cada matriz, y citar el que corresponde a otra muestra es un error que un revisor con experiencia detecta.
 
 ### ¿Cambió el método? Diga exactamente qué {#d32}
 
@@ -183,11 +271,28 @@ La frase tachada, *with slight modifications*, es la que más sospechas despiert
 
 **Interpretación.** Validar es demostrar con datos que el método modificado sigue midiendo bien. Lo mínimo es linealidad, precisión y recuperación (Thompson et al., 2002). Esos datos pueden ir en el material suplementario.
 
+**Qué significa cada término de validación**
+
+- **Linealidad.** La respuesta aumenta en proporción a la concentración dentro de un intervalo.
+- **Precisión.** Las mediciones repetidas se parecen entre sí.
+- **Recuperación.** Si se agrega una cantidad conocida del compuesto, el método la encuentra casi completa.
+- **Límite de detección.** La menor cantidad que se distingue del blanco.
+
+No hace falta validar cada cambio pequeño. Use el criterio del esquema, que es preguntarse si el cambio afecta la química o la física de la medición. Reducir muestra y reactivos en la misma proporción suele ser menor; cambiar el solvente, no.
+
 ### Métodos: terminología y unidades {#d33}
 
 ![Diapositiva 33](diapositivas/s2/033.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 33: Métodos: terminología y unidades"}
 
 Hay tres errores en una sola línea. «Litros» y «gr» no son los símbolos del Sistema Internacional y las pulgadas obligan al lector a convertir. Parecen detalles, pero un revisor que los encuentra empieza a dudar del cuidado con que se hizo el resto.
+
+**Reglas que evitan la mayoría de errores**
+
+- Deje un espacio entre el número y el símbolo, como en 50 g o 25 °C.
+- Los símbolos no llevan punto ni plural. Se escribe 50 g, nunca «50 gr.» ni «50 gs».
+- El litro se escribe L para no confundirlo con el número 1.
+- En un texto en inglés el decimal es un punto, y en español, una coma.
+- Prefiera g/100 g a «%» cuando pueda haber duda entre masa y volumen.
 
 ### Métodos: de lo vago a lo medible {#d34}
 
@@ -195,11 +300,19 @@ Hay tres errores en una sola línea. «Litros» y «gr» no son los símbolos de
 
 La columna del centro responde siempre a la misma pregunta, **¿cuánto?** La tercera columna dice qué dato faltaba. Haga el ejercicio con su texto. Subraye adjetivos y adverbios, como «rápidamente», «suficiente» o «varios», y cámbielos por un número.
 
+**Más ejemplos para practicar.** «Se agitó vigorosamente» pasa a «se agitó a 200 rpm por 10 min en un agitador orbital». «Se almacenó en frío» pasa a «se almacenó a 4 °C en bolsas de polietileno selladas durante 7 días». «Se usó harina fina» pasa a «harina que pasó un tamiz de 250 µm».
+
+En la centrífuga, la fuerza **× g** permite reproducir el ensayo con cualquier rotor. Las revoluciones por minuto, no, porque la fuerza depende también del radio.
+
 ### Lista de verificación de Materiales y métodos {#d35}
 
 ![Diapositiva 35](diapositivas/s2/035.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 35: Lista de verificación de Materiales y métodos"}
 
 Úsela como lista de control al terminar la sección. La fila de repeticiones merece atención. «3 × 2 = 6 datos» significa tres muestras independientes medidas dos veces, y eso debe quedar escrito así para que nadie crea que n es 6.
+
+**Cómo escribir la fila de repeticiones.** «Se prepararon tres lotes independientes y cada uno se analizó por duplicado; los duplicados se promediaron y el análisis se hizo con n = 3». Esa oración responde a las tres preguntas que hará el revisor, que son cuántos lotes, cuántas lecturas y qué número entró en la estadística.
+
+Lleve la lista al laboratorio. Es más fácil anotar el lote de un reactivo mientras lo tiene en la mano que buscarlo un año después.
 
 ### Estructura de Materiales y métodos según el tipo de estudio {#d36}
 
@@ -207,11 +320,19 @@ La columna del centro responde siempre a la misma pregunta, **¿cuánto?** La te
 
 Las subsecciones cambian con el tipo de estudio, pero el final es siempre el mismo, el diseño y el análisis estadístico. En un estudio con consumidores, la «materia prima» son las personas, y por eso se describe cómo se reclutaron y en qué condiciones respondieron.
 
+En un estudio con consumidores, la sección de participantes informa cuántos fueron, cómo se reclutaron, la edad, el sexo, la frecuencia de consumo del producto y la aprobación ética. Sin la frecuencia de consumo no se sabe si opinaron personas a quienes el producto les interesa.
+
+Si su estudio combina ambos tipos, coloque primero la parte del producto y después la sensorial. Así el lector conoce la muestra antes de saber qué opinaron de ella.
+
 ### Las tres partes de Materiales y métodos en el artículo base {#d37}
 
 ![Diapositiva 37](diapositivas/s2/037.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 37: Las tres partes de Materiales y métodos en el artículo base"}
 
 El índice de Métodos del artículo base, agrupado en tres bloques. Primero cómo se obtuvo el producto, luego cómo se midió y al final cómo se analizó. Compruebe que su sección tiene los tres. El que suele faltar o quedar en una línea es el tercero.
+
+**Cuánto espacio dar a cada bloque.** En un artículo experimental de alimentos, el bloque de análisis suele ser el más largo. El de diseño y estadística puede ocupar un solo párrafo, pero debe ser completo.
+
+Una señal de alerta es que la sección termine con «los datos se analizaron estadísticamente». Esa oración no dice qué diseño, qué prueba, qué nivel ni qué programa, y deja al revisor sin respuesta a sus cuatro preguntas.
 
 ### Describa todos los pasos de preparación de la muestra {#d38}
 
@@ -219,17 +340,27 @@ El índice de Métodos del artículo base, agrupado en tres bloques. Primero có
 
 Sigue la muestra desde la industria de pulpas hasta la hamburguesa. La idea es que el lector pueda **reconstruir su historia**. Dos lotes de cáscara tratados de forma distinta antes de llegar al laboratorio ya no son el mismo material, aunque el análisis sea idéntico.
 
+**Haga la biografía de su muestra.** Escriba dónde nació (lugar, variedad, fecha de cosecha), cómo viajó (temperatura, envase, tiempo), qué le hicieron (lavado, secado, molienda) y dónde esperó hasta el análisis. En granos andinos agregue si se retiraron las saponinas y cómo, porque eso cambia el sabor y la composición.
+
+El tamiz de 420 µm que aparece en la lámina no es un detalle menor. Define el tamaño de partícula y, con él, cuánta agua absorberá la hamburguesa.
+
 ### Subsecciones de Métodos y de Resultados: correspondencia {#d39}
 
 ![Diapositiva 39](diapositivas/s2/039.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 39: Subsecciones de Métodos y de Resultados: correspondencia"}
 
 La subsección 2.5 tiene su par en la 3.1, la 2.6 en la 3.2 y la 2.7 en la 3.3. Las cuatro primeras describen el producto y no generan resultados propios. Haga el mismo emparejamiento en su manuscrito. Un análisis de Métodos que se queda sin pareja señala un resultado olvidado.
 
+**Cómo usar la correspondencia para encontrar problemas.** Escriba en una hoja los subtítulos de Métodos a la izquierda y los de Resultados a la derecha. Una con flechas los que se corresponden. Un método sin flecha significa que midió algo que no informó. Un resultado sin flecha significa que informa algo sin decir cómo lo obtuvo. Lo segundo es más grave.
+
 ### Diagrama de flujo del proceso {#d40}
 
 ![Diapositiva 40](diapositivas/s2/040.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 40: Diagrama de flujo del proceso"}
 
 El mismo proceso que ocuparía media página cabe en seis pasos con sus condiciones. Un diagrama funciona cuando cada paso trae su número, como el disco de 0,8 cm, los 5 min de mezcla o los 75 °C en el centro. Sin condiciones, es solo un adorno.
+
+**Cómo diseñar su diagrama.** Use un solo tipo de flecha y una sola dirección. Escriba dentro de cada caja la operación y debajo, en letra más pequeña, la condición. Señale con una rama el punto donde los tratamientos se separan. Indique dónde se tomó cada muestra para análisis.
+
+Si el diagrama muestra todo, el texto solo debe agregar lo que no cabe, como equipos y fabricantes. Repetir lo mismo en ambos lugares gasta palabras.
 
 ### Preparación del subproducto de piña: lo que se hizo {#d41}
 
@@ -240,6 +371,10 @@ El mismo proceso que ocuparía media página cabe en seis pasos con sus condicio
 Lea las dos láminas juntas, porque son un antes y un después. La primera muestra ocho pasos de laboratorio y la segunda, las oraciones que se publicaron, con los mismos números y colores.
 
 **Interpretación.** Nada se perdió en el camino y nada se agregó. Fíjese en el último paso. Además de la temperatura y el tiempo, los autores dicen **para qué** se hizo, que fue inactivar la bromelina. Cuando una operación no es obvia, explique su propósito.
+
+**Observe la técnica de traducción.** La nota del laboratorio dice «lavar con cloro, 200 ppm». El artículo dice qué sustancia era, en qué concentración y qué se hizo después. La nota usa infinitivos o imperativos; el texto, pasado. La nota separa los pasos con números; el texto los une con *then*, *after that* o un punto seguido.
+
+La **bromelina** es una enzima de la piña que rompe proteínas. Si no se inactiva, ablandaría la carne y alteraría la textura que se quiere medir. Esa media línea de explicación evita que el revisor pregunte por qué se calentó el subproducto.
 
 ### Elaboración de las hamburguesas: lo que se hizo {#d43}
 
@@ -253,11 +388,19 @@ Es el mismo ejercicio con la elaboración de las hamburguesas. Las diez fotos cu
 
 Un hábito útil sale de aquí. **Fotografíe sus procesos.** Le ayudará a escribir y, más adelante, a responder a un revisor.
 
+**Qué fotografiar en su próximo ensayo.** El equipo con su placa, donde están el modelo y el fabricante. La pantalla con las condiciones. La muestra en cada etapa con una regla al lado. Y el cuaderno del día. Esas imágenes reemplazan a la memoria y algunas pueden terminar en el artículo o en el material suplementario.
+
+Fíjese en la última oración resaltada, «tres procesamientos independientes». Es la más corta y la más importante, porque define el n de todo el estudio.
+
 ### Análisis de las hamburguesas: lo que se hizo {#d46}
 
 ![Diapositiva 46](diapositivas/s2/046.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 46: Análisis de las hamburguesas: lo que se hizo"}
 
 Muestra todo lo que se midió en el proyecto. No todo fue a este artículo. Una parte se publicó en el segundo. Decidir qué análisis responden a la pregunta del artículo es parte de escribirlo.
+
+**Cómo elegir qué análisis entra.** Haga dos columnas. En la primera, los análisis que responden a la pregunta. En la segunda, los que solo describen el producto. Los primeros van al texto principal. Los segundos, al material suplementario o a una tabla breve.
+
+La composición centesimal es un buen ejemplo. Si el estudio trata de reducir grasa, la grasa es un resultado principal. Si trata de percepción, es información de contexto.
 
 ### Indique cuándo se realizó cada análisis {#d47}
 
@@ -265,11 +408,19 @@ Muestra todo lo que se midió en el proyecto. No todo fue a este artículo. Una 
 
 El texto resaltado dice **cuándo** se midió cada cosa. En un alimento almacenado, el momento cambia el resultado, así que un análisis sin fecha no se puede interpretar. Indique también cuánto se enfrió la muestra antes de medir.
 
+**El tiempo como variable escondida.** Dos grupos pueden obtener durezas distintas en la misma galleta solo porque uno midió a las 2 h y otro a las 24 h del horneado. Lo mismo ocurre con la oxidación, el color y la actividad de agua.
+
+Escriba siempre el momento y la condición de espera. «La textura se midió a las 24 h del horneado, en galletas almacenadas a 20 °C en bolsas de polipropileno» deja una sola interpretación posible.
+
 ### Separe la extracción de la medición: colesterol {#d48}
 
 ![Diapositiva 48](diapositivas/s2/048.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 48: Separe la extracción de la medición: colesterol"}
 
 Separa dos operaciones que suelen mezclarse. Una es sacar el compuesto de la muestra, la **extracción**, y otra es medirlo, con su equipo, columna, detector y patrón. Cada una tiene su propio error y su propia cita.
+
+**Por qué separar ambas operaciones.** Si el valor de colesterol sale bajo, puede deberse a que se extrajo poco o a que se midió mal. Describirlas por separado permite saber dónde buscar.
+
+**Lo mínimo para un análisis cromatográfico.** Columna con sus dimensiones, fase móvil, flujo, temperatura, volumen inyectado, detector y patrón. Con esos siete datos otro laboratorio puede montar el método.
 
 ### Perfil de ácidos grasos: lo que se escribe {#d49}
 
@@ -277,11 +428,17 @@ Separa dos operaciones que suelen mezclarse. Una es sacar el compuesto de la mue
 
 En ácidos grasos se agrega una pieza, los **índices** calculados a partir de los resultados. Si usted informa un índice, diga con qué fórmula y de quién es.
 
+**Cuantificar** puede significar dos cosas. Si se informa el porcentaje del área total, se conoce la proporción de cada ácido graso, pero no su cantidad. Si se usa un patrón interno, se obtienen gramos por cada cien gramos de alimento. Diga cuál empleó, porque las conclusiones nutricionales dependen de ello.
+
 ### Estabilidad oxidativa: lo que se escribe {#d50}
 
 ![Diapositiva 50](diapositivas/s2/050.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 50: Estabilidad oxidativa: lo que se escribe"}
 
 En la oxidación lipídica importan la reacción, la curva estándar y los tiempos de evaluación. Con esos tres datos, otro laboratorio puede comparar sus valores con los del artículo.
+
+El **malonaldehído** es un producto de la degradación de las grasas y sirve como indicador de rancidez. Como cambia con los días, un solo valor no informa nada; lo que se interpreta es la **curva** durante el almacenamiento.
+
+Diga también en qué condición estuvo la muestra entre una medición y otra. El aire, la luz y la temperatura aceleran la oxidación tanto como la receta.
 
 ### Reactivos: proveedor, ciudad, país y pureza {#d51}
 
@@ -289,11 +446,19 @@ En la oxidación lipídica importan la reacción, la curva estándar y los tiemp
 
 «NaOH, Sigma» no dice qué se compró. La versión completa informa pureza, proveedor, ciudad y país. La pureza no es un formalismo, porque una impureza del reactivo puede alterar la medición.
 
+**Dónde encontrar los datos.** La etiqueta del frasco trae el número de catálogo, el lote y la pureza. La ciudad y el país de la empresa aparecen en la ficha técnica. Tome una foto de la etiqueta el día que abra el reactivo.
+
+Cuando varios reactivos vienen de la misma empresa, agrúpelos en una oración para no repetir la dirección.
+
 ### Diseño experimental y análisis estadístico: lo que se escribe {#d52}
 
 ![Diapositiva 52](diapositivas/s2/052.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 52: Diseño experimental y análisis estadístico: lo que se escribe"}
 
 En un párrafo breve caben los tres datos que pide todo revisor. Qué es un bloque (un procesamiento independiente), cómo se combinaron los factores (cinco tratamientos por cinco tiempos) y cómo se analizó (ANOVA y Tukey, con nivel y programa).
+
+**Desarme su propio párrafo con estas cinco preguntas.** ¿Qué diseño usó? ¿Qué es un bloque o una repetición? ¿Cuáles son los factores y sus niveles? ¿Qué prueba comparó las medias y con qué nivel de significancia? ¿En qué programa y versión?
+
+Agregue una sexta que pocos escriben. ¿Cómo comprobó los supuestos? Basta con «la normalidad de los residuos y la homogeneidad de varianzas se verificaron con las pruebas de Shapiro–Wilk y Levene».
 
 ### Use figuras para sintetizar procesos y protocolos {#d53}
 
@@ -305,11 +470,19 @@ En un párrafo breve caben los tres datos que pide todo revisor. Qué es un bloq
 
 Una figura puede reemplazar varios párrafos. En el ejemplo de Miano et al. (2017) se ve la muestra, los dos tratamientos y el ensayo mecánico, en el orden en que se hicieron. La tercera lámina explica de qué trataba ese estudio. Piense si su protocolo se entendería mejor dibujado. Suele ocurrir cuando hay ramas, tiempos o comparaciones en paralelo.
 
+**Cuándo conviene dibujar.** Cuando una misma muestra se divide en varios análisis. Cuando hay comparaciones en paralelo. Cuando el orden de presentación importa, como en una sesión sensorial. Y cuando el montaje del equipo no es comercial.
+
+**Cuándo no.** Si el proceso es lineal y de cuatro pasos, una oración basta. Una figura que solo ilustra lo obvio ocupa el lugar de otra más útil.
+
 ### Recomendaciones para la parte experimental {#d56}
 
 ![Diapositiva 56](diapositivas/s2/056.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 56: Recomendaciones para la parte experimental"}
 
 Siete costumbres de laboratorio que terminan notándose en el texto. «No haga *cook and look*» significa no experimentar a ver qué sale. «Anote todo» incluye lo inesperado, que muchas veces explica después un dato raro.
+
+**Las siete costumbres en acción.** Planificar significa saber qué figura alimentará cada ensayo. Cuestionar las técnicas significa preguntar qué miden de verdad. Estar actualizado significa revisar si la norma cambió. Evaluar durante el experimento significa graficar los datos cada semana y no al final.
+
+La quinta, **redactar mientras experimenta**, es la que más tiempo ahorra. Escribir el párrafo de Métodos el mismo día toma diez minutos. Reconstruirlo un año después puede tomar una mañana y quedar incompleto.
 
 ### Del laboratorio al texto: cinco pasos y tres registros {#d57}
 
@@ -317,11 +490,19 @@ Siete costumbres de laboratorio que terminan notándose en el texto. «No haga *
 
 Une el laboratorio con la sección escrita. Los tres registros del recuadro inferior son su materia prima. Si el procedimiento operativo y el cuaderno están completos, Métodos se redacta casi pasando las notas a oraciones en pasado.
 
+**Qué contiene cada registro.** El **procedimiento operativo estándar** dice cómo se hace siempre una tarea. El **cuaderno** dice qué se hizo ese día, con lo que salió distinto. La **copia de respaldo** protege los archivos originales.
+
+Regla sencilla para los datos. Tres copias, en dos medios distintos, una de ellas fuera del laboratorio. Los archivos originales del equipo nunca se modifican; se trabaja sobre una copia.
+
 ### Puntos de control antes de redactar los resultados {#d58}
 
 ![Diapositiva 58](diapositivas/s2/058.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 58: Puntos de control antes de redactar los resultados"}
 
 Cuatro preguntas para hacerse **antes** de redactar resultados. El ejemplo de los geles es claro. La dureza variaba mucho y la causa eran burbujas de aire. Detectarlo en los ensayos preliminares costó unos días; detectarlo al final habría costado el experimento.
+
+**Una quinta pregunta útil.** ¿El resultado tiene sentido físico? Una humedad de 140 % en base húmeda o un rendimiento de extracción mayor que la cantidad inicial son imposibles, pero aparecen en manuscritos porque nadie se detuvo a mirar.
+
+Hágase estas preguntas con cada hoja de datos antes de calcular promedios. Un valor extraño es más fácil de investigar cuando la muestra todavía existe.
 
 ### Modelo del docente: Del cuaderno de laboratorio al manuscrito {#d59}
 
@@ -331,6 +512,10 @@ Cuatro preguntas para hacerse **antes** de redactar resultados. El ejemplo de lo
 
 El modelo convierte una nota de laboratorio en cinco fragmentos publicados. Siga la misma secuencia con sus notas, que es acción en pasado, equipo con fabricante, punto final y qué pasó antes de analizar. El criterio de logro se comprueba fácil. Dé su párrafo a un compañero y pregúntele si podría repetirlo.
 
+**La secuencia completa con un ejemplo andino, ilustrativo.** La nota dice «lavé la quinua varias veces hasta que no hizo espuma, 50 °C toda la noche». El texto queda así. *Quinoa grains were washed with tap water (1:5, w/v) until no foam was observed and dried at 50 °C for 16 h in a forced-air oven (Binder, Tuttlingen, Germany) to a moisture content of 10 g/100 g.*
+
+Se agregaron cuatro datos, que son la proporción de agua, el criterio para detenerse, el tiempo exacto y la humedad final.
+
 ### Ejercicio 2: ordene las subsecciones de Materiales y métodos {#d61}
 
 ![Diapositiva 61](diapositivas/s2/061.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 61: Ejercicio 2: ordene las subsecciones de Materiales y métodos"}
@@ -338,6 +523,8 @@ El modelo convierte una nota de laboratorio en cinco fragmentos publicados. Siga
 ![Diapositiva 62. Solución: secuencia de Materiales y métodos](diapositivas/s2/062.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 62: Solución: secuencia de Materiales y métodos"}
 
 Son las piezas desordenadas de una sección de Métodos y su orden. La solución está difuminada. Para resolverlo, siga a la **muestra** desde que se compra el grano hasta que se analizan los datos, y cada pieza encontrará su sitio.
+
+**Otra pista.** Busque las palabras que atan una pieza con otra. Si una oración menciona «las galletas», ya debió describirse cómo se elaboraron. Si menciona «los datos», ya debieron describirse los análisis. Ese mismo hilo sirve para ordenar cualquier sección.
 
 ### Ejercicio 3: evaluación de frases de Métodos {#d63}
 
@@ -354,6 +541,10 @@ Busque tres errores conocidos, que son la primera persona, la lista de materiale
 ![Diapositiva 66. Actividad 2.3: Redacción de Materiales y métodos](diapositivas/s2/066.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 66: Actividad 2.3: Redacción de Materiales y métodos"}
 
 El taller divide la sección en tres partes, el modelo las muestra resueltas y la actividad le pide las suyas. Si no le alcanza el tiempo, termine primero **diseño y estadística**. Es la parte más corta, la que más revisan y la que más se posterga.
+
+**Plan para los treinta minutos.** Dedique los primeros diez a diseño y estadística, porque ya los definió en la Sesión 1. Use los diez siguientes para materias primas y tratamientos. Deje los últimos para un análisis, el que mejor conozca.
+
+Al terminar, subraye cada número del texto. Si hay un párrafo sin ningún número, probablemente todavía es vago.
 
 ### ¿Qué aprendimos? Materiales y métodos {#d67}
 
@@ -377,11 +568,24 @@ A la izquierda está el orden del laboratorio. Primero se midió la composición
 
 **Interpretación.** El orden de los resultados lo decide la pregunta, no el calendario. Whitesides (2004) da el mismo consejo a su grupo de investigación, que es organizar por importancia y no en orden cronológico. La regla tiene una condición. Si la composición *explica* el resultado principal, también sube. El desarrollo completo, con un ejemplo redactado, está en la [lección](sesion-2.qmd#ordene-los-resultados-por-relevancia).
 
+**Cómo ordenar sus propios resultados**
+
+1. Escriba su objetivo en la parte superior de una hoja.
+2. Haga una lista de todo lo que midió.
+3. Ponga a cada dato un 1 si **responde** al objetivo, un 2 si **explica** la respuesta y un 3 si solo **describe** la muestra.
+4. Presente los 1, después los 2, y envíe los 3 al texto o al suplementario.
+
+**Qué hacer con «datos no mostrados».** Cada vez más revistas lo rechazan, porque el lector no puede comprobar lo que no ve. Si el dato es importante, muéstrelo en el material suplementario. Si no lo es, no lo mencione.
+
 ### Reglas para redactar Resultados {#d72}
 
 ![Diapositiva 72](diapositivas/s2/072.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 72: Reglas para redactar Resultados"}
 
 Las tres reglas de la sección. Decir primero lo que se encontró, usar la estadística como respaldo y preparar figuras que se entiendan solas.
+
+**Qué significa estadística prudente.** La prueba responde si la diferencia puede deberse al azar. No dice si es grande, ni si es útil, ni por qué ocurrió. Por eso el hallazgo debe ser el sujeto de la oración y la estadística, el respaldo entre paréntesis.
+
+**Una buena figura** se reconoce porque alguien puede explicarla sin leer el artículo. Muéstresela a un colega en silencio y pídale que diga qué ve.
 
 ### Resultados: redacción directa {#d73}
 
@@ -389,11 +593,19 @@ Las tres reglas de la sección. Decir primero lo que se encontró, usar la estad
 
 Las dos frases dicen lo mismo. La primera obliga a leer 25 palabras para llegar al hallazgo; la segunda empieza por él. Revise sus párrafos y busque comienzos como «como resultado se obtuvo que» o «se puede observar que». Casi siempre se pueden borrar.
 
+**La fórmula** es sujeto, verbo de cambio, magnitud y evidencia. «La dureza (sujeto) aumentó (verbo) de 32 a 48 N (magnitud) al sustituir 30 % de trigo (condición) (p < 0,05; Figura 2)».
+
+Estas expresiones casi siempre se pueden eliminar sin perder nada. «Es importante mencionar que», «cabe resaltar que», «como se puede observar en la Tabla 3», «de acuerdo con los resultados obtenidos». Empiece por lo que viene después de ellas.
+
 ### Resultados: uso prudente de la estadística {#d74}
 
 ![Diapositiva 74](diapositivas/s2/074.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 74: Resultados: uso prudente de la estadística"}
 
 La versión deficiente explica cómo funciona un ANOVA. El lector ya lo sabe. En Resultados basta el efecto y su valor p, y la descripción de la prueba va en Métodos.
+
+**Grados de información.** «Hubo diferencias significativas» es lo mínimo y casi no dice nada. «La dureza aumentó (p < 0,05)» agrega la dirección. «La dureza aumentó 50 %, de 32 a 48 N (p = 0,003)» agrega tamaño y evidencia exacta. Use siempre la tercera.
+
+Si no hubo diferencia, tampoco escriba «no hubo efecto». Diga que no se detectó una diferencia significativa e informe los valores.
 
 ### Las figuras se planifican antes de redactar Resultados {#d75}
 
@@ -401,11 +613,19 @@ La versión deficiente explica cómo funciona un ANOVA. El lector ya lo sabe. En
 
 Ordena el trabajo con figuras. El boceto aparece **antes** del experimento y el texto, al final. Si primero escribe el texto y luego busca una figura que lo acompañe, lo más probable es que ambos repitan lo mismo.
 
+**Un mensaje por figura.** Antes de dibujar, escriba el mensaje en una oración, como «la dureza aumenta a partir de 20 %». Si necesita dos oraciones unidas con «y además», haga dos figuras o dos paneles.
+
+Con el mensaje claro, el tipo de gráfico se elige solo. Una tendencia pide una curva, una comparación pide puntos o barras y una relación entre dos variables pide una dispersión.
+
 ### Una figura que une microestructura, modelo y mecanismo {#d76}
 
 ![Diapositiva 76](diapositivas/s2/076.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 76: Una figura que une microestructura, modelo y mecanismo"}
 
 Una sola figura reúne modelo matemático, micrografías y esquemas de lo que cambia en la célula. Cada panel responde a una pregunta distinta, que es cuánto cambió, qué se ve y por qué ocurrió. Si solo se publicara la tabla de parámetros, se perdería el porqué.
+
+**Cómo recorrer una figura compuesta.** Empiece por el panel que muestra el **modelo**, que es una descripción simplificada del material con resortes y amortiguadores. Siga con las **micrografías**, que muestran la estructura real con su escala. Termine en los **esquemas**, donde los autores proponen qué cambió.
+
+Las tres piezas se sostienen entre sí. El modelo da números, las imágenes dan pruebas y el esquema da la explicación. Una Discusión fuerte junta al menos dos de las tres.
 
 ### Cada parte del modelo representa una estructura real {#d77}
 
@@ -415,11 +635,19 @@ Es el diccionario del modelo. Cada resorte y cada amortiguador se asocia con una
 
 **Para su trabajo.** Antes de discutir un parámetro, escriba qué representa físicamente. Si no puede, todavía no está listo para interpretarlo.
 
+**Qué es un modelo viscoelástico.** Muchos alimentos se comportan a la vez como sólidos y como líquidos. Si los comprime y mantiene la deformación, la fuerza baja poco a poco. El **resorte** representa la parte que recupera su forma y el **amortiguador**, la que fluye. Combinados, describen esa caída con pocos parámetros.
+
+El valor de la tabla está en la última columna, que conecta cada pieza imaginaria con algo que existe en el melón. Ese paso transforma un ajuste matemático en una explicación.
+
 ### Los datos del modelo, leídos con la estructura {#d78}
 
 ![Diapositiva 78](diapositivas/s2/078.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 78: Los datos del modelo, leídos con la estructura"}
 
 Lea una fila completa. E₁ vale 131 kPa en el melón fresco, sube a 184 con la acidificación convencional y baja a 64 con ultrasonido. La última columna da la razón. Primero el líquido reemplaza al aire y da rigidez; después la cavitación rompe esos espacios. El número y la estructura se explican entre sí.
+
+**Aprenda a leer las letras de la fila.** Los tres valores llevan letras distintas, 131 b, 184 a y 64 c, así que los tres tratamientos difieren entre sí. La letra *a* corresponde al valor mayor.
+
+**Calcule el cambio.** De 131 a 184 hay un aumento de 40 %. De 131 a 64 hay una reducción de 51 %. Decir «aumentó 40 % con la acidificación convencional y se redujo a la mitad con ultrasonido» transmite más que repetir los tres números.
 
 ### Cómo se redacta: dato, mecanismo y evidencia {#d79}
 
@@ -427,11 +655,19 @@ Lea una fila completa. E₁ vale 131 kPa en el melón fresco, sube a 184 con la 
 
 Es el párrafo publicado con sus cinco piezas marcadas. Tendencia, valor de partida, mecanismo de cada proceso y evidencia independiente. Lo que lo hace convincente es la última pieza. Las micrografías muestran con otro método lo mismo que sugería el modelo.
 
+**Qué frase cumple cada función.** La primera anuncia la tendencia, para que el lector sepa a dónde va el párrafo. La segunda explica el estado inicial. La tercera y la cuarta dan una causa a cada proceso. La última trae una prueba obtenida con otra técnica.
+
+Quite con el pensamiento la última frase. El párrafo sigue siendo lógico, pero pasa a ser una hipótesis. Con ella, el lector tiene una razón para creerlo.
+
 ### Plantilla para su Discusión {#d80}
 
 ![Diapositiva 80](diapositivas/s2/080.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 80: Plantilla para su Discusión"}
 
 Plantilla lista para usar. Llene los corchetes con un resultado suyo. El que más cuesta es «evidencia independiente», y es normal. Si no la tiene, no invente certeza. Escriba «podría deberse a» y cite un trabajo que lo sostenga.
+
+**La plantilla llena, con datos ilustrativos.** «La dureza aumentó de 32 a 48 N (Tabla 3) porque la fibra de la cañihua compite por el agua y limita la expansión de la masa, lo que se observa en el menor volumen específico y en la miga compacta (Fig. 4). Este resultado concuerda con lo informado en panes con harinas integrales».
+
+**Grados de certeza.** Con evidencia propia escriba «se debe a». Con evidencia de otros, «puede atribuirse a». Solo con una idea razonable, «podría deberse a». Elegir bien el verbo protege al autor.
 
 ### ¿Qué nivel de explicación alcanza su Discusión? {#d81}
 
@@ -439,11 +675,24 @@ Plantilla lista para usar. Llene los corchetes con un resultado suyo. El que má
 
 Retoma los cuatro enfoques de la Sesión 1, aplicados a la Discusión. Pregúntese en qué fila está cada uno de sus párrafos. Si todos dicen «aumentó» y ninguno dice por qué, siguen en la caja negra.
 
+**Cómo subir un nivel.** Tome un párrafo que solo describe y pregúntese tres veces por qué.
+
+- La dureza aumentó. ¿Por qué?
+- Porque la masa se expandió menos. ¿Por qué?
+- Porque había menos agua disponible para el gluten. ¿Por qué?
+- Porque la fibra la retuvo.
+
+Cada respuesta necesita un dato suyo o una cita. Cuando no tenga ninguna de las dos, deténgase ahí. Ese es el límite honesto de su explicación.
+
 ### Tabla o figura, sin duplicar información {#d82}
 
 ![Diapositiva 82](diapositivas/s2/082.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 82: Tabla o figura, sin duplicar información"}
 
 Los mismos tres datos en tabla y en gráfico. El libro da el criterio. La tabla sirve si alguien va a **copiar** los valores o si hay demasiados tratamientos para un gráfico. El gráfico sirve si usted quiere que se **compare** de un vistazo. En el artículo elija uno. Si cree que ambos ayudan, deje el gráfico en el texto y la tabla en el material suplementario.
+
+**La pregunta que decide.** ¿Qué hará el lector con estos números? Si los usará para calcular, para un metaanálisis o para compararlos con los suyos, necesita la tabla. Si solo quiere ver quién es mayor o hacia dónde va la tendencia, le basta el gráfico.
+
+Con dos o tres valores no hace falta ninguno de los dos. Una oración es suficiente.
 
 ### Las figuras explican desde la Introducción {#d83}
 
@@ -455,6 +704,10 @@ Los mismos tres datos en tabla y en gráfico. El libro da el criterio. La tabla 
 
 Las figuras también trabajan en la Introducción. Castanha et al. (2017) usan un esquema del gránulo de almidón para ubicar al lector dentro de la molécula antes de mostrar datos. Observe cómo lo presentan en el texto, con contexto, remisión a la figura, origen del esquema y utilidad. Más adelante la Discusión vuelve a cada panel, así que la figura se aprovecha dos veces.
 
+**Por qué poner una figura en la Introducción.** Cuando el artículo trabaja con una estructura que el lector no ve, como un gránulo de almidón, una red de gluten o una emulsión, un esquema evita tres párrafos de descripción. También prepara la Discusión, porque cada explicación puede remitir a una parte del dibujo.
+
+**Cuidado con el origen.** Redibujar un esquema ajeno exige citarlo con «adaptado de». Copiarlo exige permiso de la editorial, salvo que su licencia lo permita.
+
 ### Elementos de una tabla: Tabla 2 del artículo base {#d86}
 
 ![Diapositiva 86](diapositivas/s2/086.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 86: Elementos de una tabla: Tabla 2 del artículo base"}
@@ -463,11 +716,19 @@ Señala los cinco elementos de una tabla bien hecha. El título dice qué se mid
 
 **Interpretación.** Pregunte a cada línea si ayuda a leer el dato. Si no ayuda, distrae. Schwabish (2020) recomienda lo mismo, quitar las cuadrículas pesadas y dejar que el espacio en blanco separe las filas.
 
+**Cómo construirla paso a paso.** Ponga las muestras en filas y las variables en columnas. Escriba la unidad en el encabezado y no en cada celda. Alinee los números por el decimal. Use los mismos decimales en toda la columna. Ordene las filas con una lógica, por nivel o por valor, y no por orden alfabético.
+
+La **nota al pie** se lee en este orden. Primero las siglas, luego qué significan las letras y por último la prueba estadística con su nivel.
+
 ### La leyenda de una figura se entiende sola {#d87}
 
 ![Diapositiva 87](diapositivas/s2/087.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 87: La leyenda de una figura se entiende sola"}
 
 Desarma una leyenda en cuatro piezas, que son qué se muestra, qué es cada punto, qué es cada barra y qué significan las letras. Haga la prueba de tapar el texto y explicar la figura solo con la leyenda. Lo que no pueda explicar es lo que falta.
+
+**Una plantilla de leyenda.** «Figura n. [Variable] de [muestras] en función de [factor]. Los puntos son [qué representan] y las barras, [DE, EE o IC de 95 %] (n = [número]). Letras distintas indican diferencias según [prueba] (p < 0,05)».
+
+El error más frecuente es no decir qué es la barra. Una desviación estándar y un error estándar pueden verse muy distintos con los mismos datos, y el lector sacaría conclusiones diferentes.
 
 ### El tipo de gráfico depende de la naturaleza de los datos {#d88}
 
@@ -475,11 +736,19 @@ Desarma una leyenda en cuatro piezas, que son qué se muestra, qué es cada punt
 
 Sigue el criterio de Renard (2021). Un gráfico de barras supone que las muestras son **independientes**, como cuatro variedades de quinua que podrían ir en cualquier orden. El tiempo de germinación es continuo y va en un eje x–y con su modelo. Usar barras para el tiempo borra la información más valiosa, que es la forma del cambio.
 
+**Una prueba rápida.** Cambie el orden de las categorías del eje horizontal. Si el gráfico sigue teniendo sentido, las categorías son independientes y puede usar barras. Si el orden es obligatorio, como 0, 24 y 48 h, la variable es continua y corresponde un gráfico x–y.
+
+La curva que une los puntos debe tener un motivo. O es un modelo ajustado, y entonces se informa su ecuación, o es solo una guía visual, y entonces se dice en la leyenda.
+
 ### La correlación no es solo el coeficiente {#d89}
 
 ![Diapositiva 89](diapositivas/s2/089.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 89: La correlación no es solo el coeficiente"}
 
 Recrea con datos simulados la advertencia de Renard (2021). Los tres paneles tienen un r altísimo, pero solo el B es una relación lineal. En el A hay dos grupos de puntos y nada en el medio; cualquier par de grupos se puede unir con una recta. En el C los puntos siguen una curva. El coeficiente no distingue los tres casos; el gráfico, sí. En la Sesión 4 se ve cómo los residuos confirman cuál es cuál.
+
+**Cómo leer los residuos.** Un residuo es la distancia entre el valor medido y el que predice la recta. Si los residuos se reparten sin orden por encima y por debajo de cero, la recta describe bien los datos. Si forman una curva o dos grupos, la recta es incorrecta aunque el coeficiente sea 0,97.
+
+Acostúmbrese a incluir la nube de puntos en el material suplementario cada vez que informe una correlación importante.
 
 ### Estructura de cada subsección de Resultados y discusión {#d90}
 
@@ -487,11 +756,19 @@ Recrea con datos simulados la advertencia de Renard (2021). Los tres paneles tie
 
 Da la secuencia de una subsección completa. Propósito, enfoque, datos, interpretación y relevancia. El paso 4 es el que separa un buen artículo de un informe de laboratorio.
 
+**La subsección completa, con datos ilustrativos.** «*Propósito.* La dureza se evaluó porque condiciona la aceptación de las galletas. *Enfoque.* Se midió a las 24 h del horneado. *Datos.* Aumentó de 32 a 48 N con 30 % de sustitución. *Interpretación.* La fibra retiene agua y reduce la expansión. *Relevancia.* Niveles de hasta 20 % permitirían conservar una textura cercana al control».
+
+Cinco funciones, cinco oraciones. No es obligatorio escribir siempre las cinco. Si el propósito ya quedó claro en la Introducción, empiece por los datos.
+
 ### Cinco cuidados al redactar Resultados y discusión {#d91}
 
 ![Diapositiva 91](diapositivas/s2/091.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 91: Cinco cuidados al redactar Resultados y discusión"}
 
 Cinco descuidos que se corrigen en una última lectura. El más común es el primero. *Hardness increased* va en pasado, pero *Figure 1 shows* va en presente, porque la figura sigue ahí cada vez que alguien la mira.
+
+**Los otros cuatro.** No duplicar evita que el revisor pida eliminar una figura. La estadística explícita evita que pregunte por el error. No exagerar evita que dude de todo. Y revisar las unidades evita la corrección más vergonzosa.
+
+Haga cinco lecturas rápidas, una por cuidado. Buscar un solo tipo de error a la vez es más eficaz que buscar todos juntos.
 
 ### Ejercicio 4: ordene una subsección de Resultados y discusión {#d92}
 
@@ -501,11 +778,17 @@ Cinco descuidos que se corrigen en una última lectura. El más común es el pri
 
 Cinco oraciones desordenadas que forman una subsección. Ordénelas con los pasos de la lámina 90. La solución está difuminada y se comenta en clase.
 
+**Cómo orientarse.** Las palabras «se evaluó para conocer» anuncian un propósito. «Se midió por» anuncia un enfoque. Un número con su valor p es un dato. «Se atribuye a» introduce una interpretación. Una recomendación práctica cierra con la relevancia. El mismo sistema le servirá para revisar sus párrafos.
+
 ### Resultados y discusión del artículo base {#d94}
 
 ![Diapositiva 94](diapositivas/s2/094.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 94: Resultados y discusión del artículo base"}
 
 Marca cómo el artículo base aplica todo lo anterior. El título coincide con el de Métodos, cada resultado remite a la tabla y **también se informa lo que no fue significativo**. Ocultar un resultado nulo deja al lector con una imagen falsa del estudio.
+
+**Qué hacer con un resultado no significativo.** Infórmelo con sus valores y considere tres explicaciones. Puede que el tratamiento no tenga efecto. Puede que la variación sea tan grande que lo esconda. O puede que el número de repeticiones sea insuficiente. Diga cuál le parece más probable y por qué.
+
+Un resultado nulo bien informado ahorra a otro grupo repetir el mismo ensayo.
 
 ### Ejercicio 5: evaluación de frases de Resultados {#d95}
 
@@ -535,11 +818,23 @@ El párrafo del artículo base está coloreado por funciones. Siga los colores y
 
 **Interpretación.** Declarar el límite protege al autor. Puhan et al. (2012) lo explican bien. Si usted no menciona una limitación, el revisor puede pensar que no la conoce. Cite también los estudios que contradicen el suyo; omitirlos se nota. Tiene un ejemplo escrito con los cinco movimientos en la [lección](sesion-2.qmd#la-discusión-en-cinco-movimientos).
 
+**Los cinco movimientos, con un ejemplo ilustrativo**
+
+1. **Hallazgo.** «La germinación redujo el amargor percibido».
+2. **Interpretación.** «El efecto podría deberse a la degradación de saponinas durante el remojo».
+3. **Contraste.** «Un comportamiento similar se informó en quinua, aunque otros autores no encontraron cambios».
+4. **Límite.** «Las saponinas no se cuantificaron, por lo que esta explicación debe confirmarse».
+5. **Proyección.** «Medirlas permitiría fijar el tiempo mínimo de germinación».
+
+**Cómo escribir un límite sin debilitar el trabajo.** Diga qué no se pudo ver, por qué no invalida el resultado y cómo se resolvería. Evite la disculpa. «Lamentablemente no se contó con equipo» no ayuda a nadie.
+
 ### Ejercicio 6: función de cada frase de la Discusión {#d101}
 
 ![Diapositiva 101](diapositivas/s2/101.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 101: Ejercicio 6: función de cada frase de la Discusión"}
 
 Cada frase cumple una función. Pregúntese si explica una causa, si compara con otro trabajo o con un valor de referencia, o si recomienda algo. Las respuestas se ven en clase.
+
+**Diferencie tres tipos de comparación.** Comparar con otro **estudio** dice si su resultado es habitual. Comparar con una **norma** o un requisito dice si es aceptable. Comparar con un **umbral sensorial** dice si alguien lo notará. Las tres pueden convivir en un mismo párrafo y cada una le da un significado distinto al mismo número.
 
 ### Modelo del docente: Redacción de una subsección de Resultados y discusión {#d102}
 
@@ -548,6 +843,10 @@ Cada frase cumple una función. Pregúntese si explica una causa, si compara con
 ![Diapositiva 103. Actividad 2.4: Redacción de una subsección de Resultados y discusión](diapositivas/s2/103.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 103: Actividad 2.4: Redacción de una subsección de Resultados y discusión"}
 
 El modelo muestra una subsección real con su tabla, su resultado principal, una comparación y una explicación. Note que la explicación usa una fuente externa, las tablas de composición, para comprobar que la reducción observada es la esperada. En la actividad, empiece por su resultado **más sólido**; es más fácil aprender la estructura con un dato que no genera dudas.
+
+**Cómo comparar con la literatura.** No basta con «concuerda con García et al. (2020)». Diga en qué se parecen las condiciones y, si los valores difieren, proponga la razón. Puede ser la variedad, el método, el nivel o el tiempo.
+
+«Los valores fueron menores que los de García et al. (2020), quienes trabajaron con grano sin lavar» aporta una explicación. «Los valores difieren de García et al. (2020)» solo deja una pregunta abierta.
 
 ### ¿Qué aprendimos? Discusión {#d104}
 
@@ -559,6 +858,8 @@ El modelo muestra una subsección real con su tabla, su resultado principal, una
 
 Resumen, entrega y rúbrica. El mecanismo pesa 30 %, más que cualquier otro criterio. Un párrafo que describe bien, pero no explica, difícilmente pasa de la mitad del puntaje.
 
+**Autoevaluación en tres colores.** Tome un párrafo de su Discusión. Marque con amarillo lo que repite resultados, con verde lo que explica y con azul lo que compara. Si domina el amarillo, todavía está en Resultados. Si hay azul sin verde, comparó sin explicar. Un párrafo equilibrado tiene poco amarillo y bastante verde.
+
 
 ## 5. Introducción
 
@@ -569,17 +870,29 @@ Resumen, entrega y rúbrica. El mecanismo pesa 30 %, más que cualquier otro cri
 
 Cada párrafo hace una de tres cosas, que son dar contexto, declarar el propósito o crear una expectativa. Escriba la función al margen de cada párrafo suyo. Si uno no cumple ninguna, sobra.
 
+**Un ejemplo de cada función.** *Contexto.* «La cañihua es un grano andino rico en proteína cuyo uso en panificación es limitado». *Propósito.* «Este estudio evaluó el efecto de la germinación sobre el amargor de galletas». *Expectativa.* «Se esperaba que la germinación lo redujera sin aumentar la dureza».
+
+Un párrafo que solo define términos conocidos, como qué es una galleta, no cumple ninguna de las tres. El lector de una revista de alimentos ya lo sabe.
+
 ### Estructura de la Introducción {#d109}
 
 ![Diapositiva 109](diapositivas/s2/109.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 109: Estructura de la Introducción"}
 
 Las cuatro partes van de lo general a lo particular. Primero, la realidad problemática con cifras; al final, el objetivo. Ese último paso debe caer exactamente sobre el vacío que dejó el marco teórico. Si el objetivo habla de algo que no se mencionó antes, falta una parte.
 
+**Cuánto debe ocupar.** En un artículo completo la Introducción suele tener entre 500 y 800 palabras, repartidas en cuatro a seis párrafos. Si pasa de mil, probablemente incluye material de una tesis.
+
+**La prueba del embudo.** Escriba en una línea el tema de cada párrafo. Cada línea debe ser más específica que la anterior. Por ejemplo, malnutrición, granos andinos, cañihua, amargor de la cañihua, germinación, objetivo. Si una línea vuelve a ser general, el párrafo está mal ubicado.
+
 ### La Introducción según McClements: siete elementos {#d110}
 
 ![Diapositiva 110](diapositivas/s2/110.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 110: La Introducción según McClements: siete elementos"}
 
 Desglosa esas cuatro partes en siete elementos con un ejemplo andino. Sirve como lista de control. El que se olvida con más frecuencia es la **hipótesis**, y el que más se exagera es la novedad.
+
+**Cómo escribir la novedad sin exagerar.** Evite *novel*, *first* o *unprecedented* si no puede demostrarlo. Es más convincente decir qué se agrega. «A diferencia de los estudios previos, que midieron la aceptación al final del consumo, este trabajo registra cómo cambia la percepción en el tiempo».
+
+La **hipótesis** puede ir en una oración antes del objetivo. Si el estudio es descriptivo y no hay una predicción razonable, basta con una pregunta clara.
 
 ### Seis tipos de brecha que puede ocupar su estudio {#d111}
 
@@ -589,6 +902,17 @@ Seis maneras de estar ante un vacío. Casi no se ha estudiado, los estudios se c
 
 **Interpretación.** Nombrar el tipo obliga a ser preciso. Las dos advertencias del pie son igual de importantes. «Hay pocos estudios» no dice qué falta. Y «ningún estudio ha…» es arriesgado, porque basta que el revisor encuentre uno. Prefiera *few studies* o *to our knowledge*. En la [lección](sesion-2.qmd#la-brecha) se explica cuándo conviene cada tipo.
 
+**Cómo reconocer su tipo de brecha**
+
+- **Conocimiento.** Buscó y encontró pocos estudios.
+- **Contradicción.** Encontró varios, pero no coinciden.
+- **Empírica.** Todos repiten una explicación que nadie midió.
+- **Metodológica.** Se midió, pero con una técnica que no alcanza a ver el fenómeno.
+- **Población.** Se estudió en otros consumidores o en otras variedades.
+- **Práctica.** La solución existe, pero es cara, lenta o poco aceptada.
+
+La empírica y la metodológica suelen dar artículos más fuertes, porque obligan a aportar una medición nueva. La de conocimiento es la más fácil de encontrar y la más fácil de rechazar, ya que el editor puede preguntar por qué importa.
+
 ### Una brecha local necesita una mirada global {#d112}
 
 ![Diapositiva 112](diapositivas/s2/112.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 112: Una brecha local necesita una mirada global"}
@@ -596,6 +920,10 @@ Seis maneras de estar ante un vacío. Casi no se ha estudiado, los estudios se c
 A la izquierda está el caso local, la cañihua de Puno. Al centro, la lupa muestra lo que pasa dentro de la masa, donde la fibra y el gluten compiten por el agua. A la derecha, ese **mecanismo** interesa a quien trabaja con quinua, avena o salvado en cualquier país.
 
 **Interpretación.** El lugar hace interesante el caso; el mecanismo lo hace citable. Reescriba su brecha quitando el nombre de la región y vea qué queda. Si no queda nada, falta la pregunta de fondo. El mecanismo dibujado es un ejemplo de redacción, no un resultado demostrado.
+
+**Un método para globalizar su brecha.** Escriba primero la versión local. Luego pregunte qué propiedad del material produce el efecto. Después reemplace el nombre del lugar por esa propiedad. «La quinua de Juli endurece el pan» se convierte en «las harinas sin gluten ricas en fibra endurecen el pan».
+
+El caso local no desaparece. Se queda en Métodos, donde se describe la muestra, y vuelve en la Conclusión para decir a quién le sirve.
 
 ### Introducción del artículo base: realidad problemática {#d113}
 
@@ -609,11 +937,19 @@ Recorren la Introducción del artículo base con colores. La primera lámina pre
 
 La última nota muestra que un artículo muy citado también puede mejorar. No declara una hipótesis. En el suyo, escríbala.
 
+**Qué imitar de este ejemplo.** El primer párrafo no dice que la hamburguesa es mala. Dice que se consume mucho, que tiene un problema y que por eso conviene mejorarla. Son tres frases con tres citas. El segundo bloque presenta alternativas ya probadas, y el tercero muestra que nadie las había combinado.
+
+Observe la conexión entre párrafos. El último concepto de uno suele ser el primero del siguiente. Esa repetición deliberada guía al lector.
+
 ### Recomendaciones para redactar la Introducción {#d116}
 
 ![Diapositiva 116](diapositivas/s2/116.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 116: Recomendaciones para redactar la Introducción"}
 
 Cuatro hábitos de redacción. El más visible es poner la cita **al final de la idea**. Una cita en medio corta la frase y obliga a retomarla.
+
+**Sobre el tiempo verbal.** El presente se usa para lo aceptado, como en *fibre retains water*. El presente perfecto, para lo que se ha investigado hasta hoy, como en *several studies have reported*. El pasado, para un estudio concreto, como en *García et al. (2020) found*.
+
+**Sobre la cantidad de citas.** Una o dos por idea son suficientes. Siete citas detrás de una afirmación general no la refuerzan; indican que ninguna se leyó con cuidado.
 
 ### Ejercicio 7: ordene los párrafos de la Introducción {#d117}
 
@@ -623,6 +959,8 @@ Cuatro hábitos de redacción. El más visible es poner la cita **al final de la
 
 Siete párrafos desordenados y su solución, que está difuminada. Ordénelos de lo más amplio a lo más específico y nombre la parte a la que pertenece cada uno. El objetivo es siempre el último escalón.
 
+**Cómo ordenar sin adivinar.** Escriba al lado de cada pieza qué tan amplio es su tema, del 1 al 5. El problema de salud es lo más amplio. El producto viene después, luego el ingrediente, luego lo que otros encontraron y al final lo que falta. Haga lo mismo con sus párrafos.
+
 ### Qué es una cita y qué es una referencia {#d119}
 
 ![Diapositiva 119](diapositivas/s2/119.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 119: Qué es una cita y qué es una referencia"}
@@ -630,6 +968,10 @@ Siete párrafos desordenados y su solución, que está difuminada. Ordénelos de
 ![Diapositiva 120. Ejemplos de citas bibliográficas](diapositivas/s2/120.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 120: Ejemplos de citas bibliográficas"}
 
 Distinguen dos términos que se usan como si fueran iguales. La **cita** es la marca breve dentro del texto y la **referencia**, la ficha completa al final. En los ejemplos, unas citas van entre paréntesis porque importa la idea, y otra nombra al autor porque forma parte de la frase.
+
+**Tres situaciones que requieren cita.** Un dato que usted no obtuvo. Una idea o explicación que propuso otra persona. Un método desarrollado por alguien más. No la necesitan los conocimientos generales del área, como que el agua hierve a 100 °C al nivel del mar, ni sus propios resultados.
+
+Parafrasear no elimina la obligación. Cambiar las palabras de una idea ajena sin citarla sigue siendo plagio.
 
 ### Ejemplo de referencia bibliográfica {#d121}
 
@@ -639,11 +981,24 @@ Distinguen dos términos que se usan como si fueran iguales. La **cita** es la m
 
 Cada color es un dato de la referencia y responde a una pregunta. Quién, cuándo, qué y dónde. Los datos no cambian de un estilo a otro; cambian el orden y la puntuación. La correspondencia es exacta en ambos sentidos. Toda cita tiene su ficha y toda ficha tiene al menos una cita.
 
+**Cómo revisar una referencia en medio minuto.** Abra el DOI y compare cinco cosas, que son apellidos, año, título, volumen y páginas. Los errores más frecuentes están en los apellidos compuestos, donde «Da Matta Junior» aparece como «Junior, D. M.», y en los títulos descargados en mayúsculas.
+
+El **DOI** es un identificador permanente. Aunque la revista cambie de página, el enlace seguirá funcionando. Por eso conviene incluirlo siempre.
+
 ### Cómo se escribe una cita en el texto {#d123}
 
 ![Diapositiva 123](diapositivas/s2/123.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 123: Cómo se escribe una cita en el texto"}
 
 Casos frecuentes con su regla. Los que más se confunden son «Selani et al. (2016)», cuando el autor es sujeto de la frase, y «(Selani et al., 2016)», cuando la cita solo respalda la idea.
+
+**Reglas que conviene memorizar**
+
+- Con tres o más autores se usa *et al.* desde la primera cita en APA 7.
+- Dentro del paréntesis se escribe «&», y fuera de él, *and* o «y».
+- Varias citas en un mismo paréntesis van en orden alfabético y separadas por punto y coma.
+- Dos trabajos del mismo autor y año se distinguen con letras, como 2020a y 2020b.
+
+Cada revista puede pedir variantes. Tome un artículo reciente como modelo.
 
 ### La misma referencia en tres estilos {#d124}
 
@@ -651,17 +1006,29 @@ Casos frecuentes con su regla. Los que más se confunden son «Selani et al. (20
 
 La misma referencia escrita en tres estilos. Póngalas una debajo de otra y busque dónde está el año. En APA va después de los autores, en Harvard al final de ellos y en Vancouver después de la revista. No hace falta memorizarlo; el gestor lo aplica.
 
+**Por qué importa el estilo.** En los estilos de autor y año, el lector reconoce la fuente sin ir al final. En los numerados, el texto queda más limpio y corto. La elección no es suya, sino de la revista.
+
+Si envía a una revista que acepta cualquier formato en el primer envío, conserve el estilo que tenga y cambie solo cuando acepten. Muchas lo anuncian como *your paper, your way* u otra expresión parecida.
+
 ### No se escriben a mano: gestores de referencias e IA {#d125}
 
 ![Diapositiva 125](diapositivas/s2/125.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 125: No se escriben a mano: gestores de referencias e IA"}
 
 Divide el trabajo. El **gestor** inserta citas, arma la lista y cambia de estilo. La **IA** puede comparar las citas del texto con la lista. Lo que nunca debe hacer es proponer referencias. En un estudio, con IA sola hasta el 70 % fueron inexactas (Kacena et al., 2024).
 
+**Cómo empezar con un gestor.** Instale el programa y el complemento de Word. Importe sus artículos con el DOI. Revise que los datos estén completos, porque el gestor copia los errores de la fuente. Cree una carpeta por manuscrito. Inserte las citas desde el complemento y nunca escriba la lista a mano.
+
+**Sobre la IA.** Puede inventar referencias que parecen reales, con autores conocidos y títulos verosímiles. Ninguna cita sugerida por una herramienta entra en el manuscrito sin abrir el artículo original.
+
 ### Qué artículos citar: equilibrio, actualidad y pertinencia {#d126}
 
 ![Diapositiva 126](diapositivas/s2/126.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 126: Qué artículos citar: equilibrio, actualidad y pertinencia"}
 
 Cuatro criterios para elegir qué citar. El equilibrio es también una cuestión práctica, porque los autores de la postura contraria pueden ser sus revisores. Los artículos con resultados positivos se citan más que los negativos (Duyx et al., 2017), así que busque a propósito los que no confirman su idea.
+
+**Una revisión rápida de su lista.** Cuente cuántas referencias son de los últimos cinco años, cuántas son revisiones y cuántas son de su propio grupo. Si más de la mitad son revisiones, está citando a quien resume y no a quien midió.
+
+**Cite lo que leyó.** Repetir una cita que encontró en otro artículo perpetúa errores. Si no puede conseguir el original, diga «citado por» o busque otra fuente.
 
 ### Ejercicio 8: identificación de citas incorrectas {#d127}
 
@@ -679,6 +1046,10 @@ Cinco citas numeradas, algunas mal escritas. Para detectarlas, lea la frase sin 
 
 El taller reparte la Introducción en cuatro partes con su extensión, el modelo las muestra en el artículo base y la actividad le pide las suyas. Empiece por la **brecha y el objetivo**. Con esas dos frases escritas, sabrá qué contexto hace falta y qué sobra.
 
+**Orden de trabajo sugerido.** Escriba primero la brecha y el objetivo. Luego el marco teórico, avanzando hacia atrás, y pregúntese qué necesita saber el lector para entender esa brecha. Después la justificación. El primer párrafo, que suele ser el que más bloquea, queda para el final.
+
+Al terminar, compruebe que cada término del objetivo haya aparecido antes. Si el objetivo menciona la textura y ningún párrafo habló de ella, el lector se sorprenderá.
+
 ### ¿Qué aprendimos? Introducción {#d131}
 
 ![Diapositiva 131](diapositivas/s2/131.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 131: ¿Qué aprendimos? Introducción"}
@@ -688,6 +1059,8 @@ El taller reparte la Introducción en cuatro partes con su extensión, el modelo
 ![Diapositiva 133. Rúbrica: Introducción](diapositivas/s2/133.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 133: Rúbrica: Introducción"}
 
 Resumen, entrega y rúbrica de la Introducción. Antes de entregar, lea el primer párrafo y salte al último. Si no se entiende cómo se llega de uno a otro, falta una pieza en el medio.
+
+**Señales de que está lista.** Un lector ajeno puede decir en una oración qué problema aborda. La brecha aparece antes del objetivo y habla de lo mismo. No hay párrafos sin citas ni citas sin comentario. Y la última oración anuncia lo que el lector encontrará.
 
 
 ## 6. Conclusiones
@@ -699,17 +1072,29 @@ Resumen, entrega y rúbrica de la Introducción. Antes de entregar, lea el prime
 
 Analiza una conclusión real sobre galletas con quinua germinada. Responde al objetivo, da los hallazgos con sus luces y sombras (más fibra, pero también más dureza y amargor) y cierra con una recomendación condicionada. Una conclusión honesta incluye el costo además del beneficio.
 
+**Analice los verbos.** «Se determinó que» y «puede reducirse hasta» indican el alcance exacto. No dice «la grasa puede eliminarse» ni «siempre». El 20 % es un límite y el artículo lo respeta.
+
+También es útil ver lo que **no** aparece. No hay citas, no hay una tabla resumida en palabras y no hay promesas de salud. Los fenoles aumentaron, pero los autores no afirman que la galleta prevenga enfermedades, porque no lo midieron.
+
 ### La conclusión según McClements: cinco elementos {#d136}
 
 ![Diapositiva 136](diapositivas/s2/136.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 136: La conclusión según McClements: cinco elementos"}
 
 Los cinco elementos que propone el libro, que son propósito, hallazgos, contexto, investigación futura y relevancia. El segundo incluye algo que casi nadie escribe, **si la hipótesis se sostuvo o no**.
 
+**Los cinco elementos en un párrafo, con datos ilustrativos.** «Este estudio evaluó si la germinación reduce el amargor de galletas con cañihua. La hipótesis se confirmó para 48 h de germinación, aunque la dureza aumentó. El resultado amplía las posibilidades de uso de granos andinos en productos horneados. Queda por determinar si el efecto se mantiene durante el almacenamiento. Los fabricantes pueden emplear este proceso para incorporar hasta 20 % de cañihua».
+
+Son cinco oraciones y unas noventa palabras. Más extensión suele indicar que se repiten los resultados.
+
 ### Conclusión del artículo base {#d137}
 
 ![Diapositiva 137](diapositivas/s2/137.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 137: Conclusión del artículo base"}
 
 El mismo análisis con el artículo base. Cada frase responde a una parte del objetivo. Compárela con su Introducción. Objetivo y conclusión deben encajar como pregunta y respuesta.
+
+**El par objetivo y conclusión.** Escriba su objetivo en la columna izquierda y la conclusión en la derecha, parte por parte. Si el objetivo menciona composición, textura y aceptación, la conclusión debe decir algo de las tres, aunque sea en una sola oración.
+
+Una conclusión que responde a algo que nunca se preguntó revela que el artículo cambió de rumbo mientras se escribía. En ese caso se corrige el objetivo, siempre que siga siendo fiel a lo que se hizo.
 
 ### Modelo del docente: Redacción de las conclusiones {#d138}
 
@@ -718,6 +1103,8 @@ El mismo análisis con el artículo base. Cada frase responde a una parte del ob
 ![Diapositiva 139. Actividad 2.6: Redacción de las conclusiones](diapositivas/s2/139.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 139: Actividad 2.6: Redacción de las conclusiones"}
 
 Modelo y actividad. Copie su objetivo, escriba debajo una oración que lo responda y agregue para qué sirve. No incluya citas ni repita cifras. Si aparece un dato nuevo, pertenece a Resultados.
+
+**Cómo terminar.** La última oración es la que más se recuerda. Evite cerrar con «se necesitan más estudios», que vale para cualquier artículo. Diga **qué** estudio falta y **para qué** serviría, o explique quién puede aprovechar el resultado desde hoy.
 
 ### ¿Qué aprendimos? Conclusión {#d140}
 
@@ -736,6 +1123,8 @@ Resumen, entrega y rúbrica. Una buena prueba final es leer solo el objetivo y l
 ![Diapositiva 144. Cierre de la sesión](diapositivas/s2/144.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 144: Cierre de la sesión"}
 
 Detallan las cinco entregas de hoy y lo que sigue mañana. En la Sesión 3 se trabaja el inglés sobre estos mismos textos, así que entréguelos aunque todavía no le convenzan. Es más fácil corregir una página imperfecta que una en blanco.
+
+**Lista final antes de subir los archivos.** Nombre correcto de cada documento. Texto en inglés, aunque sea una primera versión. Figuras con su leyenda. Números con unidades. Referencias insertadas con el gestor. Y una lectura en voz alta de la primera oración de cada párrafo, que debería contar por sí sola la historia del artículo.
 
 
 ## Referencias

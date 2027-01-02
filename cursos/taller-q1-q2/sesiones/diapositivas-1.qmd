@@ -23,6 +23,10 @@ Las respuestas de los ejercicios y de los cuestionarios están difuminadas porqu
 
 «Quien tiene prisa, que vaya despacio.» El proverbio resume la sesión. La mayoría de los artículos que fracasan no falla en la redacción final, sino en decisiones que se tomaron rápido al inicio, como una pregunta poco clara, un experimento sin repeticiones verdaderas o una revista elegida al final. Hoy se trabaja en ese orden.
 
+Detrás del proverbio hay una cuenta muy concreta. Cambiar una hipótesis antes de experimentar cuesta una tarde; cambiarla con los datos ya tomados puede costar un semestre. Lo mismo ocurre con la revista. Si descubre al final que exige tres lotes y usted trabajó con uno, no hay redacción que lo arregle.
+
+**Para empezar.** Escriba hoy en una hoja su pregunta, su unidad experimental y la revista a la que quisiera llegar. Si no puede completar alguna de las tres, ya sabe en qué parte de la sesión debe concentrarse.
+
 ### Objetivos de la sesión {#d5}
 
 ![Diapositiva 5](diapositivas/s1/005.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 5: Objetivos de la sesión"}
@@ -34,6 +38,8 @@ Los cinco objetivos siguen una secuencia que conviene respetar. Primero la tesis
 ![Diapositiva 6](diapositivas/s1/006.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 6: Productos esperados de la sesión"}
 
 Son tres productos concretos. El **mapa de la tesis** dice cuántos artículos tendrá y en qué orden. La **ficha de revista** justifica a dónde irá el primero. El **esqueleto** es el manuscrito vacío, con sus títulos y figuras previstas. Con los tres listos, mañana solo hay que escribir.
+
+Los tres productos se conectan entre sí. El mapa indica cuál es el primer artículo, la ficha dice para quién se escribe y el esqueleto muestra cómo se verá. Si uno falla, los otros dos se resienten. Por ejemplo, si la revista elegida exige explicar mecanismos, el esqueleto tendrá que incluir una subsección con una medición que los explique, como microestructura o reología.
 
 ### Organización del sílabo {#d7}
 
@@ -95,6 +101,10 @@ Son los cuatro pasos para entregar un trabajo. Fíjese en el tercero, donde apar
 
 La línea de tiempo se lee en dos niveles. Arriba está lo que se trabaja en clase y abajo, lo que se entrega esa misma noche. El manuscrito crece un poco cada día, y por eso el trabajo final no se empieza de cero en la última semana.
 
+Conviene fijarse en el orden de las entregas. Primero se decide, después se redacta, luego se corrige el idioma y al final se mejoran datos y figuras. Ese orden evita un desperdicio muy común, que es pulir el inglés de un párrafo que después se elimina porque el resultado cambió.
+
+La semana que va del 8 al 15 de enero no es para escribir el artículo, sino para **cerrarlo**. Llegue a ella con todas las secciones redactadas, aunque estén imperfectas.
+
 ### Examen de entrada: su punto de partida {#d17}
 
 ![Diapositiva 17](diapositivas/s1/017.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 17: Examen de entrada: su punto de partida"}
@@ -109,6 +119,8 @@ El examen de entrada es un diagnóstico. Las mismas 15 preguntas vuelven en la �
 
 Son los cinco artículos que sirven de ejemplo durante la sesión. Cada uno cumple una función. Santana et al. (2026) muestra el método científico completo; Saldaña et al. (2027), cómo una revisión encuentra la brecha; Estalla et al. (2026) y Tique et al. (2026), cómo se responde a ella; y Coaguila-Gonza et al. (2027), cómo se planifica un artículo antes de escribirlo.
 
+Lea primero el resumen y las figuras de cada uno. Le tomará unos diez minutos por artículo y podrá seguir los ejemplos sin detenerse. No necesita entender toda la estadística; busque solo qué preguntaron, qué midieron y qué concluyeron.
+
 
 ## Punto de partida: diagnóstico
 
@@ -121,11 +133,19 @@ Presenta la rúbrica de Timmerman et al. (2011). Su valor está en que mide habi
 
 **Cómo usarla.** Un puntaje bajo no es una mala noticia. Señala en qué sección de su manuscrito va a ganar más si trabaja esta semana.
 
+Una **rúbrica** describe por anticipado cómo se ve un trabajo débil y cómo se ve uno competente. Que esté **validada** significa que se comprobó que distintos evaluadores llegan a puntajes parecidos y que mide lo que dice medir. Por eso es mejor que una impresión general del tipo «su texto está bien».
+
+Los cuatro niveles se leen así. Con 0 el elemento no aparece; con 1 está, pero es vago; con 2 se entiende, aunque le falta algo; con 3 un especialista no tendría objeciones.
+
 ### Diagnóstico inicial: autoevaluación de su borrador {#d21}
 
 ![Diapositiva 21](diapositivas/s1/021.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 21: Diagnóstico inicial: autoevaluación de su borrador"}
 
 Aquí califica su propio borrador. Lea la pregunta guía de cada criterio y busque la respuesta **en el texto**, no en su memoria. Si la hipótesis está clara en su cabeza, pero no está escrita, el puntaje es 0. Esa diferencia entre lo que uno sabe y lo que el lector encuentra es justo lo que mide el instrumento.
+
+**Ejemplo con el criterio 2, la hipótesis.** «Se evaluará el efecto de la germinación» recibe 0, porque anuncia una actividad y no predice nada. «La germinación influye en los fenoles» recibe 1. «La germinación aumenta los fenoles totales» llega a 2. «Germinar la cañihua por 48 h aumenta los fenoles totales porque activa enzimas que los liberan de la pared celular» alcanza 3, porque dice qué cambia, en qué dirección, en qué condición y por qué.
+
+Aplique la misma escala a los demás criterios y copie al lado la frase de su borrador que justifica el puntaje. Si no encuentra la frase, el puntaje es 0.
 
 ### Resultados del diagnóstico del grupo {#d22}
 
@@ -147,6 +167,10 @@ La matriz cruza importancia y urgencia. La casilla clave es la superior derecha,
 
 **Qué hacer.** Conviértalo en una cita fija de su agenda, con día y hora, igual que una clase.
 
+Cada casilla pide una conducta distinta. Lo importante y urgente **se hace**, lo importante y no urgente **se programa**, lo urgente y poco importante **se delega o se limita**, y lo que no es ninguna de las dos cosas **se elimina**.
+
+El problema es que lo urgente llega solo, con correos y llamadas, mientras que lo importante depende de usted. Dos bloques semanales de noventa minutos, siempre a la misma hora, suman unas doce horas al mes. Con ellas se termina una sección del manuscrito.
+
 
 ## 1. Publicar con estándares internacionales
 
@@ -159,11 +183,23 @@ El dato viene de 898 informes de rechazo analizados por Menon et al. (2022). Sep
 
 **Interpretación.** Las dos causas del editor se previenen antes de experimentar. Ninguna corrección de estilo rescata un trabajo que no aporta algo nuevo o que llegó a la revista equivocada.
 
+Conviene distinguir dos tipos de rechazo. El **rechazo de escritorio** lo decide el editor en pocos días, sin consultar a nadie. Para hacerlo mira el título, el resumen, las figuras y la carta de presentación. El **rechazo tras revisión** llega semanas después y se apoya en los informes de los especialistas.
+
+Esto cambia la manera de trabajar. La **novedad** debe verse en el título y en el resumen, porque ahí la busca el editor. El **diseño** debe quedar claro en Métodos, porque ahí lo busca el revisor.
+
+**Un ejemplo.** «Caracterización de galletas con kiwicha» no dice qué agrega. «La kiwicha extruida reduce la dureza de galletas sin gluten durante el almacenamiento» permite decidir en una sola lectura si interesa a la revista.
+
 ### Más de 10 000 retractaciones en un año {#d27}
 
 ![Diapositiva 27](diapositivas/s1/027.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 27: Más de 10 000 retractaciones en un año"}
 
 Más de 10 000 retractaciones en un año es un récord, y Van Noorden (2023) recoge la opinión de especialistas que creen que el problema real es mayor. Una retractación no borra el artículo. Lo deja en línea con una marca visible que acompaña a todos sus autores.
+
+Una **retractación** es el aviso formal con que la revista declara que un artículo ya no es confiable. Se diferencia de una **corrección**, que arregla un error sin anular las conclusiones. Existe también la *expression of concern*, una advertencia mientras se investiga.
+
+Gran parte del aumento de 2023 se relacionó con las llamadas **fábricas de artículos**, empresas que venden manuscritos o autorías, y con revisiones por pares manipuladas en números especiales.
+
+**Qué hacer.** Antes de citar un trabajo importante para su argumento, abra su página y compruebe que no tenga una marca de retractación. Citarlo sin saberlo debilita su propio artículo.
 
 ### Causas de retractación de artículos científicos {#d28}
 
@@ -173,6 +209,10 @@ Lea la barra más larga. Entre 2047 artículos retractados, el fraude o la sospe
 
 **Interpretación.** Equivocarse y corregir no arruina una carrera. Lo que la arruina es ocultar o inventar.
 
+Las cuatro categorías de mala conducta no son equivalentes. **Fabricar** es inventar datos. **Falsificar** es alterar los que existen, por ejemplo borrando los que molestan. **Plagiar** es presentar como propio un texto o una idea ajena. La **publicación duplicada** es publicar dos veces el mismo estudio.
+
+La última sorprende a muchos doctorandos, porque creen que reutilizar su propio trabajo no es un problema. Lo es cuando el editor no lo sabe. Si su artículo sale de una tesis que ya está en un repositorio, dígalo en la carta de presentación; la mayoría de las revistas lo acepta.
+
 ### Prevalencia declarada de malas prácticas científicas {#d29}
 
 ![Diapositiva 29](diapositivas/s1/029.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 29: Prevalencia declarada de malas prácticas científicas"}
@@ -181,11 +221,24 @@ Compare las dos primeras barras con las dos últimas. Solo el 1,97 % admite habe
 
 Las «otras prácticas cuestionables» son más comunes de lo que parecen. Eliminar un dato sin explicarlo o cambiar el diseño después de ver los resultados entra en ese grupo.
 
+Un **metaanálisis de encuestas** junta muchos estudios que hicieron la misma pregunta. La primera barra recoge lo que cada persona admite de sí misma y la tercera, lo que dice haber visto en otros. Ninguna de las dos es exacta. La primera se queda corta porque cuesta confesar, y la segunda puede contar varias veces el mismo caso.
+
+Entre las prácticas cuestionables están elegir solo los resultados favorables, dejar de tomar datos cuando aparece la significancia o informar una hipótesis como si se hubiera planteado desde el inicio. No son fraude, pero llevan a conclusiones que otros no pueden repetir.
+
 ### Conducta responsable en la investigación {#d30}
 
 ![Diapositiva 30](diapositivas/s1/030.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 30: Conducta responsable en la investigación"}
 
 Resume la conducta responsable en cuatro objetos, que son datos, texto, publicación y autoría. Sirve como lista de control antes de enviar. ¿Está todo lo que medí? ¿Toda idea ajena tiene cita? ¿Este estudio se publica una sola vez? ¿Cada firmante aportó?
+
+**Una pregunta por cada recuadro**
+
+- **Datos.** ¿Guardé las mediciones originales, incluidas las que descarté, y anoté por qué las descarté?
+- **Texto.** ¿Cerré el artículo ajeno antes de escribir la idea con mis palabras?
+- **Publicación.** ¿Alguna tabla de este manuscrito aparece en otro artículo mío?
+- **Autoría.** ¿Cada firmante diseñó, midió, analizó o redactó, y aprobó la versión final?
+
+Conseguir fondos, prestar un equipo o dirigir el laboratorio merece un agradecimiento, pero por sí solo no justifica firmar.
 
 
 ## 2. Conocimientos preliminares
@@ -197,6 +250,10 @@ Resume la conducta responsable en cuatro objetos, que son datos, texto, publicac
 
 Cada actor mira el mismo manuscrito con una pregunta distinta. El autor quiere publicar, el editor cuida que el trabajo encaje en la revista y el revisor examina si la ciencia se sostiene. Cuando responda a una observación, piense primero quién la hizo y qué le preocupa.
 
+Los incentivos también son distintos. El editor quiere publicar artículos que sus lectores usen, y tiene muy poco tiempo. El revisor trabaja gratis y busca razones para confiar o desconfiar. El autor conoce su estudio tan bien que ya no ve lo que falta en la página.
+
+**Consecuencia práctica.** Escriba para alguien que sabe del área, pero que no conoce su experimento y está cansado. Si esa persona entiende el objetivo en un minuto, los tres actores saldrán ganando.
+
 ### Proceso de revisión por pares {#d33}
 
 ![Diapositiva 33](diapositivas/s1/033.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 33: Proceso de revisión por pares"}
@@ -205,11 +262,24 @@ El diagrama se lee de arriba hacia abajo, pero lo importante es el **ciclo** del
 
 **Interpretación.** Una «revisión mayor» no es un rechazo. Significa que el editor ve potencial y está dispuesto a leer de nuevo. Un rechazo tampoco termina el camino, porque el artículo mejorado puede ir a otra revista.
 
+**Qué significa cada decisión**
+
+- **Rechazo sin revisión.** El tema, la novedad o el formato no corresponden. Se corrige el enfoque y se envía a otra revista en pocos días.
+- **Revisión mayor.** Hay que rehacer análisis, agregar datos o reescribir secciones. El manuscrito vuelve a los revisores.
+- **Revisión menor.** Solo quedan aclaraciones. Con frecuencia decide el editor sin nueva ronda.
+- **Aceptación.** Empieza la corrección de pruebas, que es la última oportunidad para detectar errores.
+
+La **carta de respuesta punto por punto** es tan importante como el manuscrito corregido. Copie cada observación, conteste debajo y señale la línea donde hizo el cambio. En la Sesión 5 se practica con un caso real.
+
 ### Tipos de artículos científicos {#d34}
 
 ![Diapositiva 34](diapositivas/s1/034.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 34: Tipos de artículos científicos"}
 
 El tipo de artículo se decide por el **contenido**, no por el esfuerzo que costó. Un solo hallazgo, nuevo y de interés inmediato cabe en una comunicación corta. Un estudio con varias respuestas relacionadas pide un artículo completo. Los límites de palabras son orientativos; manda la guía de su revista.
+
+**Cómo decidir en su caso.** Cuente cuántas preguntas responde su trabajo. Si es una sola y cabe en dos o tres figuras, piense en un artículo corto. Si cada resultado necesita del siguiente para entenderse, es un artículo completo.
+
+Un error habitual es inflar un hallazgo pequeño con mediciones de relleno para alcanzar el formato largo. El revisor nota que la mitad de las tablas no responde a la hipótesis. Un artículo corto y preciso suele recibir mejores comentarios.
 
 ### Tipos de artículos de revisión {#d35}
 
@@ -217,11 +287,19 @@ El tipo de artículo se decide por el **contenido**, no por el esfuerzo que cost
 
 La diferencia entre los tres tipos está en la selección y en la síntesis. La revisión **narrativa** no explica cómo eligió los artículos. La **sistemática** declara criterios que otro grupo puede repetir. El **metaanálisis** da un paso más y combina los números de varios estudios para estimar un efecto.
 
+Con el mismo tema, los tres tipos responden preguntas distintas. Supongamos la sustitución de trigo por quinua en pan. La narrativa preguntaría qué se sabe. La sistemática, qué encontraron todos los estudios que cumplen ciertos criterios. El metaanálisis, cuánto baja en promedio el volumen por cada 10 % de sustitución.
+
+El metaanálisis exige más. Solo funciona si los estudios informan la media, la desviación estándar y el número de repeticiones. Sin esos tres datos no se pueden combinar.
+
 ### Estructura de una revisión narrativa y de una revisión sistemática {#d36}
 
 ![Diapositiva 36](diapositivas/s1/036.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 36: Estructura de una revisión narrativa y de una revisión sistemática"}
 
 Ponga las dos columnas una al lado de la otra y busque la única sección que cambia. Es **Metodología**. Sin ella el lector no sabe si faltan estudios por descuido o por conveniencia, y por eso las revistas líderes prefieren revisiones sistemáticas.
+
+En la sección de **Metodología** de una revisión se escribe la cadena de búsqueda completa, las bases consultadas, la fecha, los criterios para incluir o excluir y quién hizo la selección. Con esa información otra persona podría repetir el proceso y obtener el mismo conjunto.
+
+Que una revisión sea narrativa no la hace mala. Es útil cuando el tema es muy amplio o cuando un experto reconocido propone una manera nueva de ordenarlo. Para un doctorando, la sistemática tiene una ventaja adicional, porque el método respalda sus conclusiones.
 
 ### Artículo de investigación original: completo o corto {#d37}
 
@@ -229,11 +307,29 @@ Ponga las dos columnas una al lado de la otra y busque la única sección que ca
 
 La columna derecha ordena las secciones del artículo original. El recorrido empieza amplio, con el problema general, se estrecha hasta el experimento y vuelve a abrirse en la conclusión, que devuelve el hallazgo al problema. Un artículo corto tiene la misma forma, con menos espacio para cada parte.
 
+Ese recorrido se conoce como **estructura de reloj de arena**. La Introducción es la parte ancha de arriba, Métodos y Resultados son el cuello y la Conclusión vuelve a ensancharse.
+
+**Ejemplo con cañihua.** La Introducción abre con el interés por alimentos ricos en proteína y se cierra en una galleta con cañihua germinada. Métodos y Resultados hablan solo de esa galleta. La Conclusión regresa al problema y dice qué aporta ese hallazgo a quien desarrolla alimentos andinos.
+
+Revise su borrador con esta imagen. Si la Introducción empieza ya en el detalle, o la Conclusión termina en él, falta uno de los dos extremos.
+
 ### Orden recomendado para redactar un artículo original {#d38}
 
 ![Diapositiva 38](diapositivas/s1/038.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 38: Orden recomendado para redactar un artículo original"}
 
 Lea la lámina de abajo hacia arriba. El orden de escritura es casi el inverso al de la lectura. Se empieza por las figuras porque son el resultado, es decir, lo único que no se puede negociar. Con ellas delante, Métodos y Resultados casi se escriben solos. La Introducción se deja para después, cuando ya se sabe a qué resultado debe conducir.
+
+**Por qué funciona este orden**
+
+1. **Figuras y tablas.** Obligan a decidir qué encontró antes de adornarlo con palabras.
+2. **Métodos.** Son la parte más fácil, porque describen algo que ya hizo.
+3. **Resultados.** Se narran siguiendo las figuras, una por una.
+4. **Discusión.** Explica lo que ya está escrito arriba.
+5. **Conclusión.** Recoge lo que la Discusión demostró.
+6. **Introducción.** Se construye sabiendo hacia dónde conduce.
+7. **Título y resumen.** Condensan un texto que ya existe.
+
+Quien empieza por la Introducción suele reescribirla entera al final, porque prometió algo que los datos no cumplieron.
 
 ### Secuencia de publicación en una tesis doctoral {#d39}
 
@@ -241,11 +337,19 @@ Lea la lámina de abajo hacia arriba. El orden de escritura es casi el inverso a
 
 Es una tesis real dividida en cuatro artículos. Fíjese en la lógica. La revisión identifica la oportunidad, el segundo estudio prueba los extractos en el laboratorio, el tercero los lleva al producto y el cuarto pregunta qué percibe el consumidor. Cada artículo se entiende solo, pero juntos responden a una pregunta mayor.
 
+Observe que los cuatro artículos no son cuatro partes de un experimento, sino cuatro **preguntas** encadenadas. ¿Qué se sabe? ¿Qué extracto funciona mejor? ¿Sigue funcionando dentro de la hamburguesa? ¿Lo acepta el consumidor?
+
+Haga la prueba con su tesis. Escriba la pregunta de cada artículo en una línea. Si dos líneas dicen casi lo mismo, probablemente son un solo artículo. Si una línea contiene una «y», quizá sean dos.
+
 ### Por qué publicar es la tarea central del doctorado {#d40}
 
 ![Diapositiva 40](diapositivas/s1/040.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 40: Por qué publicar es la tarea central del doctorado"}
 
 Da cuatro razones para publicar durante el doctorado y no después. La última es la más práctica. Un capítulo que ya pasó por revisores externos llega a la sustentación con una validación que el jurado difícilmente desconoce.
+
+El **índice h** resume cantidad y citas en un solo número. Un h de 10 quiere decir que diez de sus artículos tienen diez citas o más. No sirve para comparar áreas distintas ni a una persona que empieza con otra que lleva veinte años.
+
+Publicar durante el doctorado tiene otra ventaja que no aparece en la lámina. Los comentarios de los revisores llegan cuando todavía puede repetir un ensayo. Después de sustentar, el laboratorio, los reactivos y el tiempo ya no están disponibles.
 
 ### Citas: importantes, pero no lo son todo {#d41}
 
@@ -263,11 +367,25 @@ Las citas dependen del trabajo y también del contexto. Un tema muy nuevo tiene 
 
 El embudo ordena la investigación desde la observación hasta el informe. Las flechas son tan importantes como las etapas. Las rojas indican que se puede regresar a corregir un paso, y las que salen del informe muestran que un estudio terminado abre el siguiente. Investigar no es una línea recta.
 
+Recorra el embudo con un caso. Usted **observa** que las galletas con cañihua se rechazan por amargas. Se **pregunta** si germinar el grano lo corregiría. **Busca** y encuentra que nadie lo midió en galletas. Plantea la **hipótesis** de que la germinación reduce los compuestos amargos. **Experimenta** con tres lotes, **analiza**, **concluye** e **informa**.
+
+Las flechas de regreso aparecen todo el tiempo. Si en los ensayos preliminares la masa no se puede laminar, vuelve al diseño. Si los fenoles suben en lugar de bajar, vuelve a la hipótesis. Regresar no es fracasar, es el método funcionando.
+
 ### Del orden natural de la investigación a la estructura del artículo {#d44}
 
 ![Diapositiva 44](diapositivas/s1/044.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 44: Del orden natural de la investigación a la estructura del artículo"}
 
 Es el mismo embudo, ahora con la sección del artículo que alimenta cada etapa. Úselo para diagnosticar su manuscrito. Si una sección está débil, el problema suele estar en la etapa que la alimenta. Una Discusión pobre, por ejemplo, casi siempre viene de una hipótesis que no decía qué mecanismo se esperaba.
+
+**Síntoma y origen**
+
+- La Introducción parece una lista de citas. Falta la **pregunta** que las ordena.
+- Métodos no permite repetir el ensayo. Falta un **protocolo** escrito antes de empezar.
+- Resultados presenta tablas sin hilo. Faltan **hipótesis** que digan qué mirar primero.
+- La Discusión solo compara con otros autores. Falta un **mecanismo** propuesto desde el inicio.
+- La Conclusión repite el resumen. Falta volver a la **pregunta**.
+
+Por eso corregir solo la redacción de una sección débil rara vez la mejora.
 
 ### El ciclo de la hipótesis {#d45}
 
@@ -277,11 +395,23 @@ El ciclo insiste en una idea que alivia. Si los datos rechazan la hipótesis, el
 
 Piense en un caso andino. ¿La germinación de la cañihua reduce el amargor percibido en un pan? La hipótesis sería que disminuyen los compuestos fenólicos asociados al amargor. Si el amargor no baja, el resultado obliga a buscar otra causa, y eso también es conocimiento.
 
+Una hipótesis puede **rechazarse** o **no rechazarse**, pero nunca queda probada para siempre. Aunque diez ensayos la apoyen, el siguiente podría contradecirla en otra condición. De ahí viene el lenguaje prudente de los artículos, que dicen que los datos *apoyan* o *son consistentes con* una explicación.
+
+Un resultado negativo se publica cuando el experimento tenía potencia suficiente para encontrar el efecto. Si usó pocas repeticiones, no sabrá si no había efecto o si no pudo verlo.
+
 ### Pioneros del método científico: qué aplica usted al redactar {#d46}
 
 ![Diapositiva 46](diapositivas/s1/046.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 46: Pioneros del método científico: qué aplica usted al redactar"}
 
 Cada pensador se traduce en una decisión de redacción. Bacon pide evidencia para cada afirmación. Hume explica por qué se escribe *suggest* y no *prove*. Kant recuerda que el instrumento condiciona lo que se ve, y por eso se declaran los métodos. Popper exige una hipótesis que pueda perder. Kuhn invita a no esconder el dato que no encaja.
+
+**Cómo se ve en una frase de su manuscrito**
+
+- **Bacon.** «La dureza aumentó 32 % (Tabla 2)», con el dato al lado.
+- **Hume.** «Estos resultados sugieren que la fibra compite por el agua», y no «demuestran».
+- **Kant.** «La dureza se midió con una sonda de 2 mm a 1 mm/s», porque con otra sonda el valor cambia.
+- **Popper.** «Si la fibra retiene agua, la actividad de agua debería bajar», que se puede comprobar.
+- **Kuhn.** «El nivel de 20 % no siguió esa tendencia», en lugar de omitirlo.
 
 ### Qué tipo de aporte hace su artículo {#d47}
 
@@ -289,11 +419,23 @@ Cada pensador se traduce en una decisión de redacción. Bacon pide evidencia pa
 
 Ayuda a nombrar su aporte sin exagerarlo. La mayoría de los buenos artículos son **incrementales**. Agregan una pieza a lo que ya se sabe, y eso basta para Q1 si la pieza está bien hecha. Presentar un avance pequeño como una revolución produce el efecto contrario, porque el revisor desconfía de todo lo demás.
 
+**Reduccionismo y holismo** tampoco compiten. Estudiar la proteína aislada de la quinua permite entender cómo forma un gel, pero no dice qué pasa dentro de una galleta con grasa, azúcar y almidón. Estudiar la galleta completa muestra el efecto real, pero no explica qué componente lo produce. Muchos artículos fuertes combinan ambos, con un ensayo en un sistema modelo y otro en el alimento.
+
+**Para nombrar su aporte** complete la frase «Antes de este estudio no se sabía ___ y ahora se sabe ___». Si el segundo espacio repite el primero con otras palabras, el aporte aún no está claro.
+
 ### Formulación de la pregunta de investigación {#d48}
 
 ![Diapositiva 48](diapositivas/s1/048.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 48: Formulación de la pregunta de investigación"}
 
 La pregunta de investigación sale de combinar creatividad y lectura. La experiencia propone el problema, y la literatura decide si ya está resuelto. Observe el ejemplo final. Nombra el cambio (harina de trigo por kiwicha), el efecto esperado (más proteína) y la condición (sin perder aceptación). Una hipótesis con esas tres partes se puede medir y se puede rechazar.
+
+**Tres filtros para una pregunta**
+
+1. ¿Está respondida? Si ya lo está, busque una condición distinta, como otro producto, otro proceso u otro consumidor.
+2. ¿Se puede responder con sus recursos? Una gran pregunta que exige un equipo que no tiene no es su pregunta.
+3. ¿A quién le sirve la respuesta? Si solo le sirve a usted, la revista no la publicará.
+
+Compare dos versiones. «Estudiar el uso de kiwicha en panificación» es un tema. «¿Hasta qué nivel se puede reemplazar trigo por kiwicha sin que baje la aceptación?» es una pregunta, porque termina con un resultado que usted puede obtener o no obtener.
 
 ### Investigación observacional e investigación experimental {#d49}
 
@@ -303,6 +445,10 @@ La diferencia está en quién decide las condiciones. En el estudio observaciona
 
 **Consecuencia para el texto.** Con datos observacionales escriba «se asocia con». Solo un experimento controlado permite escribir «aumentó» o «redujo» como efecto del tratamiento.
 
+El estudio observacional puede ser excelente. Comparar accesiones de quinua exige un **muestreo representativo**, con suficientes accesiones y criterios claros de dónde y cómo se recolectaron. Lo que no puede hacer es atribuir la causa. Si las quinuas de altura tienen más saponinas, puede deberse a la altitud, al suelo o a la variedad que se siembra allí.
+
+En el experimental, usted fija todo excepto el factor de interés y sortea los tratamientos. Así, cualquier diferencia que no se explique por azar se atribuye al tratamiento.
+
 ### Cuatro enfoques para diseñar e interpretar un estudio {#d50}
 
 ![Diapositiva 50](diapositivas/s1/050.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 50: Cuatro enfoques para diseñar e interpretar un estudio"}
@@ -311,17 +457,34 @@ Los cuatro enfoques van de explicar poco a explicar mucho. El **ensayo y error**
 
 **Dónde apuntar.** Un artículo Q1 necesita llegar al menos a la caja gris. El ejemplo del libro es la dureza de un queso que sube con la sal. Decir que subió es caja negra; explicar que la sal apantalla las cargas de las proteínas es caja gris.
 
+**El mismo fenómeno en los cuatro niveles.** Un pan con quinua sale más duro.
+
+- **Ensayo y error.** Se prueban recetas hasta que una sale blanda.
+- **Caja negra.** Una ecuación predice la dureza según el porcentaje de quinua.
+- **Caja gris.** Se explica que la quinua diluye el gluten y retiene menos gas, y por eso la miga queda más compacta.
+- **Caja blanca.** Un modelo de la red de gluten y de las burbujas calcula la dureza a partir de propiedades físicas.
+
+Pasar de negra a gris suele necesitar **una medición más**, la que revela el mecanismo. En este caso sería el volumen específico o una imagen de la miga.
+
 ### Experimentos preliminares y formales {#d51}
 
 ![Diapositiva 51](diapositivas/s1/051.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 51: Experimentos preliminares y formales"}
 
 Separa dos tipos de experimentos que suelen confundirse. Los **preliminares** sirven para ajustar tiempos, concentraciones y equipos. Los **formales** se hacen con el protocolo ya fijo y son los únicos que generan los datos del artículo. Mezclar ambos en una misma tabla es un error, porque no se hicieron en las mismas condiciones.
 
+Un ensayo preliminar responde «¿cómo lo hago?» y uno formal responde «¿qué ocurre?». En los preliminares está permitido cambiar sobre la marcha. En los formales no, porque cada cambio a mitad de camino mezcla dos experimentos.
+
+Los preliminares también sirven para estimar la desviación estándar, que es el dato que se necesita para calcular cuántas repeticiones hacer. Mencione en Métodos que los hizo y para qué los usó, sin presentar sus resultados como si fueran parte del estudio.
+
 ### Problemas asociados a la experimentación {#d52}
 
 ![Diapositiva 52](diapositivas/s1/052.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 52: Problemas asociados a la experimentación"}
 
 Es una lista de diagnóstico para cuando los resultados no tienen sentido. Recórrala de arriba hacia abajo antes de culpar a la muestra. Muchos problemas de «interpretación» empiezan en un reactivo vencido o en un equipo sin calibrar.
+
+**Un control útil para cada fila.** Antes de la serie formal, mida un patrón de concentración conocida y compruebe que obtiene el valor esperado. Anote el lote y la fecha de vencimiento de cada reactivo. Guarde la constancia de calibración de la balanza y del equipo. Prepare una hoja de registro y llénela en el momento, no de memoria al final del día.
+
+Esas mismas notas se convierten después en los párrafos de Métodos, así que el tiempo no se pierde.
 
 
 ## 4. Un caso completo: menos sal en hamburguesas
@@ -333,11 +496,19 @@ Es una lista de diagnóstico para cuando los resultados no tienen sentido. Recó
 
 Presenta el artículo que se analiza paso a paso, Santana et al. (2026). Se eligió por dos razones. Es de acceso abierto, así que puede comprobar cada afirmación, y sus secciones siguen con claridad las etapas del método científico.
 
+**Cómo leer el caso.** Abra el artículo en otra ventana. Cuando la lámina mencione una sección, búsquela y lea el párrafo original. El ejercicio no consiste en memorizar lo que hicieron, sino en reconocer **qué decisión** hay detrás de cada frase.
+
+El problema es real y difícil. La sal no solo da sabor. También ayuda a que la carne retenga agua y a que la hamburguesa se mantenga unida, de modo que quitarla afecta varias propiedades a la vez.
+
 ### Pregunta de investigación {#d55}
 
 ![Diapositiva 55](diapositivas/s1/055.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 55: Pregunta de investigación"}
 
 La pregunta no aparece con signos de interrogación. Se deduce de dos frases del último párrafo de la Introducción, la que declara la brecha y la que declara el objetivo. Haga la prueba con su manuscrito. Si al leer ese párrafo un compañero no puede formular la pregunta, el problema es del párrafo.
+
+La **brecha** dice qué no se ha hecho y el **objetivo** dice qué se hará. Entre ambos debe haber una correspondencia exacta. Aquí la brecha es la combinación de dos estrategias y el objetivo evalúa esa combinación.
+
+**Fórmula para su párrafo.** «Aunque se ha estudiado A y se ha estudiado B, no se conoce qué ocurre cuando se combinan en C. Por ello, este trabajo evaluó…». Cambie las letras por sus términos y compruebe que nada aparezca en el objetivo sin haber sido anunciado en la brecha.
 
 ### Búsqueda de literatura {#d56}
 
@@ -345,11 +516,19 @@ La pregunta no aparece con signos de interrogación. Se deduce de dos frases del
 
 La literatura no es un adorno. Cada bloque cumple una función en el argumento. El primero dice por qué importa el sodio; el segundo, por qué no basta con quitar la sal; el tercero, por qué el reemplazo habitual falla; y el cuarto, qué estrategias quedan por probar. Así se llega a la brecha sin forzarla.
 
+Fíjese en los conceptos técnicos que sostienen el argumento. Las **proteínas miofibrilares** son las que forman la red de la hamburguesa, y la sal las disuelve para que atrapen agua. El **KCl** reemplaza parte del sodio, pero a niveles altos sabe amargo y metálico. La **sal micronizada** tiene cristales pequeños que se disuelven antes y dan más impresión de salado. El **umami** del extracto de levadura refuerza el sabor.
+
+Cada concepto responde a un «por qué». Si en su Introducción hay un dato que no responde a ninguno, probablemente sobra.
+
 ### Hipótesis comprobable {#d57}
 
 ![Diapositiva 57](diapositivas/s1/057.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 57: Hipótesis comprobable"}
 
 El artículo declara el objetivo, pero no la hipótesis, y aquí se reconstruye. Lo más útil es el último recuadro, **qué la refutaría**. Una hipótesis está bien escrita cuando usted puede decir de antemano qué resultado la echaría abajo.
+
+La hipótesis tiene una estructura que usted puede copiar, con una **condición** («si la sal micronizada intensifica lo salado»), una **acción** («al combinarla con extracto») y una **predicción medible** («la aceptación no bajará»).
+
+**Para refutarla** se fija de antemano el resultado contrario. Este paso protege de un sesgo muy humano, que es encontrar explicaciones a favor sea cual sea el resultado. Si cualquier desenlace le parece compatible con su hipótesis, entonces la hipótesis no dice nada.
 
 ### Experimentación: diseño y tratamientos {#d58}
 
@@ -357,11 +536,21 @@ El artículo declara el objetivo, pero no la hipótesis, y aquí se reconstruye.
 
 El diseño tiene un control y cuatro formulaciones con la mitad de sal. Cada una agrega un cambio respecto de la anterior, así que al compararlas se sabe qué aporta cada estrategia. Los dos lotes se elaboraron en días distintos y actúan como bloques.
 
+El **bloque** es la clave del diseño. Como los dos lotes se hicieron en días distintos, la carne, la temperatura y el operador pudieron variar. Al preparar los cinco tratamientos en cada día, esa variación afecta a todos por igual y se puede separar.
+
+Vea cómo se eligieron los tratamientos. El segundo cambia solo la cantidad de sal, el tercero agrega el cambio en el tamaño del cristal y los dos últimos suman el extracto. Comparar tratamientos consecutivos aísla el aporte de cada estrategia. Si hubieran probado solo el control y la fórmula final, no sabrían qué parte funcionó.
+
 ### Experimentación: evaluación sensorial y ética {#d59}
 
 ![Diapositiva 59](diapositivas/s1/059.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 59: Experimentación: evaluación sensorial y ética"}
 
 Muestra lo mínimo que una revista exige cuando participan personas, es decir, aprobación ética con su código, consentimiento firmado, seguridad microbiológica y control del sesgo en la presentación de las muestras. Si falta el primer punto, el editor devuelve el manuscrito.
+
+**CATA** significa *check-all-that-apply*. El consumidor marca en una lista todos los términos que describen la muestra. La **escala hedónica de 9 puntos** va de «me disgusta muchísimo» a «me gusta muchísimo».
+
+Cada medida de control evita un sesgo. Las cabinas impiden que una persona copie a otra. El orden aleatorio reparte el efecto de la primera muestra, que suele calificarse distinto. Los códigos de tres dígitos evitan pistas como «A» o «1», que sugieren un orden de calidad.
+
+**El trámite ético va primero.** La aprobación se pide antes de la cata, nunca después.
 
 ### Análisis de datos {#d60}
 
@@ -369,11 +558,19 @@ Muestra lo mínimo que una revista exige cuando participan personas, es decir, a
 
 Cada tipo de dato tuvo su propio análisis. ANOVA para medidas continuas, modelo mixto para la aceptación y Q de Cochran para CATA, que son respuestas de sí o no. La lección es que no existe «la estadística del artículo», sino una prueba adecuada para cada variable.
 
+La prueba depende de la **naturaleza del dato** y de **quién lo produce**. El sodio lo mide un equipo en cada lote, así que el lote entra en el modelo. La aceptación la dan personas que prueban todas las muestras, y por eso el consumidor entra como efecto **aleatorio**, es decir, como una muestra de muchas personas posibles. En CATA la respuesta es marcar o no marcar, y ahí un promedio no tiene sentido.
+
+En la Sesión 4 se estudian estas pruebas una por una. Por ahora basta con que pueda decir, para cada variable suya, si es medida, conteo o respuesta de sí o no.
+
 ### Resultados: sodio y calidad tecnológica {#d61}
 
 ![Diapositiva 61](diapositivas/s1/061.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 61: Resultados: sodio y calidad tecnológica"}
 
 Lea los resultados en tres grupos, que son lo que bajó como se esperaba (el sodio, 36 % en promedio), lo que no cambió (color, pH y grasa) y lo que empeoró (pérdida por cocción y algo de oxidación). Informar también lo desfavorable le da credibilidad al artículo.
+
+El 36 % merece atención. Se quitó 50 % de la sal, pero el sodio de la hamburguesa bajó menos. Parte de la explicación es que la sal no es la única fuente, porque la carne y otros ingredientes también aportan sodio. Es el tipo de detalle que un revisor pregunta y que el autor debe explicar.
+
+El **TBARS** mide productos de la oxidación de la grasa. Que haya subido es desfavorable, pero siguió por debajo de 2 mg de MDA/kg, el valor que los autores toman como referencia. Así se informa un resultado incómodo, con el dato, un límite conocido y su consecuencia.
 
 ### Resultados: percepción y aceptación de los consumidores {#d62}
 
@@ -381,17 +578,29 @@ Lea los resultados en tres grupos, que son lo que bajó como se esperaba (el sod
 
 En el mapa, los atributos cercanos a una muestra son los que la describen. La formulación con sal micronizada y 2 % de extracto quedó junto a «justo de sal», y por eso sostiene la hipótesis. La aceptación de todas fue cercana a 7 y no difirió del control.
 
+El **análisis de correspondencias** convierte una tabla de frecuencias en un mapa. Las muestras y los atributos que aparecen hacia el mismo lado se eligieron juntos con más frecuencia que lo esperado. No indica intensidad ni calidad.
+
+Hay una lección en el segundo recuadro. Que la aceptación no haya diferido era **lo que se buscaba**. En un estudio de reformulación, «sin diferencia» es una buena noticia, siempre que haya habido suficientes consumidores para detectarla.
+
 ### Contraste de la hipótesis {#d63}
 
 ![Diapositiva 63](diapositivas/s1/063.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 63: Contraste de la hipótesis"}
 
 La hipótesis se cumplió solo en una de las formulaciones. En lugar de ocultarlo, los autores lo usan. La sal micronizada sola no alcanza, y de ahí nace la siguiente pregunta, que es qué nivel de extracto mantiene lo salado sin cambiar el sabor. Una buena conclusión deja planteado el próximo experimento.
 
+**Cómo se escribe una conclusión con matices.** Primero lo que se cumplió y en qué condición. Después lo que no se cumplió. Al final, lo que sigue. Los autores evitan decir «la reducción de sal es viable» sin más, porque solo lo fue con una de las fórmulas.
+
+Note también la modestia de la última pregunta. No propone un tema nuevo, sino el siguiente paso lógico. Una sugerencia futura que no nace de sus datos suena a relleno.
+
 ### Del método científico a las secciones del artículo {#d64}
 
 ![Diapositiva 64](diapositivas/s1/064.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 64: Del método científico a las secciones del artículo"}
 
 Es la tabla que une todo el caso. Cópiela y complétela con el artículo principal de su tesis. Si alguna fila queda vacía, encontró una debilidad de ese artículo o una etapa que usted todavía no reconoce.
+
+La tabla funciona en los dos sentidos. De izquierda a derecha ayuda a **leer** artículos ajenos. De derecha a izquierda ayuda a **planificar** el propio, porque si sabe qué evidencia necesita cada sección puede conseguirla a tiempo.
+
+**Ejercicio.** Elija un artículo de su revista objetivo y complete las filas en veinte minutos. Cuando una fila le cueste mucho, mire si también le costaría a un lector de su manuscrito.
 
 
 ## 5. La tesis por artículos
@@ -403,17 +612,29 @@ Es la tabla que une todo el caso. Cópiela y complétela con el artículo princi
 
 La regla es una sola, **un objetivo específico, un artículo**. El primero suele ser la revisión, porque delimita lo que falta. Los siguientes responden a esa falta. Al final, el cuerpo de la tesis integra los artículos en lugar de repetirlos.
 
+El **objetivo específico** de la tesis y el **objetivo del artículo** no siempre se redactan igual. En la tesis puede decir «determinar la calidad de galletas con cañihua». En el artículo debe ser más preciso, con los niveles, las variables y el propósito.
+
+**Señales de una buena división.** Cada artículo tiene su propia hipótesis, sus propias figuras y una conclusión que no necesita a los demás. Si para entender el segundo hay que leer el primero, quizá convenga unirlos o explicar mejor el contexto.
+
 ### Tesis por artículos: Ríos-Mera, Universidade de São Paulo {#d67}
 
 ![Diapositiva 67](diapositivas/s1/067.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 67: Tesis por artículos: Ríos-Mera, Universidade de São Paulo"}
 
 Es una tesis real de la Universidade de São Paulo con seis capítulos, y los seis son artículos. Note que hay dos revisiones. Una abre la tesis y la otra aparece cuando el tema cambia de dirección.
 
+La segunda revisión de la tesis muestra algo que suele olvidarse. Cuando un proyecto cambia de rumbo, hay que volver a mirar la literatura. Una revisión de 2019 no basta para justificar un experimento de 2021.
+
+Abra el índice de la tesis con el DOI y observe la longitud de la introducción general. Es breve, porque cada capítulo trae la suya.
+
 ### Tesis por artículos: Saldaña, Universidade de São Paulo {#d68}
 
 ![Diapositiva 68](diapositivas/s1/068.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 68: Tesis por artículos: Saldaña, Universidade de São Paulo"}
 
 Es la tesis del docente, con ocho estudios. Observe cómo se agrupan. Primero las propiedades del producto, luego la percepción dinámica y al final los factores externos al alimento. El orden de los capítulos cuenta una historia, aunque los artículos se publicaron en revistas y años distintos.
+
+Mire la lista como una sucesión de preguntas. ¿Cómo es el producto? ¿Cómo se percibe mientras se come? ¿Qué cambia cuando el consumidor ve la etiqueta o conoce el proceso? Cada respuesta dio origen al siguiente estudio.
+
+También muestra que una tesis no se publica en una sola revista ni en un solo año. Lo que la mantiene unida es el hilo de preguntas, no el lugar de publicación.
 
 ### Normativa vigente de la UNS sobre la tesis doctoral {#d69}
 
@@ -423,11 +644,22 @@ Es la tesis del docente, con ocho estudios. Observe cómo se agrupan. Primero la
 
 Estas dos láminas traducen el reglamento vigente de la UNS. La idea central es que **publicar es un requisito para el grado de doctor** y no un mérito adicional. También se piden avances en al menos dos eventos académicos. Confirme siempre el trámite con su asesor y la Escuela de Posgrado, porque la norma puede modificarse.
 
+**Qué hacer con esta información desde hoy**
+
+- Reserve tiempo para la publicación en su cronograma. Entre el envío y la aceptación pasan meses.
+- Anote los eventos académicos donde podría presentar avances y sus fechas de resúmenes.
+- Escriba la afiliación a la UNS exactamente como la pide la universidad. Un error en la afiliación puede impedir que el artículo se reconozca.
+- Guarde la carta de aceptación y el DOI, que son las constancias más fáciles de obtener.
+
 ### Los artículos como sustento de la tesis en la UNS {#d71}
 
 ![Diapositiva 71](diapositivas/s1/071.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 71: Los artículos como sustento de la tesis en la UNS"}
 
 Resuelve una confusión frecuente. El reglamento no permite entregar artículos compilados, pero sí exige publicar. La salida es la **tesis integrada**, donde los capítulos se redactan a partir de los artículos y estos se adjuntan completos como anexos.
+
+La diferencia entre compilar e integrar se nota al leer. En una **compilación**, el lector encuentra tres artículos seguidos, con tres introducciones parecidas y métodos repetidos. En una **tesis integrada**, encuentra un solo relato que usa los resultados de los tres y discute lo que significan en conjunto.
+
+Por eso la integración no es un trámite de formato. Es la parte donde usted demuestra que entiende la relación entre sus trabajos.
 
 ### Modelo de tesis integrada: Miano, Universidade de São Paulo {#d72}
 
@@ -435,17 +667,29 @@ Resuelve una confusión frecuente. El reglamento no permite entregar artículos 
 
 La tesis de Miano es el modelo de esa solución. El cuerpo ocupa unas 30 páginas y los artículos van en los apéndices. Compruebe que el cuerpo no copia los artículos. Los resume por partes y conecta unos con otros.
 
+**Qué copiar del modelo.** La proporción, con un cuerpo breve y los artículos completos al final. La organización por temas y no por artículos. Y las frases de conexión entre secciones, que explican por qué a un estudio le siguió el otro.
+
+Revise antes las condiciones de la editorial. Casi todas permiten incluir el artículo en la tesis, pero a veces piden una nota o limitan la versión que puede mostrarse en el repositorio.
+
 ### Del artículo al capítulo: cómo se redacta el cuerpo de la tesis {#d73}
 
 ![Diapositiva 73](diapositivas/s1/073.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 73: Del artículo al capítulo: cómo se redacta el cuerpo de la tesis"}
 
 Indica cómo escribir ese cuerpo. Cada parte toma dos o tres artículos, dice qué encontraron en conjunto y explica cómo llevan a la parte siguiente. La conclusión general responde a la pregunta de la tesis, no a la de cada artículo.
 
+**Un párrafo modelo, con datos ilustrativos.** «La germinación aumentó los fenoles del grano (Artículo 2), pero ese aumento no se conservó por completo en la galleta horneada (Artículo 3). En conjunto, los resultados indican que el horneado limita el beneficio de la germinación, lo que llevó a evaluar temperaturas menores (Artículo 4)».
+
+Cuente lo que hace ese texto en tres líneas. Resume dos artículos, saca una conclusión que ninguno de ellos tenía por separado y justifica el tercero.
+
 ### Flujo de trabajo de una tesis por artículos {#d74}
 
 ![Diapositiva 74](diapositivas/s1/074.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 74: Flujo de trabajo de una tesis por artículos"}
 
 Son los ocho pasos del flujo de trabajo. Deténgase en el tercero. La revista aparece **antes** que los experimentos y la redacción, porque define qué nivel de explicación, qué estadística y qué extensión le van a pedir.
+
+**Los pasos que más se saltan** son el tercero, elegir la revista, y el de bocetar las figuras antes de experimentar. Saltárselos no impide terminar, pero multiplica las correcciones.
+
+Ponga una fecha al lado de cada paso de su primer artículo. Si el paso ya pasó, anote qué quedó pendiente. Ese cronograma es la mejor preparación para hablar con su asesor la próxima semana.
 
 
 ## 6. Estado del arte, brecha y revisión sistemática
@@ -459,6 +703,15 @@ El esquema se recorre de izquierda a derecha. Las lecturas alimentan el **estado
 
 **Interpretación.** Los tres términos no son sinónimos. El estado del arte es lo que se sabe, la brecha es lo que falta y la contribución es lo que usted agrega. Pruebe a escribir la suya en una sola frase que empiece con «mejora», «demuestra que» o «es el primero en». Si no le sale, el editor tampoco la va a encontrar. La explicación completa está en la [lección](sesion-1.qmd#estado-del-arte-brecha-y-contribución).
 
+**Cómo construir el suyo en cuatro movimientos**
+
+1. Escriba en una frase lo que **ya se sabe**, con la cantidad aproximada de estudios.
+2. Escriba lo que esos estudios **no midieron**, no compararon o no explicaron.
+3. Explique **por qué importa** ese hueco. Que nadie lo haya hecho no basta; puede que a nadie le interese.
+4. Diga qué **agregará** su trabajo para llenarlo.
+
+El tercer movimiento es el que más se olvida. «No hay estudios en cañihua» es una ausencia. «No se sabe en qué momento aparece el amargor de la cañihua, y sin ese dato no se puede decidir cómo corregirlo» es una brecha.
+
 ### Tamice la literatura con cada palabra clave {#d77}
 
 ![Diapositiva 77](diapositivas/s1/077.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 77: Tamice la literatura con cada palabra clave"}
@@ -466,6 +719,10 @@ El esquema se recorre de izquierda a derecha. Las lecturas alimentan el **estado
 Cada tamiz es una palabra que se agrega a la búsqueda. La palabra *quinoa* en cualquier parte del texto da 12 385 resultados. En título, resumen o palabras clave quedan 1608. Al sumar el producto bajan a 104 y al sumar la evaluación sensorial, a 37.
 
 **Interpretación.** Con 12 385 artículos nadie puede afirmar una brecha; con 37 sí, porque los puede leer todos. AND estrecha la búsqueda, OR la ensancha con sinónimos y una segunda base confirma que no se perdió nada. Los números son del 2 de enero de 2027 y cambian cada día, así que anote la fecha de la suya.
+
+**Los operadores, uno por uno.** AND exige que aparezcan todas las palabras. OR acepta cualquiera de ellas y sirve para sinónimos, como *kiwicha* y *amaranth*. Las comillas buscan la frase exacta. El asterisco recoge variantes, así que *cook\** encuentra *cookie* y *cooking*. Limitar a título, resumen y palabras clave evita artículos que solo mencionan el grano de paso.
+
+**Equilibrio.** Una cadena demasiado amplia entrega miles de documentos imposibles de leer. Una demasiado estrecha deja fuera estudios importantes. Si obtiene menos de diez, quite un término; si obtiene más de doscientos, agregue uno.
 
 ### LeapSpace: aproveche los 1 200 caracteres {#d78}
 
@@ -475,6 +732,16 @@ La caja de LeapSpace admite 1200 caracteres y la mayoría escribe apenas una lí
 
 **Interpretación.** La calidad de la respuesta depende de la pregunta. El ejemplo usa 366 caracteres y ya devuelve una tabla útil. Las repreguntas tienen un límite de 500. En la [lección](sesion-1.qmd#una-consulta-completa-en-leapspace) está la consulta modelo para copiar y adaptar.
 
+**Qué va en cada pieza**
+
+- **Propósito.** «Busco justificar un experimento para mi tesis».
+- **Duda.** «No sé si se ha medido la percepción temporal».
+- **Pregunta.** Una sola, con el producto y la variable.
+- **Filtros.** Años, tipo de documento y matriz alimentaria.
+- **Formato.** «Responde en una tabla con producto, método y limitación».
+
+Sin la última pieza, la herramienta entrega párrafos, y con párrafos es difícil comparar estudios. Escriba la pregunta en inglés, porque la mayor parte de lo indizado en Scopus está en ese idioma.
+
 ### La consulta completa devuelve una matriz de evidencia {#d79}
 
 ![Diapositiva 79](diapositivas/s1/079.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 79: La consulta completa devuelve una matriz de evidencia"}
@@ -483,11 +750,19 @@ Es el resultado real de esa consulta. Entregó 17 artículos en una tabla con pr
 
 **El límite.** Se le pidió el autor y no lo dio. Abra la ficha de cada artículo y complete lo que falta antes de usar la tabla.
 
+**Cómo leer una matriz de evidencia.** Recorra primero la columna de limitaciones. Si varios estudios comparten la misma, ahí hay una brecha probable. Después recorra la de métodos. Si todos midieron con una sola técnica, usar otra puede ser su aporte.
+
+Complete la tabla con tres columnas más, que son el nivel usado, el número de repeticiones y una cita textual corta con su página. Esa última le ahorrará volver a buscar el artículo cuando escriba la Discusión.
+
 ### LeapSpace explora; usted demuestra la brecha {#d80}
 
 ![Diapositiva 80](diapositivas/s1/080.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 80: LeapSpace explora; usted demuestra la brecha"}
 
 Los cinco pasos combinan la búsqueda asistida con la tradicional. La herramienta propone, pero usted abre las fuentes, repite la cadena en Scopus, exporta las referencias y decide. Las tres cruces marcan el límite. No se cita la respuesta, no reemplaza un protocolo PRISMA y solo ve lo que está indizado en Scopus.
+
+La regla para decidir qué se puede delegar es sencilla. Delegue lo que usted puede **comprobar**. La herramienta puede encontrar artículos, agruparlos y proponer palabras clave, porque usted verifica cada resultado abriendo la fuente. No puede decidir si una brecha es importante ni responder por lo que se publica.
+
+Muchas revistas piden declarar el uso de inteligencia artificial en la redacción. Lea la política de la suya y guarde las consultas que hizo, con fecha.
 
 ### Verifique a la IA con el artículo original {#d81}
 
@@ -496,6 +771,10 @@ Los cinco pasos combinan la búsqueda asistida con la tradicional. La herramient
 Es un caso de verificación con un artículo del docente. La IA afirmó que el estudio no separa la cañihua de la cáscara de uva. Es cierto a medias. La cuadrícula muestra el diseño real, con tres niveles de cañihua por dos de uva y un control. Con esa estructura **sí** se estiman el efecto de cada ingrediente y su interacción. Lo que no existe es una galleta solo con cañihua.
 
 **Interpretación.** La frase de la IA llevaba a una brecha vaga. Leer la sección 2.2 del original la convierte en una brecha exacta, que se puede escribir y defender.
+
+Desglosemos la cuadrícula. Con dos ingredientes que varían de manera independiente se forma un **factorial**. El efecto de la cañihua se obtiene comparando niveles de cañihua con la misma cantidad de uva. La **interacción** dice si ese efecto cambia cuando la uva aumenta.
+
+**La lección de fondo.** Una afirmación de la IA puede ser parcialmente cierta, y esas son las más difíciles de detectar. Compruebe siempre tres cosas en el original, que son el diseño, las muestras y la condición exacta en que se obtuvo el resultado.
 
 ### Paso 1 de la tesis: una revisión sistemática para elegir el tema {#d82}
 
@@ -509,6 +788,10 @@ Abre el ejemplo real que recorre las láminas siguientes. Antes de hacer una sol
 
 El diagrama de flujo cuenta cómo 804 registros terminaron en 476 estudios. Lo que convence a un editor no es la cantidad, sino que cada exclusión tenga un motivo escrito **antes** de empezar. Así otro grupo puede repetir la selección y llegar al mismo conjunto. PRISMA 2020 indica qué se debe informar (Page et al., 2021).
 
+**Las etapas del diagrama.** En la *identificación* se reúnen los registros de todas las bases y se quitan los duplicados. En el *cribado* se leen títulos y resúmenes. En la *elegibilidad* se abre el texto completo. En la *inclusión* quedan los estudios que se analizan.
+
+Cada flecha lateral debe llevar un número y un motivo, como «no usó un alimento» o «sin dato de sustitución». Si dos personas seleccionan por separado y luego comparan, el resultado es más confiable. Anote los números mientras trabaja, porque reconstruirlos después es casi imposible.
+
 ### Mapa bibliométrico: vea el campo antes de buscar la brecha {#d84}
 
 ![Diapositiva 84](diapositivas/s1/084.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 84: Mapa bibliométrico: vea el campo antes de buscar la brecha"}
@@ -517,17 +800,29 @@ En un mapa bibliométrico cada círculo es una palabra clave, su tamaño indica 
 
 **Cómo leerlo.** Un círculo pequeño y alejado puede ser una brecha o un tema que a nadie le interesa. El mapa no distingue entre ambas cosas; solo leer los artículos lo hace.
 
+**Qué puede y qué no puede decir el mapa.** Muestra qué temas se estudian juntos y cuáles empiezan a crecer. No dice si los resultados fueron buenos ni si coinciden entre sí.
+
+Para usarlo en su Introducción, no describa el gráfico completo. Extraiga una sola idea, por ejemplo que las palabras relacionadas con percepción sensorial están lejos de las relacionadas con cañihua, y compruébela con una búsqueda en la base.
+
 ### Resultado 1: panorama de los 476 estudios incluidos {#d85}
 
 ![Diapositiva 85](diapositivas/s1/085.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 85: Resultado 1: panorama de los 476 estudios incluidos"}
 
 Describe el conjunto antes de analizar efectos, y ese es el orden correcto en los Resultados de una revisión. La cañihua aparece sola en 6 de 476 estudios, el 1,3 %. Todavía no es una brecha demostrada, pero es el primer indicio.
 
+Describir el conjunto incluye decir qué granos, qué productos, qué países y qué años aparecen. Con eso el lector sabe hasta dónde valen las conclusiones. Si casi todos los estudios son de pan, no corresponde generalizar a bebidas.
+
+**Cómo convertirlo en una frase.** «De los 476 estudios, 6 evaluaron la cañihua sola (1,3 %)». El número absoluto y el porcentaje van juntos, porque cada uno aclara al otro.
+
 ### Resultado 2: mapa de evidencia por propiedad y producto {#d86}
 
 ![Diapositiva 86](diapositivas/s1/086.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 86: Resultado 2: mapa de evidencia por propiedad y producto"}
 
 Cada celda cruza un producto con una propiedad y su color dice cuántos estudios la midieron. Las celdas grises están vacías. Un mapa así muestra de un vistazo lo que un texto corrido de veinte páginas escondería, es decir, **dónde nadie ha medido**.
+
+Antes de celebrar una celda vacía, pregúntese **por qué** está vacía. Puede ser una oportunidad. También puede ser una combinación sin sentido, como medir volumen específico en una bebida.
+
+Un **mapa de calor** como este funciona con cualquier tema. Ponga en las filas los productos o materias primas y en las columnas las variables. Cuente los estudios y coloree. En una tarde tendrá una figura que justifica su experimento mejor que tres páginas de texto.
 
 ### Resultado 3: mejora la composición; la textura varía {#d87}
 
@@ -537,11 +832,19 @@ Las barras muestran qué porcentaje de estudios informó aumento, disminución o
 
 **Interpretación.** Cuando los estudios no coinciden, la respuesta suele estar en otra variable. Aquí depende del tipo de producto y del nivel de sustitución. Ese desacuerdo es una pregunta de investigación esperando autor.
 
+Contar cuántos estudios suben o bajan se llama **conteo de votos**. Es fácil de entender, pero tiene un límite, porque trata igual a un estudio con treinta repeticiones y a uno con tres. Por eso se usa para describir y no para estimar el tamaño del efecto.
+
+**Cómo buscar la explicación del desacuerdo.** Separe los estudios por una variable, como el nivel de sustitución, y vuelva a contar. Si dentro de cada grupo los resultados coinciden, encontró la causa. Esa separación puede ser la figura más citada de su revisión.
+
 ### Resultado 4: cómo se evaluó la calidad sensorial {#d88}
 
 ![Diapositiva 88](diapositivas/s1/088.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 88: Resultado 4: cómo se evaluó la calidad sensorial"}
 
 Casi dos de cada tres estudios hicieron alguna prueba sensorial, pero solo 4 usaron métodos temporales. Dicho de otro modo, sabemos si el producto gustó, pero casi nunca **en qué momento** apareció el amargor que lo arruinó. Este es el segundo indicio de la brecha.
+
+Los métodos **estáticos** piden una sola nota después de probar. Los **temporales** registran qué se percibe segundo a segundo. En TDS el participante elige la sensación dominante en cada momento; en TCATA marca todas las que percibe.
+
+La diferencia importa en granos andinos porque el amargor y la astringencia suelen aparecer tarde. Una prueba estática mezcla el buen comienzo con el mal final y entrega un promedio que no describe ninguno de los dos.
 
 ### Resultado 5: el compromiso entre nutrición y aceptación {#d89}
 
@@ -551,6 +854,10 @@ Cada punto es una combinación de producto, grano y nivel. En 32 de 38 la acepta
 
 **Interpretación.** No basta con informar que un pan tiene más proteína. Si nadie lo quiere comer, el beneficio se queda en el papel. Por eso la evaluación sensorial debe ir junto con la nutricional.
 
+La conversión a **cambio porcentual frente al control** permite comparar estudios que usaron escalas o recetas distintas. Cada punto se compara con su propio control y no con los demás.
+
+Tenga presente lo que el gráfico no puede afirmar. Que la aceptación baje en la mayoría no significa que bajará en su producto. Significa que quien proponga una galleta andina debe explicar cómo evitará esa caída. Ahí está la justificación de estudiar el proceso, el nivel o la combinación de ingredientes.
+
 ### Esquema mecanístico de la revisión, elaborado en BioRender {#d90}
 
 ![Diapositiva 90](diapositivas/s1/090.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 90: Esquema mecanístico de la revisión, elaborado en BioRender"}
@@ -559,11 +866,19 @@ Convierte los resultados en una secuencia de causas. La harina andina cambia la 
 
 **Para su artículo.** Un esquema así explica el mecanismo sin obligar al lector a reconstruirlo. Dibuje solo lo que sus datos o sus citas sostienen.
 
+**Cómo leer las cajas.** Cada flecha equivale a «porque». La fibra absorbe agua, **por eso** la masa se hidrata menos; la masa se hidrata menos, **por eso** se expande menos; se expande menos, **por eso** la miga queda dura. Si entre dos cajas no puede decir ese «por eso» con una cita, la flecha no debe estar.
+
+Un esquema de mecanismo se coloca en la Discusión y no en Resultados, porque contiene interpretación.
+
 ### Brecha identificada a partir de los resultados {#d91}
 
 ![Diapositiva 91](diapositivas/s1/091.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 91: Brecha identificada a partir de los resultados"}
 
 Las barras bajan de 476 estudios a 13 con cañihua y 4 con métodos temporales. Aquí se cierra el razonamiento. La brecha aparece **después** de la búsqueda y de los resultados, como una conclusión. Son dos vacíos, la cañihua y la percepción en el tiempo. Hay además un problema de calidad, porque muchos estudios no informaron la dispersión y no se pudieron combinar. Informe siempre la desviación estándar y el n; de eso depende que otros puedan usar su trabajo.
+
+El razonamiento completo se escribe en un párrafo. «De 476 estudios, 13 incluyeron cañihua y 4 usaron métodos temporales. Ninguno combinó ambos. Por ello se desconoce cómo evoluciona la percepción de productos con cañihua durante el consumo». Tres frases, tres números y una consecuencia.
+
+**Lo que aprendemos del problema de calidad.** Un estudio que informa 4,2 sin su desviación estándar no puede entrar en un metaanálisis. El esfuerzo de quien lo hizo se pierde para la evidencia acumulada.
 
 ### Atributos de una revisión publicable en una revista líder {#d92}
 
@@ -571,17 +886,27 @@ Las barras bajan de 476 estudios a 13 con cañihua y 4 con métodos temporales. 
 
 Ordena en cinco pasos lo que una revista líder espera de una revisión. La diferencia con una revisión común está en los pasos 3 a 5, donde se **extraen datos** y se analizan. Resumir artículos uno tras otro no alcanza.
 
+La palabra clave del cuarto paso es **análisis**. Resumir es decir «A encontró esto y B encontró aquello». Analizar es decir «cuando el nivel fue menor de 20 %, la dureza no cambió; por encima, aumentó en casi todos los estudios». La segunda frase no estaba en ningún artículo. Apareció al juntarlos, y esa es la contribución de una revisión.
+
 ### Cómo escribir un artículo de revisión publicable {#d93}
 
 ![Diapositiva 93](diapositivas/s1/093.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 93: Cómo escribir un artículo de revisión publicable"}
 
 Es la ruta práctica para escribir la suya. El primer filtro es el más importante. Con menos de unos 50 artículos originales no hay material suficiente y, si existe una revisión reciente, tendrá que justificar qué agrega otra.
 
+**Una planificación realista.** El protocolo y la cadena se definen en una semana. El cribado de unos quinientos registros toma otras dos. La extracción de datos es la parte más larga, de uno a dos meses. La redacción avanza rápido si las tablas están listas. Son tiempos orientativos para una persona con dedicación parcial.
+
+Empiece por buscar si existe una revisión sobre su tema en los últimos tres años. Si existe, léala con cuidado. La sección final casi siempre dice qué falta.
+
 ### Paso 2: la brecha se convierte en un artículo original {#d94}
 
 ![Diapositiva 94](diapositivas/s1/094.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 94: Paso 2: la brecha se convierte en un artículo original"}
 
 La brecha se transforma en un experimento. Estalla et al. (2026) elaboraron galletas con cañihua y cáscara de uva, midieron composición y textura, y siguieron la percepción en el tiempo. Cada decisión del diseño responde a uno de los vacíos de la revisión. Esa correspondencia es lo que hace que un artículo se vea necesario.
+
+**De la brecha al diseño, decisión por decisión.** La falta de estudios con cañihua definió el ingrediente. La falta de métodos temporales definió la prueba sensorial. La caída de la aceptación justificó combinarla con otro ingrediente. Los problemas para informar la variabilidad llevaron a declarar repeticiones y dispersión.
+
+Haga una tabla de dos columnas para su tesis, con el vacío a la izquierda y la decisión a la derecha. Toda decisión sin vacío necesita otra justificación.
 
 ### La brecha se mueve: avance artículo por artículo {#d95}
 
@@ -590,6 +915,10 @@ La brecha se transforma en un experimento. Estalla et al. (2026) elaboraron gall
 Arriba se ve una cadena. La revisión encuentra una brecha, un artículo la llena en parte y de ahí nace la siguiente. Abajo se comparan dos formas de trabajar. Quien guarda todo para el quinto año corre el riesgo de que otro grupo lo publique antes. Quien avanza por etapas asegura un artículo cada vez.
 
 **Interpretación.** La brecha se mueve porque otros también investigan. Repita su búsqueda justo antes de enviar. Avanzar por etapas no significa cortar un mismo experimento en pedazos; cada artículo debe responder a una pregunta propia.
+
+Cortar un experimento en pedazos se conoce como *salami slicing*. Ocurre cuando una misma muestra, con las mismas condiciones, se reparte en dos artículos, uno con la composición y otro con la textura. El editor lo detecta al comparar los métodos.
+
+**La diferencia está en la pregunta.** Dos artículos legítimos pueden compartir materia prima, pero cada uno plantea algo distinto y cita al otro con claridad.
 
 
 ## 7. Diseño experimental del primer artículo
@@ -603,11 +932,19 @@ Las dos rutas tienen los mismos ingredientes en distinto orden. En la tradiciona
 
 **Interpretación.** El beneficio es doble. Se gasta menos en ensayos que nadie va a leer y se descubre a tiempo el ensayo que falta. Mantenga la mente abierta, porque un resultado inesperado puede cambiar el plan.
 
+**Cómo hacer un boceto de figura.** Tome una hoja, dibuje los ejes, escriba las unidades y trace la curva que espera según su hipótesis. Agregue dónde estaría el control y cuántos puntos tendría. En ese momento suelen aparecer los problemas, como que faltan niveles intermedios o que dos variables dicen lo mismo.
+
+Haga uno por cada figura prevista, entre cuatro y seis para un artículo completo. Si no puede dibujar la figura, todavía no sabe qué va a medir.
+
 ### La redacción no compensa un mal diseño {#d98}
 
 ![Diapositiva 98](diapositivas/s1/098.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 98: La redacción no compensa un mal diseño"}
 
 Una buena redacción hace visible un buen diseño, pero no lo fabrica. Si solo hubo un lote, ninguna frase lo convierte en tres. Por eso el diseño se discute hoy, antes de escribir.
+
+Los errores de un manuscrito son de dos clases. Los **corregibles**, como una frase confusa, una tabla mal ordenada o una cita faltante, se resuelven en el escritorio. Los **incorregibles**, como la falta de control, un solo lote o una variable que no se midió, solo se resuelven en el laboratorio.
+
+Un revisor puede perdonar los primeros. Los segundos terminan en rechazo. De ahí que esta parte de la sesión pese más que cualquier regla de estilo.
 
 ### Etapas del diseño y la conducción de un experimento {#d99}
 
@@ -615,11 +952,26 @@ Una buena redacción hace visible un buen diseño, pero no lo fabrica. Si solo h
 
 Las ocho etapas están explicadas con un mismo ejemplo de galletas con cañihua germinada. Sígalo de principio a fin y note que la etapa 5, el número de repeticiones, se decide **antes** de la etapa 6, la ejecución. Decidirlo después, según cómo salen los datos, es una práctica cuestionable.
 
+**Los términos que necesita dominar**
+
+- **Factor.** Lo que usted cambia a propósito, como el porcentaje de cañihua.
+- **Nivel.** Cada valor del factor, como 0, 10 y 20 %.
+- **Tratamiento.** Cada combinación de niveles que se prueba.
+- **Variable respuesta.** Lo que mide, como la dureza.
+- **Variable controlada.** Lo que mantiene fijo, como la temperatura del horno.
+- **Control.** El tratamiento de referencia.
+
+Escríbalos para su experimento. Si una misma cosa aparece como factor y como respuesta, hay un problema de planteamiento.
+
 ### Los tres principios del diseño de experimentos {#d100}
 
 ![Diapositiva 100](diapositivas/s1/100.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 100: Los tres principios del diseño de experimentos"}
 
 Son los tres pilares del diseño. La **repetición** permite estimar el error. La **aleatorización** evita que un tratamiento reciba siempre la mejor posición del horno. El **control local** separa las diferencias entre días o lotes para que no se confundan con el efecto que usted estudia.
+
+**Qué se pierde si falta cada pilar.** Sin repetición no se puede calcular el error, y entonces ninguna diferencia es creíble. Sin aleatorización, una bandeja que siempre va al fondo del horno parecerá un efecto del tratamiento. Sin control local, el ruido entre días puede esconder una diferencia que sí existe.
+
+Aleatorizar es **sortear**, con una función del programa o con papeles numerados. Elegir un orden «al azar» con la cabeza no funciona, porque las personas seguimos patrones sin darnos cuenta.
 
 ### Pseudorrepetición frente a repetición verdadera {#d101}
 
@@ -629,17 +981,35 @@ En el panel izquierdo hay una sola bandeja por método y cuatro muestras tomadas
 
 **Regla para recordar.** Pregúntese cuántas veces se aplicó el **tratamiento**, no cuántas veces se usó el equipo de medida. Tratar las lecturas repetidas como independientes es la pseudorrepetición que describió Hurlbert (1984).
 
+La **unidad experimental** es la porción más pequeña de material a la que se aplica un tratamiento de manera independiente. La **unidad de observación** es aquello que se mide. A veces coinciden y a veces no.
+
+**Más ejemplos**
+
+- Se hornean diez galletas en una bandeja. La unidad experimental es la hornada; las galletas son observaciones.
+- Se fermentan tres tanques y se toman cinco muestras de cada uno. n = 3.
+- Cada consumidor prueba todas las muestras. El consumidor funciona como bloque.
+
+Inflar n hace que el valor p baje de manera artificial. El resultado parece más seguro de lo que es.
+
 ### Repetición verdadera en la determinación de fenoles totales {#d102}
 
 ![Diapositiva 102](diapositivas/s1/102.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 102: Repetición verdadera en la determinación de fenoles totales"}
 
 Aquí está bien hecho. Cada lote de quinua recorre todo el proceso por su cuenta, desde la extracción hasta la lectura. La variación entre lotes es la que interesa, porque es la que encontrará quien repita el estudio.
 
+**Repetición biológica o experimental y réplica técnica** son términos que verá en las guías. La primera vuelve a empezar desde la materia prima. La segunda repite solo la lectura. Ambas son útiles, pero cumplen funciones distintas. La réplica técnica mejora la precisión de cada dato; la repetición experimental es la que se cuenta como n.
+
+En Métodos escríbalo sin ambigüedad. «Se elaboraron tres lotes independientes en días distintos; cada extracto se midió por triplicado y se usó el promedio por lote (n = 3)».
+
 ### Pseudorrepetición en la determinación de fenoles totales {#d103}
 
 ![Diapositiva 103](diapositivas/s1/103.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 103: Pseudorrepetición en la determinación de fenoles totales"}
 
 Es el mismo ensayo con el error habitual. Un solo extracto se reparte en tres tubos. Las tres lecturas salen casi iguales y la desviación se ve pequeña, pero solo informa lo bien que trabajó el espectrofotómetro. No dice nada sobre la quinua.
+
+**Cómo reconocer el error en un artículo ajeno.** Desconfíe cuando la desviación estándar es muy pequeña en todas las muestras, cuando el texto solo dice «análisis por triplicado» y cuando no se menciona cuántos lotes se prepararon.
+
+Si ya trabajó así, todavía hay salida. Informe los datos como un solo lote, sin pruebas de comparación, o repita el ensayo con dos lotes más antes de enviar.
 
 ### Croquis de un diseño en bloques completos al azar {#d104}
 
@@ -649,11 +1019,23 @@ En el croquis, cada rectángulo es un bloque, cada fila una unidad experimental 
 
 **Qué hacer con los círculos.** Se promedian por fila antes del ANOVA. El modelo de arriba tiene un término para el bloque, y así la diferencia entre días sale del error.
 
+El modelo de la lámina se lee como una suma. Cada dato es igual a la **media general**, más el efecto del **tratamiento**, más el efecto del **bloque**, más el **error** que queda sin explicar. El análisis de varianza calcula cuánto pesa cada parte.
+
+Si el bloque explica mucha variación, valió la pena incluirlo, porque esa variación ya no está en el error y las diferencias entre tratamientos se ven mejor. Si explica muy poco, el diseño no pierde validez, solo se ganó menos.
+
 ### Diseños experimentales usados en ciencias agroalimentarias {#d105}
 
 ![Diapositiva 105](diapositivas/s1/105.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 105: Diseños experimentales usados en ciencias agroalimentarias"}
 
 Los tres diseños se distinguen por cuántas fuentes de variación controlan. El completamente al azar no controla ninguna, el de bloques controla una y el cuadrado latino, dos. La ecuación de cada uno agrega un término por cada fuente.
+
+**Cuándo usar cada uno**
+
+- **Completamente al azar (DCA).** Todo se prepara en un mismo día, con un mismo lote y un mismo equipo.
+- **Bloques completos al azar (DBCA).** Hay una fuente conocida de variación, como el día o el lote de harina.
+- **Cuadrado latino (DCL).** Hay dos fuentes, como el día y el operador, y el número de tratamientos coincide con el de filas y columnas.
+
+En alimentos el segundo es el más frecuente, porque casi nunca alcanza un solo día para elaborar todas las repeticiones.
 
 ### Bloques en la elaboración de pan con harina de quinua {#d106}
 
@@ -661,11 +1043,19 @@ Los tres diseños se distinguen por cuántas fuentes de variación controlan. El
 
 Aplica los bloques a un pan con quinua. Cada día de producción incluye las seis formulaciones, así que todas comparten las mismas condiciones. El recuadro rojo marca la unidad experimental y el verde, la de observación. El pan sin quinua es el control con el que se comparan las demás.
 
+Siga un día de producción. Se pesan las seis formulaciones, se sortea el orden de amasado, se hornean y se mide cada pan. Al día siguiente se repite todo con un sorteo nuevo. Cada día es un **bloque completo** porque contiene los seis tratamientos.
+
+Si un día solo se pudieran hacer cuatro, el bloque quedaría incompleto y el análisis cambiaría. Por eso conviene probar antes cuántas formulaciones caben en una jornada.
+
 ### Factorial más control en bloques: muffins con cañihua germinada {#d107}
 
 ![Diapositiva 107](diapositivas/s1/107.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 107: Factorial más control en bloques: muffins con cañihua germinada"}
 
 Combina un factorial con un control aparte. Hay dos niveles de cañihua por dos de azúcar, lo que da cuatro formulaciones, más una sin cañihua ni reducción. El factorial permite saber si el efecto de la cañihua **depende** de cuánta azúcar se quitó. Los tres muffins de cada unidad se promedian.
+
+Una **interacción** significa que el efecto de un factor depende del nivel del otro. Por ejemplo, si con azúcar normal la cañihua baja poco la aceptación, pero con azúcar reducida la baja mucho, hay interacción. En ese caso no se puede hablar del «efecto de la cañihua» a secas; hay que decir en qué condición.
+
+El control aparte permite otra pregunta. ¿Alguna de las cuatro fórmulas difiere del muffin tradicional? Esa comparación se hace con una prueba pensada para un control, como la de Dunnett.
 
 ### Criterios para el uso de bloques en estudios con granos andinos {#d108}
 
@@ -673,11 +1063,19 @@ Combina un factorial con un control aparte. Hay dos niveles de cañihua por dos 
 
 La tabla responde qué puede ser un bloque. Es cualquier cosa que cambie los resultados y que usted pueda identificar de antemano, como el día, el lote de grano o la persona que evalúa. Si no hay una fuente clara, no bloquee, porque gastaría grados de libertad sin ganar precisión.
 
+**Una regla práctica.** Bloquee lo que puede controlar y aleatorice lo que no. El día de trabajo se puede controlar porque usted lo planifica. La posición exacta dentro del horno es difícil de fijar, así que se sortea.
+
+El bloque no es un factor de interés. No se discute si el martes fue mejor que el lunes. Solo se retira su efecto para ver con más nitidez el de los tratamientos.
+
 ### Selección del diseño experimental {#d109}
 
 ![Diapositiva 109](diapositivas/s1/109.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 109: Selección del diseño experimental"}
 
 Es un árbol de decisión. Empiece por contar las fuentes de variación que puede nombrar, sin incluir los tratamientos, y siga la rama. La última pregunta es aparte. Tener dos o más factores define cómo se combinan los tratamientos, y eso se puede hacer dentro de un DCA o de un DBCA.
+
+**Recorra el árbol con su caso.** ¿Todo el material es homogéneo y se trabaja en un solo día? DCA. ¿Necesita varios días? DBCA con el día como bloque. ¿Varios días y varios operadores que rotan? DCL. ¿Estudia dos factores a la vez? Un arreglo factorial dentro del diseño que eligió.
+
+El factorial **no es un diseño**, sino una manera de armar los tratamientos. Por eso lo correcto es escribir «arreglo factorial 2 × 2 en un DBCA con tres bloques».
 
 ### Advertencia: un diseño estadístico puede ocultar un máximo {#d110}
 
@@ -687,11 +1085,19 @@ Cuenta un caso del libro. La curva de respuesta se veía suave y convincente, pe
 
 **Interpretación.** El programa ajusta una curva a los puntos que usted le da; no le avisa de lo que no midió. Haga ensayos preliminares con más niveles antes de fijar los rangos.
 
+La **superficie de respuesta** sirve para buscar condiciones óptimas con pocos ensayos. Usa casi siempre una ecuación de segundo grado, que solo puede dibujar una curva con un único máximo o mínimo. Si el fenómeno real tiene un pico estrecho entre dos niveles, la ecuación lo aplana.
+
+**Cómo protegerse.** Explore primero con más niveles y una sola variable. Revise que el modelo se ajuste bien. Y termine con un **ensayo de verificación**, donde elabora la fórmula óptima y comprueba que el valor real se parece al que el modelo predijo.
+
 ### Declaración del diseño en Food Research International {#d111}
 
 ![Diapositiva 111](diapositivas/s1/111.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 111: Declaración del diseño en Food Research International"}
 
 Es la declaración del diseño tal como se publicó. Léala buscando cinco datos, que son el tipo de diseño, qué es un bloque, cuánto vale n, qué factores y niveles hay y cuál es el control. Si los cinco están en su párrafo, el revisor no tendrá que preguntar.
+
+**Una plantilla para su párrafo.** «Se empleó un diseño [tipo] con [número] bloques, correspondientes a [qué es el bloque]. Los factores fueron [A] en [niveles] y [B] en [niveles]. La unidad experimental fue [qué], y de cada una se midieron [cuántas] submuestras, que se promediaron antes del análisis (n = [número])».
+
+Complete los corchetes antes de empezar el experimento. Si alguno queda vacío, resuélvalo ahora.
 
 ### Evaluación sensorial dinámica {#d112}
 
@@ -701,11 +1107,19 @@ El mismo jugo evaluado con dos métodos dinámicos. El eje horizontal es el tiem
 
 **Interpretación.** Una nota única al final del consumo habría dicho «no gustó». Las curvas dicen cuándo y por qué dejó de gustar, y eso orienta la reformulación.
 
+Conviene saber qué hay detrás de las curvas. En el eje vertical está la **proporción de personas** que eligió o marcó un atributo en cada segundo. En TDS se agregan dos líneas horizontales. La de *azar* marca lo que se obtendría respondiendo sin pensar y la de *significancia*, el valor desde el cual la dominancia es creíble.
+
+Una curva por debajo de esas líneas no se interpreta, por llamativa que parezca.
+
 ### Ficha de análisis aplicada a un artículo Q1 {#d113}
 
 ![Diapositiva 113](diapositivas/s1/113.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 113: Ficha de análisis aplicada a un artículo Q1"}
 
 Resume un artículo en cuatro preguntas, que son por qué importa, qué buscó, en qué partes dividió sus resultados y qué encontró. Haga este ejercicio con dos artículos de su revista objetivo antes de escribir. En diez minutos verá qué espera esa revista.
+
+**Cómo hacer la lectura rápida.** Lea el último párrafo de la Introducción y encontrará qué buscó. Mire los subtítulos de Resultados y sabrá en qué partes se dividió. Lea la primera frase de la Conclusión y tendrá lo que encontró. El porqué está en los dos primeros párrafos.
+
+Después de leer dos artículos así, compare. Si ambos tienen cuatro subsecciones, cinco figuras y una Discusión con mecanismo, eso es lo que su revista acepta.
 
 ### Modelo del docente: Mapa de la tesis en artículos {#d114}
 
@@ -715,6 +1129,10 @@ Resume un artículo en cuatro preguntas, que son por qué importa, qué buscó, 
 
 El modelo muestra el mapa terminado de una tesis con tres artículos y la actividad le pide el suyo. Compare las dos láminas punto por punto. La fila que más cuesta es la última, el **orden de publicación**, y se decide preguntando qué artículo necesita existir para que el siguiente tenga sentido.
 
+**Errores frecuentes en el mapa.** Poner la revisión al final, cuando ya no orienta ningún experimento. Escribir títulos en lugar de objetivos. Incluir un artículo que depende de un equipo aún sin confirmar. Y proponer más artículos de los que caben en el tiempo disponible.
+
+Dos o tres artículos bien definidos valen más que cinco vagos. Anote para cada uno qué parte ya tiene y qué le falta.
+
 ### Modelo del docente: Ficha del primer artículo {#d116}
 
 ![Diapositiva 116](diapositivas/s1/116.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 116: Modelo del docente: Ficha del primer artículo"}
@@ -723,6 +1141,10 @@ El modelo muestra el mapa terminado de una tesis con tres artículos y la activi
 
 La ficha obliga a imaginar el artículo antes de redactarlo. En el ejemplo de *Pleurotus*, cada subsección de Resultados ya tiene su figura prevista. Si en su ficha una subsección no tiene figura, o una figura no responde a la hipótesis, todavía está a tiempo de corregir el experimento.
 
+**Cómo completar la ficha.** Empiece por la fila de la hipótesis y avance hacia las figuras, no al revés. Cada subsección debe contestar una parte de la hipótesis. Si propuso que la fibra endurece la galleta porque retiene agua, necesita una subsección con la dureza, otra con el agua y una figura que las relacione.
+
+Muéstrele la ficha a un compañero y pídale que le explique su artículo con sus palabras. Donde se equivoque, la ficha no es clara.
+
 ### Modelo del docente: Diseño experimental del primer artículo {#d118}
 
 ![Diapositiva 118](diapositivas/s1/118.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 118: Modelo del docente: Diseño experimental del primer artículo"}
@@ -730,6 +1152,10 @@ La ficha obliga a imaginar el artículo antes de redactarlo. En el ejemplo de *P
 ![Diapositiva 119. Actividad 1.3: Diseño experimental del primer artículo](diapositivas/s1/119.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 119: Actividad 1.3: Diseño experimental del primer artículo"}
 
 El modelo separa con claridad la unidad experimental, que es la formulación de un lote, de la unidad de observación, que es cada hamburguesa. Son 48 hamburguesas, pero **n = 3**, porque hubo tres lotes. Haga esa misma distinción en su croquis antes de contar repeticiones.
+
+**Haga el croquis a mano.** Dibuje un recuadro por cada día o lote. Dentro, una fila por tratamiento en el orden sorteado. En cada fila, un círculo por cada pieza que medirá. Al terminar, cuente los recuadros y tendrá n.
+
+El ejemplo de las 48 hamburguesas enseña por qué es importante. Quien escribe n = 48 obtiene diferencias significativas casi en todo, y el revisor que entiende el diseño rechaza el análisis completo.
 
 
 ## 8. Taller 1: elegir la revista
@@ -740,6 +1166,8 @@ El modelo separa con claridad la unidad experimental, que es la formulación de 
 ![Diapositiva 121](diapositivas/s1/121.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 121: Ejercicio 1: relación entre el estudio y el tipo de artículo"}
 
 Relacione cada situación con el tipo de artículo. La columna de respuestas está difuminada porque se resuelve en clase. La pista está en el verbo de cada caso. Comparar lo publicado, reportar un experimento y discrepar de un artículo piden formatos distintos.
+
+Para resolverlo, hágase tres preguntas en cada situación. ¿Hay datos propios? Si no los hay, es una revisión o una carta. ¿Cuántos hallazgos hay? Uno solo orienta hacia el artículo corto. ¿Se responde a un trabajo ya publicado? Entonces es una carta al editor.
 
 ### Ejercicio 2: estudio de caso {#d122}
 
@@ -755,11 +1183,19 @@ El caso de Olivia describe un hallazgo con tres características, puntual, nuevo
 
 La cadena del modelo combina sinónimos con OR y conceptos con AND. Cópiela y cambie el grano y el producto por los suyos. Al filtrar por tipo de documento notará que en temas aplicados abundan los originales y casi no hay cartas. Es normal.
 
+**Errores comunes en la cadena.** Olvidar los paréntesis, con lo que la base interpreta mal el orden de AND y OR. Usar solo el nombre local, como *kañiwa*, cuando en inglés también se escribe *cañihua*, *canihua* o *Chenopodium pallidicaule*. Y copiar la cadena de Scopus en otra base sin adaptar los campos.
+
+Guarde la cadena en un archivo con la fecha y el número de resultados. La necesitará para la sección de Métodos si escribe una revisión y para actualizar la búsqueda antes de enviar.
+
 ### Proceso de selección de la revista objetivo {#d125}
 
 ![Diapositiva 125](diapositivas/s1/125.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 125: Proceso de selección de la revista objetivo"}
 
 La selección empieza con todas las revistas del área y termina en tres. Cada paso elimina las que no cumplen un requisito. Lo que importa es que se descarta **en orden**. No tiene sentido comparar el costo de una revista que no publica su tema.
+
+**Un ejemplo del recorrido.** Empiece con unas cuarenta revistas de ciencia de alimentos. Al revisar el alcance quedan quince. Al pedir Q1 o Q2 quedan diez. Al comprobar el tipo de artículo y los requisitos quedan seis. Por costo y tiempo quedan tres. Los números son ilustrativos; lo que importa es que cada paso tiene un criterio que se puede verificar.
+
+Ordene las tres finales por preferencia. Si la primera rechaza, ya sabe a dónde va el manuscrito al día siguiente.
 
 ### Significado del cuartil Q1 {#d126}
 
@@ -769,11 +1205,19 @@ Las revistas de una categoría se ordenan por su indicador y se cortan en cuatro
 
 **Tres cuidados.** El cuartil se calcula por categoría, así que una revista puede ser Q1 en una y Q2 en otra. Depende de la métrica, SJR o factor de impacto. Y cambia cada año. Pregunte en su programa cuál de ellas se exige.
 
+**Cómo se calcula.** Si una categoría tiene 200 revistas ordenadas de mayor a menor, las 50 primeras son Q1, las 50 siguientes Q2, y así sucesivamente. Estar en el puesto 49 o en el 51 cambia la etiqueta, aunque las dos revistas sean casi iguales. No le dé al cuartil más significado del que tiene.
+
+Cuando declare el cuartil de una revista, escriba la frase completa, como «Q1 en *Food Science*, SJR 2025». Sin esos datos el lector no puede comprobarlo.
+
 ### Factor de impacto y modelo de publicación {#d127}
 
 ![Diapositiva 127](diapositivas/s1/127.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 127: Factor de impacto y modelo de publicación"}
 
 El factor de impacto es un promedio de citas por artículo en dos años. Un promedio alto no significa que su artículo será muy citado, ni que una revista de química sea mejor que una de alimentos. Las comunidades tienen tamaños distintos. A la derecha se comparan los dos modelos de pago. En suscripción paga quien lee; en acceso abierto suele pagar el autor.
+
+**Cómo se obtiene el factor de impacto.** Se cuentan las citas que recibieron en un año los artículos de los dos años anteriores y se dividen entre el número de artículos citables. Unas pocas publicaciones muy citadas pueden subir el promedio de toda la revista.
+
+Sobre el pago, considere tres opciones. Publicar por suscripción no suele costar al autor. Publicar en acceso abierto tiene un cargo llamado **APC**, que en revistas conocidas puede superar los 2000 dólares. Algunas editoriales ofrecen descuentos o convenios con instituciones. Consulte antes de enviar.
 
 ### Cinco métricas de revistas y qué mide cada una {#d128}
 
@@ -781,17 +1225,35 @@ El factor de impacto es un promedio de citas por artículo en dos años. Un prom
 
 Las cinco métricas responden a preguntas parecidas con reglas distintas. Cambian la base de datos, el número de años y si se corrige por área. Por eso una misma revista tiene valores que no coinciden y ninguno está mal. Anote siempre la métrica, la categoría y el año.
 
+**Las métricas en una línea**
+
+- **Factor de impacto.** Citas de dos años, en Web of Science.
+- **CiteScore.** Citas de cuatro años, en Scopus.
+- **SJR.** Pondera las citas según el prestigio de la revista que cita.
+- **SNIP.** Corrige por las costumbres de citación de cada área.
+- **Índice h de la revista.** Combina cantidad y citas a lo largo del tiempo.
+
+Para comparar dos revistas use siempre la misma métrica, la misma categoría y el mismo año. Comparar el CiteScore de una con el factor de impacto de otra lleva a conclusiones equivocadas.
+
 ### Criterios de selección de la revista {#d129}
 
 ![Diapositiva 129](diapositivas/s1/129.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 129: Criterios de selección de la revista"}
 
 La tabla reúne siete criterios y dice dónde verificar cada uno. Lea primero la fila de alcance, porque es la que más rechazos evita, y la última, porque las revistas que usted cita ya le muestran dónde está su audiencia.
 
+**Cómo verificar el alcance de verdad.** La página *Aims and scope* es un buen comienzo, pero lo más revelador es mirar los artículos de los últimos seis meses. Busque tres que se parezcan al suyo en producto, método y profundidad. Si no los encuentra, la revista no está interesada, aunque su descripción diga que sí.
+
+Revise también la sección de lo que **no** aceptan. Muchas revistas la incluyen y ahorra semanas.
+
 ### Flujo de descarte para elegir la revista objetivo {#d130}
 
 ![Diapositiva 130](diapositivas/s1/130.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 130: Flujo de descarte para elegir la revista objetivo"}
 
 Convierte esos criterios en preguntas de sí o no. Hágalas en orden y deténgase en la primera respuesta negativa. Un ejemplo ayuda. *Food Research International* es Q1, pero excluye los estudios que solo buscan la mejor formulación. Ese trabajo se descarta en el primer paso, por muy buena que sea la revista.
+
+El orden de las preguntas ahorra trabajo. El alcance se comprueba en cinco minutos y elimina más opciones que ningún otro criterio. El costo y el tiempo se miran al final, porque solo importan en las revistas que ya pasaron los filtros anteriores.
+
+Responda por escrito. Cuando su asesor o un coautor pregunte por qué no se eligió otra revista, tendrá la razón a la mano.
 
 ### La guía para autores también define la redacción {#d131}
 
@@ -801,11 +1263,19 @@ Compara dos guías Q1 que piden cosas distintas. La primera exige explicar el me
 
 **Interpretación.** La guía para autores no es un trámite de formato. Le dice qué debe tener su Discusión y cuántos lotes necesita. Por eso se lee antes de experimentar.
 
+**Cómo estudiar una guía para autores.** Imprímala o descárguela y subraye con tres colores. Con uno, lo que es **obligatorio**, como el límite de palabras. Con otro, lo que es **recomendado**. Con el tercero, lo que causa **rechazo inmediato**.
+
+Preste atención a lo que dice sobre repeticiones, estadística, novedad y estudios que no aceptan. Son las cuatro cosas que no podrá arreglar después de experimentar.
+
 ### Guías de autores: Elsevier, Springer y Wiley {#d132}
 
 ![Diapositiva 132](diapositivas/s1/132.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 132: Guías de autores: Elsevier, Springer y Wiley"}
 
 Indica cómo se llama la guía en cada editorial y qué siete datos conviene copiar en la plantilla P1. Los buscadores de revistas comparan su título y resumen con lo que cada revista ha publicado. Úselos como sugerencia y verifique después el alcance.
+
+Los siete datos que se copian en la plantilla son decisiones que afectan la redacción desde la primera línea. Si el resumen tiene un máximo de 150 palabras, no conviene escribir uno de 300 y recortarlo la noche del envío. Si las referencias van numeradas, configure el gestor desde el principio.
+
+Los buscadores editoriales solo muestran revistas de su propia casa. Consulte al menos dos para no quedarse con una visión parcial.
 
 ### Revistas de publicación de los estudios del área {#d133}
 
@@ -813,11 +1283,19 @@ Indica cómo se llama la guía en cada editorial y qué siete datos conviene cop
 
 Muestra cuatro decisiones reales del grupo y la razón de cada una. Cada estudio fue a una revista distinta porque cambió la **audiencia**. La revisión habla a toda la ciencia de alimentos; el trabajo de hamburguesas, a quienes trabajan con carne.
 
+**Cómo definir la audiencia.** Pregúntese quién cambiaría algo en su trabajo al leer el artículo. Si es quien formula productos cárnicos, su revista es de carne. Si es quien estudia la percepción, es una sensorial. Si es cualquiera que trabaje con alimentos, es una general.
+
+Un mismo experimento puede escribirse para dos audiencias, pero no al mismo tiempo. Elija una y ajuste el título, la Introducción y los ejemplos a lo que esa comunidad ya sabe.
+
 ### Un caso intermedio: el nivel 0 de Finlandia {#d134}
 
 ![Diapositiva 134](diapositivas/s1/134.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 134: Un caso intermedio: el nivel 0 de Finlandia"}
 
 Es una señal de alerta sobre un caso intermedio. El foro finlandés bajó al nivel 0 a 271 revistas de dos editoriales que sí están indizadas. Eso no las vuelve depredadoras, pero puede restar valor a un artículo en ciertas evaluaciones. Algunas fueron reevaluadas después, así que consulte la situación actual.
+
+Entre una revista excelente y una depredadora hay muchos grados. Una revista puede estar indizada, tener un buen cuartil y, a la vez, publicar miles de artículos al año con revisiones muy rápidas. Algunas instituciones valoran menos esos trabajos.
+
+**Qué preguntarse.** ¿En cuántos días aceptan en promedio? ¿Qué proporción se publica en números especiales? ¿Recibo correos insistentes para enviar? ¿Mi programa y mi país la reconocen? No hay una respuesta única, pero conviene decidir con esos datos a la vista.
 
 ### Las referencias propias como guía para elegir la revista {#d135}
 
@@ -825,11 +1303,19 @@ Es una señal de alerta sobre un caso intermedio. El foro finlandés bajó al ni
 
 Son cinco pasos para que sus propias referencias elijan la revista. La lógica es sencilla. Si cita siete artículos de una revista, sus lectores ya están interesados en su tema y probablemente sus revisores salgan de ahí.
 
+**Cómo hacerlo en diez minutos.** Exporte las referencias de su gestor a una hoja de cálculo. Ordene por la columna de revista. Cuente cuántas veces aparece cada una. Marque las cinco primeras y busque su cuartil.
+
+Si la revista que desea no aparece ni una vez en su lista, tómelo como una advertencia. O está mirando a una comunidad distinta o le falta leer lo que esa revista publica sobre su tema.
+
 ### Herramientas para encontrar y comparar revistas {#d136}
 
 ![Diapositiva 136](diapositivas/s1/136.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 136: Herramientas para encontrar y comparar revistas"}
 
 Cada herramienta responde a una pregunta. SCImago da el cuartil por categoría; Scopus Sources, el CiteScore y si la revista sigue activa; Journal Citation Reports, el factor de impacto; y los buscadores editoriales, sugerencias a partir de su resumen.
+
+Las herramientas se contradicen a veces, y es normal. SCImago puede mostrar el cuartil del año anterior mientras Scopus ya publicó el nuevo. Ante una diferencia, mande la fuente oficial de cada métrica y la fecha de la consulta.
+
+**Un detalle que salva de problemas.** En Scopus Sources compruebe que la cobertura llegue hasta el presente. Si dice que terminó en un año pasado, la revista fue retirada y sus artículos nuevos ya no aparecerán.
 
 ### SciVal: revistas que más publican sobre su tema (1 de 4) {#d137}
 
@@ -841,11 +1327,19 @@ Cada herramienta responde a una pregunta. SCImago da el cuartil por categoría; 
 
 Las tres láminas muestran el recorrido en SciVal con «quinoa». Primero se busca el tema y se elige el **tópico**, que es un grupo de artículos que se citan entre sí. Luego se abre *Scopus Sources*, donde están las revistas que más publican sobre él. Por último se cambian las columnas para ver SJR y CiteScore. Repítalo con su tema y copie las diez primeras.
 
+**Guía rápida de lectura.** El *tópico* agrupa artículos que se citan entre sí, así que refleja una comunidad real y no solo una palabra. El número de artículos indica tamaño. El percentil de prominencia indica cuánta atención recibe el tema hoy.
+
+Cuando repita el ejercicio, pruebe con dos términos, el de su materia prima y el de su proceso. A veces la mejor revista aparece con el segundo.
+
 ### SciVal: revistas que más publican sobre su tema (4 de 4) {#d140}
 
 ![Diapositiva 140](diapositivas/s1/140.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 140: SciVal: revistas que más publican sobre su tema (4 de 4)"}
 
 La tabla está ordenada por **cantidad** de artículos sobre quinua. *Plants* va primero, con 69. Eso dice dónde se publica más, pero no dónde conviene publicar. Una revista de biología vegetal no es el lugar para unas galletas.
+
+**Cómo usar esta tabla.** Separe las revistas en tres grupos. Las que publican sobre **cultivo o genética**, las que publican sobre **alimentos** y las **multidisciplinarias**. Para un producto elaborado, solo el segundo grupo es un candidato natural.
+
+La cantidad sí aporta un dato útil. Una revista con muchos artículos sobre su tema tiene revisores que lo conocen, y eso favorece una evaluación justa.
 
 ### Las mismas revistas, ordenadas por calidad {#d141}
 
@@ -855,11 +1349,19 @@ Son revistas del mismo tópico, ahora ordenadas por **SJR**. Las primeras public
 
 **Interpretación.** Compare ambas tablas y busque las que aparecen en las dos. *Food Chemistry*, *Food Research International* y *LWT* combinan interés por el tema con buena posición. Ahí está su lista corta.
 
+**Cómo leer las dos tablas juntas.** Imagine un gráfico con el interés por el tema en un eje y el prestigio en el otro. La primera tabla ordena por el primer eje y la segunda por el segundo. Las revistas que le convienen están arriba en ambos.
+
+Las que aparecen solo en la segunda no quedan descartadas, pero exigen más. Tendrá que demostrar que un trabajo sobre granos andinos interesa a lectores que nunca han trabajado con ellos.
+
 ### Indicadores de revistas depredadoras {#d142}
 
 ![Diapositiva 142](diapositivas/s1/142.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 142: Indicadores de revistas depredadoras"}
 
 Cuatro señales que, juntas, delatan a una revista depredadora. La más confiable es la última. Compruebe usted mismo la indexación en Scopus o Web of Science, porque lo que dice la página de la revista puede ser falso (Grudniewicz et al., 2019).
+
+**Otras señales que conviene conocer.** Aceptación en pocos días, sin informes de revisores. Correos que lo llaman «eminente doctor» y lo invitan a escribir sobre temas ajenos. Costos que aparecen recién después de aceptar. Nombres muy parecidos a los de revistas prestigiosas. Comités editoriales con personas que no saben que figuran allí.
+
+Una sola señal no condena a una revista. Tres o más justifican alejarse. En caso de duda, pregunte a la biblioteca o a un investigador con experiencia.
 
 ### Modelo del docente: Las referencias propias como guía {#d143}
 
@@ -869,6 +1371,10 @@ Cuatro señales que, juntas, delatan a una revista depredadora. La más confiabl
 
 El modelo cuenta las 54 referencias de un artículo real. *Meat Science* aparece siete veces y fue la revista elegida. Haga el mismo conteo con su borrador. Si las revistas que más cita no están en Q1 o Q2, revise también la calidad de sus fuentes.
 
+Además de contar, mire los **años**. Si la mayoría de sus referencias tiene más de diez años, el revisor pensará que la búsqueda está desactualizada. Para un artículo experimental es razonable que cerca de la mitad sea de los últimos cinco años, salvo los métodos y los trabajos clásicos.
+
+Mire también cuántas son suyas o de su grupo. Citarse es legítimo cuando el trabajo es pertinente, pero un exceso llama la atención.
+
 ### Modelo del docente: Tres revistas candidatas {#d145}
 
 ![Diapositiva 145](diapositivas/s1/145.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 145: Modelo del docente: Tres revistas candidatas"}
@@ -876,6 +1382,10 @@ El modelo cuenta las 54 referencias de un artículo real. *Meat Science* aparece
 ![Diapositiva 146. Actividad 1.6: Tres revistas candidatas](diapositivas/s1/146.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 146: Actividad 1.6: Tres revistas candidatas"}
 
 La justificación del modelo cabe en dos líneas y combina tres argumentos, que son el alcance, el nivel de la revista y la presencia en las referencias. Escriba la suya igual de breve. Tener una segunda y una tercera opción lista evita perder semanas si llega un rechazo.
+
+**Plantilla de justificación.** «Se eligió [revista] porque publica estudios sobre [tema], como muestra [un artículo reciente]. Es [cuartil] en [categoría] según [métrica y año] y aparece [número] veces en las referencias del manuscrito».
+
+Estas dos líneas sirven también para la carta de presentación, donde el editor quiere saber por qué le envía el trabajo precisamente a él.
 
 ### Modelo del docente: Verificación de la revista objetivo {#d147}
 
@@ -885,6 +1395,10 @@ La justificación del modelo cabe en dos líneas y combina tres argumentos, que 
 
 Cierra la selección con cuatro verificaciones en fuentes externas a la revista. Toma diez minutos y evita comprometer meses de trabajo con una publicación que luego no le reconozcan.
 
+**Las cuatro verificaciones, con su fuente.** La indexación se comprueba en Scopus Sources o en el buscador de Web of Science. El acceso abierto serio, en DOAJ. Los costos, en la página de la editorial. Y la identidad de la revista, comparando el ISSN en el portal oficial, porque existen páginas falsas que copian a revistas reales.
+
+Guarde una captura con la fecha de cada consulta. Si la situación de la revista cambia después del envío, podrá demostrar que usted verificó.
+
 ### Trabajo autónomo 1, antes de la Sesión 2 {#d149}
 
 ![Diapositiva 149](diapositivas/s1/149.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 149: Trabajo autónomo 1, antes de la Sesión 2"}
@@ -892,6 +1406,10 @@ Cierra la selección con cuatro verificaciones en fuentes externas a la revista.
 ![Diapositiva 150. Rúbrica: Trabajo autónomo 1](diapositivas/s1/150.webp){.diapo .lightbox group="s1" loading="lazy" fig-alt="Diapositiva 150: Rúbrica: Trabajo autónomo 1"}
 
 Detallan lo que se entrega hoy y cómo se califica. Lea la rúbrica por la columna de pesos. La ficha del primer artículo vale más que el resto porque de ella depende todo lo que escribirá mañana.
+
+**Cómo revisar su trabajo antes de enviarlo.** Lea su ficha como si fuera el editor. ¿Se entiende en un minuto qué se hará y por qué? Léala luego como revisor. ¿Están el n, los bloques y el control? Y por último como autor. ¿Cada figura responde a la hipótesis?
+
+Dedique a cada lectura cinco minutos. Son las mismas tres miradas que recibirá su manuscrito cuando lo envíe.
 
 ### Cierre de la sesión {#d151}
 

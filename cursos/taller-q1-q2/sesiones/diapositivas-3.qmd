@@ -23,6 +23,8 @@ Las respuestas de los ejercicios y de los cuestionarios están difuminadas porqu
 
 Los cinco objetivos van de lo pequeño a lo grande. Primero la oración, luego el verbo, después los errores propios del español, más adelante el párrafo y al final el manuscrito completo con ayuda de IA. Ese orden importa. Quien no reconoce un error tampoco puede juzgar si la herramienta lo corrigió bien.
 
+**Cómo aprovechar la sesión.** Trabaje siempre sobre su propio manuscrito y con el control de cambios activado. Los ejercicios generales enseñan la regla, pero la regla se aprende cuando la encuentra rota en una frase suya. Al terminar cada actividad, aplique lo mismo a otro párrafo sin ayuda.
+
 ### Ubicación de la sesión en el curso {#d5}
 
 ![Diapositiva 5](diapositivas/s3/005.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 5: Ubicación de la sesión en el curso"}
@@ -63,11 +65,25 @@ La misma rúbrica del primer día, aplicada ahora a las secciones que entregó. 
 
 Siete palabras para hablar de sus errores con precisión. El **calco** y el **falso cognado** se confunden. El calco copia una estructura del español, como *in base to*. El falso cognado es una sola palabra que engaña, como *actual*. Ponerle nombre al error ayuda a buscarlo en todo el manuscrito.
 
+**Otros falsos cognados y calcos que aparecen en alimentos**
+
+- *Fabric* no es fábrica, es tela. Use *factory* o *plant*.
+- *Conserve* no siempre sirve para conservar un alimento. Use *preserve* o *store*.
+- *Preservative* es conservante, mientras que *preserve* es una mermelada.
+- *Principal* es correcto, pero *main* suena más natural.
+- «Presentar diferencias» no es *present differences*. Use *differ* o *show differences*.
+
+Cuando una palabra inglesa le parezca muy fácil, compruébela. La facilidad es la señal de alarma.
+
 ### Términos que usaremos hoy (2/2): el estilo {#d14}
 
 ![Diapositiva 14](diapositivas/s3/014.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 14: Términos que usaremos hoy (2/2): el estilo"}
 
 Los términos de estilo. El más útil hoy es la **nominalización**. Cuando un verbo se convierte en sustantivo, la frase necesita otro verbo vacío para sostenerse, como en *carried out the determination of*. Devuélvale la acción al verbo y la oración se acorta sola.
+
+**La atenuación** (*hedging*) merece una explicación aparte. Sirve para ajustar la fuerza de la afirmación a la fuerza de la evidencia. *Causes* afirma con seguridad. *May contribute to* reconoce que hay otras explicaciones. *It is possible that it may perhaps contribute* duda tres veces y no dice nada.
+
+Use una sola atenuación por oración, colocada en el verbo que lleva la interpretación, y ninguna cuando informe un dato medido.
 
 ### Los textos científicos son cada vez más difíciles de leer {#d15}
 
@@ -77,11 +93,22 @@ En más de un siglo de resúmenes, los textos científicos se volvieron más dif
 
 **Interpretación.** Escribir claro lo distingue. Un editor que lee decenas de manuscritos agradece el que se entiende a la primera.
 
+**Qué se entiende por jerga aquí.** No se trata de los términos técnicos necesarios, como *extensibility* o *water activity*. Se trata de palabras generales que suenan científicas, como *robust*, *novel*, *significantly* usado sin prueba estadística o *utilize* en lugar de *use*.
+
+**Prueba de lectura.** Tome su resumen y subraye toda palabra que un estudiante de primer año no conocería. De cada una pregúntese si es un término del área o un adorno. Los adornos se cambian por la palabra común.
+
 ### Redacción orientada al lector de la revista {#d16}
 
 ![Diapositiva 16](diapositivas/s3/016.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 16: Redacción orientada al lector de la revista"}
 
 La misma frase puede ser clara en una revista especializada y opaca en una amplia. Antes de usar una sigla, pregúntese quién la va a leer. Ante la duda, defínala la primera vez.
+
+**La misma idea para dos lectores**
+
+- **Revista especializada en cereales.** *Dough extensibility decreased, as shown by the lower L value.*
+- **Revista general de alimentos.** *The dough became less stretchable, as shown by its lower extensibility (L value) in the alveograph test.*
+
+La segunda no es más simple ni menos científica. Agrega el significado y el nombre del ensayo, y cuesta solo ocho palabras más.
 
 ### La prueba de las cuatro C en una figura {#d17}
 
@@ -91,11 +118,24 @@ Son los mismos datos dos veces. A la izquierda, barras en 3D, tratamientos llama
 
 **Interpretación.** Las cuatro C explican la diferencia. **Completo** significa que están la unidad, el error y las letras. **Conciso**, que se quitó el 3D y las líneas de sobra. **Claro**, que «5 %» se entiende y «T2» no. **Correcto**, que cuatro decimales prometen una precisión que el equipo no tiene. Conciso no es incompleto; se quita lo que no explica, nunca un dato. En la [lección](sesion-3.qmd#la-prueba-de-las-cuatro-c) se aplica la misma prueba a un párrafo y a una tabla. Datos ilustrativos.
 
+**Aplique las cuatro C a una de sus figuras.** Recorte la figura, sin el texto alrededor, y conteste.
+
+1. ¿Sé qué se midió, en qué unidad y cuántas repeticiones hubo?
+2. ¿Puedo borrar algo sin perder información?
+3. ¿Cada nombre significa algo para quien no estuvo en el laboratorio?
+4. ¿Los decimales corresponden a la precisión del equipo?
+
+Un «no» en cualquiera de ellas es un comentario seguro de un revisor. Corregirlo hoy toma unos minutos.
+
 ### Estructura del párrafo científico {#d18}
 
 ![Diapositiva 18](diapositivas/s3/018.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 18: Estructura del párrafo científico"}
 
 El párrafo tiene tres colores. El primero anuncia el tema, el segundo lo desarrolla con dato y razón, y el tercero lo conecta con lo que sigue. Haga esta prueba con su Discusión. Lea solo la primera oración de cada párrafo; si el argumento se entiende, la estructura funciona.
+
+**Los tres errores de párrafo más comunes.** Un párrafo sin oración temática obliga a leerlo entero para saber de qué trata. Uno con dos temas deja al lector sin saber cuál era el importante. Y uno que termina en un dato suelto no dice para qué servía.
+
+**Extensión orientativa.** Entre cuatro y ocho oraciones. Un párrafo de una página entera casi siempre contiene dos o tres. Sepárelos donde cambia la pregunta.
 
 ### Conectores: elija según la relación lógica {#d19}
 
@@ -103,11 +143,19 @@ El párrafo tiene tres colores. El primero anuncia el tema, el segundo lo desarr
 
 Un conector nombra una relación que **ya existe** entre dos ideas. Si no existe, el conector no la crea. Por eso la prueba del pie es tan útil. Bórrelo y vuelva a leer. Fíjese también en la columna de cuidados, porque *due to* va con sustantivo y *because*, con una oración completa.
 
+**Errores de puntuación con conectores.** *However* entre dos oraciones completas exige punto o punto y coma antes, y coma después. Escribir *Hardness increased, however colour did not change* es un error frecuente. Lo correcto es *Hardness increased; however, colour did not change*.
+
+**Cuándo no usar ninguno.** Si la segunda oración empieza con lo último que dijo la primera, la conexión ya se entiende. *Germination increased soluble fibre. This fibre retained more water.* No hace falta un *moreover*.
+
 ### Cohesión y coherencia: cuatro recursos {#d20}
 
 ![Diapositiva 20](diapositivas/s3/020.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 20: Cohesión y coherencia: cuatro recursos"}
 
 Cuatro recursos para que las ideas se encadenen. El primero es el más poderoso. Empiece cada oración con algo que el lector ya conoce y deje la novedad para el final (Gopen y Swan, 1990). El tercero va contra lo que nos enseñaron en el colegio. En ciencia **se repite el término**, porque cambiar *hardness* por *firmness* hace pensar que son dos medidas.
+
+**Así se ve la cadena en tres oraciones.** *Germination activates **proteases**. **These enzymes** release **small peptides**. **The peptides** increase solubility.* Lo que cierra una oración abre la siguiente, y el lector avanza sin detenerse.
+
+El segundo recurso evita otra duda. *This was related to lower expansion* obliga a preguntar a qué se refiere *this*. *This increase was related to…* no deja espacio para la confusión.
 
 ### Ejercicio: elija el conector y justifique {#d21}
 
@@ -115,11 +163,17 @@ Cuatro recursos para que las ideas se encadenen. El primero es el más poderoso.
 
 Cinco oraciones sin conector. Antes de elegir la palabra, nombre la **relación** entre las dos ideas, sea contraste, causa, concesión o consecuencia. La respuesta se discute en clase.
 
+**Cuatro preguntas para nombrar la relación.** ¿La segunda idea contradice lo que se esperaba? Es contraste. ¿Dice por qué ocurrió la primera? Es causa. ¿Ocurre a pesar de la primera? Es concesión. ¿Resulta de la primera? Es consecuencia. Mire también lo que sigue al espacio. Si es un sustantivo solo, hay conectores que quedan descartados.
+
 ### Oraciones extensas y claridad {#d22}
 
 ![Diapositiva 22](diapositivas/s3/022.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 22: Oraciones extensas y claridad"}
 
 La oración original tiene 37 palabras y el resultado aparece recién al final. La nueva reparte lo mismo en tres oraciones. No se perdió ningún dato; cambió el esfuerzo que hace el lector para encontrarlo.
+
+**Cómo partir una oración larga.** Busque los puntos de corte, que suelen ser *which*, *and*, *where* y las comas seguidas de un verbo. Separe el método del resultado. Coloque el resultado al inicio de su propia oración.
+
+Una oración científica cómoda tiene entre 15 y 25 palabras. Alternar una corta después de dos medianas da ritmo y destaca lo importante. El hallazgo principal merece la oración corta.
 
 ### Ejercicio 1: reducción de una oración sin pérdida de información {#d23}
 
@@ -133,6 +187,10 @@ Reduzca la frase sin perder información. Una pista. Busque las palabras que cue
 
 La escalera baja de 27 a 15 y a 9 palabras. En cada peldaño desaparece algo que no era el dato. Primero la historia de la búsqueda, luego el «se ha informado que». Queda el hecho con su cita.
 
+**Qué se pierde en el último peldaño.** La versión de nueve palabras afirma el hecho con toda seguridad. Es correcta si el conocimiento está bien establecido. Si solo un estudio lo informó, la versión intermedia es más honesta, porque *has been reported* indica que la evidencia viene de alguien en particular.
+
+Ser conciso consiste en quitar lo que no informa. Un matiz necesario sí informa.
+
 ### Modelo del docente: División de oraciones extensas {#d25}
 
 ![Diapositiva 25](diapositivas/s3/025.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 25: Modelo del docente: División de oraciones extensas"}
@@ -141,11 +199,27 @@ La escalera baja de 27 a 15 y a 9 palabras. En cada peldaño desaparece algo que
 
 El modelo toma una oración publicada de 49 palabras y la divide en tres. Muestra que también los artículos publicados se pueden mejorar. En la actividad, empiece por las oraciones más largas de su Introducción y respete un límite de 25 palabras.
 
+**Procedimiento para sus tres oraciones.** Cuente las palabras. Escriba en una lista las ideas que contiene cada una. Asigne una oración a cada idea. Revise que el sujeto esté cerca del verbo. Por último, lea las nuevas oraciones seguidas para comprobar que el hilo se conserva.
+
+Si al dividir queda una oración que solo repite lo anterior, elimínela. Muchas oraciones largas esconden una idea dicha dos veces.
+
 ### Expresiones innecesarias y nominalizaciones {#d27}
 
 ![Diapositiva 27](diapositivas/s3/027.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 27: Expresiones innecesarias y nominalizaciones"}
 
 Cinco expresiones que se pueden borrar o acortar sin pérdida. Búsquelas con Ctrl + F en su manuscrito. Es la corrección más rápida de toda la sesión.
+
+**Más expresiones que puede buscar**
+
+| En lugar de | Escriba |
+|---|---|
+| *a large number of* | *many* |
+| *at the present time* | *now* |
+| *has the ability to* | *can* |
+| *in the case of* | *for* |
+| *with regard to* | *on* o *about* |
+| *it was observed that* | nada; empiece por el hallazgo |
+| *prior to* | *before* |
 
 ### Modelo del docente: Eliminación de expresiones innecesarias {#d28}
 
@@ -155,17 +229,31 @@ Cinco expresiones que se pueden borrar o acortar sin pérdida. Búsquelas con Ct
 
 Compara una versión inflada con la publicada y luego le pide hacer lo mismo. Además de las frases de relleno, busque palabras terminadas en *-tion* seguidas de *of*. Detrás de casi todas hay un verbo esperando.
 
+**Cómo convertir una nominalización.** Localice el sustantivo que esconde la acción, como *determination*, *evaluation*, *reduction* o *comparison*. Identifique el verbo vacío que lo acompaña, como *perform*, *carry out*, *make* o *cause*. Elimine el verbo vacío y use el verbo verdadero. *A comparison of the samples was made* se convierte en *The samples were compared*.
+
+No todas son malas. *Germination* y *extraction* son nombres de procesos y deben quedarse.
+
 ### Uso de los tiempos verbales {#d30}
 
 ![Diapositiva 30](diapositivas/s3/030.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 30: Uso de los tiempos verbales"}
 
 El tiempo verbal en inglés comunica algo. El **presente** dice «esto se acepta como cierto», el **pasado** dice «esto ocurrió en mi estudio» y el **presente perfecto** enlaza lo que otros hicieron con lo que hoy se sabe. Elegir mal cambia el sentido, no solo la gramática.
 
+**El mismo verbo en tres tiempos**
+
+- *Germination **increases** soluble fibre.* Es un hecho aceptado.
+- *Germination **has increased** soluble fibre in several grains.* Es lo que muestran los estudios hasta ahora.
+- *Germination **increased** soluble fibre.* Es lo que usted encontró.
+
+Si escribe su resultado en presente, está diciendo que vale siempre, para cualquier grano. Un revisor lo leerá como una exageración.
+
 ### Voz activa o pasiva: depende de la sección {#d31}
 
 ![Diapositiva 31](diapositivas/s3/031.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 31: Voz activa o pasiva: depende de la sección"}
 
 No hay una voz correcta para todo el artículo. En Métodos importa el procedimiento y la pasiva funciona bien. En Resultados y Discusión importa el hallazgo, y la activa es más corta. Revise si su revista acepta *we* y mantenga un solo criterio.
+
+**Cómo elegir en un caso concreto.** Pregunte de quién habla la oración. Si habla de las muestras, la pasiva las deja como sujeto. Si habla del hallazgo, la activa le da fuerza. *The cookies were baked at 180 °C* está bien en Métodos. *An increase in hardness was observed* es débil en Resultados, y *Hardness increased* dice lo mismo con dos palabras.
 
 ### Ejercicio 2: selección del tiempo verbal {#d32}
 
@@ -191,11 +279,23 @@ El modelo muestra los cuatro usos en un artículo real. En la actividad, resalte
 
 Cada palabra de la primera columna parece española y significa otra cosa. *We realized a sensory test* dice «nos dimos cuenta de una prueba sensorial». El corrector ortográfico no lo detecta, porque la palabra existe. Solo lo detecta quien conoce la lista.
 
+**Cómo evitarlos sin memorizar la lista.** Escriba la palabra en un diccionario en inglés, no en uno bilingüe, y lea la definición. Después búsquela dentro de un artículo de su revista y mire en qué frases aparece. Si los autores nativos usan otra palabra en ese contexto, cópiela.
+
+En su manuscrito busque primero *actual*, *realize*, *elaborate*, *assist* y *sensible*. Con esas cinco encontrará la mayoría de los casos.
+
 ### Errores frecuentes de hispanohablantes {#d37}
 
 ![Diapositiva 37](diapositivas/s3/037.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 37: Errores frecuentes de hispanohablantes"}
 
 Seis errores típicos de quienes pensamos en español, cada uno con su tipo y su razón. Aprenda la razón y no solo la corrección. Si sabe que *depend* exige *on*, lo escribirá bien en cualquier frase.
+
+**Tres reglas que resuelven la mitad de los errores**
+
+1. **Artículo.** No se usa *the* cuando se habla en general. *Quinoa is rich in protein*. Sí se usa cuando se habla de algo concreto. *The quinoa used in this study*.
+2. **Adjetivo antes del sustantivo.** *Germinated cañihua flour*, no *flour of cañihua germinated*. El adjetivo nunca lleva plural.
+3. **Sujeto obligatorio.** En español se puede decir «es importante». En inglés hace falta *it is important*.
+
+Lea su texto una vez por cada regla.
 
 ### Ejercicio 3: identificación y corrección de errores {#d38}
 
@@ -211,6 +311,10 @@ Tres frases con errores mezclados. Busque en este orden, primero falsos cognados
 
 El registro personal convierte una corrección en aprendizaje. Cada uno repite siempre los mismos cinco o seis errores. Cuando los tenga escritos con su regla, búsquelos en todo el manuscrito y en los siguientes.
 
+**Cómo construir el registro.** Haga una tabla con cuatro columnas, que son frase original, corrección, tipo de error y regla en sus palabras. Agregue una fila cada vez que alguien le corrija algo, sea un coautor, un revisor o una herramienta. Cuando un error aparezca por tercera vez, búsquelo en todos sus archivos.
+
+Después de veinte filas notará que la mayoría se repite. Esa es su lista personal, y vale más que cualquier manual.
+
 ### Modelo CARS: cree un espacio para su investigación {#d41}
 
 ![Diapositiva 41](diapositivas/s3/041.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 41: Modelo CARS: cree un espacio para su investigación"}
@@ -221,11 +325,23 @@ A la derecha se comparan dos repartos. En la barra mal ponderada casi todo es co
 
 **Interpretación.** El nombre explica la tarea. Usted no resume un tema, sino que **abre un espacio** para su trabajo. Pinte su Introducción con tres colores y mire cuánto ocupa cada uno. Las proporciones del dibujo son ilustrativas.
 
+**Frases útiles para cada movimiento**
+
+- **Territorio.** *X is widely used in…*, *Interest in X has grown because…*, *X is a major source of…*
+- **Nicho.** *However, little is known about…*, *These studies did not consider…*, *Results remain contradictory regarding…*
+- **Ocupación.** *This study evaluated…*, *We hypothesised that…*, *Here, we compare…*
+
+La palabra *however* marca la frontera entre el primero y el segundo. Si no encuentra ninguna en su Introducción, es posible que falte el nicho. Si aparece cinco veces, el argumento cambia de dirección demasiado.
+
 ### La Introducción como narración: Y, Pero, Por lo tanto {#d42}
 
 ![Diapositiva 42](diapositivas/s3/042.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 42: La Introducción como narración: Y, Pero, Por lo tanto"}
 
 Otra forma de ver lo mismo con tres palabras. El «pero» es la pieza decisiva, porque crea la tensión que el estudio viene a resolver. Una Introducción que solo dice «y además, y también, y asimismo» nunca llega a explicar para qué se hizo.
+
+**Aplíquelo a su tesis en una sola frase.** «Se sabe que ___ **y** que ___, **pero** ___, **por lo tanto** este estudio ___». Dígala en voz alta a alguien ajeno al tema. Si pregunta «¿y eso por qué importa?», el «pero» todavía es débil.
+
+La misma frase sirve para abrir una ponencia, para escribir la carta al editor y para el primer párrafo del resumen.
 
 ### Modelo del docente: Reescritura de la brecha y del objetivo {#d43}
 
@@ -235,17 +351,33 @@ Otra forma de ver lo mismo con tres palabras. El «pero» es la pieza decisiva, 
 
 El modelo marca territorio, vacío, objetivo e hipótesis en un artículo publicado. Reescriba su último párrafo con esas cuatro piezas. El criterio de logro se comprueba rápido. Un compañero debe poder decir qué no se sabía y qué hizo usted.
 
+**Cómo escribir un objetivo que se pueda comprobar.** Use un verbo medible, como *evaluate*, *compare*, *determine* o *quantify*. Evite *study*, *explore* o *know*, que nunca terminan. Nombre qué cambia, qué se mide y en qué producto.
+
+*The objective was to study cañihua cookies* no se puede evaluar. *The objective was to compare the hardness and liking of cookies with 0, 10 and 20 % germinated cañihua flour* sí, porque al final se sabrá si se hizo.
+
 ### Parafrasear sin plagiar {#d45}
 
 ![Diapositiva 45](diapositivas/s3/045.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 45: Parafrasear sin plagiar"}
 
 El segundo paso, **cerrar la fuente**, es el que evita el plagio. Con el texto delante uno cambia palabras; sin él, explica la idea. Después se abre de nuevo solo para comprobar los datos.
 
+**Un ejemplo de los cinco pasos, con texto ilustrativo.**
+
+- *Original.* «La incorporación de harina de cañihua produjo un incremento significativo en la dureza de las galletas debido a su elevado contenido de fibra».
+- *Sinónimos, sigue siendo copia.* «La adición de harina de cañihua generó un aumento considerable en la firmeza de las galletas por su alto nivel de fibra».
+- *Paráfrasis.* «Como la cañihua aporta mucha fibra, las galletas que la contienen resultan más duras (Autor, año)».
+
+En la segunda versión cada palabra cambió, pero la estructura es idéntica. En la tercera cambió el punto de partida, que ahora es la fibra.
+
 ### Plagio, autoplagio e IA {#d46}
 
 ![Diapositiva 46](diapositivas/s3/046.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 46: Plagio, autoplagio e IA"}
 
 Distingue tres problemas. El plagio toma lo ajeno, el autoplagio repite lo propio ya publicado y con la IA usted responde por cada frase, la haya escrito quien la haya escrito. Los porcentajes de coincidencia son orientativos. Lo que cuenta es qué partes coinciden.
+
+**Dónde es aceptable una coincidencia alta.** El informe de similitud marca también las referencias, los nombres de métodos y las afiliaciones. Una coincidencia repartida en frases cortas de Métodos preocupa menos que un solo párrafo copiado en la Discusión.
+
+Lea el informe completo y no solo el porcentaje. Si su tesis está en un repositorio, aparecerá como coincidencia; explíquelo en la carta al editor.
 
 ### Gestores de referencias {#d47}
 
@@ -261,17 +393,25 @@ El gestor guarda la fuente una vez y la usa siempre. Su utilidad real aparece cu
 
 En el modelo, la paráfrasis conserva el dato y el tipo de digestión, pero la oración se construye desde otro sujeto. Compruebe las suyas igual. Si puede poner su frase sobre la original y coinciden los huecos, todavía es la misma.
 
+**Lista para comprobar su paráfrasis.** ¿Empieza por un sujeto distinto? ¿Conserva el dato, la unidad y la condición? ¿Mantiene el grado de certeza del original? ¿Lleva la cita? La tercera pregunta se olvida con frecuencia. Si el original decía *may improve* y usted escribió «mejora», cambió la conclusión de otro autor.
+
 ### Preguntas que responde cada párrafo de la Discusión {#d50}
 
 ![Diapositiva 50](diapositivas/s3/050.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 50: Preguntas que responde cada párrafo de la Discusión"}
 
 Cuatro preguntas que todo párrafo de Discusión debe contestar. Son las mismas funciones que vio ayer, ahora como preguntas. Escríbalas al margen y marque cuál quedó sin respuesta.
 
+**Cuánto espacio dedicar a cada respuesta.** El hallazgo ocupa una oración. El mecanismo, dos o tres, porque es lo que aporta. La comparación, una o dos. La implicancia, una. Si el hallazgo ocupa la mitad del párrafo, todavía está escribiendo Resultados.
+
+Cuando no encuentre ningún estudio comparable, dígalo y compare con el más cercano, explicando la diferencia.
+
 ### Ejemplo de Discusión en un artículo publicado {#d51}
 
 ![Diapositiva 51](diapositivas/s3/051.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 51: Ejemplo de Discusión en un artículo publicado"}
 
 Las cuatro preguntas aplicadas a las galletas con cáscara de uva. El hallazgo lleva cifras, el mecanismo habla de fibra y fenoles, y la implicancia reconoce un costo. Mejorar los compuestos bioactivos redujo el agrado, y decirlo hace más creíble el trabajo.
+
+**Por qué este ejemplo funciona.** Hay un **compromiso**, algo que mejora a costa de algo que empeora. Los artículos que reconocen el compromiso son más útiles, porque quien formula alimentos necesita saber dónde está el equilibrio. Busque en sus datos qué empeoró cuando mejoró lo que buscaba. Casi siempre hay algo.
 
 ### Modelo del docente: Reescritura de un párrafo de la Discusión {#d52}
 
@@ -280,6 +420,15 @@ Las cuatro preguntas aplicadas a las galletas con cáscara de uva. El hallazgo l
 ![Diapositiva 53. Actividad 3.7: Reescritura de un párrafo de la Discusión](diapositivas/s3/053.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 53: Actividad 3.7: Reescritura de un párrafo de la Discusión"}
 
 El modelo muestra un párrafo reescrito. Observe *may be related to*. El mecanismo no se demostró directamente y el verbo lo reconoce. En la actividad, elija el párrafo que más repite los resultados, porque es donde más va a notar el cambio.
+
+**Escala de certeza para el mecanismo**
+
+- *was caused by* exige un experimento que lo demuestre.
+- *can be attributed to* requiere evidencia fuerte, propia o ajena.
+- *may be related to* corresponde a una explicación razonable sin prueba directa.
+- *could be* deja abiertas otras posibilidades.
+
+Revise cada verbo de su Discusión y pregúntese en qué escalón está su evidencia.
 
 
 ## 3. Taller 5: corregir el inglés con IA
@@ -291,11 +440,19 @@ El modelo muestra un párrafo reescrito. Observe *may be related to*. El mecanis
 
 El vocabulario mínimo para hablar de IA. La definición que más ayuda es la de modelo de lenguaje. Predice la palabra que sigue, no comprueba si es verdad. Por eso una respuesta puede sonar perfecta y ser falsa.
 
+**Una comparación que ayuda.** Un modelo de lenguaje se parece al teclado del teléfono que sugiere la palabra siguiente, pero entrenado con una cantidad enorme de textos. Por eso escribe con fluidez. Y por eso también puede inventar una cita, porque «Autor (año), revista, volumen» es un patrón muy fácil de imitar.
+
+La **alucinación** es justamente eso, un contenido falso con apariencia de verdadero. No se detecta por la forma, solo comprobando la fuente.
+
 ### Alcances y limitaciones de las herramientas {#d56}
 
 ![Diapositiva 56](diapositivas/s3/056.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 56: Alcances y limitaciones de las herramientas"}
 
 Cada herramienta tiene una fortaleza y un punto ciego. Ninguna conoce su experimento. Combine dos, por ejemplo un corrector gramatical y una IA con contexto, y reserve la decisión final para usted.
+
+**Un flujo que aprovecha cada herramienta.** Escriba el párrafo usted. Pase un corrector gramatical para los errores básicos. Use la IA con contexto para la claridad. Compare las versiones. Léalo en voz alta. Ese orden evita que una herramienta corrija lo que otra acaba de introducir.
+
+Si usa un traductor, trabaje oración por oración y con oraciones cortas en español. Una frase de cuarenta palabras en español produce una de cuarenta en inglés.
 
 ### Qué enseñan los cursos de referencia sobre IA y redacción {#d57}
 
@@ -319,11 +476,21 @@ Resume la evidencia en cinco hallazgos. El segundo sorprende. Cuando se le pidi�
 
 **Interpretación.** No basta con preguntarle qué cambió. Tiene que comparar los dos textos usted mismo.
 
+**Qué hacer con cada hallazgo**
+
+- Como cambia de más, pida que solo corrija errores y que no reemplace palabras correctas.
+- Como informa de menos, exija una tabla con cada cambio y compruébela comparando documentos.
+- Como puede inventar, prohíba que agregue datos o referencias.
+- Como funciona mejor editando, no le pida que escriba desde cero.
+- Como no conoce su estudio, reserve para usted la interpretación.
+
 ### Así cambia la IA un párrafo: análisis de una experta {#d61}
 
 ![Diapositiva 61](diapositivas/s3/061.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 61: Así cambia la IA un párrafo: análisis de una experta"}
 
 Un párrafo real con los cambios coloreados por tipo. Cuente los colores. Los amarillos y celestes son cambios innecesarios; los verdes y morados sí mejoran. Una parte grande de la «corrección» no corregía nada.
+
+**Aprenda a clasificar usted mismo.** Tome un párrafo corregido por IA y pregúntese, ante cada cambio, si el original estaba **mal**, si era **confuso** o si simplemente era **distinto**. Los dos primeros casos justifican el cambio. El tercero no, y aceptar muchos de ese tipo borra su voz y puede alterar términos que eligió con cuidado.
 
 ### Cuatro formas de usar la IA y su nivel de riesgo {#d62}
 
@@ -331,11 +498,21 @@ Un párrafo real con los cambios coloreados por tipo. Cuente los colores. Los am
 
 Cruza cuatro modos de uso con su riesgo. Pulir una frase es riesgo bajo. Pedirle que interprete sus resultados es riesgo alto, porque delega justo lo que lo hace autor. Antes de escribir una indicación, pregúntese en qué fila está.
 
+**Ejemplos por nivel de riesgo en una tesis de alimentos**
+
+- **Bajo.** Corregir concordancia, acortar una oración, traducir el título de una tabla.
+- **Moderado.** Proponer un esquema para la Discusión o redactar el borrador de una respuesta a un revisor.
+- **Alto.** Decidir qué resultado es el más importante, explicar por qué subió la dureza o elegir qué estudios citar.
+
+A mayor riesgo, más verificación. En el nivel alto, la herramienta puede ofrecer ideas, pero la decisión y las fuentes deben ser suyas.
+
 ### Lo que la IA puede y no puede hacer en su manuscrito {#d63}
 
 ![Diapositiva 63](diapositivas/s3/063.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 63: Lo que la IA puede y no puede hacer en su manuscrito"}
 
 Es el resumen de la política de Elsevier en dos columnas. Busque en cuál cae cada uso que usted ya hace. La línea divisoria es clara. La IA puede ayudar a **expresar**, no a **producir** datos, resultados ni imágenes de sus muestras.
+
+**Cómo resolver los casos dudosos.** Pregúntese quién podría responder si un revisor cuestiona esa parte. Si usted puede explicar y defender cada palabra, la IA fue una ayuda. Si tendría que contestar «así lo puso la herramienta», cruzó la línea.
 
 ### Modelo de cinco pasos para corregir el inglés con IA {#d64}
 
@@ -343,17 +520,27 @@ Es el resumen de la política de Elsevier en dos columnas. Busque en cuál cae c
 
 El modelo de cinco pasos que se desarrolla en las láminas siguientes. El primero lo hace usted, el cuarto también, y el quinto deja constancia. **Guarde sus indicaciones**, porque algunas revistas las piden. La IA interviene solo entre medio.
 
+**El ciclo completo con un párrafo.** Usted escribe ocho oraciones en inglés. Carga las reglas y la guía de la revista. Pide que corrija solo la gramática y que devuelva una tabla de cambios. Compara ambas versiones, acepta seis cambios y rechaza dos. Guarda la indicación y la tabla con la fecha. Tiempo aproximado, quince minutos.
+
+Hacerlo párrafo por párrafo parece lento, pero revisar un manuscrito entero de una sola vez hace imposible verificar cada cambio.
+
 ### Paso 2: tres fuentes de contexto para la IA {#d65}
 
 ![Diapositiva 65](diapositivas/s3/065.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 65: Paso 2: tres fuentes de contexto para la IA"}
 
 Sin contexto, la IA escribe como un promedio de internet. Con las reglas de estilo, la guía de su revista y un artículo modelo, escribe como su área. Las tres fuentes cumplen funciones distintas, que son cómo escribir, qué exige la revista y cómo suena el campo.
 
+**Cómo elegir y preparar las tres fuentes.** Del libro, copie las reglas en forma de órdenes breves y no el texto completo. De la guía, solo los requisitos que afectan la redacción. Del artículo modelo, indique qué debe imitar, por ejemplo la longitud de las oraciones o la forma de presentar resultados.
+
+Cuide los derechos de autor. Suba solo documentos a los que tenga acceso legítimo y en herramientas que no los usen para entrenar.
+
 ### Fuente 2: reglas de la guía de autores, convertidas en instrucciones {#d66}
 
 ![Diapositiva 66](diapositivas/s3/066.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 66: Fuente 2: reglas de la guía de autores, convertidas en instrucciones"}
 
 Traduce requisitos en órdenes. «Máximo 150 palabras» se vuelve *Keep the abstract under 150 words*. Haga la misma tabla con su revista. Tarda diez minutos y sirve para todo el manuscrito.
+
+**Requisitos que conviene traducir a órdenes.** La variante del inglés (*Use British English*). La extensión del resumen. El formato de unidades. El número máximo de palabras clave. El uso o no de *we*. La forma de citar figuras (*Fig.* o *Figure*). Y las secciones obligatorias, como *Practical application* o *Highlights*.
 
 ### Fuente 3: artículo modelo de un grupo de habla inglesa {#d67}
 
@@ -367,6 +554,8 @@ Un ejemplo de artículo modelo con las razones para elegirlo. Es del mismo tema,
 
 Muestra qué se puede tomar de otro artículo. La estructura *has been reported as a means of increasing* es patrimonio común; el contenido es de sus autores. Si su frase se puede llenar con cualquier tema, es una plantilla. Si solo sirve para ese estudio, es una copia.
 
+**Cómo armar su banco de plantillas.** Mientras lee, anote frases que sirvan para cualquier tema, separadas por función, que son presentar una brecha, comparar, explicar y limitar. Reemplace los términos por espacios en blanco. *X has been shown to…, but its effect on Y remains unclear.* Con treinta frases tendrá un repertorio para todo el doctorado.
+
 ### Paso 2 en la práctica: qué es un skill {#d69}
 
 ![Diapositiva 69](diapositivas/s3/069.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 69: Paso 2 en la práctica: qué es un skill"}
@@ -375,11 +564,22 @@ Muestra qué se puede tomar de otro artículo. La estructura *has been reported 
 
 Un *skill* es una carpeta con reglas escritas una sola vez. La segunda lámina muestra uno completo. Lea la explicación de cada regla, sobre todo la quinta, que frena los sinónimos innecesarios, y la sexta, que obliga a mostrar cada cambio. Si su herramienta no los admite, pegue las reglas como instrucciones fijas.
 
+**Qué contiene y por qué funciona.** Las reglas positivas dicen qué hacer, como usar una idea por oración. Las negativas dicen qué no tocar, como los números, las unidades, las citas y los términos técnicos. El formato de salida obliga a mostrar los cambios.
+
+Empiece con pocas reglas, pruébelas en un párrafo y agregue otra cada vez que la herramienta cometa un error que no quiere repetir. Así las reglas crecen a partir de su experiencia.
+
 ### Paso 3: indicación con sus cuatro componentes {#d71}
 
 ![Diapositiva 71](diapositivas/s3/071.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 71: Paso 3: indicación con sus cuatro componentes"}
 
 Una indicación completa tiene cuatro partes, que son qué hacer, con qué contexto, sobre qué texto y en qué formato responder. La que más se olvida es la última. Pedir una tabla con original, cambio y motivo hace posible la verificación.
+
+**Una indicación débil y una fuerte**
+
+- *Débil.* «Mejora mi inglés».
+- *Fuerte.* «Actúa como editor de inglés científico. Corrige solo gramática y claridad del párrafo siguiente, destinado a *LWT*. No cambies números, unidades, citas ni la palabra *germinated*. Devuelve una tabla con el original, el cambio y el motivo, y luego el párrafo corregido».
+
+La débil deja que la herramienta decida qué significa «mejorar». La fuerte define la tarea, los límites y la forma de comprobarla.
 
 ### Ocho elementos de una buena indicación {#d72}
 
@@ -387,11 +587,15 @@ Una indicación completa tiene cuatro partes, que son qué hacer, con qué conte
 
 Amplía la indicación a ocho elementos. No todos hacen falta siempre. Los imprescindibles para corregir inglés son las **restricciones**, es decir, lo que no se toca, y la terminología propia.
 
+**Los ocho elementos no son un formulario.** Para corregir una oración bastan tres, que son tarea, texto y restricciones. Para pedir una crítica del manuscrito convienen casi todos, sobre todo el papel que debe asumir la herramienta y el criterio con que juzgará. Si la respuesta no le sirve, no repita la misma indicación. Identifique qué elemento faltó y agréguelo.
+
 ### Ejemplo resuelto: un párrafo de Discusión antes y después {#d73}
 
 ![Diapositiva 73](diapositivas/s3/073.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 73: Ejemplo resuelto: un párrafo de Discusión antes y después"}
 
 El borrador tiene varios errores de los vistos hoy. Intente encontrarlos antes de leer la versión final. Luego fíjese en lo que **no** cambió, que fueron el 20 %, la cita, el término *germinated* y el verbo *may*.
+
+**Qué mirar en la versión final.** Compruebe cinco cosas que nunca deben cambiar, que son las cifras, las unidades, las citas, los términos técnicos y el grado de certeza. Ponga un dedo sobre cada una en el borrador y búsquela en la versión corregida. Es un control de treinta segundos que evita los errores más graves.
 
 ### Paso 4: decidir cambio por cambio {#d74}
 
@@ -399,11 +603,15 @@ El borrador tiene varios errores de los vistos hoy. Intente encontrarlos antes d
 
 Seis propuestas de la IA, tres aceptadas y tres rechazadas. La más peligrosa es la cuarta. Cambió *may be* por *are* y convirtió una posibilidad en una afirmación. El inglés era correcto; la ciencia, no.
 
+**Motivos válidos para rechazar una sugerencia.** Cambia el significado. Aumenta o reduce la certeza. Reemplaza un término técnico por uno parecido. Agrega información que no estaba. Elimina una condición necesaria. O simplemente no mejora nada. Cualquiera de ellos basta, aunque el inglés propuesto sea impecable.
+
 ### Paso 4: cómo verificar aunque no sea hablante nativo {#d75}
 
 ![Diapositiva 75](diapositivas/s3/075.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 75: Paso 4: cómo verificar aunque no sea hablante nativo"}
 
 Seis controles para quien no es hablante nativo. El primero es el más seguro. *Comparar documentos* en Word muestra todos los cambios, incluso los que la herramienta no declaró.
+
+**Controles que puede hacer hoy.** Busque entre comillas la combinación dudosa en Google Académico, por ejemplo *"hardness was measured by"*. Si aparece en cientos de artículos, es natural. Si aparece en tres, busque otra. Traduzca el párrafo de vuelta al español y compruebe que dice lo mismo que usted quería decir. Y escúchelo con el lector en voz alta del procesador de texto, porque el oído detecta repeticiones que el ojo pasa por alto.
 
 ### Escribir con IA es un ciclo, no una sola indicación {#d76}
 
@@ -417,11 +625,23 @@ El ciclo empieza y termina en usted. Primero sus ideas y al final su voz. Entre 
 
 Cambia la pregunta. En lugar de «escríbeme esto», «critícame esto». El **revisor escéptico** es el más útil antes de enviar, porque anticipa las objeciones cuando todavía puede resolverlas.
 
+**Tres papeles que puede asignarle**
+
+- **Revisor escéptico.** «Señala las cinco objeciones más graves a este método y di qué evidencia pedirías».
+- **Lector ajeno al área.** «Di qué oraciones no entiendes y por qué».
+- **Editor con poco tiempo.** «Lee solo el título y el resumen y di si lo enviarías a revisión».
+
+Trate las respuestas como preguntas y no como veredictos. Algunas críticas serán equivocadas, pero incluso esas muestran qué parte del texto se presta a confusión.
+
 ### Referencias inventadas: un problema real {#d78}
 
 ![Diapositiva 78](diapositivas/s3/078.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 78: Referencias inventadas: un problema real"}
 
 Las referencias inventadas ya llegaron a artículos publicados. Ocurren porque el modelo arma algo con forma de cita. La única defensa es abrir cada fuente. Con dos generaciones de ChatGPT, Walters y Wilder (2023) encontraron que el 55 % y el 18 % de las citas no existían.
+
+**Cómo verificar una cita en un minuto.** Copie el DOI en doi.org. Si no abre, busque el título entre comillas en Scopus o Google Académico. Si tampoco aparece, la referencia probablemente no existe. Si aparece, compruebe autores, año y revista, y abra el artículo para confirmar que dice lo que usted afirma.
+
+Lo último es lo más importante. Hay citas reales que respaldan algo que el artículo nunca dijo.
 
 ### Proteja sus datos antes de usar una herramienta de IA {#d79}
 
@@ -429,17 +649,25 @@ Las referencias inventadas ya llegaron a artículos publicados. Ocurren porque e
 
 Cinco preguntas antes de subir un archivo. Un manuscrito inédito es información confidencial suya y de sus coautores. Si no puede responder la primera, no lo suba.
 
+**Las cinco preguntas, con lo que debe buscar.** ¿El texto se usará para entrenar el modelo? ¿Dónde se guarda y por cuánto tiempo? ¿Puedo borrarlo? ¿Hay datos personales de participantes? ¿Mis coautores o la empresa que financia están de acuerdo?
+
+Nunca suba nombres de consumidores, resultados de una patente en trámite ni un manuscrito ajeno que esté evaluando como revisor.
+
 ### IA en figuras: qué se permite y dónde se declara {#d80}
 
 ![Diapositiva 80](diapositivas/s3/080.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 80: IA en figuras: qué se permite y dónde se declara"}
 
 Clasifica las imágenes por su función. Un esquema **explica** y se puede dibujar con ayuda. Una micrografía o una foto de la muestra es un **dato** y no se toca. Un gráfico queda en el medio y solo vale si sale de sus datos con un método repetible.
 
+**Dónde está el límite en una fotografía.** Se acepta ajustar el brillo o el contraste de **toda** la imagen, si se declara. No se acepta borrar una mancha, mover una banda, unir dos imágenes sin marcar la unión ni ajustar solo una zona. Recortar se permite mientras no se oculte información relevante y se conserve la escala.
+
 ### Paso 5: uso ético y declaración de la IA {#d81}
 
 ![Diapositiva 81](diapositivas/s3/081.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 81: Paso 5: uso ético y declaración de la IA"}
 
 Las condiciones del quinto paso. La IA no firma, no genera datos ni referencias, y su uso se declara cuando va más allá de la gramática. Busque la política de su revista, porque los detalles cambian.
+
+**Qué no exige declaración en la mayoría de políticas.** El corrector ortográfico, el gestor de referencias y las herramientas básicas de gramática. Lo que sí la exige es el uso de IA generativa para redactar, reestructurar o crear imágenes. Como las políticas cambian varias veces al año, revise la página de su editorial la misma semana del envío y guarde una copia.
 
 ### Guía europea para usar IA en investigación {#d82}
 
@@ -459,6 +687,8 @@ Siete casillas para revisar antes de enviar. Si alguna queda vacía, resuélvala
 
 En más de 20 000 artículos revisados, el 3,8 % tenía imágenes duplicadas de forma inapropiada (Bik et al., 2016). Guarde siempre el archivo original de cada fotografía. Si un revisor lo pide, será su mejor prueba.
 
+**Cómo ocurren los duplicados por descuido.** Muchas veces no hay mala intención. Se guardan decenas de micrografías con nombres parecidos y se inserta dos veces la misma. Nombre cada archivo con muestra, aumento, fecha y número de campo, como *cañihua20_1000x_2026-03-12_c3.tif*. Antes de enviar, ponga todas las imágenes del artículo en una sola hoja y compárelas.
+
 ### Modelo del docente: Corrección del inglés con el modelo de cinco pasos {#d85}
 
 ![Diapositiva 85](diapositivas/s3/085.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 85: Modelo del docente: Corrección del inglés con el modelo de cinco pasos"}
@@ -467,6 +697,8 @@ En más de 20 000 artículos revisados, el 3,8 % tenía imágenes duplicadas de 
 
 El modelo registra tres sugerencias con su decisión. La primera enseña mucho. *Bioaccessibility* y *bioavailability* se parecen, pero son conceptos distintos, y la IA los trató como sinónimos. En la actividad, anote el motivo de cada decisión. Ese motivo es lo que demuestra que usted tuvo el control.
 
+**La diferencia entre los dos términos del ejemplo.** *Bioaccessibility* es la parte del compuesto que se libera del alimento durante la digestión y queda disponible para absorberse. *Bioavailability* es la parte que llega a la circulación y puede usarse en el cuerpo. La primera se estima con digestión in vitro. La segunda exige estudios en organismos. Cambiar una por otra atribuye al artículo una prueba que no hizo.
+
 ### Modelo del docente: Declaración de uso de IA {#d87}
 
 ![Diapositiva 87](diapositivas/s3/087.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 87: Modelo del docente: Declaración de uso de IA"}
@@ -474,6 +706,10 @@ El modelo registra tres sugerencias con su decisión. La primera enseña mucho. 
 ![Diapositiva 88. Actividad 3.9: Declaración de uso de IA](diapositivas/s3/088.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 88: Actividad 3.9: Declaración de uso de IA"}
 
 La declaración tiene tres piezas, que son la herramienta, el propósito y la responsabilidad. Copie el modelo, adáptelo a su caso y confirme en la guía dónde se coloca.
+
+**Un modelo para adaptar.** *During the preparation of this work, the authors used [tool, version] to improve the language and readability of the manuscript. After using this tool, the authors reviewed and edited the content as needed and take full responsibility for the content of the publication.*
+
+Cambie lo que va entre corchetes y ajuste el propósito a lo que realmente hizo. Si también la usó para organizar ideas, dígalo.
 
 ### Trabajo autónomo 3, antes de la Sesión 4 {#d89}
 
@@ -484,6 +720,8 @@ La declaración tiene tres piezas, que son la herramienta, el propósito y la re
 ![Diapositiva 91. Cierre de la sesión](diapositivas/s3/091.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 91: Cierre de la sesión"}
 
 Detallan la entrega de hoy, su rúbrica y el cierre. El manuscrito que suba esta noche es el que se revisa mañana en su reunión individual, así que entregue la versión más completa que tenga.
+
+**Lectura final antes de subirlo.** Una primera vuelta solo para verbos. Una segunda para oraciones de más de 25 palabras. Una tercera para los cinco errores de su registro. Y una última en voz alta. Cuatro vueltas cortas encuentran más que una lectura larga en la que se intenta ver todo.
 
 
 ## Referencias
