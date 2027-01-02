@@ -18,7 +18,7 @@
     raiz.classList.add('visita'); if (reservada) raiz.classList.add('visita-no');
     const no = e => { if (!(e.target.closest && e.target.closest('.quien'))) e.preventDefault(); };
     ['copy', 'cut', 'contextmenu', 'dragstart', 'selectstart'].forEach(t => document.addEventListener(t, no, true));
-    const est = document.createElement('style'); est.textContent = ['pdf', 'docx', 'pptx', 'xlsx', 'zip', 'ics'].map(x => `.visita main a[href$=".${x}"]`).join() + ',.visita .material button,.visita .accesos{display:none!important}'; document.head.append(est);
+    const est = document.createElement('style'); est.textContent = ['pdf', 'docx', 'pptx', 'xlsx', 'zip', 'ics'].map(x => `.visita main a[href$=".${x}"]`).join() + ',.visita .material button,.visita .accesos,.visita [data-meet]{display:none!important}'; document.head.append(est);
     const ruta = a => { try { return new URL(a.href, location.href).pathname; } catch (e) { return ''; } };
     const clic = e => { const a = e.target.closest && e.target.closest('a[href]'); if (!a) return; const r = ruta(a); if (ARCH.test(r) || a.hasAttribute('download') || a.protocol === 'mailto:' || (IMG.test(r) && (e.type === 'auxclick' || e.ctrlKey || e.metaKey || e.shiftKey))) { e.preventDefault(); e.stopImmediatePropagation(); } };
     ['click', 'auxclick'].forEach(t => document.addEventListener(t, clic, true));
@@ -37,6 +37,9 @@
       document.querySelectorAll('.material a').forEach(a => { a.className = 'boton'; a.textContent = 'Ver las diapositivas'; });
       const meet = document.querySelector('main [data-meet]'), tabla = meet && meet.closest('table');
       if (tabla) { const g = tabla.querySelector('colgroup'); if (g) g.remove(); tabla.querySelectorAll('tr').forEach(f => [4, 2].forEach(i => f.children[i] && f.children[i].remove())); }
+      // La clase por Meet es solo para los inscritos: al visitante no se le muestra el acceso ni se le menciona.
+      document.querySelectorAll('main h2, main h3').forEach(h => { if (/\bMeet\b/.test(h.textContent)) { const s = h.closest('section') || h; document.querySelectorAll(`a[href$="#${s.id}"]`).forEach(a => (a.closest('li') || a).remove()); s.remove(); } });
+      document.querySelectorAll('main p, main li').forEach(p => { if (/\bMeet\b/.test(p.textContent)) { const q = p.textContent.split(/(?<=\.)\s+/).filter(o => !/Meet|grabad/.test(o)).join(' '); if (q) p.textContent = q; else p.remove(); } });
       document.querySelectorAll('main input, main textarea, main select').forEach(x => { if (!x.closest('.ingreso')) x.disabled = true; });
     });
     document.addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && ['c', 'x', 'a', 's', 'p', 'u'].includes(e.key.toLowerCase())) e.preventDefault(); }, true);
