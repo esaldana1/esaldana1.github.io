@@ -13,7 +13,7 @@ execute:
 Escribir el manuscrito propio empezando por Materiales y métodos, con un artículo Q1 como modelo.
 
 ::: {.acciones}
-[Registrar asistencia](../asistencia.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-2){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
+[Registrar asistencia](../asistencia.qmd){.boton} [Diapositivas explicadas](diapositivas-2.qmd){.boton .claro} [Ver materiales](../materiales.qmd#sesion-2){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
 :::
 
 ```{=html}
@@ -112,6 +112,41 @@ Manuel le pide a Nanci la receta de unas tortillas de plátano. Ella le dice que
 
 Con un artículo ocurre lo mismo. Si Materiales y métodos omite cantidades, condiciones o equipos, nadie podrá repetir el estudio. Piense en el recorrido: un grupo de Brasil publica cómo elaboró sus hamburguesas; otro grupo, en Chimbote, lee el método y repite el experimento sin consultar a los autores; si obtiene resultados parecidos, el hallazgo se confirma, el artículo se cita y sirve de base para nuevos estudios. Un trabajo que no se puede replicar no debería usarse como referencia.
 
+### Si el método falla, cae todo el artículo {#si-el-método-falla-cae-todo-el-artículo}
+
+![Ensayo de Folin-Ciocalteu con sus controles. La vitamina C reacciona aunque no es un fenol. Alturas de las barras ilustrativas; fundamento según Everette et al. (2010). Ilustraciones de Servier Medical Art y DBCLS (CC BY).](figuras/s2_26.webp){.esquema .lightbox fig-alt="Cuatro cubetas con sus barras de absorbancia; debajo, piezas de dominó que caen desde el método hasta el aporte"}
+
+Las secciones de un artículo se apoyan unas en otras. El aporte depende de la conclusión, la conclusión de la discusión, la discusión de los resultados y los resultados del **método**. Si la primera pieza no es confiable, las demás caen con ella.
+
+El ejemplo es cotidiano en alimentos. El reactivo de Folin-Ciocalteu se usa para medir fenoles totales, pero no reacciona solo con ellos. Everette et al. (2010) probaron más de 80 compuestos y reaccionaron todos los fenoles, las proteínas y los tioles evaluados, además de varias vitaminas, como el ácido ascórbico. Los autores recomiendan leer el resultado como capacidad antioxidante total. Aclaran que en la mayoría de las plantas da una idea aproximada de los fenoles, porque son los antioxidantes más abundantes.
+
+Ahora piense en un jugo de camu camu, muy rico en vitamina C. Si se informa «fenoles totales» sin corregir esa interferencia, el valor está inflado. La comparación con otros frutos, la explicación y la recomendación final quedan construidas sobre ese número.
+
+**Tres preguntas para cada uno de sus métodos**
+
+| Pregunta | Cómo se responde |
+|---|---|
+| ¿Es **específico**? | Busque en la literatura qué más reacciona o interfiere en su tipo de muestra |
+| ¿Tiene **controles**? | Un blanco que no debe dar señal y un patrón que sí debe darla |
+| ¿Conoce su **límite**? | A qué concentración deja de responder y qué no puede distinguir |
+
+Ningún método es perfecto. Lo que el revisor espera es que usted conozca la debilidad del suyo y la declare.
+
+### Vaya al método original
+
+![Una cadena de citas en la que cada eslabón cambia un dato. Tiempos y temperaturas ilustrativos. Ilustraciones de Servier Medical Art y DBCLS (CC BY).](figuras/s2_27.webp){.esquema .lightbox fig-alt="Cuatro documentos en fila con matraces de color distinto; una flecha salta del último al original"}
+
+Lea el esquema de izquierda a derecha. El protocolo original indicaba 2 h a 25 °C. Alguien lo usó con 1 h y citó el original. Otro copió de ese segundo artículo y subió la temperatura. El último citó al tercero y además omitió el blanco. Cada autor fue razonablemente fiel a la fuente que tenía delante, pero el método final ya no es el que alguien validó.
+
+El problema está documentado. Standvoss et al. (2024) revisaron más de 750 artículos y más del 90 % citaba otro trabajo en lugar de describir el método. Al seguir esas citas encontraron materiales inaccesibles, descripciones incompletas y cadenas de citas que remitían a otras citas. Jergas y Baethge (2015), en un metaanálisis de artículos médicos, estimaron que cerca de una de cada cuatro citas tiene algún error respecto de la fuente.
+
+**Qué hacer**
+
+1. Busque a quien creó el método y lea ese artículo.
+2. Cite el original. Si usted siguió una versión adaptada, cite ambos y diga cuál usó.
+3. Prefiera fuentes que describan el procedimiento completo, como *Nature Protocols* o las normas AOAC.
+4. No descarte un método por antiguo. La fecha importa para demostrar novedad, no para un procedimiento que sigue vigente. La escala hedónica es de 1957 y se sigue usando.
+
 ### Las tres partes
 
 1. **Materia prima y elaboración.** De dónde vino cada material y cómo se hizo el producto.
@@ -154,6 +189,26 @@ Un diagrama de flujo puede reemplazar varios párrafos. En Miano et al. (2017), 
 **Cite a quien creó el método.** La escala hedónica de nueve puntos es de Peryam y Pilgrim (1957), no del último artículo que la usó. Para fenoles por Folin-Ciocalteu, un protocolo de referencia es el de Ainsworth y Gillespie (2007). No citar a nadie es peor: se niega el reconocimiento al autor original.
 
 **Declare los reactivos completos.** *NaOH (≥ 98 %, grado reactivo) and ethanol (HPLC grade, 99.8 %) were purchased from Sigma-Aldrich (St. Louis, MO, USA).* Con «NaOH, Sigma» el lector no sabe qué compró, y la pureza puede cambiar el resultado.
+
+### ¿Cambió el método? Diga exactamente qué
+
+![Qué escribir según el tamaño del cambio. Valores ilustrativos. Ilustraciones de Servier Medical Art y DBCLS (CC BY).](figuras/s2_32.webp){.esquema .lightbox fig-alt="Tres columnas: sin cambios, ajuste menor de 5 a 2 gramos y cambio sustancial con curva de validación"}
+
+*With slight modifications* es una de las frases que más dudas despierta en un revisor. ¿Ligeras según quién? Hay tres situaciones y cada una se escribe distinto:
+
+| Situación | Qué hacer | Cómo se escribe |
+|---|---|---|
+| Lo usó igual | Citar | *…was determined according to Author (2015).* |
+| Ajuste menor: cantidad, volumen o equipo equivalente | Citar y dar el cambio con cifras | *…according to Author (2015), using 2 g of sample instead of 5 g.* |
+| Cambio sustancial: pH, reactivo, longitud de onda o principio de medición | Citar, describir y **validar** | *…was adapted from Author (2015) and validated (Table S1).* |
+
+**Validar** es demostrar con sus propios datos que el método modificado sigue midiendo bien. Thompson et al. (2002) reúnen las recomendaciones para hacerlo en un solo laboratorio. En la práctica se informa al menos lo siguiente:
+
+- **Linealidad.** La señal crece en proporción a la concentración dentro del rango de trabajo.
+- **Precisión.** Las repeticiones de una misma muestra se parecen entre sí.
+- **Recuperación.** Si se agrega una cantidad conocida del compuesto, el método la encuentra.
+
+**Ejercicio rápido.** Busque *modified* o «modificado» en su manuscrito y reemplácelo por el cambio exacto.
 
 ### Cómo se describe el diseño
 
@@ -264,11 +319,51 @@ Y algunas costumbres que ayudan: planifique antes de entrar al laboratorio, cues
 
 Hay una jerarquía. Lo esencial va en tablas y figuras; el texto destaca lo importante; lo accesorio pasa al material suplementario; y algunos datos simplemente no se muestran.
 
+### Ordene los resultados por relevancia {#ordene-los-resultados-por-relevancia}
+
+![El orden del laboratorio frente al orden del artículo. Las semanas son ilustrativas. Recomendación de L. Condezo Hoyos (2026), con la jerarquía de McClements et al. (2024). Ilustraciones de Servier Medical Art y DBCLS (CC BY).](figuras/s2_71.webp){.esquema .lightbox fig-alt="A la izquierda, cuatro análisis por semana; a la derecha, los mismos en otro orden, con la percepción al masticar en primer lugar"}
+
+**Cómo se lee.** A la izquierda están los análisis en el orden en que se hicieron. Primero la composición, después el color, luego la textura y en la última semana la percepción. A la derecha están los mismos cuatro, en el orden del artículo. Las líneas se cruzan porque el orden cambió casi por completo.
+
+**Por qué cambió.** La pregunta del estudio era si la cañihua modifica lo que se percibe al masticar. Entonces cada análisis ocupa el lugar que le corresponde según cuánto ayuda a contestarla.
+
+| Lugar | Análisis | Papel en el artículo | Formato |
+|---|---|---|---|
+| 1 | Percepción al masticar | **Responde** la pregunta | Primera figura |
+| 2 | Textura | **Explica** la respuesta | Figura o tabla |
+| 3 | Color | Acompaña | Dos o tres valores en el texto |
+| 4 | Composición | Solo **describe** el producto | Material suplementario |
+
+La costumbre de abrir con el análisis proximal es tan fuerte que muchos la siguen aunque el estudio trate de otra cosa. El Dr. Condezo la usa como ejemplo de lo que no conviene. Whitesides (2004) da el mismo consejo a su grupo de investigación, que es organizar el artículo por importancia y no en orden cronológico. Mensh y Kording (2017) agregan un criterio para encadenar. Los Resultados son una secuencia de pasos lógicos donde cada uno sostiene el mensaje central.
+
+**El mismo estudio, escrito de las dos formas** (datos ilustrativos)
+
+::: {.ejemplo}
+**Por cronología.** *La humedad de las galletas fue de 3,1 a 3,8 %. La proteína aumentó de 7,8 a 9,2 %. La luminosidad disminuyó de 61 a 48. La dureza aumentó de 32 a 48 N. El amargor dominó desde los 12 s en la galleta con 15 % de cañihua.*
+
+**Por relevancia.** *El amargor dominó desde los 12 s en la galleta con 15 % de cañihua, mientras que en el control no llegó a ser dominante (Figura 1). Esa galleta fue también la más dura, 48 N frente a 32 N (Figura 2), y exigió una masticación más larga. El color se oscureció (L\* de 61 a 48) y la composición se presenta en la Tabla S1.*
+:::
+
+En la primera versión el lector recorre cuatro datos antes de encontrar el que buscaba. En la segunda lo encuentra en la primera línea, y los demás aparecen para explicarlo.
+
+**Cuándo sube la composición.** El orden no es fijo. Si la fibra explica la dureza, la composición deja de ser descriptiva y pasa al segundo lugar. Hágale a cada dato una sola pregunta, **¿responde a mi objetivo?**
+
+- Lo responde, va primero.
+- Lo explica, va después.
+- Solo describe, va al texto o al material suplementario.
+- No tiene relación, quizá pertenece a otro artículo.
+
+Evite escribir «datos no mostrados». El revisor los va a pedir. Si son importantes para una afirmación, inclúyalos en el material suplementario.
+
 ### Tabla o figura
 
 Use **tabla** si otros reutilizarán los valores exactos y **figura** si importa la tendencia o la comparación. Repetir los mismos datos en ambas ocupa espacio y los revisores lo observan. Si son dos o tres valores, basta el texto.
 
 En una tabla, el título va arriba e indica qué se midió, la unidad y el estadístico (media ± DE). Las variables van en columnas. Al pie se explican las letras, la prueba, las siglas y cuándo se hizo el análisis (Renard, 2021).
+
+![Cinco elementos de una tabla, sobre la Tabla 2 de Selani et al. (2016). El quinto son las líneas.](figuras/s2_86.webp){.esquema .lightbox fig-alt="Tabla con cinco números: título, encabezado, nota de letras, nota numerada y líneas horizontales"}
+
+**Las líneas también se justifican.** Una abre la tabla, otra la cierra y una o dos separan el encabezado. No hacen falta verticales ni una cuadrícula completa. Pregúntese si cada línea ayuda a leer el dato; si no ayuda, distrae. Schwabish (2020) llega a lo mismo en sus diez recomendaciones para tablas, que son separar bien el encabezado, evitar cuadrículas pesadas y alinear los números por el decimal. Si su revista aplica otro formato, manda la guía.
 
 El tipo de gráfico depende del dato. Unas variedades de quinua son categorías independientes: puntos o barras separadas, con su dispersión. El tiempo de germinación es continuo: puntos en un gráfico x–y, unidos por el modelo, nunca barras.
 
@@ -333,9 +428,37 @@ E. La dureza se midió por análisis del perfil de textura en galletas almacenad
 
 ### Para qué sirve
 
-La Discusión cumple tres funciones: **compara** sus resultados con trabajos similares y explica las diferencias, **propone** el mecanismo con base en lo ya establecido, y **reconoce** los límites y el siguiente estudio.
+La Discusión contesta una pregunta que los Resultados dejan abierta. **¿Y eso qué significa?** Para contestarla compara con trabajos similares, propone un mecanismo y reconoce hasta dónde llega el estudio.
 
-Un párrafo completo tiene cuatro partes.
+### La Discusión en cinco movimientos {#la-discusión-en-cinco-movimientos}
+
+![Cinco movimientos sobre un párrafo de Selani et al. (2016), sección 3.3. El cuarto no aparece en el texto. Recomendación de L. Condezo Hoyos (2026).](figuras/s2_100.webp){.esquema .lightbox fig-alt="Párrafo de artículo con fragmentos de colores y cinco rótulos: hallazgo, interprete, contraste, delimite y proyecte"}
+
+| Movimiento | Qué escribe | Pregunta del revisor que responde |
+|---|---|---|
+| 1. **Hallazgo** | Qué significa el resultado principal, en una oración | ¿Qué encontró? |
+| 2. **Interprete** | Por qué ocurrió, con un mecanismo | ¿Por qué debo creerlo? |
+| 3. **Contraste** | Qué encontraron otros, a favor y en contra | ¿Conoce la literatura? |
+| 4. **Delimite** | Qué no permite ver su técnica o su muestra | ¿Sabe hasta dónde llega? |
+| 5. **Proyecte** | Para qué sirve y qué sigue | ¿A quién le importa? |
+
+El orden puede variar, pero no conviene que falte ninguno. Docherty y Smith (1999) propusieron en *BMJ* una estructura muy parecida, que es hallazgo principal, fortalezas y debilidades, comparación con otros estudios, significado y preguntas pendientes.
+
+**El que casi siempre falta es el cuarto.** En el párrafo del artículo base tampoco está. Ioannidis (2007) revisó 400 artículos de ocho revistas y solo el 17 % usaba alguna palabra para hablar de sus limitaciones. Sin embargo, declararlas favorece al autor. Puhan et al. (2012) explican que, si usted no menciona una limitación importante, el revisor puede suponer que no la conoce.
+
+Delimitar tampoco es disculparse. Compare:
+
+| Disculpa | Delimitación |
+|---|---|
+| *Our study has some limitations due to lack of equipment.* | *Instrumental hardness does not capture how the cookie softens with saliva; this may explain part of the difference with the sensory results.* |
+
+La primera no informa nada. La segunda dice qué no se ve, por qué importa y cómo afecta la interpretación.
+
+**Sobre el contraste.** Cite también los estudios que no coinciden con el suyo. Los artículos con resultados significativos se citan 1,6 veces más que los que no los tienen (Duyx et al., 2017), así que es fácil quedarse solo con quienes le dan la razón. El revisor puede ser justamente el autor que usted omitió.
+
+**Si no hay con qué comparar**, dígalo. Proponga una explicación apoyada en principios conocidos y preséntela como hipótesis.
+
+### Un párrafo completo
 
 ::: {.ejemplo}
 [Hardness increased from 32 to 48 N with 30% germinated cañihua flour (p < 0.05; Table 2).]{.m1} [This increase may be related to the fibre and protein of cañihua, which compete with starch for water and limit dough expansion.]{.m2} [Similar trends were reported for quinoa cookies (Author, 2024), whereas lower values were found in thinner products (Author, 2023).]{.m3} [Replacement should therefore stay below 20% when a tender texture is expected.]{.m4}
@@ -424,11 +547,13 @@ McClements et al. (2024) proponen siete elementos que caben en esas partes:
 | Enfoque | ¿Cómo se abordará? | Diseño en bloques y análisis de perfil de textura |
 | Novedad | ¿Qué aporta y a quién? | Primera evaluación conjunta de textura y aceptación |
 
-### La brecha
+### La brecha {#la-brecha}
+
+Decir que «falta investigar» no basta. Hay varias maneras de que algo falte, y nombrar la suya obliga a ser preciso. Robinson et al. (2011) proponen preguntarse **por qué** la evidencia no alcanza, sea porque es poca, porque tiene sesgos, porque se contradice o porque no es la que se necesita. Müller-Bloch y Kranz (2015) analizaron 40 revisiones y llegaron a una clasificación similar. Las seis categorías que usamos en el curso reúnen esas ideas.
 
 | Tipo | Qué falta | Cómo se escribe |
 |---|---|---|
-| Conocimiento | Nadie lo estudió | *No study has examined how germination time affects cañihua cookies.* |
+| Conocimiento | Casi no se ha estudiado | *However, few studies have examined how germination time affects cañihua cookies.* |
 | Contradicción | Los estudios no coinciden | *Some studies reported harder cookies, whereas others found no change.* |
 | Empírica | Hay una explicación sin datos | *The proposed fibre–starch interaction has not been verified after baking.* |
 | Metodológica | El método no capta el fenómeno | *Hedonic scales do not capture how perception changes while chewing.* |
@@ -436,6 +561,30 @@ McClements et al. (2024) proponen siete elementos que caben en esas partes:
 | Desempeño | La solución actual es limitada | *Washing removes saponins but also reduces phenolic compounds.* |
 
 «Hay pocos estudios» no es una brecha. Diga qué falta, en qué material o condición y por qué importa.
+
+**Cuál conviene a su caso**
+
+- **Conocimiento.** Es la más usada y la más fácil de rebatir. Basta que el revisor encuentre un estudio. El Dr. Condezo cuenta que, al evaluar manuscritos que decían «ningún estudio ha…», más de una vez encontró varios. Escriba *few studies* o *to our knowledge*, y respáldelo con su búsqueda.
+- **Contradicción.** Es atractiva, pero exigente. Usted tendrá que mostrar por qué los grupos no coinciden, y eso pide métodos muy específicos y recursos. Piénselo bien antes de basar su artículo en ella.
+- **Empírica.** Hay una explicación que todos repiten y nadie midió. Suele ser una buena oportunidad, porque el experimento está casi definido.
+- **Metodológica.** El método usado no ve lo que interesa. La brecha de la percepción en el tiempo es de este tipo.
+- **Contexto.** Falta una población, un material o un lugar. Es válida, pero sola convence poco.
+- **Desempeño.** La solución existe y tiene un costo. Su estudio busca conservar la ventaja sin pagarlo.
+
+Un estudio puede combinar dos. Las galletas con cañihua unen una brecha metodológica con una de contexto.
+
+### Una brecha local necesita una mirada global
+
+![Del caso local al mecanismo que interesa a otros. El mecanismo es un ejemplo de redacción, no un resultado demostrado. Ilustraciones de Servier Medical Art y DBCLS (CC BY).](figuras/s2_112.webp){.esquema .lightbox fig-alt="A la izquierda, granos de cañihua; al centro, una lupa con fibra, gluten, almidón y agua; a la derecha, otros granos y países"}
+
+Estudiar la cañihua de Puno tiene sentido. Lo que no alcanza es justificarlo solo con el lugar. Hágase la pregunta que propone el Dr. Condezo. ¿Un investigador de Japón citaría este trabajo?
+
+| Solo el lugar | El mecanismo |
+|---|---|
+| «No se ha estudiado la cañihua de Puno en galletas.» | «Se desconoce cómo la fibra de la cañihua compite con el gluten por el agua y cambia la textura.» |
+| Interesa a quien trabaja en Puno | Interesa a quien trabaja con quinua, avena o salvado en cualquier país |
+
+El caso es el mismo; cambió lo que se promete explicar. Reescriba su brecha quitando el nombre de la región. Lo que quede es lo que leerá el resto del mundo. Si no queda nada, falta la pregunta de fondo.
 
 ### Cómo lo resuelve el artículo base
 
@@ -545,19 +694,47 @@ Cada sección se comenta en grupo en la Sesión 3 y de forma individual en la Se
 
 ## 2.9 Referencias
 
+::: {.callout-note collapse="true" title="Qué dice cada trabajo sobre métodos, resultados y discusión"}
+- **Everette et al. (2010).** El reactivo de Folin-Ciocalteu reacciona con más de una familia de compuestos. Su resultado se lee como capacidad antioxidante total y solo de forma aproximada como fenoles.
+- **Standvoss et al. (2024).** Citar en lugar de describir ahorra espacio, pero muchas veces deja al lector sin el procedimiento. Una cita así solo sirve si la fuente lo detalla, es exactamente el que usted usó y se puede abrir.
+- **Jergas y Baethge (2015).** Combinaron 28 estudios y estimaron un 25 % de citas con algún error. La medida más simple es leer lo que se cita.
+- **Thompson et al. (2002).** Guía de la IUPAC para validar un método en un solo laboratorio, con linealidad, exactitud, precisión y recuperación.
+- **Whitesides (2004).** Recomienda empezar el esquema del artículo mucho antes de terminar los experimentos y organizarlo alrededor de figuras y tablas, por importancia.
+- **Mensh y Kording (2017).** Diez reglas para estructurar un artículo. La primera es concentrarse en una sola contribución; otra, que cada párrafo tenga contexto, contenido y conclusión.
+- **Docherty y Smith (1999).** Proponen cinco partes para la Discusión y piden dar el mismo peso a las fortalezas y a las debilidades del estudio.
+- **Ioannidis (2007) y Puhan et al. (2012).** El primero muestra que casi nadie declara limitaciones; el segundo explica por qué conviene hacerlo y cómo.
+- **Duyx et al. (2017).** Los resultados positivos reciben más citas. Busque a propósito los que contradicen su idea.
+- **Schwabish (2020).** Diez recomendaciones para que una tabla se lea rápido. Menos líneas, números alineados y solo los decimales necesarios.
+- **Selani et al. (2016).** El artículo base. Combina subproducto de piña y aceite de canola para reducir la grasa animal en hamburguesas.
+:::
+
 - Ainsworth, E. A., y Gillespie, K. M. (2007). *Nature Protocols, 2*, 875–877. <https://doi.org/10.1038/nprot.2007.102>
 - American Psychological Association. (2020). *Publication manual* (7.ª ed.).
 - Castanha, N., et al. (2017). *Food Hydrocolloids, 66*, 343–356. <https://doi.org/10.1016/j.foodhyd.2016.12.001>
+- Condezo Hoyos, L. A. (2026). *Redacción de artículos científicos para revistas de alto impacto* [Presentación de curso]. Genially. <https://view.genially.com/6b00793dc095d2dd5b97d403>
 - Day, R. A. (2005). *Cómo escribir y publicar trabajos científicos* (3.ª ed.). Organización Panamericana de la Salud.
+- Docherty, M., y Smith, R. (1999). *BMJ, 318*(7193), 1224–1225. <https://doi.org/10.1136/bmj.318.7193.1224>
+- Duyx, B., et al. (2017). *Journal of Clinical Epidemiology, 88*, 92–101. <https://doi.org/10.1016/j.jclinepi.2017.06.002>
+- Everette, J. D., et al. (2010). *Journal of Agricultural and Food Chemistry, 58*(14), 8139–8144. <https://doi.org/10.1021/jf1005935>
+- Ioannidis, J. P. A. (2007). *Journal of Clinical Epidemiology, 60*(4), 324–329. <https://doi.org/10.1016/j.jclinepi.2006.09.011>
+- Jergas, H., y Baethge, C. (2015). *PeerJ, 3*, e1364. <https://doi.org/10.7717/peerj.1364>
 - Kacena, M. A., Plotkin, L. I., y Fehrenbacher, J. C. (2024). *Current Osteoporosis Reports, 22*, 115–121. <https://doi.org/10.1007/s11914-023-00852-0>
 - Lê, S., y Husson, F. (2008). *Journal of Sensory Studies, 23*(1), 14–25. <https://doi.org/10.1111/j.1745-459X.2007.00137.x>
 - McClements, D. J., McClements, J., y Farrell McClements, I. (2024). *How to be a Successful Scientist*, caps. 4 a 6. Springer. <https://doi.org/10.1007/978-3-031-51402-9>
+- Mensh, B., y Kording, K. (2017). *PLoS Computational Biology, 13*(9), e1005619. <https://doi.org/10.1371/journal.pcbi.1005619>
 - Miano, A. C., et al. (2017). *Food Research International, 100*, 468–476. <https://doi.org/10.1016/j.foodres.2017.07.045>
+- Müller-Bloch, C., y Kranz, J. (2015). *ICIS 2015 Proceedings*, 2. <https://aisel.aisnet.org/icis2015/proceedings/ResearchMethods/2>
 - Peryam, D. R., y Pilgrim, F. J. (1957). *Food Technology, 11*, 9–14.
+- Puhan, M. A., et al. (2012). *Health and Quality of Life Outcomes, 10*, 23. <https://doi.org/10.1186/1477-7525-10-23>
 - Renard, C. M. G. C. (2021). *LWT, 139*, 110578. <https://doi.org/10.1016/j.lwt.2020.110578>
+- Robinson, K. A., Saldanha, I. J., y McKoy, N. A. (2011). *Journal of Clinical Epidemiology, 64*(12), 1325–1330. <https://doi.org/10.1016/j.jclinepi.2011.06.009>
+- Schwabish, J. A. (2020). *Journal of Benefit-Cost Analysis, 11*(2), 151–178. <https://doi.org/10.1017/bca.2020.11>
 - Selani, M. M., et al. (2016). Artículo base. *Meat Science, 115*, 9–15. <https://doi.org/10.1016/j.meatsci.2016.01.002>
 - Selani, M. M., et al. (2016). *Meat Science, 112*, 69–76. <https://doi.org/10.1016/j.meatsci.2015.10.020>
+- Standvoss, K., et al. (2024). *PLoS Biology, 22*(4), e3002562. <https://doi.org/10.1371/journal.pbio.3002562>
+- Thompson, M., Ellison, S. L. R., y Wood, R. (2002). *Pure and Applied Chemistry, 74*(5), 835–855. <https://doi.org/10.1351/pac200274050835>
 - Tique, D., et al. (2026). *Applied Food Research, 6*, 102614. <https://doi.org/10.1016/j.afres.2026.102614>
+- Whitesides, G. M. (2004). *Advanced Materials, 16*(15), 1375–1377. <https://doi.org/10.1002/adma.200400767>
 
 
 ```{=html}

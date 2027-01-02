@@ -1,0 +1,959 @@
+---
+title: "Sesión 4. Diapositivas explicadas"
+description: "Revisión técnica, datos, figuras y retroalimentación"
+toc: true
+toc-depth: 2
+body-classes: leccion guia
+---
+
+Cada diapositiva de contenido con su interpretación, es decir, qué muestra, cómo se lee y qué hacer con eso en su manuscrito. Son 145 láminas, con el mismo número que verá en clase. Toque una imagen para ampliarla.
+
+Las respuestas de los ejercicios y de los cuestionarios están difuminadas porque se resuelven en clase. El desarrollo de cada tema, con ejemplos y referencias, está en la [lección de la sesión 4](sesion-4.qmd).
+
+::: {.acciones}
+[Lección](sesion-4.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-4){.boton .claro} [Sesión 3](diapositivas-3.qmd){.boton .claro}  [Sesión 5](diapositivas-5.qmd){.boton .claro}
+:::
+
+## Apertura
+
+
+### Objetivos de la sesión {#d4}
+
+![Diapositiva 4](diapositivas/s4/004.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 4: Objetivos de la sesión"}
+
+Los seis objetivos cubren lo que un editor mira primero. Título, resumen, novedad, datos y figuras. Los dos últimos son distintos. Convierten los comentarios que recibirá hoy en un plan y lo ponen a usted en el papel del revisor.
+
+### Ubicación de la sesión en el curso {#d5}
+
+![Diapositiva 5](diapositivas/s4/005.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 5: Ubicación de la sesión en el curso"}
+
+![Diapositiva 6. Agenda de la sesión](diapositivas/s4/006.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 6: Agenda de la sesión"}
+
+Ubican la sesión y su horario. Desde las 11:15 habrá reuniones individuales de siete minutos mientras el resto avanza en las actividades. Tenga su manuscrito abierto en la página que quiere consultar.
+
+### Repaso de la Sesión 3: cuestionario de 5 preguntas {#d7}
+
+![Diapositiva 7](diapositivas/s4/007.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 7: Repaso de la Sesión 3: cuestionario de 5 preguntas"}
+
+![Diapositiva 8. Repaso de la Sesión 3: respuestas comentadas](diapositivas/s4/008.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 8: Repaso de la Sesión 3: respuestas comentadas"}
+
+Son las cinco preguntas de repaso de la Sesión 3 y su explicación. Aquí aparecen difuminadas porque se responden en clase. Para prepararse, vuelva a leer la guía de la sesión anterior.
+
+### Artículos que se usarán en esta sesión (1 de 2) {#d9}
+
+![Diapositiva 9](diapositivas/s4/009.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 9: Artículos que se usarán en esta sesión (1 de 2)"}
+
+![Diapositiva 10. Artículos que se usarán en esta sesión (2 de 2)](diapositivas/s4/010.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 10: Artículos que se usarán en esta sesión (2 de 2)"}
+
+Los siete artículos de donde salen los ejemplos de hoy. Se usan por partes. De uno se toma el título, de otro el resumen, de otro la figura mecanística y de otro la declaración de limitaciones.
+
+### Seguimiento con la rúbrica: manuscritos completos {#d11}
+
+![Diapositiva 11](diapositivas/s4/011.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 11: Seguimiento con la rúbrica: manuscritos completos"}
+
+Tercera aplicación de la rúbrica, ahora sobre el manuscrito completo. Compare los tres momentos. Un criterio que subió confirma que el trabajo de la semana sirvió; uno que se quedó igual será una de sus prioridades de hoy.
+
+
+## 1. Título
+
+
+### Títulos cortos y citas {#d13}
+
+![Diapositiva 13](diapositivas/s4/013.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 13: Títulos cortos y citas"}
+
+Letchford et al. (2015) compararon revistas y vieron que las que publican títulos más cortos reciben más citas por artículo.
+
+**Cómo leerlo.** Es una **asociación entre revistas**, no una prueba de que acortar su título le dará más citas. Aun así, el consejo es razonable, porque un título corto se entiende más rápido.
+
+### Seis reglas para el título {#d14}
+
+![Diapositiva 14](diapositivas/s4/014.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 14: Seis reglas para el título"}
+
+Seis criterios para juzgar un título. Los dos que más lo cambian son el **orden**, con las palabras de peso al inicio, y el **tipo**, conclusivo si el hallazgo es claro. El último pone el freno. El título no puede prometer más que los datos.
+
+### El protagonista va primero, y la revista decide quién es {#d15}
+
+![Diapositiva 15](diapositivas/s4/015.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 15: El protagonista va primero, y la revista decide quién es"}
+
+Un mismo estudio de galletas aparece con tres títulos. En el primero manda el **ingrediente**, y va a una revista de alimentos funcionales. En el segundo, la **percepción**, para una de ciencia sensorial. En el tercero, la **textura**. Ninguno es falso. Cambia quién es el protagonista.
+
+**Interpretación.** Lo que va primero es lo que usted resalta, y el alcance de la revista decide qué conviene resaltar. Abajo está el caso real. *Food Research International* exige explicar el mecanismo, y por eso el título publicado empieza con *Composition-driven restructuring*. Los otros tres son ilustrativos. En la [lección](sesion-4.qmd#quién-es-el-protagonista) se explica cómo elegir al suyo.
+
+### Título: claridad frente a complejidad innecesaria {#d16}
+
+![Diapositiva 16](diapositivas/s4/016.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 16: Título: claridad frente a complejidad innecesaria"}
+
+El título largo dice qué se hizo y dónde. El corto dice **qué se encontró**, en siete palabras. La procedencia del grano no desaparece; se muda a Métodos, donde el lector la espera.
+
+### Ejercicio 1: clasificación de títulos publicados {#d17}
+
+![Diapositiva 17](diapositivas/s4/017.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 17: Ejercicio 1: clasificación de títulos publicados"}
+
+Tres títulos publicados para clasificar. Pregúntese si cada uno anuncia un tema o afirma un resultado. Las respuestas están difuminadas.
+
+### Modelo del docente: Tres versiones del título {#d18}
+
+![Diapositiva 18](diapositivas/s4/018.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 18: Modelo del docente: Tres versiones del título"}
+
+![Diapositiva 19. Actividad 4.1: Tres versiones del título](diapositivas/s4/019.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 19: Actividad 4.1: Tres versiones del título"}
+
+El modelo escribe tres versiones y elige la conclusiva. Haga las tres antes de decidir. Escribir una que no usará ayuda a ver por qué la otra es mejor.
+
+
+## 2. Resumen
+
+
+### El resumen en cinco movimientos {#d20}
+
+![Diapositiva 20](diapositivas/s4/020.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 20: El resumen en cinco movimientos"}
+
+Los cinco movimientos del resumen, con una o dos oraciones cada uno. Piense en ellos como el artículo en miniatura. Quien solo lea el resumen debe saber qué se hizo y qué se encontró.
+
+### Ejercicio 2: ordene los movimientos del resumen {#d21}
+
+![Diapositiva 21](diapositivas/s4/021.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 21: Ejercicio 2: ordene los movimientos del resumen"}
+
+![Diapositiva 22. Solución: el resumen en cinco movimientos](diapositivas/s4/022.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 22: Solución: el resumen en cinco movimientos"}
+
+Cinco oraciones desordenadas y su solución, que está difuminada. Busque primero la oración que lleva cifras, que es la de resultados. Las demás se acomodan alrededor.
+
+### Los cinco movimientos en un resumen publicado {#d23}
+
+![Diapositiva 23](diapositivas/s4/023.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 23: Los cinco movimientos en un resumen publicado"}
+
+Un resumen publicado con cada movimiento en un color. Mida cuánto ocupa cada uno. Los **resultados** se llevan dos tercios. El error más común es el contrario, gastar la mitad en presentar el tema.
+
+### Del resultado cualitativo al cuantitativo {#d24}
+
+![Diapositiva 24](diapositivas/s4/024.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 24: Del resultado cualitativo al cuantitativo"}
+
+«Más alto» y «más oscuro» obligan al lector a buscar el artículo. La segunda versión da la magnitud, de 1,03 a 3,96 mg GAE/g. Un número vale más que un adjetivo y ocupa casi lo mismo.
+
+### Datos cuantitativos en el resumen {#d25}
+
+![Diapositiva 25](diapositivas/s4/025.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 25: Datos cuantitativos en el resumen"}
+
+Cuatro pares de valores, control frente a reformulada, en barras. Con ellos se entiende el estudio completo. Los fenoles casi se cuadruplican, la capacidad antioxidante se duplica y el color se oscurece mucho. El beneficio y el costo aparecen juntos.
+
+### Modelo del docente: Resumen en cinco movimientos {#d26}
+
+![Diapositiva 26](diapositivas/s4/026.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 26: Modelo del docente: Resumen en cinco movimientos"}
+
+![Diapositiva 27. Actividad 4.2: Resumen en cinco movimientos](diapositivas/s4/027.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 27: Actividad 4.2: Resumen en cinco movimientos"}
+
+Modelo y actividad. Escriba una oración por movimiento antes de preocuparse por el límite de palabras. Recortar es más fácil que completar. Revise que no queden siglas sin definir.
+
+
+## 3. Highlights, palabras clave y novedad
+
+
+### Highlights, palabras clave y resumen gráfico {#d28}
+
+![Diapositiva 28](diapositivas/s4/028.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 28: Highlights, palabras clave y resumen gráfico"}
+
+Tres piezas que acompañan al resumen y cumplen funciones distintas. Los *highlights* dan el hallazgo en una línea, las palabras clave hacen que lo encuentren y el resumen gráfico llama la atención. Ninguna repite a las otras.
+
+### Palabras clave: un término por cada pregunta {#d29}
+
+![Diapositiva 29](diapositivas/s4/029.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 29: Palabras clave: un término por cada pregunta"}
+
+Cada palabra clave responde a una pregunta diferente. Así se cubren los caminos por los que alguien buscaría su trabajo. Pruebe cada término en Scopus. Si da muy pocos resultados, nadie lo usa; si da demasiados, su artículo se pierde entre ellos.
+
+### Demostración de la novedad frente al estado del arte {#d30}
+
+![Diapositiva 30](diapositivas/s4/030.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 30: Demostración de la novedad frente al estado del arte"}
+
+Tres pasos para hablar de novedad. Buscar, nombrar el vacío y ser prudente. El orden importa. *To our knowledge* solo es honesto si antes hubo una búsqueda que lo respalde.
+
+### Un solo artículo, cuatro novedades {#d31}
+
+![Diapositiva 31](diapositivas/s4/031.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 31: Un solo artículo, cuatro novedades"}
+
+A la izquierda está el método que existía, con un solo peso de muestra, dilución, entre 30 y 120 minutos y un parámetro empírico. A la derecha, el que propusieron Condezo-Hoyos et al. (2015), sin dilución, con unos 45 pesos, en 10 minutos y con un parámetro teórico.
+
+**Interpretación.** No hay una novedad, sino **cuatro**, y cada una responde a una debilidad concreta del método anterior. La nota del centro agrega otra lección. Se logró con una punta de micropipeta y no con un equipo costoso. Haga la misma tabla con su trabajo. Liste las debilidades de lo que existe y marque cuáles resuelve usted. Los gráficos son esquemáticos.
+
+
+## 4. Análisis de datos: ruta y lecturas
+
+
+### Ruta del módulo de análisis de datos {#d33}
+
+![Diapositiva 33](diapositivas/s4/033.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 33: Ruta del módulo de análisis de datos"}
+
+El mapa del módulo. Va de la A a la G y cada letra se apoya en la anterior. Si no sabe cuánto vale su n, la parte A, ninguna prueba de la parte D tendrá sentido.
+
+Los tres niveles del recuadro inferior dicen cuántas variables se miran a la vez. **Univariado** compara muestras en una respuesta, **bivariado** relaciona dos y **multivariado** las mira todas juntas.
+
+### Lecturas clave del módulo, por parte {#d34}
+
+![Diapositiva 34](diapositivas/s4/034.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 34: Lecturas clave del módulo, por parte"}
+
+![Diapositiva 35. Lecturas clave del módulo: portadas y códigos QR (1 de 2)](diapositivas/s4/035.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 35: Lecturas clave del módulo: portadas y códigos QR (1 de 2)"}
+
+![Diapositiva 36. Lecturas clave del módulo: portadas y códigos QR (2 de 2)](diapositivas/s4/036.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 36: Lecturas clave del módulo: portadas y códigos QR (2 de 2)"}
+
+Las lecturas del módulo, qué aporta cada una y sus códigos para descargarlas. Si solo puede leer dos, empiece por Cumming et al. (2007), sobre barras de error, y Renard (2021), sobre cómo presentar los datos. Las dos son cortas y de acceso abierto.
+
+### Lectura clave 1: buenas prácticas de presentación de datos {#d37}
+
+![Diapositiva 37](diapositivas/s4/037.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 37: Lectura clave 1: buenas prácticas de presentación de datos"}
+
+Renard (2021) no es un artículo de investigación, sino una guía escrita por una editora asociada de *LWT* con los errores que encontró en los manuscritos que evaluó. Su mensaje tiene dos partes. Antes de experimentar, piense qué hipótesis quiere probar. Cuando tenga los resultados, **mírelos**, y no solo a la estadística.
+
+Ella explica por qué se repiten esos errores. El programa da un número en segundos, pero no comprueba si la prueba correspondía. Esa tarea sigue siendo del autor.
+
+### Lectura clave 2: observaciones sobre el uso de la estadística {#d38}
+
+![Diapositiva 38](diapositivas/s4/038.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 38: Lectura clave 2: observaciones sobre el uso de la estadística"}
+
+Granato et al. (2014) ordenan las pruebas más usadas en alimentos. Su punto de partida son dos preguntas que se hacen **antes** de comparar medias, que son si los datos siguen una distribución normal y si las varianzas son parecidas. De las respuestas sale todo lo demás. El árbol de la lámina 77 es la figura 7 de ese artículo.
+
+### Lectura clave 3: uso crítico del análisis multivariado {#d39}
+
+![Diapositiva 39](diapositivas/s4/039.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 39: Lectura clave 3: uso crítico del análisis multivariado"}
+
+Granato et al. (2018) hacen una crítica al uso automático del PCA y de los conglomerados para relacionar compuestos bioactivos con actividad antioxidante. Muestran un ejemplo con jugos donde una simple tabla de **correlaciones** lleva a la misma conclusión que el PCA. Si el objetivo es asociar dos cosas, dicen, calcule la correlación. Reserve el PCA para datos numerosos y complejos.
+
+
+## 5. Parte A. Diseño y repeticiones
+
+
+### Parte A. Diseño y repeticiones {#d40}
+
+![Diapositiva 40](diapositivas/s4/040.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 40: Parte A. Diseño y repeticiones"}
+
+Marca el punto de partida del módulo. La pregunta de esta parte es cuánto vale n.
+
+### Estadística descriptiva, inferencial y probabilidad {#d41}
+
+![Diapositiva 41](diapositivas/s4/041.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 41: Estadística descriptiva, inferencial y probabilidad"}
+
+El libro advierte sobre una confusión muy común. Muchos investigadores creen que hacen estadística **descriptiva** cuando en realidad hacen **inferencial**. Su ejemplo es la pérdida de vitamina D al pasteurizar leche. Calcular el promedio de cuatro mediciones describe esas cuatro. Decir cuánto se pierde «en la leche pasteurizada» ya es inferir, porque se habla de todas las mediciones que no se hicieron.
+
+La **probabilidad** dice cuánto puede confiar en ese salto.
+
+### Réplica verdadera frente a medición repetida {#d42}
+
+![Diapositiva 42](diapositivas/s4/042.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 42: Réplica verdadera frente a medición repetida"}
+
+Las dos columnas tienen tres números, pero no significan lo mismo. Tres tandas hechas en días distintos son n = 3 y muestran cuánto varía el **proceso**. Una tanda medida tres veces es n = 1 y solo muestra cuánto varía la **medición**.
+
+Renard (2021) agrega un motivo. El muestreo suele aportar mucha más variación que el análisis, así que repetir la lectura no compensa haber tomado una sola muestra.
+
+### Repeticiones verdaderas: el n es el número de unidades independientes {#d43}
+
+![Diapositiva 43](diapositivas/s4/043.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 43: Repeticiones verdaderas: el n es el número de unidades independientes"}
+
+Nunes et al. (2015) lo explican con cerveza. Si se elabora una sola y se mide el etanol tres veces, no hay repeticiones verdaderas. Lo ideal es elaborar **tres cervezas**, medir cada una por triplicado, promediar esas lecturas y trabajar con los tres promedios.
+
+**Por qué tres y no dos.** En el cálculo del intervalo de confianza interviene un valor, la *t* de Student, que depende de n. Vale 12,71 con dos repeticiones, 4,30 con tres, 3,18 con cuatro y 2,78 con cinco. El salto de dos a tres es enorme; después la ganancia es cada vez menor.
+
+### Determinación del número de repeticiones {#d44}
+
+![Diapositiva 44](diapositivas/s4/044.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 44: Determinación del número de repeticiones"}
+
+La fórmula relaciona la variación de los datos con la precisión que usted busca. Con una desviación de 0,4 hacen falta unas 7 repeticiones y con 0,2 bastan 2.
+
+**Interpretación.** El número de repeticiones no es una costumbre, se calcula. Mejorar la técnica ahorra repeticiones, porque baja la desviación. Estímela con un ensayo preliminar y, aunque el cálculo dé 2, use al menos tres. El ejemplo del pan es ilustrativo.
+
+### Exactitud y precisión {#d45}
+
+![Diapositiva 45](diapositivas/s4/045.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 45: Exactitud y precisión"}
+
+Es la idea de la figura 5.5 del libro. El centro del blanco es el valor verdadero. **Exacto** es caer cerca del centro y **preciso** es que los tiros queden juntos.
+
+**El caso peligroso es el tercero.** Todos los tiros están juntos, pero lejos del centro. La desviación sale pequeña y el resultado, equivocado, como ocurre con una pipeta o una balanza sin calibrar. La precisión se ve en sus datos; la exactitud, no, porque el valor verdadero casi nunca se conoce.
+
+### Tres fuentes de error en los datos {#d46}
+
+![Diapositiva 46](diapositivas/s4/046.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 46: Tres fuentes de error en los datos"}
+
+El libro separa tres fuentes de error, y cada una tiene su remedio.
+
+- La **equivocación**, como un reactivo incorrecto o un dato mal anotado. Se descubre repitiendo con muestra nueva. La prueba Q ayuda a decidir si un valor extraño se puede descartar.
+- El **error aleatorio**, por fluctuaciones del equipo, del ambiente o de la muestra. Se compensa al promediar más mediciones.
+- El **error sistemático**, que empuja siempre hacia el mismo lado. No se corrige repitiendo, sino calibrando, aleatorizando y revisando el diseño.
+
+El ejemplo del pie es de la tesis de McClements. Al medir la velocidad del ultrasonido, el tiempo tenía un error menor de 0,01 % y la distancia, cerca de 1 %. Comprar un cronómetro mejor no habría servido de nada. **Mejore primero el paso que más error aporta.**
+
+### Supuestos de la inferencia que los datos de alimentos rara vez cumplen {#d47}
+
+![Diapositiva 47](diapositivas/s4/047.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 47: Supuestos de la inferencia que los datos de alimentos rara vez cumplen"}
+
+Renard (2021) señala tres supuestos que la estadística clásica da por ciertos y que los datos de alimentos casi nunca cumplen.
+
+- **Tamaño.** Para un estadístico, 30 repeticiones es un conjunto pequeño. Comparar las varianzas de varios triplicados, dice, no es una buena práctica.
+- **Independencia.** Un producto de 3 meses estará entre el de 2 y el de 4. Esos datos no son independientes. En esos casos conviene medir **más puntos** en lugar de más réplicas, y describir la tendencia.
+- **Normalidad.** Los datos sensoriales y microbiológicos casi siempre se desvían.
+
+El cuarto recuadro es una cuenta. Si prueba 14 parámetros con p < 0,05, la probabilidad de encontrar al menos un «efecto» por puro azar supera el 50 %.
+
+
+## 6. Parte B. Naturaleza del dato
+
+
+### Parte B. Naturaleza del dato {#d48}
+
+![Diapositiva 48](diapositivas/s4/048.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 48: Parte B. Naturaleza del dato"}
+
+![Diapositiva 49. Clasificación de las variables según su naturaleza](diapositivas/s4/049.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 49: Clasificación de las variables según su naturaleza"}
+
+Clasifican las variables en cuatro familias. Lo que decide es qué representa el dato, no cómo está escrito. Un código de variedad, como 1, 2 y 3, sigue siendo nominal aunque sea un número. Tampoco un puntaje de satisfacción es una medida continua, porque la distancia entre 1 y 2 no tiene por qué ser la misma que entre 4 y 5.
+
+### La naturaleza del dato decide el resumen, el gráfico y la prueba {#d50}
+
+![Diapositiva 50](diapositivas/s4/050.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 50: La naturaleza del dato decide el resumen, el gráfico y la prueba"}
+
+Es la tabla más útil del módulo. Ubique su variable en la primera columna y lea hacia la derecha. Ahí está cómo resumirla, qué gráfico usar y qué prueba corresponde.
+
+La fila de conteos recoge una recomendación de Granato et al. (2014). Los recuentos de colonias no son normales y se **transforman** antes de analizarlos, con logaritmo si son recuentos en placa o con raíz cuadrada si siguen una distribución de Poisson.
+
+
+## 7. Parte C. Descripción y presentación
+
+
+### Parte C. Descripción y presentación {#d51}
+
+![Diapositiva 51](diapositivas/s4/051.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 51: Parte C. Descripción y presentación"}
+
+![Diapositiva 52. Diferencias entre DE, EE e intervalo de confianza](diapositivas/s4/052.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 52: Diferencias entre DE, EE e intervalo de confianza"}
+
+Los tres paneles usan el mismo vino con 5, 20 y 59 muestras. En cada panel, los puntos grises son los vinos y las tres barras resumen esos mismos datos.
+
+Compare los paneles de 20 y 59. La **DE** es casi igual, mientras que el **IC** se acorta. Con 5 vinos la DE salió más pequeña, pero no porque esos vinos varíen menos, sino porque cinco datos la estiman mal.
+
+**Interpretación.** Son respuestas a dos preguntas distintas. La DE dice cuánto se dispersan los vinos alrededor de su media, y los vinos no varían menos porque se midan más. El EE y el IC dicen cuán lejos puede estar la media que usted calculó de la verdadera, y eso sí mejora con más datos. El libro insiste en no confundirlas. Elegir el EE solo porque la barra se ve más corta, sin decirlo, engaña al lector.
+
+### Coeficiente de variación: compare la variabilidad relativa {#d53}
+
+![Diapositiva 53](diapositivas/s4/053.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 53: Coeficiente de variación: compare la variabilidad relativa"}
+
+El CV divide la desviación entre la media y la expresa en porcentaje. El ejemplo es del libro. Un resultado de 0,2 ± 0,1 tiene una desviación pequeña en valor absoluto, pero varía 50 %. Uno de 100 ± 1 varía solo 1 %. Úselo para comparar la repetibilidad de medidas con magnitudes muy diferentes, como fenoles y humedad.
+
+### Barras de error: ocho reglas {#d54}
+
+![Diapositiva 54](diapositivas/s4/054.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 54: Barras de error: ocho reglas"}
+
+Ocho reglas de Cumming et al. (2007) para barras de error. Las dos primeras se cumplen en la leyenda y toman diez segundos. La tercera evita el error más grave, que es dibujar barras a partir de lecturas repetidas de una misma muestra. La cuarta cambia el gráfico. Con n = 3, muestre los tres puntos, porque una barra resume demasiado poco.
+
+**Las reglas 5 a 7 enseñan a leer las barras de otros.** El intervalo de confianza es unas dos veces el EE cuando hay diez datos o más, y unas cuatro veces cuando hay tres. Con esa equivalencia puede estimar a simple vista si dos medias difieren. Si son barras de EE, debe quedar entre ellas un espacio del tamaño de un EE. Si son intervalos de confianza, pueden superponerse hasta la mitad de un brazo y aun así diferir, así que el solapamiento no siempre significa «iguales».
+
+### Intervalos de confianza: barras y bandas {#d55}
+
+![Diapositiva 55](diapositivas/s4/055.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 55: Intervalos de confianza: barras y bandas"}
+
+Reproduce la idea de la figura 5.3 del libro. La media verdadera es 100 y las curvas marcan entre qué valores caerá la media que usted mida, con 95 % de confianza. Las curvas grises corresponden a datos muy dispersos (σ = 20) y las verdes, a datos poco dispersos (σ = 2).
+
+**Léalo en n = 5.** Con poca dispersión, su media caerá entre 98,2 y 101,8. Con mucha, entre 82,1 y 117,9. Son las mismas cinco mediciones y una confianza muy distinta. De ahí salen dos conclusiones. Si su método varía poco, bastan pocas mediciones. Si varía mucho, cada repetición adicional vale más al inicio que al final, porque las curvas se cierran rápido y luego casi no cambian.
+
+El último recuadro lleva la misma idea a una tendencia. En lugar de una barra por punto, una **banda** sombreada alrededor de la curva muestra la incertidumbre en todo el rango.
+
+### Decimales: la incertidumbre define las cifras {#d56}
+
+![Diapositiva 56](diapositivas/s4/056.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 56: Decimales: la incertidumbre define las cifras"}
+
+![Diapositiva 57. Cifras significativas y desviación estándar](diapositivas/s4/057.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 57: Cifras significativas y desviación estándar"}
+
+Los decimales prometen una precisión que quizá no existe. Las dos láminas muestran dos reglas que **no coinciden del todo**.
+
+- El libro redondea la desviación a **dos** cifras significativas y deja la media con los mismos decimales. Así, 12,3452 ± 0,1254 se escribe 12,35 ± 0,13.
+- Renard (2021) la redondea a **una**. Por eso 56,3 ± 6,6 se convierte en 56 ± 7, mientras que 56,3 ± 0,6 está bien, porque ahí el primer decimal sí es confiable.
+
+Ambas comparten el principio. **La incertidumbre decide cuántas cifras se muestran.** Siga la guía de su revista y use la misma regla en todo el artículo. Redondee solo al final, no durante los cálculos.
+
+### Propagación de errores: el error del resultado calculado {#d58}
+
+![Diapositiva 58](diapositivas/s4/058.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 58: Propagación de errores: el error del resultado calculado"}
+
+Es el ejemplo del libro. Se extrajeron 3,1 ± 0,3 g de proteína de 10,5 ± 0,7 g de alimento. El porcentaje es 29,5, pero ¿con qué error?
+
+**El cálculo, paso a paso.** El error relativo de la proteína es 0,3/3,1 = 0,097 y el de la muestra, 0,7/10,5 = 0,067. Se elevan al cuadrado, se suman y se saca la raíz, lo que da 0,118. Multiplicado por 29,5 resulta 3,5. El contenido es **29,5 ± 3,5 %**. Informar solo el error de la última medición lo habría subestimado. Si su fórmula mezcla restas y divisiones, resuelva primero las restas.
+
+### Tipos de representación gráfica {#d59}
+
+![Diapositiva 59](diapositivas/s4/059.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 59: Tipos de representación gráfica"}
+
+Seis gráficos y la pregunta que responde cada uno. Antes de elegir, escriba su pregunta. «¿Cuál es mayor?» pide puntos o cajas, «¿cómo cambia en el tiempo?» pide una curva, «¿van juntas?» pide una dispersión, «¿cómo se reparten los valores?» pide un histograma y «¿cuánto cambió frente al control?» pide barras divergentes. El tipo de variable del eje horizontal hace el resto.
+
+### Gráfico de líneas o de dispersión: cuidado con el eje x {#d60}
+
+![Diapositiva 60](diapositivas/s4/060.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 60: Gráfico de líneas o de dispersión: cuidado con el eje x"}
+
+Los mismos ocho puntos de una curva de inactivación bacteriana, en dos gráficos. El libro hace la misma comparación, con una vitamina, en su figura 5.13.
+
+**La diferencia está en el eje x.** En el gráfico de líneas, cada tiempo ocupa una casilla igual, así que de 0 a 0,33 parece tan largo como de 4 a 6. En el de dispersión, el eje respeta la escala y se ve que la caída es muy rápida al inicio. Use líneas solo si los intervalos son iguales, como meses o años. Para tiempo, temperatura o concentración, use dispersión.
+
+### Tipo de gráfico según la naturaleza de los datos {#d61}
+
+![Diapositiva 61](diapositivas/s4/061.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 61: Tipo de gráfico según la naturaleza de los datos"}
+
+Es la figura 1 de Renard (2021). Cada fila tiene los mismos datos, mal presentados a la izquierda y corregidos a la derecha.
+
+- **A y B.** Pulgones contados en varios árboles. Los árboles no tienen un orden, así que unirlos con una línea no significa nada. Corresponden barras. La prueba es sencilla. Si cambia el número de los árboles y el gráfico sigue diciendo lo mismo, los datos son independientes.
+- **C y D.** Un seguimiento en el tiempo. Ahí el orden sí importa y corresponde un gráfico x–y con los puntos unidos.
+- **E y F.** Muchas curvas que solo se distinguen por el color y con letra pequeña. La versión corregida usa símbolos distintos, líneas más gruesas y etiquetas grandes. Muchos lectores imprimen en gris, y entre el 5 y el 10 % de los hombres no distingue bien los colores.
+
+### ¿Qué gráfico representa mejor este dato? {#d62}
+
+![Diapositiva 62](diapositivas/s4/062.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 62: ¿Qué gráfico representa mejor este dato?"}
+
+El amargor de seis chocolates, evaluado por 29 panelistas, en cuatro versiones. La torta no corresponde, porque el amargor no es parte de un total. Las barras ocultan a los panelistas. Las cajas resumen bien y dejan ver si los datos están cargados hacia un lado. Los puntos ordenados por su media muestran todo y se leen de un vistazo.
+
+### Aplicación: barras o gráfico x–y con cereales andinos {#d63}
+
+![Diapositiva 63](diapositivas/s4/063.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 63: Aplicación: barras o gráfico x–y con cereales andinos"}
+
+Aplica la misma regla a granos andinos. A la izquierda, cuatro variedades de quinua son categorías sin orden y van en barras separadas. A la derecha, el tiempo de germinación es continuo y va en un gráfico x–y con su modelo. Si pusiera el tiempo en barras, perdería la forma de la curva, que es justo el resultado.
+
+**Sobre las tortas, los autores tienen matices distintos.** El libro las acepta para mostrar proporciones de un total con pocas categorías. Renard pide no usarlas nunca para comparar cantidades, porque al duplicar el radio el área se multiplica por cuatro. En un artículo casi siempre hay una opción mejor.
+
+### Limitaciones del gráfico de barras {#d64}
+
+![Diapositiva 64](diapositivas/s4/064.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 64: Limitaciones del gráfico de barras"}
+
+Cuatro barras idénticas, todas con media 50, esconden cuatro historias. La A es pareja, la B está dividida en dos grupos, la C tiene un valor extremo y la D tiene solo tres datos. La idea es de Weissgerber et al. (2015). Con pocas muestras, **muestre los puntos**.
+
+### Barras divergentes para sintetizar 476 estudios {#d65}
+
+![Diapositiva 65](diapositivas/s4/065.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 65: Barras divergentes para sintetizar 476 estudios"}
+
+El eje central es el control. Lo que aumenta sale a un lado y lo que disminuye, al otro. En segundos se ve que la nutrición sube y que el color y el volumen bajan. Úselo cuando quiera mostrar **cambio** y no valores absolutos.
+
+### ¿Cuándo poner etiquetas? {#d66}
+
+![Diapositiva 66](diapositivas/s4/066.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 66: ¿Cuándo poner etiquetas?"}
+
+A la izquierda, pocas barras con su número, porque alguien los va a citar. A la derecha, curvas sin números, pero con el nombre junto a cada línea. El criterio es si el lector necesita el valor exacto.
+
+### Una figura, una idea {#d67}
+
+![Diapositiva 67](diapositivas/s4/067.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 67: Una figura, una idea"}
+
+La misma información con 18 líneas y con una sola idea. A la izquierda el lector no sabe dónde mirar; a la derecha entiende que el jugo 2 es el más dulce durante todo el consumo. Lo que se quitó no se pierde, va al material suplementario.
+
+### El mismo resultado, antes y después de corregirlo {#d68}
+
+![Diapositiva 68](diapositivas/s4/068.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 68: El mismo resultado, antes y después de corregirlo"}
+
+Busque los errores de la izquierda antes de leer. El eje empieza en 2, así que el chocolate 3 desaparece. Los colores no informan nada y nadie dice qué son las barras. La versión corregida usa los mismos datos. El eje empieza en cero, cada punto gris es una evaluación, la barra es el IC de 95 % y las letras de Tukey indican qué chocolates difieren. Renard lo resume bien. Las hojas de cálculo se hicieron para los negocios, no para la ciencia, y el gráfico que proponen rara vez es el adecuado.
+
+### Ejercicio 3: selección del tipo de gráfico {#d69}
+
+![Diapositiva 69](diapositivas/s4/069.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 69: Ejercicio 3: selección del tipo de gráfico"}
+
+Cuatro datos para elegir formato. Pregúntese si el lector necesita valores exactos, una tendencia, la dispersión o un cambio frente al control. Las respuestas se discuten en clase.
+
+### Formato de tabla: de la presentación confusa a la mejorada {#d70}
+
+![Diapositiva 70](diapositivas/s4/070.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 70: Formato de tabla: de la presentación confusa a la mejorada"}
+
+Es la figura 3 de Renard (2021), la misma tabla antes y después. Hay tres cambios.
+
+1. **Muestras en filas y variables en columnas.** El ojo compara mejor los números que están uno debajo del otro.
+2. **Una sola medida de precisión.** Las desviaciones de cada celda se reemplazan por una fila final con la desviación **agrupada**, que combina las varianzas de todas las muestras. Es más confiable que una desviación calculada con tres datos y deja la tabla limpia. Solo es válida si la precisión es similar en todas.
+3. **Abreviaturas al pie.** Los nombres largos dejan de ocupar las columnas.
+
+Si su tabla es un seguimiento en el tiempo, no la mejore. Conviértala en gráfico.
+
+### Orientación de la tabla y letras de significancia {#d71}
+
+![Diapositiva 71](diapositivas/s4/071.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 71: Orientación de la tabla y letras de significancia"}
+
+Aplica esos cambios a unas galletas con datos ilustrativos. Busque qué galleta tiene más fibra, primero en la tabla de la izquierda y luego en la de la derecha. En la segunda solo baja la vista por una columna y encuentra GK20.
+
+Fíjese también en la última fila. Nueve desviaciones se convirtieron en tres, una por variable.
+
+Renard prefiere no usar letras de significancia. Si su revista las pide, póngalas en la misma columna de la variable y diga al pie qué prueba usó.
+
+### Presentación de la prueba de Tukey mediante letras {#d72}
+
+![Diapositiva 72](diapositivas/s4/072.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 72: Presentación de la prueba de Tukey mediante letras"}
+
+Las letras resumen muchas comparaciones. Dos variedades que **comparten** una letra no difieren. «ab» comparte con «a» y con «b», así que no se distingue de ninguna. En el ejemplo, solo D difiere de A y de C. El libro usa el mismo sistema para mostrar a partir de qué dosis de vitamina D cambia el nivel en la sangre.
+
+### Color: un solo sistema de coordenadas {#d73}
+
+![Diapositiva 73](diapositivas/s4/073.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 73: Color: un solo sistema de coordenadas"}
+
+Es la figura 4 de Renard (2021). El color de un alimento es un punto en un plano y hay dos maneras de dar su posición. Con a\* y b\*, como en un mapa con ejes, o con C\* y h, es decir, distancia al centro y ángulo. Son **el mismo punto**. Uno se calcula a partir del otro, como muestran las fórmulas. Informar los cinco valores cuenta dos veces lo mismo y alarga la tabla. Elija uno de los dos sistemas.
+
+
+## 8. Parte D. Análisis univariado
+
+
+### Parte D. Análisis univariado {#d74}
+
+![Diapositiva 74](diapositivas/s4/074.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 74: Parte D. Análisis univariado"}
+
+![Diapositiva 75. Diferencia numérica frente a diferencia significativa](diapositivas/s4/075.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 75: Diferencia numérica frente a diferencia significativa"}
+
+Son los datos de la tabla 5.1 del libro, inventados para enseñar. Cuatro personas tomaron un suplemento y cuatro no.
+
+| | Control | Suplemento | p |
+|---|---|---|---|
+| Vitamina D (ng/mL) | 23,2 ± 9,2 | 34,4 ± 10,8 | 0,16 |
+| Vitamina E (ng/mL) | 20,9 ± 3,1 | 40,0 ± 1,9 | < 0,05 |
+
+**Interpretación.** Lo que decide no es solo la distancia entre medias, sino la distancia **comparada con la dispersión**. En la vitamina D los dos grupos se superponen. Los intervalos de confianza van de 14,2 a 32,2 en uno y de 23,8 a 45,0 en el otro, así que la media verdadera podría ser la misma. En la vitamina E no hay superposición.
+
+En el primer caso no escriba «aumentó». Tampoco escriba «no tiene efecto». El libro dice lo que corresponde, que es hacer más repeticiones para reducir el error.
+
+### Selección de la prueba estadística {#d76}
+
+![Diapositiva 76](diapositivas/s4/076.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 76: Selección de la prueba estadística"}
+
+Un árbol para elegir la prueba según el número de muestras y el diseño. Todo empieza en la parte alta, con los **supuestos**. Si se cumplen, se baja por la derecha, hacia la prueba *t* o el ANOVA. Si no, por la izquierda, hacia las pruebas no paramétricas. En ambos lados importa si las muestras son **relacionadas**, como la misma persona antes y después, o **independientes**. Note la flecha de transformación. Si los datos no son normales, se pueden transformar y volver a comprobar antes de pasar a las pruebas no paramétricas.
+
+### Selección de la prueba para comparar muestras {#d77}
+
+![Diapositiva 77](diapositivas/s4/077.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 77: Selección de la prueba para comparar muestras"}
+
+Es la figura 7 de Granato et al. (2014). Siga una rama completa con un caso. Compara tres harinas, así que va por «3 o más muestras». Comprueba la normalidad con Shapiro–Wilk y las varianzas con Levene. Si ambas dan p ≥ 0,05, corresponde ANOVA. Si el ANOVA da p < 0,05, hace una comparación posterior. Si las varianzas difieren, sigue por la prueba de Welch. Kruskal–Wallis, al final de esa rama, es la alternativa cuando los datos no son normales.
+
+**Un detalle que confunde.** En las pruebas de supuestos se espera un p **alto**, porque la hipótesis nula dice que los datos son normales o que las varianzas son iguales. En el ANOVA se busca lo contrario. Los autores recomiendan transformar antes que pasar a una prueba no paramétrica, porque esta última detecta menos diferencias.
+
+### Cuatro decisiones que cambian el valor p {#d78}
+
+![Diapositiva 78](diapositivas/s4/078.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 78: Cuatro decisiones que cambian el valor p"}
+
+Los ejemplos son de Nunes et al. (2015), con el contenido de ácido ascórbico de tres jugos. Con los mismos nueve números, la prueba de Levene dice que las varianzas son distintas (p = 0,0076) y la de Brown–Forsythe, que son iguales (p = 0,31).
+
+Ahí se separa el camino. El ANOVA clásico, que no correspondía, da F = 13,77. El de Welch, que sí, da F = 132,96. En este caso ambos detectan diferencias, pero no siempre será así.
+
+**Interpretación.** Use la misma prueba en todo el estudio y declare en Métodos el tipo de ANOVA, el programa y su versión. Dos programas pueden calcular Levene de manera distinta, uno con la media y otro con la mediana.
+
+### La prueba post hoc también cambia la conclusión {#d79}
+
+![Diapositiva 79](diapositivas/s4/079.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 79: La prueba post hoc también cambia la conclusión"}
+
+Otro ejemplo de Nunes et al. (2015), con la capacidad de tres extractos para quelar cobre. Las medias son 48,16, 46,84 y 53,03 %. Con Fisher o Duncan los tres difieren. Con Tukey, Scheffé o Bonferroni, los extractos 1 y 2 son iguales.
+
+**Qué hay detrás.** Es un equilibrio entre dos errores. Fisher y Duncan encuentran más diferencias, pero a veces señalan alguna que no existe. Tukey es más cauto y a veces no ve una que sí existe. Granato et al. (2014) y Nunes et al. (2015) se inclinan por Fisher o Duncan en alimentos y comentan que Tukey se usa más por costumbre que por su capacidad para discriminar. Otros autores lo prefieren por prudencia. Lo que no se puede hacer es probar todas y quedarse con la que conviene. **Elija antes de ver los resultados y justifique.**
+
+### Valores p: informe el valor exacto y su relevancia {#d80}
+
+![Diapositiva 80](diapositivas/s4/080.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 80: Valores p: informe el valor exacto y su relevancia"}
+
+La primera frase solo dice que hubo efecto. La segunda da el valor p, la magnitud y su importancia. Una diferencia de 4 N es significativa, pero un consumidor no la notaría.
+
+Renard (2021) usa otro ejemplo. Aumentar un rendimiento en 5 % puede ser estadísticamente significativo y no justificar el tiempo ni la energía que exige en la industria. El valor p es una evidencia entre varias, junto con el mecanismo, la calidad del diseño y el costo. Repórtelo exacto, no como «p < 0,05». **Significativo no es lo mismo que importante.**
+
+### Ejercicio 4: diagnóstico de reportes estadísticos {#d81}
+
+![Diapositiva 81](diapositivas/s4/081.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 81: Ejercicio 4: diagnóstico de reportes estadísticos"}
+
+Cinco situaciones reales para diagnosticar. En cada una pregúntese qué falta o qué sobra. Las respuestas están difuminadas.
+
+
+## 9. Parte E. Análisis bivariado
+
+
+### Parte E. Análisis bivariado {#d82}
+
+![Diapositiva 82](diapositivas/s4/082.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 82: Parte E. Análisis bivariado"}
+
+![Diapositiva 83. Tipos de correlación](diapositivas/s4/083.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 83: Tipos de correlación"}
+
+Cuatro nubes de puntos con distintos r. Cuando r es 0,86 la nube se parece a una recta; cuando es 0,26, casi es una mancha. El signo indica la dirección y el valor sin signo, la fuerza. Un r de −0,56 es más fuerte que uno de 0,26.
+
+Un r cercano a cero tampoco significa que no haya relación. Granato et al. (2014) recuerdan que puede haber una relación **curva** o un valor extremo que la esconde. Mire siempre la nube antes que el número.
+
+### Correlación no es causalidad {#d84}
+
+![Diapositiva 84](diapositivas/s4/084.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 84: Correlación no es causalidad"}
+
+A la izquierda, todos los vinos juntos muestran una relación clara. A la derecha, separados por cultivar, la relación desaparece en dos de ellos (r = −0,03 y 0,01) y en el tercero incluso se invierte, aunque es débil (r = −0,29). El cultivar es una **variable oculta** que mueve a las dos.
+
+El libro lo cuenta con el salmón. Las personas que comen más salmón viven más. Puede ser por sus grasas omega-3, pero también porque el salmón es caro y quien puede comprarlo suele tener mejor atención de salud. Para hablar de **causa** hace falta un mecanismo razonable y un experimento que lo ponga a prueba. Mientras tanto, escriba «se asocia con».
+
+### Un mismo r, tres situaciones distintas {#d85}
+
+![Diapositiva 85](diapositivas/s4/085.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 85: Un mismo r, tres situaciones distintas"}
+
+Es la figura 2 de Renard (2021). Los tres gráficos de la izquierda tienen exactamente el mismo r, 0,973. A la derecha de cada uno están sus **residuos**, es decir, cuánto se aleja cada punto de la recta.
+
+- **A y B.** Dos grupos de puntos con un vacío en el medio. Renard la llama correlación de dos puntos. Por dos puntos siempre pasa una recta, así que no demuestra nada.
+- **C y D.** Datos repartidos en todo el rango y residuos desordenados. Es la única de las tres que se puede interpretar como una relación lineal.
+- **E y F.** Los datos siguen una curva. El r sigue siendo alto, pero los residuos dibujan una forma, primero de un lado y luego del otro. Esa forma delata que la recta no corresponde.
+
+**Regla práctica.** Antes de informar un r, grafique los residuos. Si ve un dibujo, busque otro modelo.
+
+### Correlación entre dos variables: Pearson o Spearman {#d86}
+
+![Diapositiva 86](diapositivas/s4/086.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 86: Correlación entre dos variables: Pearson o Spearman"}
+
+Es la figura 9 de Granato et al. (2014). Primero se comprueba la normalidad de cada variable. Si las dos son normales, corresponde **Pearson**. Si una falla, si la muestra es pequeña o si los datos son ordinales, corresponde **Spearman**, que trabaja con los rangos y no exige que la relación sea una recta.
+
+El ejemplo es del artículo. Una variable no era normal (p = 0,017), así que se informa ρ = 0,753 y no r = 0,660. La diferencia de fuerza y de significancia es suficiente para cambiar lo que se concluye.
+
+### Intensidad de la correlación: dos escalas y ningún consenso {#d87}
+
+![Diapositiva 87](diapositivas/s4/087.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 87: Intensidad de la correlación: dos escalas y ningún consenso"}
+
+Dos autores ponen los límites en lugares distintos. Un r de 0,75 es «alto» para Renard (2021) y «moderado» para Granato et al. (2014), quienes reconocen que su escala es arbitraria.
+
+No confunda **intensidad** con **significancia**. Con miles de datos, una correlación despreciable puede ser muy significativa. Con pocos, una fuerte puede no serlo. Dé el número, el p y el n, y si usa un adjetivo, diga qué escala siguió.
+
+### Correlación: declare con qué datos se calculó {#d88}
+
+![Diapositiva 88](diapositivas/s4/088.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 88: Correlación: declare con qué datos se calculó"}
+
+Es un ejemplo de Nunes et al. (2015) con cinco jugos de manzana medidos por triplicado. Con las cinco medias, r = 0,89 y p = 0,02. Con las quince lecturas, r = 0,49 y p = 0,08. Los jugos son los mismos y la conclusión cambió.
+
+**Qué pasó.** Al promediar se borra la variación entre lecturas y los puntos parecen más alineados. Los autores consideran más realista usar todas las réplicas. Sea cual sea su elección, escriba **con qué datos** calculó el coeficiente.
+
+### Cuándo un modelo de regresión es adecuado {#d89}
+
+![Diapositiva 89](diapositivas/s4/089.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 89: Cuándo un modelo de regresión es adecuado"}
+
+Resume los criterios de Granato et al. (2014) para aceptar un modelo. La fila que más se malinterpreta es la del R². Un valor mayor de 0,90 **no** basta; solo autoriza a seguir revisando. Un R² menor de 0,70 indica que el modelo no es bueno, salvo en datos sensoriales, donde los autores aceptan valores desde 0,60.
+
+Para comparar dos modelos use el R² **ajustado**. El R² común siempre sube cuando se agregan términos, aunque no sirvan de nada.
+
+### Regresión: el R² no basta {#d90}
+
+![Diapositiva 90](diapositivas/s4/090.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 90: Regresión: el R² no basta"}
+
+El ajuste lineal da R² = 0,81 y a primera vista parece aceptable. El panel derecho muestra los residuos, y forman un arco. En los extremos la recta queda por encima de los datos y en el centro, por debajo. Es la misma señal de la lámina 85. Estos datos piden una curva, no una recta.
+
+### R² y error de predicción se leen juntos {#d91}
+
+![Diapositiva 91](diapositivas/s4/091.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 91: R² y error de predicción se leen juntos"}
+
+Es la figura 5 de Nunes et al. (2015). Compara valores reales y predichos por cuatro modelos. El **RMSE** dice, en promedio, cuánto se equivoca la predicción, en las mismas unidades de la variable.
+
+- El primero tiene un R² modesto, 0,77, pero se equivoca poco, 0,62.
+- El segundo tiene un R² de 0,96 y se equivoca **tres veces más**, 1,80.
+- El tercero llega a 0,93 gracias a un solo punto muy alejado. Al quitarlo, en el cuarto, el R² cae a 0,60.
+
+**Interpretación.** El R² dice si los puntos siguen una línea; el RMSE, si la predicción sirve. Informe los dos y muestre el gráfico.
+
+### Modele la tendencia: las constantes resumen el efecto {#d92}
+
+![Diapositiva 92](diapositivas/s4/092.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 92: Modele la tendencia: las constantes resumen el efecto"}
+
+La tabla compara tres modelos del libro. El **lineal** sirve si la respuesta cambia siempre al mismo ritmo, el **cuadrático** si sube y luego baja, y el **exponencial** si cambia rápido al inicio y después más lento, como casi todas las degradaciones.
+
+El ejemplo es la figura 5.8. La vitamina D sigue una curva exponencial, con R² = 0,995 y una constante *k* de 0,067 por minuto.
+
+**Para qué sirve esa constante.** Resume toda la curva en un número. Si repite el ensayo a tres temperaturas, tendrá tres valores de *k* y podrá decir cuánto más rápido se pierde la vitamina al calentar. Es mucho más informativo que comparar la concentración minuto por minuto.
+
+
+## 10. Parte F. Análisis multivariado
+
+
+### Parte F. Análisis multivariado {#d93}
+
+![Diapositiva 93](diapositivas/s4/093.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 93: Parte F. Análisis multivariado"}
+
+![Diapositiva 94. Análisis multivariado: elija según la pregunta](diapositivas/s4/094.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 94: Análisis multivariado: elija según la pregunta"}
+
+Tres preguntas y tres familias de métodos. **Explorar** si no sabe qué grupos hay, **clasificar** si ya los conoce y **predecir** si busca un valor numérico. Usar un método de una familia para responder la pregunta de otra es el error más común.
+
+Cada familia se evalúa de manera distinta. Un modelo de clasificación se juzga por el porcentaje de muestras bien clasificadas. Nunes et al. (2015) explican por qué el RMSE no sirve ahí. Confundir la clase 1 con la 3 no es «más error» que confundirla con la 2, porque los números de las clases son solo etiquetas.
+
+### PCA y conglomerados: reglas para usarlos con criterio {#d95}
+
+![Diapositiva 95](diapositivas/s4/095.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 95: PCA y conglomerados: reglas para usarlos con criterio"}
+
+Reúne reglas de Granato et al. (2018) y Nunes et al. (2015). El criterio de Kaiser conserva los componentes con valor propio mayor que 1. La prueba de Bartlett dice si las variables están relacionadas; si no lo están, el PCA no tiene nada que resumir. Las variables con cargas menores de 0,60 aportan poco. Con menos de cinco muestras o de cinco variables, las conclusiones no son confiables.
+
+Lea la regla del **corte**. El mismo dendrograma da 2 grupos si se corta a una distancia de 15, 3 si se corta a 5 y 6 si se corta a 1,5, y también cambia con la distancia y el método de unión. Los grupos no están en los datos esperando; en parte los decide usted, así que explique su criterio.
+
+### PCA: decisiones que el revisor verifica {#d96}
+
+![Diapositiva 96](diapositivas/s4/096.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 96: PCA: decisiones que el revisor verifica"}
+
+El mismo PCA de vinos, sin autoescalar y autoescalado. En el primero, un solo componente explica el 99,8 % de la variación. Parece excelente, pero es la prolina, que manda solo porque se mide en cientos. En el segundo cada variable pesa lo mismo, los dos componentes suman 55 % y los tres cultivares se separan. Un porcentaje más bajo dio un resultado más útil. Renard (2021) lo dice sin rodeos. Sin estandarizar, la variable con números más grandes **tapa** a las demás.
+
+**Otras tres cosas que mira el revisor**
+
+- **La escala de los ejes.** Muchos programas estiran el segundo componente para llenar el gráfico. En el ejemplo de Nunes et al. (2015), dos muestras parecían muy distintas en un eje que explicaba solo el 3 % de la variación.
+- **El número de muestras.** Con cuatro muestras solo hay tres dimensiones, tenga las variables que tenga.
+- **El biplot.** Muestras y variables usan escalas distintas. Interprete hacia dónde apuntan las flechas, no qué punto está cerca de cuál.
+
+### Análisis multivariado: uso crítico del PCA y del análisis de conglomerados {#d97}
+
+![Diapositiva 97](diapositivas/s4/097.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 97: Análisis multivariado: uso crítico del PCA y del análisis de conglomerados"}
+
+Contrasta dos usos. En el primero, con seis formulaciones, el autor ve puntos alejados y los llama atípicos, y ve flechas juntas y habla de causa. El PCA no permite ninguna de las dos cosas.
+
+Granato et al. (2018) critican un caso parecido, un estudio que afirmó haber «clasificado» pólenes por su origen con diez muestras en total. Con tan pocas, una correlación con su gráfico dice lo mismo y se entiende mejor. El ejemplo de las galletas es ilustrativo.
+
+### Vocabulario: explorar no es clasificar {#d98}
+
+![Diapositiva 98](diapositivas/s4/098.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 98: Vocabulario: explorar no es clasificar"}
+
+Cambiar dos verbos corrige la frase. El PCA no **clasificó** ni **discriminó**; las muestras **se agruparon**. Clasificar exige que el método conozca de antemano los grupos, como hacen LDA o PLS-DA, y que se compruebe cuántas muestras acierta. Parece un detalle, pero un revisor de estadística lo detecta en la primera lectura.
+
+
+## 11. Parte G. Datos sensoriales
+
+
+### Parte G. Datos sensoriales {#d99}
+
+![Diapositiva 99](diapositivas/s4/099.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 99: Parte G. Datos sensoriales"}
+
+![Diapositiva 100. Análisis sensorial: decisiones que se toman antes de evaluar](diapositivas/s4/100.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 100: Análisis sensorial: decisiones que se toman antes de evaluar"}
+
+Seis decisiones que se toman antes de convocar a nadie. Ninguna se puede arreglar después. Si todos probaron las muestras en el mismo orden, el efecto del orden quedó mezclado con el producto para siempre.
+
+### Análisis sensorial: qué cuidar y qué evitar {#d101}
+
+![Diapositiva 101](diapositivas/s4/101.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 101: Análisis sensorial: qué cuidar y qué evitar"}
+
+Dos columnas, lo que se cuida y lo que se evita. Fíjese en la segunda fila. Promediar a los consumidores borra sus diferencias; incluirlos como bloque las aprovecha.
+
+### Datos CATA: se analizan frecuencias, no promedios {#d102}
+
+![Diapositiva 102](diapositivas/s4/102.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 102: Datos CATA: se analizan frecuencias, no promedios"}
+
+Cada punto es un jugo y su posición indica qué porcentaje de personas marcó ese atributo. No es una intensidad, es una **frecuencia**. Cada consumidor responde sí o no, y por eso no corresponde un ANOVA, sino la prueba Q de Cochran, que se aplica a un atributo por vez.
+
+En el ejemplo, los jugos difieren en cuatro atributos y coinciden en acidez y astringencia. Meyners et al. (2013) dan dos consejos más. Haga primero una prueba global, para no celebrar una diferencia que salió por azar entre treinta atributos. Y revise cuántos consumidores aportan información, porque quien marcó un atributo en todos los productos, o en ninguno, no ayuda a distinguirlos.
+
+
+## 12. Síntesis y figuras científicas
+
+
+### Buenas prácticas de presentación de datos según una editora de LWT {#d104}
+
+![Diapositiva 104](diapositivas/s4/104.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 104: Buenas prácticas de presentación de datos según una editora de LWT"}
+
+Reúne cuatro consejos de Renard (2021). Graficar antes de probar, informar el p exacto, acompañar la correlación con su gráfico y recordar que el PCA **no es un modelo**, sino una manera de ver muchas variables a la vez. Si alguno no le resulta claro, vuelva a las láminas 62, 80, 85 y 96, donde se explica con datos.
+
+### Tablas, gráficos y decimales según una editora de LWT {#d105}
+
+![Diapositiva 105](diapositivas/s4/105.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 105: Tablas, gráficos y decimales según una editora de LWT"}
+
+La segunda parte de sus consejos, sobre presentación. Cada recuadro tiene su lámina. El tipo de gráfico está en la 61, el formato de tabla en la 70, los decimales en la 56 y el color en la 73. Renard cierra su artículo con una frase que conviene tener presente. Nadie está obligado a leer su trabajo, así que hacerlo claro es tarea del autor.
+
+### Observaciones sobre el uso de la estadística en ciencia de alimentos {#d106}
+
+![Diapositiva 106](diapositivas/s4/106.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 106: Observaciones sobre el uso de la estadística en ciencia de alimentos"}
+
+Resume la ruta de Granato et al. (2014). Primero los supuestos, después la prueba según el número de medias, y una salida si los supuestos fallan. Es el árbol de la lámina 77 contado en cuatro frases.
+
+### Presentación de datos: qué hacer y qué evitar {#d107}
+
+![Diapositiva 107](diapositivas/s4/107.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 107: Presentación de datos: qué hacer y qué evitar"}
+
+Seis pares de qué hacer y qué evitar. Ponga sus figuras al lado y recorra la lista. Lo que un revisor nota al primer vistazo está casi todo aquí.
+
+### Elaboración de figuras según las normas de la revista {#d108}
+
+![Diapositiva 108](diapositivas/s4/108.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 108: Elaboración de figuras según las normas de la revista"}
+
+La ruta de una figura, del mensaje a la leyenda. El primer paso no usa ningún programa. Si no puede escribir el mensaje en una oración, todavía no es momento de dibujar.
+
+### Herramientas para figuras científicas {#d109}
+
+![Diapositiva 109](diapositivas/s4/109.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 109: Herramientas para figuras científicas"}
+
+Cada herramienta sirve para algo distinto. R o Prism para **datos**, BioRender para **esquemas** e Inkscape para **ensamblar**. Dibujar datos en un programa de esquemas es la manera más rápida de introducir un error.
+
+### IA en figuras: qué se permite y dónde se declara {#d110}
+
+![Diapositiva 110](diapositivas/s4/110.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 110: IA en figuras: qué se permite y dónde se declara"}
+
+La misma tabla del miércoles, aplicada a sus figuras. La fila que no admite discusión es la de la imagen primaria. Una micrografía no se crea ni se modifica con IA, tampoco su brillo.
+
+### Figuras con BioRender: criterios científicos y profesionales {#d111}
+
+![Diapositiva 111](diapositivas/s4/111.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 111: Figuras con BioRender: criterios científicos y profesionales"}
+
+Cuatro criterios para que un esquema se vea profesional. La **exactitud** va primero. Si su estudio es de cañihua y el ícono muestra trigo, la figura ya dice algo falso.
+
+### BioRender: licencia de publicación y cita {#d112}
+
+![Diapositiva 112](diapositivas/s4/112.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 112: BioRender: licencia de publicación y cita"}
+
+![Diapositiva 113. Leyenda de una figura elaborada en BioRender](diapositivas/s4/113.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 113: Leyenda de una figura elaborada en BioRender"}
+
+Las condiciones para publicar una figura de BioRender y cómo se escribe su leyenda. Compare las dos leyendas. La completa describe las etapas con sus condiciones y agrega la cita. Verifique las condiciones vigentes antes de enviar, porque cambian.
+
+### De la hoja de papel a la figura final {#d114}
+
+![Diapositiva 114](diapositivas/s4/114.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 114: De la hoja de papel a la figura final"}
+
+![Diapositiva 115. Cómo mostrarle su boceto a la IA: indicación modelo](diapositivas/s4/115.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 115: Cómo mostrarle su boceto a la IA: indicación modelo"}
+
+Muestran el camino de una figura, desde la hoja de papel hasta el programa. La IA aparece solo en el medio y **como crítica**. La segunda lámina trae la indicación lista para copiar. Si la herramienta entiende mal su boceto, el problema suele estar en el boceto.
+
+### Figura burda frente a figura cuidada {#d116}
+
+![Diapositiva 116](diapositivas/s4/116.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 116: Figura burda frente a figura cuidada"}
+
+Encuentre los cinco problemas de la izquierda. Una espiga que no es cañihua, texto sin condiciones, flechas de muchos tipos, un ADN que no viene al caso y brillos sin significado. A la derecha cada elemento informa algo. Cuidar una figura es, sobre todo, **quitar**.
+
+### Construcción de una figura en BioRender, paso a paso {#d117}
+
+![Diapositiva 117](diapositivas/s4/117.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 117: Construcción de una figura en BioRender, paso a paso"}
+
+Seis pasos para construirla. El segundo se olvida casi siempre. Defina el ancho de columna **antes** de dibujar; si reduce la figura al final, el texto queda ilegible.
+
+### Figura mecanística: se construye por capas {#d118}
+
+![Diapositiva 118](diapositivas/s4/118.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 118: Figura mecanística: se construye por capas"}
+
+Una figura mecanística se lee por capas. Qué se hizo, qué cambió en el material y qué pasó con el producto. En el ejemplo, la germinación abre dos caminos, uno hacia la capacidad antioxidante y otro hacia la dureza. Así el lector ve el beneficio y el costo de una sola mirada.
+
+### Figura mecanística publicada: se construye por pasos {#d119}
+
+![Diapositiva 119](diapositivas/s4/119.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 119: Figura mecanística publicada: se construye por pasos"}
+
+![Diapositiva 120. Decisiones de diseño en la figura mecanística](diapositivas/s4/120.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 120: Decisiones de diseño en la figura mecanística"}
+
+![Diapositiva 121. La leyenda de la figura mecanística](diapositivas/s4/121.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 121: La leyenda de la figura mecanística"}
+
+Recorren una figura publicada por el grupo, desde su construcción hasta su leyenda. Una secuencia numerada guía el ojo, el verde marca la ganancia, el rojo y el ámbar el costo, y cada elemento lleva un dato del estudio. La leyenda dice de dónde sale cada valor. Una figura mecanística sin datos ni citas es solo una opinión dibujada.
+
+### SiliCoDraw: una alternativa gratuita y abierta a BioRender {#d122}
+
+![Diapositiva 122](diapositivas/s4/122.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 122: SiliCoDraw: una alternativa gratuita y abierta a BioRender"}
+
+![Diapositiva 123. Cómo empezar: en la web o en su computadora](diapositivas/s4/123.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 123: Cómo empezar: en la web o en su computadora"}
+
+Presentan SiliCoDraw, gratuito y de código abierto, y cómo empezar. El aviso importante es el cuarto paso. La figura vive en su navegador, así que **guarde una copia** o puede perderla.
+
+### Una figura en SiliCoDraw, paso a paso {#d124}
+
+![Diapositiva 124](diapositivas/s4/124.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 124: Una figura en SiliCoDraw, paso a paso"}
+
+La misma figura del boceto, hecha paso a paso en unos quince minutos. La cañihua se dibujó con formas porque la biblioteca no la tiene. Es preferible un dibujo propio y fiel que un ícono bonito y equivocado.
+
+### SiliCoDraw con un asistente de IA: indicación modelo {#d125}
+
+![Diapositiva 125](diapositivas/s4/125.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 125: SiliCoDraw con un asistente de IA: indicación modelo"}
+
+Una indicación para que un asistente edite el archivo de la figura. La diferencia con una IA que genera imágenes es que aquí cada flecha y cada texto siguen siendo objetos que usted puede mover o borrar.
+
+### Del dato al gráfico en SiliCoDraw {#d126}
+
+![Diapositiva 126](diapositivas/s4/126.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 126: Del dato al gráfico en SiliCoDraw"}
+
+Cinco pasos para graficar desde una tabla, y una advertencia del propio autor del programa. Su estadística es experimental. Úselo para **dibujar** y haga el análisis que va a publicar en R u otro programa validado.
+
+### El mismo análisis con tres herramientas {#d127}
+
+![Diapositiva 127](diapositivas/s4/127.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 127: El mismo análisis con tres herramientas"}
+
+El mismo análisis en dos herramientas dio idéntico resultado. Eso valida este caso, no el programa. La lección es pedir siempre el **código** y repetirlo con sus datos, porque una IA que no ejecuta código puede inventar un valor p.
+
+### Tres caminos para una figura: qué se obtiene {#d128}
+
+![Diapositiva 128](diapositivas/s4/128.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 128: Tres caminos para una figura: qué se obtiene"}
+
+![Diapositiva 129. IA general, BioRender o SiliCoDraw: cuál elegir](diapositivas/s4/129.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 129: IA general, BioRender o SiliCoDraw: cuál elegir"}
+
+Comparan tres caminos para una figura. La imagen generada es rápida, pero no se edita y muchas revistas no la aceptan. BioRender es completo y cobra por publicar. SiliCoDraw es gratuito y pide más trabajo. La calidad la pone el boceto.
+
+### Revisión de una figura antes del envío {#d130}
+
+![Diapositiva 130](diapositivas/s4/130.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 130: Revisión de una figura antes del envío"}
+
+Siete preguntas con su remedio. Hágalas con la figura reducida al ancho real de la columna. Lo que se ve bien en una pantalla grande puede ser ilegible en la página impresa.
+
+### Paletas de color accesibles {#d131}
+
+![Diapositiva 131](diapositivas/s4/131.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 131: Paletas de color accesibles"}
+
+Arriba, los colores originales; abajo, cómo los ve una persona con deuteranopía. Cuente cuántas líneas se distinguen. La paleta de Okabe e Ito conserva la diferencia (Wong, 2011). Sume formas o tipos de línea por si alguien imprime en gris.
+
+### Características del resumen gráfico {#d132}
+
+![Diapositiva 132](diapositivas/s4/132.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 132: Características del resumen gráfico"}
+
+El resumen gráfico se prueba en **miniatura**. ScienceDirect lo muestra en 500 × 200 píxeles. Redúzcalo a ese tamaño en su pantalla. Si no se entiende, tiene demasiadas cosas.
+
+### Modelo del docente: Diseño del resumen gráfico {#d133}
+
+![Diapositiva 133](diapositivas/s4/133.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 133: Modelo del docente: Diseño del resumen gráfico"}
+
+![Diapositiva 134. Actividad 4.3: Diseño del resumen gráfico](diapositivas/s4/134.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 134: Actividad 4.3: Diseño del resumen gráfico"}
+
+El modelo describe tres paneles, que son problema, enfoque y resultado. En la actividad dibuje a mano y muéstrelo diez segundos a un compañero. Si puede decir el hallazgo, el diseño funciona.
+
+
+## 13. Talleres 6 y 7: la clínica
+
+
+### Dinámica de la clínica de retroalimentación {#d136}
+
+![Diapositiva 136](diapositivas/s4/136.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 136: Dinámica de la clínica de retroalimentación"}
+
+Los cuatro pasos de la clínica. La reunión dura siete minutos, así que llegue con una pregunta preparada. Mientras espera, avance los *highlights* y la novedad.
+
+### Modelo del docente: Highlights y palabras clave {#d137}
+
+![Diapositiva 137](diapositivas/s4/137.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 137: Modelo del docente: Highlights y palabras clave"}
+
+![Diapositiva 139. Actividad 4.4: Highlights y palabras clave](diapositivas/s4/139.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 139: Actividad 4.4: Highlights y palabras clave"}
+
+Modelo y actividad de *highlights* y palabras clave. Cuente los caracteres con espacios. En Elsevier el límite es 85, y el formulario no acepta uno más.
+
+### La ficha que recibirá en su reunión {#d138}
+
+![Diapositiva 138](diapositivas/s4/138.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 138: La ficha que recibirá en su reunión"}
+
+Un ejemplo de la ficha que recibirá. Cada prioridad indica la **línea**, el problema y la acción. Con ese mismo formato va a comentar el manuscrito de su compañero.
+
+### Modelo del docente: Declaración de novedad {#d140}
+
+![Diapositiva 140](diapositivas/s4/140.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 140: Modelo del docente: Declaración de novedad"}
+
+![Diapositiva 141. Actividad 4.5: Declaración de novedad](diapositivas/s4/141.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 141: Actividad 4.5: Declaración de novedad"}
+
+La declaración de novedad en tres oraciones, que son lo que se sabe, lo que falta y lo que aporta. La cuarta fila es la que la vuelve creíble, la **búsqueda** con su fecha. Si alguien la repite, debe llegar a lo mismo.
+
+### Modelo del docente: Plan de corrección {#d142}
+
+![Diapositiva 142](diapositivas/s4/142.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 142: Modelo del docente: Plan de corrección"}
+
+![Diapositiva 143. Actividad 4.6: Plan de corrección](diapositivas/s4/143.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 143: Actividad 4.6: Plan de corrección"}
+
+Convierten comentarios en acciones. «Mejorar la discusión» no es una acción. «Agregar en la línea 240 la causa probable con dos citas, hoy», sí. Marque qué prioridades exigen datos nuevos, porque esas necesitan otro plazo.
+
+### Checklist de calidad del manuscrito {#d144}
+
+![Diapositiva 144](diapositivas/s4/144.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 144: Checklist de calidad del manuscrito"}
+
+Siete preguntas para el manuscrito completo. Respóndalas señalando la línea donde está la evidencia. Si no encuentra la línea, la respuesta es no.
+
+### Declaración de limitaciones {#d145}
+
+![Diapositiva 145](diapositivas/s4/145.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 145: Declaración de limitaciones"}
+
+Una limitación bien escrita dice hasta dónde llegan los datos y qué haría falta para ir más lejos. Layme-Panti et al. (2026) lo hacen con naturalidad. Aclaran que sus hallazgos valen para las muestras evaluadas y piden validarlos con otros lotes.
+
+### Modelo del docente: Revisión por pares con checklist {#d146}
+
+![Diapositiva 146](diapositivas/s4/146.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 146: Modelo del docente: Revisión por pares con checklist"}
+
+![Diapositiva 147. Actividad 4.7: Revisión por pares con checklist](diapositivas/s4/147.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 147: Actividad 4.7: Revisión por pares con checklist"}
+
+![Diapositiva 148. Redacción de comentarios de revisión](diapositivas/s4/148.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 148: Redacción de comentarios de revisión"}
+
+Modelo, actividad y redacción de comentarios como revisor. Compare *The discussion is poor* con un comentario que señala la línea y sugiere qué agregar. El segundo ayuda. Escriba a su compañero el comentario que a usted le gustaría recibir.
+
+### Si usa IA cuando revisa el manuscrito de otro autor {#d149}
+
+![Diapositiva 149](diapositivas/s4/149.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 149: Si usa IA cuando revisa el manuscrito de otro autor"}
+
+El manuscrito ajeno es confidencial. No lo suba a ninguna herramienta de IA, ni siquiera un párrafo. Puede usarla para mejorar la redacción de **su** informe, y se declara.
+
+### Trabajo autónomo 4, antes de la Sesión 5 {#d150}
+
+![Diapositiva 150](diapositivas/s4/150.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 150: Trabajo autónomo 4, antes de la Sesión 5"}
+
+![Diapositiva 151. Rúbrica: Trabajo autónomo 4](diapositivas/s4/151.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 151: Rúbrica: Trabajo autónomo 4"}
+
+![Diapositiva 152. Cierre de la sesión](diapositivas/s4/152.webp){.diapo .lightbox group="s4" loading="lazy" fig-alt="Diapositiva 152: Cierre de la sesión"}
+
+La entrega de hoy, su rúbrica y lo que sigue mañana. Aplique primero las correcciones que no exigen datos nuevos. Son la mayoría y dejan el manuscrito listo para el envío simulado.
+
+
+## Referencias
+
+Las fuentes citadas en esta guía están completas en las [referencias de la lección 4](sesion-4.qmd#referencias).

@@ -13,7 +13,7 @@ execute:
 Organizar la tesis en artículos, justificar el diseño experimental del primero y elegir una revista adecuada para el manuscrito.
 
 ::: {.acciones}
-[Registrar asistencia](../asistencia.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-1){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
+[Registrar asistencia](../asistencia.qmd){.boton} [Diapositivas explicadas](diapositivas-1.qmd){.boton .claro} [Ver materiales](../materiales.qmd#sesion-1){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
 :::
 
 ```{=html}
@@ -280,9 +280,109 @@ La revisión va primero porque delimita la brecha que los otros dos responden.
 
 Antes de definir los experimentos hay que saber qué se conoce del tema y dónde están los vacíos. En la revisión del grupo la pregunta fue cómo cambia la calidad nutricional, tecnológica y sensorial de los alimentos al incorporar quinua, kiwicha y cañihua (Saldaña et al., 2027).
 
+### Estado del arte, brecha y contribución {#estado-del-arte-brecha-y-contribución}
+
+Los tres términos se usan como si fueran lo mismo, y de esa confusión salen muchas Introducciones débiles.
+
+![Del estado del arte a la contribución. Cada punto es uno de los 476 estudios de la revisión y los cuatro destacados son los que usaron métodos temporales. Datos de Saldaña et al. (2027). Ilustraciones de Servier Medical Art y DBCLS (CC BY).](figuras/s1_76.webp){.esquema .lightbox fig-alt="Artículos y libros alimentan un conjunto de puntos; una lupa señala el hueco y de ahí sale una galleta con su curva de percepción"}
+
+| Término | Qué responde | En el ejemplo |
+|---|---|---|
+| **Estado del arte** | ¿Qué se sabe hoy, quién lo demostró y con qué método? | 476 estudios incorporaron quinua, kiwicha o cañihua a los alimentos |
+| **Brecha** | ¿Qué falta saber y por qué importa? | Solo 4 midieron cómo cambia la percepción mientras se come |
+| **Contribución** | ¿Qué agrega su estudio? | Describe en qué momento aparece cada sensación al masticar la galleta |
+
+El esquema se lee de izquierda a derecha. Las lecturas forman el estado del arte, la lupa lo recorre hasta encontrar un hueco y el hueco define qué experimento tiene sentido. El orden no se puede invertir. Quien empieza por el experimento y busca después la brecha termina inventando una.
+
+El Dr. Luis Condezo, de la Universidad Nacional Agraria La Molina, lo plantea así en su curso. **El artículo no empieza cuando ya hay datos, sino cuando se concibe la idea.** Por eso la lectura previa no es un trámite. También recuerda que los libros siguen siendo necesarios cuando uno entra a un tema nuevo. Confundir pH con acidez, o amplitud con energía, basta para que el revisor desconfíe del resto.
+
+**La prueba de una frase.** Escriba su contribución completando una de estas tres.
+
+- «Este estudio es el primero en…», solo si una búsqueda documentada lo respalda.
+- «Este estudio mejora… porque…», cuando supera un límite conocido.
+- «Este estudio demuestra que…», cuando aclara algo que se suponía.
+
+Si no logra completar ninguna, todavía no tiene un artículo, sino un conjunto de datos.
+
 ### La búsqueda
 
 Se recuperaron 802 registros de Scopus y dos más por búsqueda de citas. El protocolo, con cuatro criterios de inclusión y seis de exclusión, se escribió antes de empezar. Hubo tres verificaciones a texto completo y quedaron 476 estudios. Cada exclusión está documentada en el material suplementario.
+
+### Tamizar la literatura con palabras clave
+
+Una brecha solo se puede afirmar si se conoce lo que hay. El problema es la cantidad. La salida es agregar una palabra clave a la vez y mirar cuánto queda.
+
+![Cuatro búsquedas sucesivas en ScienceDirect, el 2 de enero de 2027. La cantidad de hojas en cada tamiz es ilustrativa. Secuencia adaptada de una demostración de L. Condezo Hoyos (2026).](figuras/s1_77.webp){.esquema .lightbox fig-alt="Cuatro tamices apilados; los resultados bajan de 12 385 a 1608, 104 y 37"}
+
+| Búsqueda | Resultados | Qué se ganó |
+|---|---|---|
+| `quinoa`, en cualquier parte del texto | 12 385 | Nada todavía; incluye artículos que solo la mencionan |
+| `quinoa`, en título, resumen o palabras clave | 1608 | Solo los trabajos que tratan de quinua |
+| `AND (cookie OR biscuit OR bread)` | 104 | El producto |
+| `AND sensory` | 37 | La propiedad que interesa |
+
+Treinta y siete artículos se pueden leer completos; 12 385, no. El Dr. Condezo lo advierte con un ejemplo. Quien lee tres artículos de mil no puede decir que algo falta, porque los otros 997 quizá ya lo hicieron.
+
+**AND** estrecha, porque exige que aparezcan todos los conceptos. **OR** ensancha, porque suma sinónimos. Un error frecuente es usar solo AND y olvidar que otros llaman *biscuit* a lo que usted llama *cookie*.
+
+**Repita la búsqueda en otra base.** Bramer et al. (2017) compararon búsquedas de 58 revisiones publicadas y encontraron que el 16 % de las referencias incluidas aparecía en una sola base de datos. Google Académico ayuda a completar, pero no conviene como buscador principal, porque sus búsquedas no se pueden repetir con exactitud (Gusenbauer y Haddaway, 2020). Anote siempre la base, la cadena y la fecha.
+
+### Una consulta completa en LeapSpace {#una-consulta-completa-en-leapspace}
+
+LeapSpace es el asistente de investigación de Elsevier. Responde con artículos indizados en Scopus y enlaza cada frase con su fuente. La caja inicial admite **1200 caracteres** y las repreguntas, 500. Casi todos escriben una línea y desaprovechan el resto.
+
+![Una consulta de 366 caracteres dividida en cinco piezas. Pantalla de LeapSpace (Elsevier) del 2 de enero de 2027.](figuras/s1_78.webp){.esquema .lightbox fig-alt="Caja de texto con cinco fragmentos de colores numerados y un medidor de caracteres"}
+
+| Pieza | Para qué sirve | En el ejemplo |
+|---|---|---|
+| 1. Propósito | Orienta el tipo de respuesta | *I need to find a research gap for a doctoral article.* |
+| 2. Contexto | Evita explicaciones generales | *Cañihua flour enriches baked foods, but its effect on perception during chewing is unclear.* |
+| 3. Pregunta | Nombra material y método | *Which sensory methods have been used in baked foods with Andean grains, and what remains unstudied?* |
+| 4. Filtros | Limita tipo y años | *Include only original articles published from 2016 to 2026.* |
+| 5. Formato | Hace comparable la respuesta | *Give me a table with author, product, method and limitation.* |
+
+Para copiar y adaptar a su tema:
+
+```text
+I need to find a research gap for a doctoral article.
+Cañihua flour enriches baked foods, but its effect on perception
+during chewing is unclear.
+Which sensory methods have been used in baked foods with Andean
+grains, and what remains unstudied?
+Include only original articles published from 2016 to 2026.
+Give me a table with author, product, method and limitation.
+```
+
+También puede escribirla en español.
+
+![Respuesta real a esa consulta, con 17 artículos ordenados en una tabla, y ficha de una de las fuentes. LeapSpace (Elsevier), 2 de enero de 2027, con acceso institucional.](figuras/s1_79.webp){.esquema .lightbox fig-alt="Dos capturas: una tabla de artículos y la ficha de un artículo con la opción de comprobar la frase"}
+
+La respuesta es una **matriz de evidencia**. Cada fila es un artículo y cada columna, una característica. Webster y Watson (2002) recomiendan organizar así las revisiones, **por conceptos y no por autores**. Al leer una columna completa aparecen los patrones, y las celdas que se repiten o quedan vacías muestran dónde mirar.
+
+El ejemplo enseña dos cosas más. La brecha se afinó, porque la pregunta dejó de ser si la cañihua cambia la percepción y pasó a ser cuánto aporta **por sí sola**. Y la herramienta avisó que no podía dar el autor. Ese dato se completa a mano, abriendo cada ficha.
+
+![LeapSpace explora y el investigador demuestra la brecha. Elaborado con información de Elsevier (2026). Ilustraciones de Servier Medical Art y DBCLS (CC BY).](figuras/s1_80.webp){.esquema .lightbox fig-alt="Cinco pasos en fila: preguntar, abrir la fuente, repetir en Scopus, exportar y decidir; debajo, tres usos que no corresponden"}
+
+Tres límites que conviene recordar:
+
+- **No se cita la respuesta.** Cambia de un día a otro. Se cita el artículo, después de leerlo.
+- **No reemplaza una revisión sistemática.** PRISMA 2020 pide declarar las bases, las cadenas completas y los criterios de selección (Page et al., 2021).
+- **No lo ve todo.** Solo responde con lo que está en su base.
+
+### Verificar a la IA con el artículo original
+
+![Una afirmación de la IA contrastada con el diseño real de Estalla et al. (2026), un factorial de 3 × 2 con un control adicional.](figuras/s1_81.webp){.esquema .lightbox fig-alt="Frase de la IA, cuadrícula de galletas con tres niveles de cañihua y dos de uva, y conclusión sobre lo que sí falta"}
+
+En esa misma consulta, LeapSpace afirmó que el estudio de las galletas no separa la contribución de la cañihua de la que tiene la cáscara de uva. La frase suena bien y es cierta a medias.
+
+El artículo combinó tres niveles de cañihua (5, 10 y 15 %) con dos de cáscara de uva (5 y 15 %). Con ese diseño **sí se estima** el efecto de cada ingrediente y su interacción. Basta comparar las galletas que tienen la misma cantidad de uva y distinta cantidad de cañihua. Lo que no existe es una galleta con cañihua y **sin** uva.
+
+| Si cree en la frase | Si lee la sección 2.2 |
+|---|---|
+| «No se conoce el efecto de la cañihua.» | «Se conoce el efecto de la cañihua en presencia de cáscara de uva; falta conocerlo sola.» |
+| Brecha vaga, que el revisor rechaza | Brecha exacta, que se convierte en un experimento |
+
+Las citas inventadas son el otro riesgo. Walters y Wilder (2023) pidieron a ChatGPT revisiones breves sobre 42 temas. El 55 % de las referencias de la versión 3.5 y el 18 % de la versión 4 no existían. La IA hace el trabajo mecánico; comprobar y responder por el contenido le toca al autor.
 
 ::: {.callout-note collapse="true" title="Cómo hacer un mapa bibliométrico en cinco pasos"}
 1. Busque en Scopus con su cadena, por ejemplo `TITLE-ABS-KEY((quinoa OR amaranth OR kañiwa OR cañihua) AND (cookie* OR biscuit*))`, y filtre años y tipo.
@@ -309,6 +409,20 @@ Al ordenar los datos aparecieron dos vacíos: solo 13 estudios incluyeron cañih
 ![El mismo jugo evaluado con dos métodos dinámicos, TDS y TCATA. Seis jugos de naranja y 50 consumidores; datos de Ares et al. (2016).](figuras/dinamica.png){fig-alt="Curvas en 20 segundos: el sabor extraño supera la línea de significancia a los 9 segundos y el amargor después de los 16"}
 
 Con una sola nota al final del consumo no se vería en qué momento aparece cada sensación. En este jugo, el sabor extraño domina de forma significativa desde los 9 s y el amargor recién después de los 16 s.
+
+### La brecha se mueve
+
+![La brecha avanza con cada artículo. La línea de tiempo es ilustrativa. Ejemplo con artículos del docente. Ilustraciones de Servier Medical Art y DBCLS (CC BY).](figuras/s1_95.webp){.esquema .lightbox fig-alt="Arriba, tres artículos encadenados; abajo, una línea de cinco años con un solo artículo al final frente a otra con salidas por etapas"}
+
+Una brecha no espera. La revisión mostró que casi nadie medía la percepción en el tiempo; el artículo de las galletas cubrió una parte y dejó una pregunta nueva, qué aporta la cañihua sola. Cada respuesta mueve el límite un poco más allá.
+
+De ahí salen dos decisiones prácticas.
+
+**Publicar por etapas.** Quien guarda todo para el quinto año se expone a que otro grupo lo publique antes. Avanzar un artículo a la vez reduce ese riesgo y permite corregir el rumbo con los comentarios de los revisores.
+
+**Repetir la búsqueda antes de enviar.** Lo que era cierto cuando diseñó el experimento puede no serlo cuando termina de escribir.
+
+Avanzar por etapas no es cortar un experimento en pedazos para sumar publicaciones. La diferencia está en la pregunta. Si dos manuscritos responden a lo mismo con los mismos datos, son uno solo. Si cada uno se entiende y se justifica por sí mismo, son dos.
 
 ### Cómo escribir una revisión que se publique
 
@@ -558,27 +672,44 @@ Entregue en [Cargar trabajos](../trabajos.qmd) el mapa de la tesis y la ficha de
 
 ## 1.11 Referencias
 
+::: {.callout-note collapse="true" title="Qué dice cada trabajo sobre la búsqueda y la brecha"}
+- **Webster y Watson (2002).** Una buena revisión se ordena por conceptos. Proponen una matriz con los artículos en filas y los conceptos en columnas, que obliga a comparar en lugar de resumir uno por uno.
+- **Bramer et al. (2017).** Ninguna base lo tiene todo. Combinar varias es lo que permite recuperar casi todos los estudios relevantes.
+- **Gusenbauer y Haddaway (2020).** Evaluaron 28 buscadores académicos. Solo la mitad sirve como buscador principal de una revisión sistemática, y Google Académico no está entre ellos.
+- **Page et al. (2021).** Es la guía PRISMA 2020, con 27 puntos que toda revisión sistemática debe informar y el diagrama de flujo de selección.
+- **Walters y Wilder (2023).** Midieron cuántas referencias inventa un modelo de lenguaje. Mejoró entre versiones, pero el problema no desapareció.
+- **Saldaña et al. (2027).** La revisión de 476 estudios que aquí sirve de ejemplo. Muestra que la nutrición mejora y la aceptación suele caer, y que faltan métodos temporales.
+- **Estalla et al. (2026).** Responde a una parte de esa brecha con galletas de cañihua y cáscara de uva, evaluadas con un método dinámico.
+:::
+
 - Ares, G., et al. (2016). *Food Research International, 78*, 148–158. <https://doi.org/10.1016/j.foodres.2015.10.023>
+- Bramer, W. M., et al. (2017). *Systematic Reviews, 6*, 245. <https://doi.org/10.1186/s13643-017-0644-y>
 - Coaguila-Gonza, M., et al. (2027). *Meat Science, 243*, 110244. <https://doi.org/10.1016/j.meatsci.2026.110244>
+- Condezo Hoyos, L. A. (2026). *Redacción de artículos científicos para revistas de alto impacto* [Presentación de curso]. Genially. <https://view.genially.com/6b00793dc095d2dd5b97d403>
 - Day, R. A. (2005). *Cómo escribir y publicar trabajos científicos* (3.ª ed.). Organización Panamericana de la Salud.
+- Elsevier. (2026). *LeapSpace* [Asistente de investigación con IA]. <https://www.sciencedirect.com/leapspace>
 - Estalla, A., et al. (2026). *Food Research International, 239*, 119573. <https://doi.org/10.1016/j.foodres.2026.119573>
 - Fanelli, D. (2009). *PLoS ONE, 4*(5), e5738. <https://doi.org/10.1371/journal.pone.0005738>
 - Fang, F. C., Steen, R. G., y Casadevall, A. (2012). *PNAS, 109*(42), 17028–17033. <https://doi.org/10.1073/pnas.1212247109>
 - Grudniewicz, A., et al. (2019). *Nature, 576*, 210–212. <https://doi.org/10.1038/d41586-019-03759-y>
+- Gusenbauer, M., y Haddaway, N. R. (2020). *Research Synthesis Methods, 11*(2), 181–217. <https://doi.org/10.1002/jrsm.1378>
 - Hurlbert, S. H. (1984). *Ecological Monographs, 54*(2), 187–211. <https://doi.org/10.2307/1942661>
 - Inguglia, E. S., et al. (2017). *Trends in Food Science & Technology, 59*, 70–78.
 - McClements, D. J., McClements, J., y Farrell McClements, I. (2024). *How to be a Successful Scientist*. Springer. <https://doi.org/10.1007/978-3-031-51402-9>
 - Menon, V., et al. (2022). *Indian Journal of Psychological Medicine, 44*(1), 59–65. <https://doi.org/10.1177/0253717620965845>
 - Miano Pastor, A. C. (2018). Tesis doctoral, ESALQ, Universidade de São Paulo. <https://doi.org/10.13140/RG.2.2.30794.21442>
+- Page, M. J., et al. (2021). *BMJ, 372*, n71. <https://doi.org/10.1136/bmj.n71>
 - Rios Mera, J. D. (2021). Tesis doctoral, ESALQ, Universidade de São Paulo. <https://doi.org/10.11606/T.11.2021.tde-11022021-143905>
-- Saldaña, E., y Eduardo, K. (2026). *Manual del curso Diseño de Experimentos I*. Universidad Nacional de Moquegua.
 - Saldaña, E., Eduardo, K., y Salvador-Reyes, R. (2027). *Trends in Food Science & Technology, 179*, 106172. <https://doi.org/10.1016/j.tifs.2026.106172>
+- Saldaña, E., y Eduardo, K. (2026). *Manual del curso Diseño de Experimentos I*. Universidad Nacional de Moquegua.
 - Saldaña Villa, E. M. (2019). Tesis doctoral, ESALQ, Universidade de São Paulo. <https://doi.org/10.11606/T.11.2019.tde-29082019-121159>
 - Santana, L. P., et al. (2026). *Meat Science, 235*, 110061. <https://doi.org/10.1016/j.meatsci.2026.110061>
 - Timmerman, B. E. C., et al. (2013). *Studies in Higher Education, 38*(5), 693–710. <https://doi.org/10.1080/03075079.2011.590971>
 - Tique, D., et al. (2026). *Applied Food Research, 6*, 102614. <https://doi.org/10.1016/j.afres.2026.102614>
 - Universidad Nacional del Santa. (2024). *Reglamento General de Grados y Títulos*, Res. N.° 337-2024-CU-R-UNS.
 - Van Noorden, R. (2023). *Nature, 624*, 479–481. <https://doi.org/10.1038/d41586-023-03974-8>
+- Walters, W. H., y Wilder, E. I. (2023). *Scientific Reports, 13*, 14045. <https://doi.org/10.1038/s41598-023-41032-5>
+- Webster, J., y Watson, R. T. (2002). *MIS Quarterly, 26*(2), xiii–xxiii. <http://www.jstor.org/stable/4132319>
 
 
 ```{=html}

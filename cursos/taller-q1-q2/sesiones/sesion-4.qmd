@@ -13,7 +13,7 @@ execute:
 Mejorar el título, el resumen y la novedad, presentar los datos con la estadística adecuada y elaborar figuras propias.
 
 ::: {.acciones}
-[Registrar asistencia](../asistencia.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-4){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
+[Registrar asistencia](../asistencia.qmd){.boton} [Diapositivas explicadas](diapositivas-4.qmd){.boton .claro} [Ver materiales](../materiales.qmd#sesion-4){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
 :::
 
 ```{=html}
@@ -71,6 +71,32 @@ La segunda versión dice el hallazgo en siete palabras. Evita fórmulas como «e
 | Con dos puntos | Conviene separar el tema general del caso | *Mushroom extracts in beef burgers: amino acid bioaccessibility and volatile profile* (versión ilustrativa) |
 
 Del artículo de *Pleurotus* se publicó la versión conclusiva: comunica el hallazgo y empieza por el material que lo distingue.
+
+### ¿Quién es el protagonista? {#quién-es-el-protagonista}
+
+![Un mismo estudio con tres protagonistas. Los tres primeros títulos son ilustrativos; el último es el publicado por Estalla et al. (2026). Criterio de L. Condezo Hoyos (2026). Ilustraciones de Servier Medical Art y DBCLS (CC BY).](figuras/s4_15.webp){.esquema .lightbox fig-alt="Una galleta de la que salen tres ramas: ingrediente, percepción y textura, cada una con su título y su tipo de revista"}
+
+Lo primero que se lee en un título es lo que usted está resaltando. El Dr. Condezo lo pregunta a cada grupo. **¿Quién es el protagonista de su artículo?**
+
+El esquema parte de un solo estudio, galletas con cañihua y cáscara de uva, y muestra cómo cambia el título según la revista:
+
+| Revista | Protagonista | El título empieza con |
+|---|---|---|
+| Alimentos funcionales | El ingrediente | *Cañihua flour and grape peel as sources of antioxidants…* |
+| Ciencia sensorial | La percepción | *Dynamic sensory perception of wheat cookies…* |
+| Estructura y textura | La textura | *Texture and structure of wheat cookies…* |
+| *Food Research International*, el caso real | El mecanismo | *Composition-driven restructuring of wheat cookies…* |
+
+Los cuatro describen el mismo trabajo y ninguno exagera. Lo que cambia es la promesa. La guía de *Food Research International* deja fuera los estudios sin un énfasis fuerte en el mecanismo, y por eso el título publicado abre con él.
+
+**Cómo elegir al suyo**
+
+1. Lea el alcance de su revista y subraye los sustantivos que se repiten.
+2. Escriba en una lista lo que su estudio tiene para ofrecer, sea un ingrediente, un proceso, un método, una propiedad o un mecanismo.
+3. Ponga primero el que aparece en ambas listas.
+4. Compruebe que el resumen y la primera figura también empiezan por ahí. Si el título promete textura y la primera figura es la composición, el lector se desconcierta.
+
+El título se cierra al final, cuando ya se sabe qué se encontró.
 
 ::: {.actividad}
 **Actividad 4.1. Tres versiones del título.** 15 min. Escriba uno descriptivo, uno conclusivo y uno con dos puntos. Cuente palabras, elija uno y justifique su elección.
@@ -134,6 +160,23 @@ Los datos son de Estalla et al. (2026). «Más alto» y «más oscuro» no infor
 Compruebe cada término en Scopus. Si da muy pocos resultados, nadie lo busca; si da demasiados, su artículo se pierde.
 
 **Novedad.** Busque en Scopus y Web of Science antes de afirmarla. Diga qué se sabe, qué falta y por qué importa. Prefiera *To our knowledge, no study has…* a *for the first time*.
+
+### Un solo artículo puede tener varias novedades
+
+![Lo que había y lo que aportaron Condezo-Hoyos et al. (2015) al medir la capacidad antioxidante de alimentos sólidos. Gráficos esquemáticos, no datos del artículo. Ilustraciones de Servier Medical Art y DBCLS (CC BY).](figuras/s4_31.webp){.esquema .lightbox fig-alt="A la izquierda, el método anterior con un solo peso y dilución; a la derecha, el nuevo con muchos pesos, diez minutos y una curva completa"}
+
+El ejemplo lo cuenta el propio Dr. Condezo. Medir la capacidad antioxidante de un alimento sólido tenía varias incomodidades. Su grupo las enumeró y resolvió una por una en el mismo trabajo:
+
+| Debilidad del método anterior | Lo que propusieron | Tipo de novedad |
+|---|---|---|
+| Había que diluir la muestra | Trabajar sin dilución, en microgramos | Simplifica |
+| La reacción tomaba de 30 a 120 min | Reducirla a 10 min | Acelera |
+| Se usaba un solo peso | Usar unos 45 pesos por muestra | Hace más confiable |
+| El resultado era un parámetro empírico | Ajustar la curva completa y obtener uno teórico | Explica |
+
+**Qué se aprende.** La novedad no siempre es un descubrimiento. También puede ser más simple, más rápido, más confiable o mejor explicado. Y no exige equipos caros. El sólido se dosificó con una punta de micropipeta.
+
+**Haga la misma tabla con su trabajo.** En la primera columna, las debilidades de lo que ya existe, con su cita. En la segunda, lo que usted hizo. Cada fila completa es un argumento para la Introducción, para el resumen y para la carta al editor. Casi siempre aparece alguna que usted no había escrito.
 
 ::: {.callout-note collapse="true" title="Modelo del docente: highlights, palabras clave y novedad del artículo de Pleurotus"}
 **Highlights.** *Pleurotus ostreatus extracts enhanced amino acid bioaccessibility in beef burgers. The Cap extract doubled the umami-related free amino acid fraction (ASP + GLU).*
@@ -671,10 +714,25 @@ Entregue en [Cargar trabajos](../trabajos.qmd), hoy, jueves 7 de enero, hasta la
 
 ## 4.15 Referencias
 
+::: {.callout-note collapse="true" title="Qué dice cada trabajo sobre datos y figuras"}
+- **Cumming et al. (2007).** Explica con ejemplos qué significa cada barra de error y cuándo permite comparar. Es la mejor lectura para empezar.
+- **Renard (2021).** Una editora de *LWT* resume los errores que más ve en tablas, gráficos, correlaciones y decimales.
+- **Granato et al. (2014).** Guía para elegir la prueba estadística según los supuestos que cumplen los datos.
+- **Granato et al. (2018).** Advierte que el PCA y los conglomerados exploran, pero no clasifican ni prueban causas.
+- **Nunes et al. (2015).** Analiza los mismos datos de varias maneras y muestra cómo cambia la conclusión.
+- **Weissgerber et al. (2015).** Barras iguales pueden esconder distribuciones muy distintas. Con pocas muestras, conviene mostrar los puntos.
+- **Meyners et al. (2013).** Cómo se analizan los datos CATA, que son frecuencias y no intensidades.
+- **Letchford et al. (2015).** Las revistas con títulos más cortos reciben más citas por artículo. Es una asociación, no una causa demostrada.
+- **Wong (2011).** Una paleta que distinguen las personas con daltonismo.
+- **Condezo-Hoyos et al. (2015).** Un método rápido para medir la capacidad antioxidante de alimentos sólidos, con varias mejoras en un solo artículo.
+:::
+
 - Aeberhard, S., y Forina, M. (1992). *Wine* [Conjunto de datos]. UCI Machine Learning Repository. <https://doi.org/10.24432/C5PC7J>
 - Ares, G., et al. (2016). *Food Research International, 78*, 148–158. <https://doi.org/10.1016/j.foodres.2015.10.023>
 - Carlsson, A. D. (2026). *SiliCoDraw* [Programa]. <https://github.com/Alex-D-C/SiliCoDraw>
 - Coaguila-Gonza, M., et al. (2027). *Meat Science, 243*, 110244. <https://doi.org/10.1016/j.meatsci.2026.110244>
+- Condezo Hoyos, L. A. (2026). *Redacción de artículos científicos para revistas de alto impacto* [Presentación de curso]. Genially. <https://view.genially.com/6b00793dc095d2dd5b97d403>
+- Condezo-Hoyos, L., et al. (2015). *Talanta, 138*, 108–116. <https://doi.org/10.1016/j.talanta.2015.01.043>
 - Cumming, G., Fidler, F., y Vaux, D. L. (2007). *Journal of Cell Biology, 177*, 7–11. <https://doi.org/10.1083/jcb.200611141>
 - Estalla, A., et al. (2026). *Food Research International, 239*, 119573. <https://doi.org/10.1016/j.foodres.2026.119573>
 - Granato, D., Calado, V. M. A., y Jarvis, B. (2014). *Food Research International, 55*, 137–149. <https://doi.org/10.1016/j.foodres.2013.10.024>

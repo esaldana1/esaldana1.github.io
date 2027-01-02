@@ -13,7 +13,7 @@ execute:
 Simular el envío y la respuesta a revisores, presentar el manuscrito mejorado y planificar su difusión.
 
 ::: {.acciones}
-[Registrar asistencia](../asistencia.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-5){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
+[Registrar asistencia](../asistencia.qmd){.boton} [Diapositivas explicadas](diapositivas-5.qmd){.boton .claro} [Ver materiales](../materiales.qmd#sesion-5){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
 :::
 
 ```{=html}
@@ -65,6 +65,22 @@ Verificación previa al envío, cover letter, respuesta a revisores simulada, pr
 ![Mediana del tiempo hasta el rechazo en 898 informes. Datos de Menon et al. (2022).](figuras/decision.png){fig-alt="Barras: rechazo del editor 3 días, tras la primera revisión 42 días, tras la segunda revisión 96 días"}
 
 Un rechazo del editor a los tres días permite enviar a la segunda revista de su lista esa misma semana. Equivocarse de revista y saberlo después de la revisión cuesta meses.
+
+### Si lo rechazan, mire en qué filtro se detuvo {#si-lo-rechazan-mire-en-qué-filtro-se-detuvo}
+
+![Tres filtros y una salida distinta para cada uno. La cantidad de hojas es ilustrativa. Recomendación de L. Condezo Hoyos (2026). Ilustraciones de Servier Medical Art y DBCLS (CC BY).](figuras/s5_14.webp){.esquema .lightbox fig-alt="Un tubo con tres filtros: alcance, novedad y técnica, con la acción que corresponde si el artículo se detiene en cada uno"}
+
+Un rechazo duele, pero informa. Lo útil es averiguar **dónde** se detuvo el manuscrito, porque de eso depende qué hacer.
+
+| Se detuvo en | Quién decide | Qué significa | Qué hacer |
+|---|---|---|---|
+| **Alcance** | El editor | El trabajo puede ser bueno, pero no era el lugar | Enviarlo a otra revista casi sin cambios |
+| **Novedad** | El editor | No se entendió qué agrega, o agrega poco | Replantear el aporte antes de volver a enviar |
+| **Técnica** | Los revisores | La idea interesó; fallan los métodos o el análisis | Corregir cada punto y reenviar |
+
+El segundo caso es el que más se maneja mal. Otra revista del mismo nivel consulta las mismas bases de datos, así que es probable que llegue a la misma conclusión. Enviar sin cambiar nada solo gasta tiempo. Vuelva a su brecha y a la tabla de novedades de la [sesión 4](sesion-4.qmd#quién-es-el-protagonista).
+
+El tercero tiene una lectura positiva. Si el manuscrito llegó a los revisores, ya superó los dos filtros del editor. Lo que queda es trabajo técnico.
 
 ### Qué miran los revisores
 
@@ -121,13 +137,15 @@ Deposite lo que respalda cada figura y cada tabla: datos crudos, réplicas y có
 
 ### Revisores sugeridos
 
-Proponga especialistas del tema, de preferencia autores que usted cita. No incluya coautores recientes ni colaboradores cercanos.
+Proponga especialistas del tema, de preferencia autores que usted cita y de distintos países. No incluya coautores recientes ni colaboradores cercanos.
+
+Algunas revistas ya no los piden. En una demostración de diciembre de 2026 con *Food Chemistry*, el formulario nuevo de Elsevier no los solicitó. Tenga la lista preparada de todos modos.
 
 ### La plataforma, paso a paso
 
 | Editorial | Sistema habitual |
 |---|---|
-| Elsevier | Editorial Manager |
+| Elsevier | Editorial Manager, con un formulario nuevo en muchas revistas |
 | Springer Nature | Snapp o Editorial Manager |
 | Wiley | Research Exchange |
 | ACS | ACS Publishing Center |
@@ -141,6 +159,12 @@ Proponga especialistas del tema, de preferencia autores que usted cita. No inclu
 6. Lea completo el PDF que arma el sistema y recién entonces apruebe el envío.
 
 Guarde ese PDF. Los revisores citarán sus números de línea y usted los necesitará para responder.
+
+::: {.callout-note collapse="true" title="El formulario nuevo de Elsevier"}
+Entre desde la página de la revista en ScienceDirect, con el botón *Submit your article*. El sistema lee su archivo de Word y completa solo el título, el resumen y las palabras clave.
+
+**Revise lo que extrajo antes de avanzar.** Compruebe sobre todo los nombres científicos, los subíndices y los títulos que ocupan dos líneas. El formulario también pide el rol CRediT de cada autor dentro del formulario, así que acuérdelo antes con su equipo. Si el artículo es rechazado, el editor puede ofrecerle transferirlo a otra revista de la editorial con los archivos ya cargados.
+:::
 
 ::: {.callout-note collapse="true" title="Si la revista usa doble anonimato"}
 Quite del manuscrito autores, afiliaciones, agradecimientos y número de proyecto. Borre también el nombre del autor en las propiedades del archivo.
@@ -164,6 +188,33 @@ El editor la lee en menos de un minuto. Una página basta.
 | Firma | *Sincerely,* autor de correspondencia, afiliación y ORCID |
 
 El aporte lleva un dato y es la parte que decide si el manuscrito pasa a revisión. La pertinencia se demuestra conectando su hallazgo con un tema que la revista publicó hace poco. Un error en el nombre del editor o de la revista delata una carta reciclada.
+
+### La carta no repite el resumen {#la-carta-no-repite-el-resumen}
+
+![Qué dice el resumen y qué dice la carta. Recomendación de M. Ashokkumar, editor jefe de Ultrasonics Sonochemistry, en el curso de la UNALM (2026). Ilustraciones de Servier Medical Art y DBCLS (CC BY).](figuras/s5_25.webp){.esquema .lightbox fig-alt="Dos documentos: el resumen con problema, método, resultado y límite; la carta con novedad, encaje e impacto; el editor los compara"}
+
+Copiar el resumen en la carta desperdicia la única página en la que usted le habla directamente al editor. Cada texto tiene su trabajo:
+
+| El resumen cuenta | La carta explica |
+|---|---|
+| Qué problema había | Qué es **nuevo** en su respuesta |
+| Cómo lo estudió | Por qué **encaja** en esta revista y no en otra |
+| Qué encontró, con cifras | A quién le **sirve** |
+| Hasta dónde llega | |
+
+::: {.ejemplo}
+**En el resumen.** *The cap extract nearly doubled the umami amino acid fraction (18.1 vs 9.7 mg/100 g).*
+
+**En la carta.** *Natural antioxidants for meat products are a recurring topic in Meat Science. Our study connects that topic with nutrition, because it follows the amino acids from the cooked burger to the end of in vitro digestion.*
+
+El texto de la carta es ilustrativo.
+:::
+
+El dato es el mismo. En el resumen aparece como resultado y en la carta, como razón para publicarlo ahí.
+
+**El editor compara.** El profesor Ashokkumar contó que dedica unos 15 minutos a cada manuscrito y que mira la carta, el título y el resumen antes que nada. Si la carta dice «por primera vez» y el resumen no lo muestra, la confianza se pierde en ese momento.
+
+Dos cuidados más. Si usó IA para mejorar la carta, compruebe que no haya inflado la novedad. Y si el trabajo viene de una tesis publicada en un repositorio, dígalo; así el editor entiende por qué el programa antiplagio encuentra coincidencias.
 
 ::: {.callout-note collapse="true" title="Modelo del docente: carta para el artículo de Pleurotus (ilustrativa)"}
 *Dear Editor,*
@@ -264,13 +315,42 @@ Lea los comentarios dos veces y espere un día antes de responder. La carta sirv
 
 ### Tres tipos de comentario
 
+![Tres salidas para un comentario y dos hábitos que preparan la defensa. McClements et al. (2024) y L. Condezo Hoyos (2026). Ilustraciones de Servier Medical Art y DBCLS (CC BY).](figuras/s5_36.webp){.esquema .lightbox fig-alt="Un comentario se divide en tres ramas; debajo, una cámara fotografiando placas y un gráfico con su límite marcado"}
+
 | Usted… | Qué hace |
 |---|---|
 | Está de acuerdo y no faltan datos | Hace el cambio y lo explica debajo del comentario |
 | Está de acuerdo, pero faltan datos | Hace el ensayo o el análisis e indica dónde aparece |
 | No está de acuerdo | Argumenta con evidencia y cortesía |
 
-### Discrepar con cortesía
+**La defensa se prepara antes.** Dos hábitos ahorran problemas cuando llegan los comentarios. El primero es **fotografiar** placas, muestras y equipos mientras trabaja. No cuesta nada y permite responder una duda que el texto no cubre, a veces en el material suplementario. El segundo es **declarar en la Discusión lo que su técnica no puede ver**. Cuando el autor ya reconoció el límite, es menos probable que le exijan un ensayo con un equipo que no tiene.
+
+### Discrepar con cortesía {#discrepar-con-cortesía}
+
+![Un caso real. El revisor pidió cambiar × g por rpm. Ilustración y texto en inglés propios; caso contado por L. Condezo Hoyos (2026).](figuras/s5_37.webp){.esquema .lightbox fig-alt="Dos rotores de radio 8 y 17 centímetros giran a 5000 rpm y dan 2236 y 4752 veces la gravedad; debajo, una respuesta defensiva y otra profesional"}
+
+No todo lo que pide un revisor es obligatorio, pero **todo se responde**. En este caso el revisor pidió informar la velocidad de la centrífuga en rpm en lugar de × *g*. El autor tenía razón y lo demostró.
+
+La fuerza que recibe la muestra depende de la velocidad y del **radio del rotor**:
+
+$$\text{RCF} = 1{,}118 \times 10^{-5} \cdot r \cdot \text{rpm}^2$$
+
+| Rotor | Radio (cm) | Velocidad (rpm) | Fuerza (× *g*) |
+|---|---|---|---|
+| Pequeño | 8 | 5000 | 2236 |
+| Grande | 17 | 5000 | 4752 |
+
+A la misma velocidad, la muestra recibe el doble de fuerza en el rotor grande. Si el artículo informa solo rpm, otro laboratorio no puede repetir la separación.
+
+La respuesta que funciona tiene tres partes:
+
+::: {.ejemplo}
+[We thank the reviewer.]{.m1} [We kept the value as relative centrifugal force (× g), because the same rpm yields different forces in rotors of different radius.]{.m2} [We added the rotor radius and speed in line 142.]{.m3}
+
+[Agradece]{.m1}, [argumenta]{.m2} y [ofrece una mejora verificable]{.m3}. Número de línea ilustrativo.
+:::
+
+La tercera es la que convence. El revisor no obtuvo lo que pidió, pero el artículo quedó mejor gracias a su comentario. El mismo criterio sirve para cualquier desacuerdo:
 
 | En lugar de | Escriba |
 |---|---|
@@ -452,9 +532,20 @@ El examen de salida se habilita a las 12:00 h en la página de asistencia. Tiene
 
 ## 5.10 Referencias
 
+::: {.callout-note collapse="true" title="Qué dice cada trabajo sobre el envío y la revisión"}
+- **Menon et al. (2022).** Analizaron 898 informes de rechazo. El editor rechaza sobre todo por falta de novedad o de encaje, y lo hace en pocos días.
+- **Noble (2017).** Diez reglas para responder a revisores. La idea central es facilitarle al editor la verificación de cada cambio.
+- **Brand et al. (2015).** Presentan la taxonomía CRediT, que describe qué hizo cada autor en lugar de dejarlo al orden de las firmas.
+- **ICMJE (2026).** Define los cuatro criterios de autoría, que se cumplen juntos.
+- **Wilkinson et al. (2016).** El origen de los principios FAIR para que los datos se puedan encontrar, abrir y reutilizar.
+- **Grudniewicz et al. (2019).** Una definición acordada de revista depredadora, útil cuando llegan invitaciones sospechosas.
+- **Bourne (2005).** Consejos breves para publicar, entre ellos leer mucho y aprender a aceptar las críticas.
+:::
+
 - Bourne, P. E. (2005). *PLoS Computational Biology, 1*(5), e57. <https://doi.org/10.1371/journal.pcbi.0010057>
 - Brand, A., et al. (2015). *Learned Publishing, 28*(2), 151–155. <https://doi.org/10.1087/20150211>
 - Coaguila-Gonza, M., et al. (2027). *Meat Science, 243*, 110244. <https://doi.org/10.1016/j.meatsci.2026.110244>
+- Condezo Hoyos, L. A. (2026). *Redacción de artículos científicos para revistas de alto impacto* [Presentación de curso]. Genially. <https://view.genially.com/6b00793dc095d2dd5b97d403>
 - Grudniewicz, A., et al. (2019). *Nature, 576*, 210–212. <https://doi.org/10.1038/d41586-019-03759-y>
 - ICMJE. (2026). *Defining the role of authors and contributors*. <https://www.icmje.org>
 - McClements, D. J., McClements, J., y Farrell McClements, I. (2024). *How to be a Successful Scientist*, caps. 7 a 12. Springer. <https://doi.org/10.1007/978-3-031-51402-9>

@@ -1,0 +1,491 @@
+---
+title: "Sesión 3. Diapositivas explicadas"
+description: "Redacción en inglés y revisión con herramientas"
+toc: true
+toc-depth: 2
+body-classes: leccion guia
+---
+
+Cada diapositiva de contenido con su interpretación, es decir, qué muestra, cómo se lee y qué hacer con eso en su manuscrito. Son 85 láminas, con el mismo número que verá en clase. Toque una imagen para ampliarla.
+
+Las respuestas de los ejercicios y de los cuestionarios están difuminadas porque se resuelven en clase. El desarrollo de cada tema, con ejemplos y referencias, está en la [lección de la sesión 3](sesion-3.qmd).
+
+::: {.acciones}
+[Lección](sesion-3.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-3){.boton .claro} [Sesión 2](diapositivas-2.qmd){.boton .claro}  [Sesión 4](diapositivas-4.qmd){.boton .claro}
+:::
+
+## Apertura
+
+
+### Objetivos de la sesión {#d4}
+
+![Diapositiva 4](diapositivas/s3/004.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 4: Objetivos de la sesión"}
+
+Los cinco objetivos van de lo pequeño a lo grande. Primero la oración, luego el verbo, después los errores propios del español, más adelante el párrafo y al final el manuscrito completo con ayuda de IA. Ese orden importa. Quien no reconoce un error tampoco puede juzgar si la herramienta lo corrigió bien.
+
+### Ubicación de la sesión en el curso {#d5}
+
+![Diapositiva 5](diapositivas/s3/005.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 5: Ubicación de la sesión en el curso"}
+
+![Diapositiva 6. Productos esperados de la sesión](diapositivas/s3/006.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 6: Productos esperados de la sesión"}
+
+![Diapositiva 7. Agenda de la sesión](diapositivas/s3/007.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 7: Agenda de la sesión"}
+
+Ubican la sesión y sus productos. Al terminar tendrá la Introducción y la Discusión reescritas, una lista de sus errores frecuentes y una tabla con las decisiones que tomó frente a la IA. La lista de errores es lo que más le servirá después del curso.
+
+### Repaso de la Sesión 2: cuestionario de 5 preguntas {#d8}
+
+![Diapositiva 8](diapositivas/s3/008.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 8: Repaso de la Sesión 2: cuestionario de 5 preguntas"}
+
+![Diapositiva 9. Repaso de la Sesión 2: respuestas comentadas](diapositivas/s3/009.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 9: Repaso de la Sesión 2: respuestas comentadas"}
+
+Son las cinco preguntas de repaso de la Sesión 2 y su explicación. Aquí aparecen difuminadas porque se responden en clase. Para prepararse, vuelva a leer la guía de la sesión anterior.
+
+### Artículos que se usarán en esta sesión {#d10}
+
+![Diapositiva 10](diapositivas/s3/010.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 10: Artículos que se usarán en esta sesión"}
+
+Los dos artículos de donde salen los ejemplos. Ambos son del grupo del docente, así que se puede mostrar cómo era una frase antes de publicarse y cómo quedó.
+
+### Seguimiento con la rúbrica: secciones redactadas {#d11}
+
+![Diapositiva 11](diapositivas/s3/011.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 11: Seguimiento con la rúbrica: secciones redactadas"}
+
+La misma rúbrica del primer día, aplicada ahora a las secciones que entregó. Mire la diferencia con su diagnóstico y no el número aislado. Un criterio que no subió indica dónde poner atención en la reunión individual.
+
+
+## 1. Escribir inglés científico claro
+
+
+### Términos que usaremos hoy (1/2): el idioma {#d13}
+
+![Diapositiva 13](diapositivas/s3/013.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 13: Términos que usaremos hoy (1/2): el idioma"}
+
+Siete palabras para hablar de sus errores con precisión. El **calco** y el **falso cognado** se confunden. El calco copia una estructura del español, como *in base to*. El falso cognado es una sola palabra que engaña, como *actual*. Ponerle nombre al error ayuda a buscarlo en todo el manuscrito.
+
+### Términos que usaremos hoy (2/2): el estilo {#d14}
+
+![Diapositiva 14](diapositivas/s3/014.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 14: Términos que usaremos hoy (2/2): el estilo"}
+
+Los términos de estilo. El más útil hoy es la **nominalización**. Cuando un verbo se convierte en sustantivo, la frase necesita otro verbo vacío para sostenerse, como en *carried out the determination of*. Devuélvale la acción al verbo y la oración se acorta sola.
+
+### Los textos científicos son cada vez más difíciles de leer {#d15}
+
+![Diapositiva 15](diapositivas/s3/015.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 15: Los textos científicos son cada vez más difíciles de leer"}
+
+En más de un siglo de resúmenes, los textos científicos se volvieron más difíciles de leer (Plavén-Sigray et al., 2017). La causa principal es la jerga.
+
+**Interpretación.** Escribir claro lo distingue. Un editor que lee decenas de manuscritos agradece el que se entiende a la primera.
+
+### Redacción orientada al lector de la revista {#d16}
+
+![Diapositiva 16](diapositivas/s3/016.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 16: Redacción orientada al lector de la revista"}
+
+La misma frase puede ser clara en una revista especializada y opaca en una amplia. Antes de usar una sigla, pregúntese quién la va a leer. Ante la duda, defínala la primera vez.
+
+### La prueba de las cuatro C en una figura {#d17}
+
+![Diapositiva 17](diapositivas/s3/017.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 17: La prueba de las cuatro C en una figura"}
+
+Son los mismos datos dos veces. A la izquierda, barras en 3D, tratamientos llamados T1 a T4, cuatro decimales y un eje sin unidad. A la derecha, los porcentajes reales, la unidad, el error y las letras de significancia.
+
+**Interpretación.** Las cuatro C explican la diferencia. **Completo** significa que están la unidad, el error y las letras. **Conciso**, que se quitó el 3D y las líneas de sobra. **Claro**, que «5 %» se entiende y «T2» no. **Correcto**, que cuatro decimales prometen una precisión que el equipo no tiene. Conciso no es incompleto; se quita lo que no explica, nunca un dato. En la [lección](sesion-3.qmd#la-prueba-de-las-cuatro-c) se aplica la misma prueba a un párrafo y a una tabla. Datos ilustrativos.
+
+### Estructura del párrafo científico {#d18}
+
+![Diapositiva 18](diapositivas/s3/018.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 18: Estructura del párrafo científico"}
+
+El párrafo tiene tres colores. El primero anuncia el tema, el segundo lo desarrolla con dato y razón, y el tercero lo conecta con lo que sigue. Haga esta prueba con su Discusión. Lea solo la primera oración de cada párrafo; si el argumento se entiende, la estructura funciona.
+
+### Conectores: elija según la relación lógica {#d19}
+
+![Diapositiva 19](diapositivas/s3/019.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 19: Conectores: elija según la relación lógica"}
+
+Un conector nombra una relación que **ya existe** entre dos ideas. Si no existe, el conector no la crea. Por eso la prueba del pie es tan útil. Bórrelo y vuelva a leer. Fíjese también en la columna de cuidados, porque *due to* va con sustantivo y *because*, con una oración completa.
+
+### Cohesión y coherencia: cuatro recursos {#d20}
+
+![Diapositiva 20](diapositivas/s3/020.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 20: Cohesión y coherencia: cuatro recursos"}
+
+Cuatro recursos para que las ideas se encadenen. El primero es el más poderoso. Empiece cada oración con algo que el lector ya conoce y deje la novedad para el final (Gopen y Swan, 1990). El tercero va contra lo que nos enseñaron en el colegio. En ciencia **se repite el término**, porque cambiar *hardness* por *firmness* hace pensar que son dos medidas.
+
+### Ejercicio: elija el conector y justifique {#d21}
+
+![Diapositiva 21](diapositivas/s3/021.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 21: Ejercicio: elija el conector y justifique"}
+
+Cinco oraciones sin conector. Antes de elegir la palabra, nombre la **relación** entre las dos ideas, sea contraste, causa, concesión o consecuencia. La respuesta se discute en clase.
+
+### Oraciones extensas y claridad {#d22}
+
+![Diapositiva 22](diapositivas/s3/022.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 22: Oraciones extensas y claridad"}
+
+La oración original tiene 37 palabras y el resultado aparece recién al final. La nueva reparte lo mismo en tres oraciones. No se perdió ningún dato; cambió el esfuerzo que hace el lector para encontrarlo.
+
+### Ejercicio 1: reducción de una oración sin pérdida de información {#d23}
+
+![Diapositiva 23](diapositivas/s3/023.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 23: Ejercicio 1: reducción de una oración sin pérdida de información"}
+
+Reduzca la frase sin perder información. Una pista. Busque las palabras que cuentan **cómo se encontró** el dato, porque casi siempre sobran cuando hay una cita. Hay una solución difuminada que se comenta en clase.
+
+### Escalera de concisión: el mismo dato con menos palabras {#d24}
+
+![Diapositiva 24](diapositivas/s3/024.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 24: Escalera de concisión: el mismo dato con menos palabras"}
+
+La escalera baja de 27 a 15 y a 9 palabras. En cada peldaño desaparece algo que no era el dato. Primero la historia de la búsqueda, luego el «se ha informado que». Queda el hecho con su cita.
+
+### Modelo del docente: División de oraciones extensas {#d25}
+
+![Diapositiva 25](diapositivas/s3/025.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 25: Modelo del docente: División de oraciones extensas"}
+
+![Diapositiva 26. Actividad 3.1: División de oraciones extensas](diapositivas/s3/026.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 26: Actividad 3.1: División de oraciones extensas"}
+
+El modelo toma una oración publicada de 49 palabras y la divide en tres. Muestra que también los artículos publicados se pueden mejorar. En la actividad, empiece por las oraciones más largas de su Introducción y respete un límite de 25 palabras.
+
+### Expresiones innecesarias y nominalizaciones {#d27}
+
+![Diapositiva 27](diapositivas/s3/027.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 27: Expresiones innecesarias y nominalizaciones"}
+
+Cinco expresiones que se pueden borrar o acortar sin pérdida. Búsquelas con Ctrl + F en su manuscrito. Es la corrección más rápida de toda la sesión.
+
+### Modelo del docente: Eliminación de expresiones innecesarias {#d28}
+
+![Diapositiva 28](diapositivas/s3/028.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 28: Modelo del docente: Eliminación de expresiones innecesarias"}
+
+![Diapositiva 29. Actividad 3.2: Eliminación de expresiones innecesarias](diapositivas/s3/029.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 29: Actividad 3.2: Eliminación de expresiones innecesarias"}
+
+Compara una versión inflada con la publicada y luego le pide hacer lo mismo. Además de las frases de relleno, busque palabras terminadas en *-tion* seguidas de *of*. Detrás de casi todas hay un verbo esperando.
+
+### Uso de los tiempos verbales {#d30}
+
+![Diapositiva 30](diapositivas/s3/030.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 30: Uso de los tiempos verbales"}
+
+El tiempo verbal en inglés comunica algo. El **presente** dice «esto se acepta como cierto», el **pasado** dice «esto ocurrió en mi estudio» y el **presente perfecto** enlaza lo que otros hicieron con lo que hoy se sabe. Elegir mal cambia el sentido, no solo la gramática.
+
+### Voz activa o pasiva: depende de la sección {#d31}
+
+![Diapositiva 31](diapositivas/s3/031.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 31: Voz activa o pasiva: depende de la sección"}
+
+No hay una voz correcta para todo el artículo. En Métodos importa el procedimiento y la pasiva funciona bien. En Resultados y Discusión importa el hallazgo, y la activa es más corta. Revise si su revista acepta *we* y mantenga un solo criterio.
+
+### Ejercicio 2: selección del tiempo verbal {#d32}
+
+![Diapositiva 32](diapositivas/s3/032.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 32: Ejercicio 2: selección del tiempo verbal"}
+
+Elija el verbo preguntando si la frase habla de algo que usted hizo, de algo que sigue estando en el artículo o de un hecho conocido. Las respuestas se ven en clase.
+
+### Modelo del docente: Revisión de los tiempos verbales {#d33}
+
+![Diapositiva 33](diapositivas/s3/033.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 33: Modelo del docente: Revisión de los tiempos verbales"}
+
+![Diapositiva 34. Actividad 3.3: Revisión de los tiempos verbales](diapositivas/s3/034.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 34: Actividad 3.3: Revisión de los tiempos verbales"}
+
+El modelo muestra los cuatro usos en un artículo real. En la actividad, resalte solo los verbos principales. Verá de inmediato si Métodos mezcla tiempos.
+
+
+## 2. Taller 4: errores frecuentes y reescritura
+
+
+### Falsos cognados frecuentes en artículos de alimentos {#d36}
+
+![Diapositiva 36](diapositivas/s3/036.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 36: Falsos cognados frecuentes en artículos de alimentos"}
+
+Cada palabra de la primera columna parece española y significa otra cosa. *We realized a sensory test* dice «nos dimos cuenta de una prueba sensorial». El corrector ortográfico no lo detecta, porque la palabra existe. Solo lo detecta quien conoce la lista.
+
+### Errores frecuentes de hispanohablantes {#d37}
+
+![Diapositiva 37](diapositivas/s3/037.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 37: Errores frecuentes de hispanohablantes"}
+
+Seis errores típicos de quienes pensamos en español, cada uno con su tipo y su razón. Aprenda la razón y no solo la corrección. Si sabe que *depend* exige *on*, lo escribirá bien en cualquier frase.
+
+### Ejercicio 3: identificación y corrección de errores {#d38}
+
+![Diapositiva 38](diapositivas/s3/038.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 38: Ejercicio 3: identificación y corrección de errores"}
+
+Tres frases con errores mezclados. Busque en este orden, primero falsos cognados, luego calcos y después concordancia. Las correcciones se discuten en clase.
+
+### Modelo del docente: Registro personal de errores {#d39}
+
+![Diapositiva 39](diapositivas/s3/039.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 39: Modelo del docente: Registro personal de errores"}
+
+![Diapositiva 40. Actividad 3.4: Registro personal de errores](diapositivas/s3/040.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 40: Actividad 3.4: Registro personal de errores"}
+
+El registro personal convierte una corrección en aprendizaje. Cada uno repite siempre los mismos cinco o seis errores. Cuando los tenga escritos con su regla, búsquelos en todo el manuscrito y en los siguientes.
+
+### Modelo CARS: cree un espacio para su investigación {#d41}
+
+![Diapositiva 41](diapositivas/s3/041.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 41: Modelo CARS: cree un espacio para su investigación"}
+
+El embudo tiene tres franjas. Arriba el **territorio**, que dice qué se investiga y por qué importa. En el medio el **nicho**, que dice qué falta. Abajo la **ocupación**, donde aparece su estudio. El modelo se llama CARS, *Create a Research Space* (Swales y Feak, 2012).
+
+A la derecha se comparan dos repartos. En la barra mal ponderada casi todo es contexto y la brecha apenas se ve. En la bien ponderada, la brecha ocupa más.
+
+**Interpretación.** El nombre explica la tarea. Usted no resume un tema, sino que **abre un espacio** para su trabajo. Pinte su Introducción con tres colores y mire cuánto ocupa cada uno. Las proporciones del dibujo son ilustrativas.
+
+### La Introducción como narración: Y, Pero, Por lo tanto {#d42}
+
+![Diapositiva 42](diapositivas/s3/042.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 42: La Introducción como narración: Y, Pero, Por lo tanto"}
+
+Otra forma de ver lo mismo con tres palabras. El «pero» es la pieza decisiva, porque crea la tensión que el estudio viene a resolver. Una Introducción que solo dice «y además, y también, y asimismo» nunca llega a explicar para qué se hizo.
+
+### Modelo del docente: Reescritura de la brecha y del objetivo {#d43}
+
+![Diapositiva 43](diapositivas/s3/043.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 43: Modelo del docente: Reescritura de la brecha y del objetivo"}
+
+![Diapositiva 44. Actividad 3.5: Reescritura de la brecha y del objetivo](diapositivas/s3/044.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 44: Actividad 3.5: Reescritura de la brecha y del objetivo"}
+
+El modelo marca territorio, vacío, objetivo e hipótesis en un artículo publicado. Reescriba su último párrafo con esas cuatro piezas. El criterio de logro se comprueba rápido. Un compañero debe poder decir qué no se sabía y qué hizo usted.
+
+### Parafrasear sin plagiar {#d45}
+
+![Diapositiva 45](diapositivas/s3/045.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 45: Parafrasear sin plagiar"}
+
+El segundo paso, **cerrar la fuente**, es el que evita el plagio. Con el texto delante uno cambia palabras; sin él, explica la idea. Después se abre de nuevo solo para comprobar los datos.
+
+### Plagio, autoplagio e IA {#d46}
+
+![Diapositiva 46](diapositivas/s3/046.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 46: Plagio, autoplagio e IA"}
+
+Distingue tres problemas. El plagio toma lo ajeno, el autoplagio repite lo propio ya publicado y con la IA usted responde por cada frase, la haya escrito quien la haya escrito. Los porcentajes de coincidencia son orientativos. Lo que cuenta es qué partes coinciden.
+
+### Gestores de referencias {#d47}
+
+![Diapositiva 47](diapositivas/s3/047.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 47: Gestores de referencias"}
+
+El gestor guarda la fuente una vez y la usa siempre. Su utilidad real aparece cuando una revista rechaza el artículo y la siguiente pide otro estilo. Cambiar 60 referencias toma segundos.
+
+### Modelo del docente: Paráfrasis de dos antecedentes {#d48}
+
+![Diapositiva 48](diapositivas/s3/048.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 48: Modelo del docente: Paráfrasis de dos antecedentes"}
+
+![Diapositiva 49. Actividad 3.6: Paráfrasis de dos antecedentes](diapositivas/s3/049.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 49: Actividad 3.6: Paráfrasis de dos antecedentes"}
+
+En el modelo, la paráfrasis conserva el dato y el tipo de digestión, pero la oración se construye desde otro sujeto. Compruebe las suyas igual. Si puede poner su frase sobre la original y coinciden los huecos, todavía es la misma.
+
+### Preguntas que responde cada párrafo de la Discusión {#d50}
+
+![Diapositiva 50](diapositivas/s3/050.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 50: Preguntas que responde cada párrafo de la Discusión"}
+
+Cuatro preguntas que todo párrafo de Discusión debe contestar. Son las mismas funciones que vio ayer, ahora como preguntas. Escríbalas al margen y marque cuál quedó sin respuesta.
+
+### Ejemplo de Discusión en un artículo publicado {#d51}
+
+![Diapositiva 51](diapositivas/s3/051.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 51: Ejemplo de Discusión en un artículo publicado"}
+
+Las cuatro preguntas aplicadas a las galletas con cáscara de uva. El hallazgo lleva cifras, el mecanismo habla de fibra y fenoles, y la implicancia reconoce un costo. Mejorar los compuestos bioactivos redujo el agrado, y decirlo hace más creíble el trabajo.
+
+### Modelo del docente: Reescritura de un párrafo de la Discusión {#d52}
+
+![Diapositiva 52](diapositivas/s3/052.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 52: Modelo del docente: Reescritura de un párrafo de la Discusión"}
+
+![Diapositiva 53. Actividad 3.7: Reescritura de un párrafo de la Discusión](diapositivas/s3/053.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 53: Actividad 3.7: Reescritura de un párrafo de la Discusión"}
+
+El modelo muestra un párrafo reescrito. Observe *may be related to*. El mecanismo no se demostró directamente y el verbo lo reconoce. En la actividad, elija el párrafo que más repite los resultados, porque es donde más va a notar el cambio.
+
+
+## 3. Taller 5: corregir el inglés con IA
+
+
+### Términos básicos de la IA generativa {#d55}
+
+![Diapositiva 55](diapositivas/s3/055.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 55: Términos básicos de la IA generativa"}
+
+El vocabulario mínimo para hablar de IA. La definición que más ayuda es la de modelo de lenguaje. Predice la palabra que sigue, no comprueba si es verdad. Por eso una respuesta puede sonar perfecta y ser falsa.
+
+### Alcances y limitaciones de las herramientas {#d56}
+
+![Diapositiva 56](diapositivas/s3/056.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 56: Alcances y limitaciones de las herramientas"}
+
+Cada herramienta tiene una fortaleza y un punto ciego. Ninguna conoce su experimento. Combine dos, por ejemplo un corrector gramatical y una IA con contexto, y reserve la decisión final para usted.
+
+### Qué enseñan los cursos de referencia sobre IA y redacción {#d57}
+
+![Diapositiva 57](diapositivas/s3/057.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 57: Qué enseñan los cursos de referencia sobre IA y redacción"}
+
+![Diapositiva 58. Material gratuito para seguir aprendiendo](diapositivas/s3/058.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 58: Material gratuito para seguir aprendiendo"}
+
+Reúnen cursos y guías de instituciones reconocidas. Si solo puede ver uno, elija el de Elsevier Researcher Academy. Dura unos 15 minutos y resume la política vigente.
+
+### Qué dice la literatura: tres estudios clave {#d59}
+
+![Diapositiva 59](diapositivas/s3/059.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 59: Qué dice la literatura: tres estudios clave"}
+
+Los tres estudios que sostienen esta parte. Uno observó a investigadores no nativos usando ChatGPT, otro revisó riesgos y usos, y el tercero comparó textos escritos por personas, por IA y por ambos. Así las recomendaciones que siguen no son opiniones.
+
+### La IA ayuda a editar, pero no reemplaza su criterio {#d60}
+
+![Diapositiva 60](diapositivas/s3/060.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 60: La IA ayuda a editar, pero no reemplaza su criterio"}
+
+Resume la evidencia en cinco hallazgos. El segundo sorprende. Cuando se le pidió explicar sus cambios, la IA declaró 2 de 10 (Lingard et al., 2023).
+
+**Interpretación.** No basta con preguntarle qué cambió. Tiene que comparar los dos textos usted mismo.
+
+### Así cambia la IA un párrafo: análisis de una experta {#d61}
+
+![Diapositiva 61](diapositivas/s3/061.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 61: Así cambia la IA un párrafo: análisis de una experta"}
+
+Un párrafo real con los cambios coloreados por tipo. Cuente los colores. Los amarillos y celestes son cambios innecesarios; los verdes y morados sí mejoran. Una parte grande de la «corrección» no corregía nada.
+
+### Cuatro formas de usar la IA y su nivel de riesgo {#d62}
+
+![Diapositiva 62](diapositivas/s3/062.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 62: Cuatro formas de usar la IA y su nivel de riesgo"}
+
+Cruza cuatro modos de uso con su riesgo. Pulir una frase es riesgo bajo. Pedirle que interprete sus resultados es riesgo alto, porque delega justo lo que lo hace autor. Antes de escribir una indicación, pregúntese en qué fila está.
+
+### Lo que la IA puede y no puede hacer en su manuscrito {#d63}
+
+![Diapositiva 63](diapositivas/s3/063.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 63: Lo que la IA puede y no puede hacer en su manuscrito"}
+
+Es el resumen de la política de Elsevier en dos columnas. Busque en cuál cae cada uso que usted ya hace. La línea divisoria es clara. La IA puede ayudar a **expresar**, no a **producir** datos, resultados ni imágenes de sus muestras.
+
+### Modelo de cinco pasos para corregir el inglés con IA {#d64}
+
+![Diapositiva 64](diapositivas/s3/064.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 64: Modelo de cinco pasos para corregir el inglés con IA"}
+
+El modelo de cinco pasos que se desarrolla en las láminas siguientes. El primero lo hace usted, el cuarto también, y el quinto deja constancia. **Guarde sus indicaciones**, porque algunas revistas las piden. La IA interviene solo entre medio.
+
+### Paso 2: tres fuentes de contexto para la IA {#d65}
+
+![Diapositiva 65](diapositivas/s3/065.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 65: Paso 2: tres fuentes de contexto para la IA"}
+
+Sin contexto, la IA escribe como un promedio de internet. Con las reglas de estilo, la guía de su revista y un artículo modelo, escribe como su área. Las tres fuentes cumplen funciones distintas, que son cómo escribir, qué exige la revista y cómo suena el campo.
+
+### Fuente 2: reglas de la guía de autores, convertidas en instrucciones {#d66}
+
+![Diapositiva 66](diapositivas/s3/066.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 66: Fuente 2: reglas de la guía de autores, convertidas en instrucciones"}
+
+Traduce requisitos en órdenes. «Máximo 150 palabras» se vuelve *Keep the abstract under 150 words*. Haga la misma tabla con su revista. Tarda diez minutos y sirve para todo el manuscrito.
+
+### Fuente 3: artículo modelo de un grupo de habla inglesa {#d67}
+
+![Diapositiva 67](diapositivas/s3/067.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 67: Fuente 3: artículo modelo de un grupo de habla inglesa"}
+
+Un ejemplo de artículo modelo con las razones para elegirlo. Es del mismo tema, está muy citado y viene de un grupo de habla inglesa. La afiliación es una pista y no una garantía, así que léalo antes de adoptarlo.
+
+### Qué tomar del artículo modelo: estructuras, no oraciones {#d68}
+
+![Diapositiva 68](diapositivas/s3/068.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 68: Qué tomar del artículo modelo: estructuras, no oraciones"}
+
+Muestra qué se puede tomar de otro artículo. La estructura *has been reported as a means of increasing* es patrimonio común; el contenido es de sus autores. Si su frase se puede llenar con cualquier tema, es una plantilla. Si solo sirve para ese estudio, es una copia.
+
+### Paso 2 en la práctica: qué es un skill {#d69}
+
+![Diapositiva 69](diapositivas/s3/069.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 69: Paso 2 en la práctica: qué es un skill"}
+
+![Diapositiva 70. Ejemplo: SKILL.md para corregir el inglés de su manuscrito](diapositivas/s3/070.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 70: Ejemplo: SKILL.md para corregir el inglés de su manuscrito"}
+
+Un *skill* es una carpeta con reglas escritas una sola vez. La segunda lámina muestra uno completo. Lea la explicación de cada regla, sobre todo la quinta, que frena los sinónimos innecesarios, y la sexta, que obliga a mostrar cada cambio. Si su herramienta no los admite, pegue las reglas como instrucciones fijas.
+
+### Paso 3: indicación con sus cuatro componentes {#d71}
+
+![Diapositiva 71](diapositivas/s3/071.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 71: Paso 3: indicación con sus cuatro componentes"}
+
+Una indicación completa tiene cuatro partes, que son qué hacer, con qué contexto, sobre qué texto y en qué formato responder. La que más se olvida es la última. Pedir una tabla con original, cambio y motivo hace posible la verificación.
+
+### Ocho elementos de una buena indicación {#d72}
+
+![Diapositiva 72](diapositivas/s3/072.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 72: Ocho elementos de una buena indicación"}
+
+Amplía la indicación a ocho elementos. No todos hacen falta siempre. Los imprescindibles para corregir inglés son las **restricciones**, es decir, lo que no se toca, y la terminología propia.
+
+### Ejemplo resuelto: un párrafo de Discusión antes y después {#d73}
+
+![Diapositiva 73](diapositivas/s3/073.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 73: Ejemplo resuelto: un párrafo de Discusión antes y después"}
+
+El borrador tiene varios errores de los vistos hoy. Intente encontrarlos antes de leer la versión final. Luego fíjese en lo que **no** cambió, que fueron el 20 %, la cita, el término *germinated* y el verbo *may*.
+
+### Paso 4: decidir cambio por cambio {#d74}
+
+![Diapositiva 74](diapositivas/s3/074.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 74: Paso 4: decidir cambio por cambio"}
+
+Seis propuestas de la IA, tres aceptadas y tres rechazadas. La más peligrosa es la cuarta. Cambió *may be* por *are* y convirtió una posibilidad en una afirmación. El inglés era correcto; la ciencia, no.
+
+### Paso 4: cómo verificar aunque no sea hablante nativo {#d75}
+
+![Diapositiva 75](diapositivas/s3/075.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 75: Paso 4: cómo verificar aunque no sea hablante nativo"}
+
+Seis controles para quien no es hablante nativo. El primero es el más seguro. *Comparar documentos* en Word muestra todos los cambios, incluso los que la herramienta no declaró.
+
+### Escribir con IA es un ciclo, no una sola indicación {#d76}
+
+![Diapositiva 76](diapositivas/s3/076.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 76: Escribir con IA es un ciclo, no una sola indicación"}
+
+El ciclo empieza y termina en usted. Primero sus ideas y al final su voz. Entre ambos extremos la IA ayuda en tareas pequeñas. Si empieza por pedirle el texto, el ciclo se rompe desde el primer paso.
+
+### Use la IA para pensar mejor, no solo para escribir {#d77}
+
+![Diapositiva 77](diapositivas/s3/077.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 77: Use la IA para pensar mejor, no solo para escribir"}
+
+Cambia la pregunta. En lugar de «escríbeme esto», «critícame esto». El **revisor escéptico** es el más útil antes de enviar, porque anticipa las objeciones cuando todavía puede resolverlas.
+
+### Referencias inventadas: un problema real {#d78}
+
+![Diapositiva 78](diapositivas/s3/078.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 78: Referencias inventadas: un problema real"}
+
+Las referencias inventadas ya llegaron a artículos publicados. Ocurren porque el modelo arma algo con forma de cita. La única defensa es abrir cada fuente. Con dos generaciones de ChatGPT, Walters y Wilder (2023) encontraron que el 55 % y el 18 % de las citas no existían.
+
+### Proteja sus datos antes de usar una herramienta de IA {#d79}
+
+![Diapositiva 79](diapositivas/s3/079.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 79: Proteja sus datos antes de usar una herramienta de IA"}
+
+Cinco preguntas antes de subir un archivo. Un manuscrito inédito es información confidencial suya y de sus coautores. Si no puede responder la primera, no lo suba.
+
+### IA en figuras: qué se permite y dónde se declara {#d80}
+
+![Diapositiva 80](diapositivas/s3/080.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 80: IA en figuras: qué se permite y dónde se declara"}
+
+Clasifica las imágenes por su función. Un esquema **explica** y se puede dibujar con ayuda. Una micrografía o una foto de la muestra es un **dato** y no se toca. Un gráfico queda en el medio y solo vale si sale de sus datos con un método repetible.
+
+### Paso 5: uso ético y declaración de la IA {#d81}
+
+![Diapositiva 81](diapositivas/s3/081.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 81: Paso 5: uso ético y declaración de la IA"}
+
+Las condiciones del quinto paso. La IA no firma, no genera datos ni referencias, y su uso se declara cuando va más allá de la gramática. Busque la política de su revista, porque los detalles cambian.
+
+### Guía europea para usar IA en investigación {#d82}
+
+![Diapositiva 82](diapositivas/s3/082.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 82: Guía europea para usar IA en investigación"}
+
+La guía europea coincide con lo anterior y agrega una regla fácil de recordar. **En caso de duda, declare.** Nadie rechaza un artículo por ser transparente.
+
+### Lista final antes de enviar su manuscrito {#d83}
+
+![Diapositiva 83](diapositivas/s3/083.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 83: Lista final antes de enviar su manuscrito"}
+
+Siete casillas para revisar antes de enviar. Si alguna queda vacía, resuélvala primero. La cuarta pide haber leído cada fuente que cita, y es la que más trabajo toma.
+
+### Imágenes duplicadas en artículos publicados {#d84}
+
+![Diapositiva 84](diapositivas/s3/084.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 84: Imágenes duplicadas en artículos publicados"}
+
+En más de 20 000 artículos revisados, el 3,8 % tenía imágenes duplicadas de forma inapropiada (Bik et al., 2016). Guarde siempre el archivo original de cada fotografía. Si un revisor lo pide, será su mejor prueba.
+
+### Modelo del docente: Corrección del inglés con el modelo de cinco pasos {#d85}
+
+![Diapositiva 85](diapositivas/s3/085.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 85: Modelo del docente: Corrección del inglés con el modelo de cinco pasos"}
+
+![Diapositiva 86. Actividad 3.8: Corrección del inglés con el modelo de cinco pasos](diapositivas/s3/086.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 86: Actividad 3.8: Corrección del inglés con el modelo de cinco pasos"}
+
+El modelo registra tres sugerencias con su decisión. La primera enseña mucho. *Bioaccessibility* y *bioavailability* se parecen, pero son conceptos distintos, y la IA los trató como sinónimos. En la actividad, anote el motivo de cada decisión. Ese motivo es lo que demuestra que usted tuvo el control.
+
+### Modelo del docente: Declaración de uso de IA {#d87}
+
+![Diapositiva 87](diapositivas/s3/087.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 87: Modelo del docente: Declaración de uso de IA"}
+
+![Diapositiva 88. Actividad 3.9: Declaración de uso de IA](diapositivas/s3/088.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 88: Actividad 3.9: Declaración de uso de IA"}
+
+La declaración tiene tres piezas, que son la herramienta, el propósito y la responsabilidad. Copie el modelo, adáptelo a su caso y confirme en la guía dónde se coloca.
+
+### Trabajo autónomo 3, antes de la Sesión 4 {#d89}
+
+![Diapositiva 89](diapositivas/s3/089.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 89: Trabajo autónomo 3, antes de la Sesión 4"}
+
+![Diapositiva 90. Rúbrica: Trabajo autónomo 3](diapositivas/s3/090.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 90: Rúbrica: Trabajo autónomo 3"}
+
+![Diapositiva 91. Cierre de la sesión](diapositivas/s3/091.webp){.diapo .lightbox group="s3" loading="lazy" fig-alt="Diapositiva 91: Cierre de la sesión"}
+
+Detallan la entrega de hoy, su rúbrica y el cierre. El manuscrito que suba esta noche es el que se revisa mañana en su reunión individual, así que entregue la versión más completa que tenga.
+
+
+## Referencias
+
+Las fuentes citadas en esta guía están completas en las [referencias de la lección 3](sesion-3.qmd#referencias).

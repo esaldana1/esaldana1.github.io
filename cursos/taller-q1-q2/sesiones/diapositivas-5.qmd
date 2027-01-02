@@ -1,0 +1,385 @@
+---
+title: "Sesión 5. Diapositivas explicadas"
+description: "Simulación de envío y trabajos finales"
+toc: true
+toc-depth: 2
+body-classes: leccion guia
+---
+
+Cada diapositiva de contenido con su interpretación, es decir, qué muestra, cómo se lee y qué hacer con eso en su manuscrito. Son 61 láminas, con el mismo número que verá en clase. Toque una imagen para ampliarla.
+
+Las respuestas de los ejercicios y de los cuestionarios están difuminadas porque se resuelven en clase. El desarrollo de cada tema, con ejemplos y referencias, está en la [lección de la sesión 5](sesion-5.qmd).
+
+::: {.acciones}
+[Lección](sesion-5.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-5){.boton .claro} [Sesión 4](diapositivas-4.qmd){.boton .claro} 
+:::
+
+## Apertura
+
+
+### Objetivos de la sesión {#d4}
+
+![Diapositiva 4](diapositivas/s5/004.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 4: Objetivos de la sesión"}
+
+Cinco objetivos que siguen el camino real de un envío, desde reunir los archivos hasta fijar la fecha. El último es el que da sentido al curso. Un manuscrito terminado que no se envía no es un artículo.
+
+### Ubicación de la sesión en el curso {#d5}
+
+![Diapositiva 5](diapositivas/s5/005.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 5: Ubicación de la sesión en el curso"}
+
+![Diapositiva 6. Agenda de la sesión](diapositivas/s5/006.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 6: Agenda de la sesión"}
+
+Ubican la última sesión. La primera mitad se dedica al envío y a la respuesta a revisores, y la segunda, a las exposiciones y al examen de salida.
+
+### Repaso de la Sesión 4: cuestionario de 5 preguntas {#d7}
+
+![Diapositiva 7](diapositivas/s5/007.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 7: Repaso de la Sesión 4: cuestionario de 5 preguntas"}
+
+![Diapositiva 8. Repaso de la Sesión 4: respuestas comentadas](diapositivas/s5/008.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 8: Repaso de la Sesión 4: respuestas comentadas"}
+
+Son las cinco preguntas de repaso de la Sesión 4 y su explicación. Aquí aparecen difuminadas porque se responden en clase. Para prepararse, vuelva a leer la guía de la sesión anterior.
+
+### Artículos que se usarán en esta sesión {#d9}
+
+![Diapositiva 9](diapositivas/s5/009.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 9: Artículos que se usarán en esta sesión"}
+
+Los dos artículos que sirven de ejemplo. Uno muestra las declaraciones y los documentos de envío, y el otro, cómo se declara la ética en un estudio con consumidores.
+
+
+## 1. Qué pasa después de enviar
+
+
+### Proceso editorial después del envío {#d11}
+
+![Diapositiva 11](diapositivas/s5/011.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 11: Proceso editorial después del envío"}
+
+Cinco pasos desde el envío hasta la respuesta. El segundo es el filtro que más se subestima. El editor puede cerrar el proceso sin que ningún especialista lea el trabajo, así que la carta, el título y el resumen pesan tanto como los datos.
+
+### Decisiones editoriales {#d12}
+
+![Diapositiva 12](diapositivas/s5/012.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 12: Decisiones editoriales"}
+
+Las cuatro decisiones posibles. Aceptar a la primera es raro. Una **revisión mayor** es una buena noticia, porque el editor está diciendo que quiere el artículo si usted resuelve los comentarios. Responda dentro del plazo o pida una extensión antes de que venza.
+
+### Tiempo hasta la decisión editorial {#d13}
+
+![Diapositiva 13](diapositivas/s5/013.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 13: Tiempo hasta la decisión editorial"}
+
+Las barras comparan cuánto se tarda en recibir un rechazo. Tres días si lo decide el editor, 42 tras la primera revisión y 96 tras la segunda (Menon et al., 2022).
+
+**Interpretación.** El rechazo rápido es barato. Permite corregir y enviar a la siguiente revista esa misma semana. El caro es el que llega después de tres meses por haber elegido mal el destino.
+
+### ¿Rechazado? Mire en qué filtro se detuvo {#d14}
+
+![Diapositiva 14](diapositivas/s5/014.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 14: ¿Rechazado? Mire en qué filtro se detuvo"}
+
+El manuscrito atraviesa tres filtros. Los dos primeros, **alcance** y **novedad**, los aplica el editor. El tercero, el **técnico**, los revisores. Debajo de cada filtro está lo que conviene hacer si se detuvo ahí.
+
+**Interpretación.** El motivo del rechazo decide el siguiente paso. Si fue por alcance, el trabajo sirve y solo cambió el lugar. Si fue por novedad, otra revista del mismo nivel opinará parecido, así que hay que replantear el aporte. Si llegó a los revisores, la idea ya convenció. Corrija y reenvíe. La cantidad de hojas del dibujo es ilustrativa. Más en la [lección](sesion-5.qmd#si-lo-rechazan-mire-en-qué-filtro-se-detuvo).
+
+### Criterios de evaluación de los revisores {#d15}
+
+![Diapositiva 15](diapositivas/s5/015.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 15: Criterios de evaluación de los revisores"}
+
+Los cinco criterios con los que lo van a evaluar. Póngase en el lugar del revisor y califique su manuscrito. El que salga más bajo es el que debe atender antes de enviar.
+
+
+## 2. Qué se envía
+
+
+### Lista de verificación previa al envío (1 de 2): archivos {#d16}
+
+![Diapositiva 16](diapositivas/s5/016.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 16: Lista de verificación previa al envío (1 de 2): archivos"}
+
+![Diapositiva 17. Lista de verificación previa al envío (2 de 2): declaraciones y permisos](diapositivas/s5/017.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 17: Lista de verificación previa al envío (2 de 2): declaraciones y permisos"}
+
+La primera lista reúne **archivos** y la segunda, **declaraciones**. Use la columna derecha para verificar, porque no basta con tener el documento. Un *highlight* de 90 caracteres o una figura de baja resolución devuelven el manuscrito sin que nadie lo lea.
+
+El punto que no admite demora es el comité de ética. La aprobación se obtiene antes de la evaluación sensorial, nunca después.
+
+### Disponibilidad de datos: qué depositar y cómo declararlo {#d18}
+
+![Diapositiva 18](diapositivas/s5/018.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 18: Disponibilidad de datos: qué depositar y cómo declararlo"}
+
+Traduce los principios FAIR a decisiones prácticas. Un repositorio con DOI, acceso claro, formato abierto y un README que explique las columnas. Hágase una pregunta. Si alguien abre su archivo dentro de cinco años, ¿entendería qué es cada variable? No deposite datos que identifiquen a los participantes.
+
+### Revisores sugeridos y envío final {#d19}
+
+![Diapositiva 19](diapositivas/s5/019.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 19: Revisores sugeridos y envío final"}
+
+Cinco pasos del final del proceso. El tercero evita el error más común. El sistema arma un PDF con todos sus archivos y ahí aparecen las figuras cortadas y los símbolos perdidos. Léalo completo y **guárdelo**, porque los revisores citarán sus números de línea. Sobre los revisores sugeridos, tenga sus nombres listos, aunque algunas revistas ya no los piden.
+
+### Plataformas de envío: dónde y en qué orden se hace {#d20}
+
+![Diapositiva 20](diapositivas/s5/020.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 20: Plataformas de envío: dónde y en qué orden se hace"}
+
+Las plataformas cambian de una editorial a otra, pero los seis pasos son los mismos. Entre siempre desde el botón de envío de la página de la revista.
+
+**La novedad.** Elsevier está cambiando su formulario. El nuevo lee el título, el resumen y las palabras clave directamente de su archivo de Word. Revise lo que extrajo antes de avanzar, porque un título mal leído queda registrado así. Si la revista usa doble anonimato, borre también su nombre de las propiedades del archivo.
+
+### Así se declara la aprobación ética en un artículo publicado {#d21}
+
+![Diapositiva 21](diapositivas/s5/021.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 21: Así se declara la aprobación ética en un artículo publicado"}
+
+Una declaración ética publicada, con sus tres piezas, que son comité y código, consentimiento y seguridad del alimento. Copie la estructura, no el texto. Su código debe ser el que emitió el comité que aprobó **su** estudio.
+
+### Modelo del docente: Lista de verificación para el envío {#d22}
+
+![Diapositiva 22](diapositivas/s5/022.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 22: Modelo del docente: Lista de verificación para el envío"}
+
+![Diapositiva 23. Actividad 5.1: Lista de verificación para el envío](diapositivas/s5/023.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 23: Actividad 5.1: Lista de verificación para el envío"}
+
+El modelo muestra una lista completa antes de entrar al sistema. Haga la suya con la guía de su revista abierta. Lo que no encuentre en diez minutos es lo que le falta.
+
+
+## 3. La cover letter
+
+
+### Anatomía de una cover letter {#d24}
+
+![Diapositiva 24](diapositivas/s5/024.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 24: Anatomía de una cover letter"}
+
+La carta tiene seis partes, pero solo dos argumentan, el **aporte** y la **pertinencia**. Las demás son formalidades. Dedique su tiempo a esas dos y cuide el nombre del editor y de la revista. Un nombre equivocado delata una carta reciclada.
+
+### La carta no repite el resumen {#d25}
+
+![Diapositiva 25](diapositivas/s5/025.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 25: La carta no repite el resumen"}
+
+A la izquierda, lo que dice el resumen. A la derecha, lo que dice la carta. El resumen cuenta **qué se hizo**; la carta explica **por qué importa aquí**. El editor lee ambos uno tras otro y los compara.
+
+**Interpretación.** Los dos deben dar el mismo mensaje con palabras distintas. Si la carta promete «por primera vez» y el resumen no lo muestra, se pierde la confianza. El consejo viene del profesor M. Ashokkumar, editor jefe de *Ultrasonics Sonochemistry*, que contó dedicar unos 15 minutos a cada artículo. Hay un ejemplo de carta y resumen en la [lección](sesion-5.qmd#la-carta-no-repite-el-resumen).
+
+### Modelo del docente: Redacción de la cover letter {#d26}
+
+![Diapositiva 26](diapositivas/s5/026.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 26: Modelo del docente: Redacción de la cover letter"}
+
+![Diapositiva 27. Actividad 5.2: Redacción de la cover letter](diapositivas/s5/027.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 27: Actividad 5.2: Redacción de la cover letter"}
+
+El modelo es una carta breve con un dato, 18,1 frente a 9,7 mg/100 g. Ese número hace más que cualquier adjetivo. En la actividad, cambie «resultados interesantes» por su mejor cifra.
+
+
+## 4. Quién firma
+
+
+### Contribuciones de autoría con la taxonomía CRediT {#d28}
+
+![Diapositiva 28](diapositivas/s5/028.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 28: Contribuciones de autoría con la taxonomía CRediT"}
+
+La taxonomía CRediT reemplaza la pregunta «¿quién es autor?» por «¿qué hizo cada uno?» (Brand et al., 2015). Un mismo autor puede tener varios roles. Acuérdenlos entre todos antes del envío; algunos formularios ya los piden dentro del sistema.
+
+### Firma científica y afiliación: que sus citas no se pierdan {#d29}
+
+![Diapositiva 29](diapositivas/s5/029.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 29: Firma científica y afiliación: que sus citas no se pierdan"}
+
+El nombre con el que firma es el que usarán las bases de datos toda su carrera. Compare los dos ejemplos. Sin guion, Rosa Quispe Mamani queda como *Mamani, R. Q.* y sus citas se reparten entre dos perfiles. Una los apellidos con guion y regístrelo en ORCID.
+
+### Criterios de autoría {#d30}
+
+![Diapositiva 30](diapositivas/s5/030.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 30: Criterios de autoría"}
+
+Tres columnas que separan autores, colaboradores y orden. Lo que se discute más es el segundo. Dirigir la institución o conseguir el dinero no da autoría por sí solo. Esos aportes se agradecen.
+
+### ¿Quién es autor? Los cuatro criterios se cumplen juntos {#d31}
+
+![Diapositiva 31](diapositivas/s5/031.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 31: ¿Quién es autor? Los cuatro criterios se cumplen juntos"}
+
+Los cuatro criterios del ICMJE se cumplen **juntos**. Aportar, escribir o revisar, aprobar y responder. El cuarto es el que excluye a la IA. Una herramienta no puede responder por un error.
+
+### Ejercicio 1: selección y orden de los autores {#d32}
+
+![Diapositiva 32](diapositivas/s5/032.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 32: Ejercicio 1: selección y orden de los autores"}
+
+Aplique los cuatro criterios a cada integrante del equipo. Hay casos pensados para dudar, como el de quien hizo la estadística sin participar en la interpretación. Las decisiones están difuminadas y se discuten en clase.
+
+### Modelo del docente: Declaraciones del manuscrito {#d33}
+
+![Diapositiva 33](diapositivas/s5/033.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 33: Modelo del docente: Declaraciones del manuscrito"}
+
+![Diapositiva 34. Actividad 5.3: Declaraciones del manuscrito](diapositivas/s5/034.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 34: Actividad 5.3: Declaraciones del manuscrito"}
+
+El modelo muestra declaraciones publicadas, con roles, códigos de financiamiento y conflictos. Al escribir las suyas, copie el código del proyecto tal como figura en el contrato. Un dígito errado complica después la rendición del proyecto.
+
+
+## 5. Responder a los revisores
+
+
+### La carta de respuesta a los revisores {#d35}
+
+![Diapositiva 35](diapositivas/s5/035.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 35: La carta de respuesta a los revisores"}
+
+Cuatro pasos con un mismo objetivo, que el editor pueda verificar cada cambio **sin buscarlo** (Noble, 2017). Por eso se copia el comentario completo, se responde debajo y se indica página y línea.
+
+### Tipos de respuesta a un comentario {#d36}
+
+![Diapositiva 36](diapositivas/s5/036.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 36: Tipos de respuesta a un comentario"}
+
+Todo comentario cae en una de tres ramas. Está de acuerdo y basta corregir, está de acuerdo y hace falta un ensayo, o no está de acuerdo. En las tres se responde.
+
+La parte inferior se prepara **meses antes**. Fotografiar cada ensayo no cuesta nada y permite contestar dudas que el texto no cubre. Declarar el límite de su técnica reduce la posibilidad de que le pidan un equipo que no tiene.
+
+### Discrepancia cortés: cuando el revisor se equivoca {#d37}
+
+![Diapositiva 37](diapositivas/s5/037.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 37: Discrepancia cortés: cuando el revisor se equivoca"}
+
+Un revisor pidió informar la velocidad en rpm. El dibujo muestra por qué no conviene. Dos centrífugas giran a 5000 rpm, pero la de radio mayor aplica el doble de fuerza, 4752 frente a 2236 × *g*. Con rpm solo, otro laboratorio no puede repetir la separación.
+
+**Interpretación.** El revisor se equivocaba, y aun así la respuesta agradece, argumenta y ofrece una mejora, que es agregar el radio y la velocidad. No todo lo que pide un revisor es obligatorio, pero **todo se responde**. En la [lección](sesion-5.qmd#discrepar-con-cortesía) puede ver el cálculo.
+
+### Cómo se envía la versión corregida {#d38}
+
+![Diapositiva 38](diapositivas/s5/038.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 38: Cómo se envía la versión corregida"}
+
+Cuatro archivos para la versión corregida. La marcada es para el revisor y la limpia, para la editorial. Enviar solo una de las dos obliga a pedir la otra. Si el rechazo le parece injusto, puede apelar, pero con argumentos y no con molestia.
+
+### IA para preparar la respuesta a los revisores {#d39}
+
+![Diapositiva 39](diapositivas/s5/039.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 39: IA para preparar la respuesta a los revisores"}
+
+La IA ayuda a ordenar, clasificar y suavizar el tono. La tercera columna dice lo que sigue siendo suyo, es decir, decidir, argumentar y comprobar. Los comentarios de los revisores son confidenciales, así que use una herramienta privada.
+
+### Modelo del docente: Respuesta a tres revisores ficticios {#d40}
+
+![Diapositiva 40](diapositivas/s5/040.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 40: Modelo del docente: Respuesta a tres revisores ficticios"}
+
+![Diapositiva 41. Actividad 5.4: Respuesta a tres revisores ficticios](diapositivas/s5/041.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 41: Actividad 5.4: Respuesta a tres revisores ficticios"}
+
+El modelo responde un comentario en tres oraciones, con agradecimiento, razón y ubicación del cambio. En la actividad practique las tres ramas de la lámina 36, también el desacuerdo. Es mejor ensayarlo aquí que con un editor real.
+
+
+## 6. Taller 9: presentar en cinco minutos
+
+
+### Estructura de la presentación final {#d43}
+
+![Diapositiva 43](diapositivas/s5/043.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 43: Estructura de la presentación final"}
+
+Cuatro diapositivas para cinco minutos. La tercera es la más importante para esta clase, los **tres cambios** que hizo durante el curso. Muestre el antes y el después.
+
+### Curva de atención del público {#d44}
+
+![Diapositiva 44](diapositivas/s5/044.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 44: Curva de atención del público"}
+
+La curva gris muestra la atención en una charla corrida. Empieza alta, cae y se recupera al final. La otra muestra qué pasa si divide la charla en temas. La atención sube cada vez que empieza uno nuevo.
+
+**Interpretación.** Su mensaje debe ir al inicio y al final, donde el público escucha mejor. El gráfico es un esquema, no datos medidos en su audiencia.
+
+### Estructura narrativa Y, Pero, Por lo tanto {#d45}
+
+![Diapositiva 45](diapositivas/s5/045.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 45: Estructura narrativa Y, Pero, Por lo tanto"}
+
+La misma estructura del miércoles, ahora para hablar. El «pero» despierta el interés. Pruebe a contar su estudio en tres frases que empiecen con esas palabras.
+
+### Diseño de las diapositivas de su exposición {#d46}
+
+![Diapositiva 46](diapositivas/s5/046.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 46: Diseño de las diapositivas de su exposición"}
+
+Reglas prácticas de diseño. La más útil es la primera. Una o dos diapositivas por minuto, y terminar antes. Una exposición que se pasa de tiempo pierde su final, que es donde estaba el mensaje.
+
+### Cómo responder las preguntas {#d47}
+
+![Diapositiva 47](diapositivas/s5/047.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 47: Cómo responder las preguntas"}
+
+Cuatro situaciones frecuentes. No saber una respuesta no lo desacredita; inventarla, sí. Diga que no lo sabe y cómo lo averiguaría. Eso también demuestra dominio.
+
+### Modelo del docente: Presentación final {#d48}
+
+![Diapositiva 48](diapositivas/s5/048.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 48: Modelo del docente: Presentación final"}
+
+![Diapositiva 49. Actividad 5.5: Presentación final](diapositivas/s5/049.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 49: Actividad 5.5: Presentación final"}
+
+![Diapositiva 50. Rúbrica de la exposición: 5 de los 100 puntos](diapositivas/s5/050.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 50: Rúbrica de la exposición: 5 de los 100 puntos"}
+
+Modelo, actividad y rúbrica de la exposición. El aporte y los cambios suman el 60 %. El grupo debe poder repetir su aporte en una frase al terminar. Si no puede, no fue problema del grupo.
+
+### Modelo del docente: Evaluación de dos compañeros {#d51}
+
+![Diapositiva 51](diapositivas/s5/051.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 51: Modelo del docente: Evaluación de dos compañeros"}
+
+![Diapositiva 52. Actividad 5.6: Evaluación de dos compañeros](diapositivas/s5/052.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 52: Actividad 5.6: Evaluación de dos compañeros"}
+
+Enseñan a comentar como un buen revisor. Una fortaleza y una sugerencia **que se pueda ejecutar**. «Mejorar la discusión» no ayuda; «agregar el mecanismo de endurecimiento con dos citas», sí.
+
+### Cronograma de cuatro semanas hasta el envío {#d53}
+
+![Diapositiva 53](diapositivas/s5/053.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 53: Cronograma de cuatro semanas hasta el envío"}
+
+![Diapositiva 54. Modelo del docente: Plan de envío](diapositivas/s5/054.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 54: Modelo del docente: Plan de envío"}
+
+![Diapositiva 55. Actividad 5.7: Plan de envío](diapositivas/s5/055.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 55: Actividad 5.7: Plan de envío"}
+
+Cuatro semanas desde hoy hasta el envío, con un modelo y una actividad. La clave es la segunda semana, la lectura de un coautor que no estuvo en el laboratorio. Él verá lo que usted ya no ve. Diga su fecha en voz alta; cuesta más incumplirla.
+
+
+## 7. Trabajo final
+
+
+### Trabajo final del curso {#d56}
+
+![Diapositiva 56](diapositivas/s5/056.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 56: Trabajo final del curso"}
+
+![Diapositiva 57. Rúbrica del trabajo: 80 % de la nota](diapositivas/s5/057.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 57: Rúbrica del trabajo: 80 % de la nota"}
+
+Lo que se entrega el 15 de enero y cómo se califica. Lea la rúbrica por puntos. Métodos, Resultados y Discusión valen 15 cada uno, casi la mitad del total. La rúbrica completa, con sus aspectos, está en [evaluación](../evaluacion.qmd).
+
+
+## 8. Después de la aceptación
+
+
+### Etapas posteriores a la aceptación {#d58}
+
+![Diapositiva 58](diapositivas/s5/058.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 58: Etapas posteriores a la aceptación"}
+
+La aceptación no es el final. Quedan las pruebas de imprenta, la publicación en línea y la difusión. El aviso del pie vale para el día siguiente. En cuanto publique, empezarán a llegar invitaciones de revistas poco confiables.
+
+### Pruebas de imprenta y difusión del artículo {#d60}
+
+![Diapositiva 60](diapositivas/s5/060.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 60: Pruebas de imprenta y difusión del artículo"}
+
+Las pruebas de imprenta son su última oportunidad. Revise primero los **nombres y afiliaciones**, porque un error ahí separa el artículo de su perfil. Luego comparta el enlace de acceso gratuito mientras dure.
+
+### Del artículo al congreso: el resumen {#d61}
+
+![Diapositiva 61](diapositivas/s5/061.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 61: Del artículo al congreso: el resumen"}
+
+Convierte el artículo en un resumen de congreso. Un póster admite resultados preliminares; una charla pide resultados sólidos. Aplique a los congresos la misma desconfianza que a las revistas.
+
+### El póster científico: formato y extensión {#d62}
+
+![Diapositiva 62](diapositivas/s5/062.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 62: El póster científico: formato y extensión"}
+
+La tabla reparte palabras y tamaños de letra. Sume la columna de palabras y verá lo poco que cabe. Un póster no es un artículo impreso en grande. Es una imagen que invita a conversar, y por eso se lee a un metro.
+
+### Networking: presentación de 30 segundos {#d63}
+
+![Diapositiva 63](diapositivas/s5/063.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 63: Networking: presentación de 30 segundos"}
+
+Una presentación de medio minuto con cuatro piezas, que son quién es, qué investiga, para qué sirve y qué le gustaría conversar. Apréndala y luego dígala a su manera.
+
+### Del artículo a la propuesta de financiamiento {#d64}
+
+![Diapositiva 64](diapositivas/s5/064.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 64: Del artículo a la propuesta de financiamiento"}
+
+Cada sección de una propuesta tiene su origen en el artículo. La hipótesis, la justificación y los estudios preliminares ya están escritos. Cuide que los objetivos específicos **no dependan uno del otro**, porque si el primero falla se caen los demás.
+
+### Cada artículo construye su currículum {#d65}
+
+![Diapositiva 65](diapositivas/s5/065.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 65: Cada artículo construye su currículum"}
+
+Qué registrar y cómo. Hágalo el mismo día en que ocurre. Reconstruir un año de actividades cuando vence una convocatoria es cuando se olvidan las cosas.
+
+### Diez consejos para ser un investigador exitoso {#d66}
+
+![Diapositiva 66](diapositivas/s5/066.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 66: Diez consejos para ser un investigador exitoso"}
+
+Diez consejos de cierre. Vuelva a la autoevaluación de habilidades del primer día y elija **uno** para el próximo mes. Uno que se cumple vale más que diez que se recuerdan.
+
+### Examen de salida: ¿cuánto avanzó? {#d67}
+
+![Diapositiva 67](diapositivas/s5/067.webp){.diapo .lightbox group="s5" loading="lazy" fig-alt="Diapositiva 67: Examen de salida: ¿cuánto avanzó?"}
+
+El examen de salida repite las preguntas del primer día. Al enviarlo verá su avance y las respuestas correctas. Con eso termina el curso y empieza la parte que depende de usted, que es enviar el artículo.
+
+
+## Referencias
+
+Las fuentes citadas en esta guía están completas en las [referencias de la lección 5](sesion-5.qmd#referencias).

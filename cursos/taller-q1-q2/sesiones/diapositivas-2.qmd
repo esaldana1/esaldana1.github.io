@@ -1,0 +1,743 @@
+---
+title: "Sesión 2. Diapositivas explicadas"
+description: "Redacción de cada sección del manuscrito"
+toc: true
+toc-depth: 2
+body-classes: leccion guia
+---
+
+Cada diapositiva de contenido con su interpretación, es decir, qué muestra, cómo se lee y qué hacer con eso en su manuscrito. Son 135 láminas, con el mismo número que verá en clase. Toque una imagen para ampliarla.
+
+Las respuestas de los ejercicios y de los cuestionarios están difuminadas porque se resuelven en clase. El desarrollo de cada tema, con ejemplos y referencias, está en la [lección de la sesión 2](sesion-2.qmd).
+
+::: {.acciones}
+[Lección](sesion-2.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-2){.boton .claro} [Sesión 1](diapositivas-1.qmd){.boton .claro}  [Sesión 3](diapositivas-3.qmd){.boton .claro}
+:::
+
+## Apertura
+
+
+### Objetivos de la sesión {#d4}
+
+![Diapositiva 4](diapositivas/s2/004.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 4: Objetivos de la sesión"}
+
+Cinco objetivos, uno por sección del manuscrito. Note los verbos que acompañan a cada una. Métodos se hace **reproducible**, Resultados se ordena por **jerarquía**, la Discusión **compara y explica**, la Introducción llega a una **brecha precisa** y la Conclusión **responde** al objetivo. Si al terminar el día cada sección cumple su verbo, la sesión funcionó.
+
+### Ubicación de la sesión en el curso {#d5}
+
+![Diapositiva 5](diapositivas/s2/005.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 5: Ubicación de la sesión en el curso"}
+
+![Diapositiva 6. Agenda de la sesión](diapositivas/s2/006.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 6: Agenda de la sesión"}
+
+Ubican la sesión en la semana y en el reloj. La mañana se divide en Métodos antes del receso y el resto después. Ese reparto refleja el orden de escritura, que empieza por lo que usted ya hizo y no exige interpretar.
+
+### Repaso de la Sesión 1: cuestionario de 5 preguntas {#d7}
+
+![Diapositiva 7](diapositivas/s2/007.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 7: Repaso de la Sesión 1: cuestionario de 5 preguntas"}
+
+![Diapositiva 8. Repaso de la Sesión 1: respuestas comentadas](diapositivas/s2/008.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 8: Repaso de la Sesión 1: respuestas comentadas"}
+
+Son las cinco preguntas de repaso de la Sesión 1 y su explicación. Aquí aparecen difuminadas porque se responden en clase, en la página de asistencia. Para prepararse, vuelva a leer la guía de la sesión anterior.
+
+### Entregables de la sesión: una entrega por sección {#d9}
+
+![Diapositiva 9](diapositivas/s2/009.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 9: Entregables de la sesión: una entrega por sección"}
+
+Hoy se entregan cinco archivos, uno por sección. La separación tiene un motivo. Cada sección se evalúa con criterios distintos y así recibirá comentarios más precisos que si entregara todo junto.
+
+### Artículos que se usarán en esta sesión (1 de 2) {#d10}
+
+![Diapositiva 10](diapositivas/s2/010.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 10: Artículos que se usarán en esta sesión (1 de 2)"}
+
+![Diapositiva 11. Artículos que se usarán en esta sesión (2 de 2)](diapositivas/s2/011.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 11: Artículos que se usarán en esta sesión (2 de 2)"}
+
+Son los artículos que se citan durante la sesión. El principal es Selani et al. (2016). Los demás aportan una pieza concreta, como el uso de figuras en la Introducción (Castanha et al., 2017), la redacción de una conclusión (Tique et al., 2026) o los criterios de una editora sobre tablas y gráficos (Renard, 2021).
+
+
+## 1. Estructura del manuscrito
+
+
+### Un solo artículo base para todas las secciones {#d13}
+
+![Diapositiva 13](diapositivas/s2/013.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 13: Un solo artículo base para todas las secciones"}
+
+Toda la sesión usa **un solo artículo**. Así verá cómo encajan las secciones entre sí, algo que se pierde cuando cada ejemplo viene de un trabajo distinto. El segundo recuadro trae una lección adicional. El mismo experimento dio lugar a dos artículos, y es legítimo porque cada uno responde a una pregunta diferente.
+
+### Pregunta que responde cada sección del artículo {#d14}
+
+![Diapositiva 14](diapositivas/s2/014.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 14: Pregunta que responde cada sección del artículo"}
+
+Cada sección responde a una sola pregunta. Úsela como filtro. Si una frase de Resultados explica *por qué* ocurrió algo, está en el lugar equivocado y debe ir a la Discusión. La tercera columna indica el tiempo verbal en inglés, que cambia con la función de cada sección.
+
+### Orden de redacción frente a orden de publicación {#d15}
+
+![Diapositiva 15](diapositivas/s2/015.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 15: Orden de redacción frente a orden de publicación"}
+
+Compara el orden en que se escribe con el orden en que se lee. Se empieza por Métodos porque describe lo que ya ocurrió. El título y el resumen cierran el trabajo, cuando ya se sabe qué dice el artículo.
+
+El orden de las secciones intermedias admite variantes. Lo que no cambia es el principio de **empezar por lo que ya está hecho y terminar por lo que resume**.
+
+### Antes de redactar: organice sus datos y archivos {#d16}
+
+![Diapositiva 16](diapositivas/s2/016.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 16: Antes de redactar: organice sus datos y archivos"}
+
+Cuatro hábitos que evitan perder datos y tiempo. El más útil para responder a revisores es el primero. Con una hoja por figura, cuando le pidan rehacer la figura 3 dentro de ocho meses, sabrá exactamente dónde están los números.
+
+### Anatomía de la primera página del artículo base {#d17}
+
+![Diapositiva 17](diapositivas/s2/017.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 17: Anatomía de la primera página del artículo base"}
+
+La primera página ya contiene información valiosa. El título nombra ingredientes, producto y respuestas. El asterisco identifica a quien responde por el trabajo. Y el historial editorial muestra un ciclo real de revisión, casi seis meses entre el envío y la aceptación. Úselo para planificar su propio calendario.
+
+### Ejercicio 1: ¿a qué sección pertenece cada frase? {#d18}
+
+![Diapositiva 18](diapositivas/s2/018.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 18: Ejercicio 1: ¿a qué sección pertenece cada frase?"}
+
+Lea cada frase y pregúntese qué **función** cumple. Un dato con significancia, una descripción de lo que se hizo, una carencia en la literatura y una explicación pertenecen a cuatro secciones distintas. Las respuestas se comentan en clase.
+
+### Taller de redacción 1: esqueleto del manuscrito {#d19}
+
+![Diapositiva 19](diapositivas/s2/019.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 19: Taller de redacción 1: esqueleto del manuscrito"}
+
+Es la lista de piezas del esqueleto con su ejemplo. La fila decisiva es la tercera. Las subsecciones de Resultados repiten las de Métodos **con el mismo nombre y en el mismo orden**, y con eso el lector nunca se pierde.
+
+### Modelo del docente: Esqueleto del manuscrito {#d20}
+
+![Diapositiva 20](diapositivas/s2/020.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 20: Modelo del docente: Esqueleto del manuscrito"}
+
+![Diapositiva 21. Actividad 2.1: Esqueleto del manuscrito](diapositivas/s2/021.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 21: Actividad 2.1: Esqueleto del manuscrito"}
+
+El modelo muestra el esqueleto completo del artículo base, sin una sola oración redactada. Haga lo mismo con el suyo. Un esqueleto terminado revela los huecos antes de escribir, por ejemplo un análisis que aparece en Métodos y no tiene resultados, o una figura sin método que la respalde.
+
+
+## 2. Materiales y métodos
+
+
+### Materiales y métodos: la receta de Nanci {#d23}
+
+![Diapositiva 23](diapositivas/s2/023.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 23: Materiales y métodos: la receta de Nanci"}
+
+Manuel pide una receta, la sigue y no obtiene lo mismo. Mientras lee el diálogo, cuente cuántas veces Manuel tiene que **adivinar**. Cada una de esas dudas es un dato que Nanci conocía tan bien que olvidó decirlo.
+
+**Interpretación.** A los autores nos pasa igual. Después de meses en el laboratorio, lo obvio para nosotros es invisible para el lector.
+
+### ¿Por qué el postre no salió igual al de Nanci? {#d24}
+
+![Diapositiva 24](diapositivas/s2/024.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 24: ¿Por qué el postre no salió igual al de Nanci?"}
+
+Traduce el cuento. El tamaño de los plátanos es la materia prima, la cantidad de azúcar es la formulación, la temperatura del aceite es la condición del proceso y la cantidad de mezcla es la porción. Son exactamente los datos que un revisor busca en Materiales y métodos.
+
+### ¿Por qué es tan importante la metodología? {#d25}
+
+![Diapositiva 25](diapositivas/s2/025.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 25: ¿Por qué es tan importante la metodología?"}
+
+El recorrido va de un laboratorio que publica a otro que repite el estudio sin hablar con los autores. Ese es el propósito de la sección. Cuando el segundo grupo obtiene un resultado parecido, el hallazgo se fortalece y el artículo se cita. Si no puede repetirlo, el trabajo pierde valor como referencia.
+
+### Si el método falla, cae todo el artículo {#d26}
+
+![Diapositiva 26](diapositivas/s2/026.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 26: Si el método falla, cae todo el artículo"}
+
+Arriba hay cuatro cubetas del ensayo de Folin-Ciocalteu. El blanco no da señal y el ácido gálico sí, como se esperaba. El problema es la cuarta cubeta, con vitamina C y **sin fenoles**, que también da color. Es un falso positivo.
+
+Abajo, las piezas de dominó caen una tras otra. Si el método midió algo distinto de lo que usted cree, el resultado, la discusión, la conclusión y el aporte se apoyan en un error.
+
+**Interpretación.** El ensayo no está mal; está mal leerlo como «fenoles» sin más. Everette et al. (2010) probaron más de 80 compuestos y recomiendan interpretarlo como capacidad antioxidante total. Hágale a cada método tres preguntas, que son si es específico, si tiene controles y cuál es su límite. Más detalle en la [lección](sesion-2.qmd#si-el-método-falla-cae-todo-el-artículo).
+
+### Vaya al método original {#d27}
+
+![Diapositiva 27](diapositivas/s2/027.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 27: Vaya al método original"}
+
+El protocolo original decía 2 h a 25 °C. Quien lo citó cambió el tiempo, el siguiente cambió la temperatura y el último eliminó el blanco. Cada cita parecía fiel a la anterior, pero el método final ya no es el del autor original.
+
+**Interpretación.** Es el efecto de citar a quien citó. Standvoss et al. (2024) siguieron este tipo de citas y encontraron cadenas donde la descripción completa no aparecía en ningún lado. La flecha inferior propone la solución, que es saltar la cadena, **leer el original y citarlo**. Los tiempos del dibujo son ilustrativos.
+
+### Reglas para redactar Materiales y métodos {#d28}
+
+![Diapositiva 28](diapositivas/s2/028.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 28: Reglas para redactar Materiales y métodos"}
+
+Resume las cuatro reglas que las láminas siguientes muestran con ejemplos. Todas persiguen lo mismo, que el lector encuentre el procedimiento sin obstáculos.
+
+### Métodos: diferencias con la redacción de la tesis {#d29}
+
+![Diapositiva 29](diapositivas/s2/029.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 29: Métodos: diferencias con la redacción de la tesis"}
+
+La versión deficiente es una lista de compras. La adecuada mete cada material dentro de la acción en la que se usó. El vaso de precipitados desaparece, porque no cambia el resultado. El molino se queda con su fabricante, porque sí puede cambiarlo.
+
+### Métodos: tiempo verbal y voz {#d30}
+
+![Diapositiva 30](diapositivas/s2/030.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 30: Métodos: tiempo verbal y voz"}
+
+El error es doble. «Usaremos» está en futuro, como en un proyecto, y «nosotros» pone la atención en las personas. Métodos informa de algo terminado, así que va en pasado y centrado en el procedimiento.
+
+### Métodos: detalle y concisión {#d31}
+
+![Diapositiva 31](diapositivas/s2/031.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 31: Métodos: detalle y concisión"}
+
+Pesar 2 g y secar a 105 °C es un método conocido. Contarlo paso a paso ocupa espacio sin aportar. Basta nombrar el método y citarlo. Reserve los detalles para lo que es **nuevo o distinto** en su trabajo.
+
+### ¿Cambió el método? Diga exactamente qué {#d32}
+
+![Diapositiva 32](diapositivas/s2/032.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 32: ¿Cambió el método? Diga exactamente qué"}
+
+La frase tachada, *with slight modifications*, es la que más sospechas despierta. El esquema la reemplaza por tres caminos según el tamaño del cambio. Si no cambió nada, cite. Si ajustó algo menor, diga qué y cuánto, como 2 g en lugar de 5 g. Si cambió algo sustancial, como el pH, el reactivo o el principio de medición, debe **validar**.
+
+**Interpretación.** Validar es demostrar con datos que el método modificado sigue midiendo bien. Lo mínimo es linealidad, precisión y recuperación (Thompson et al., 2002). Esos datos pueden ir en el material suplementario.
+
+### Métodos: terminología y unidades {#d33}
+
+![Diapositiva 33](diapositivas/s2/033.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 33: Métodos: terminología y unidades"}
+
+Hay tres errores en una sola línea. «Litros» y «gr» no son los símbolos del Sistema Internacional y las pulgadas obligan al lector a convertir. Parecen detalles, pero un revisor que los encuentra empieza a dudar del cuidado con que se hizo el resto.
+
+### Métodos: de lo vago a lo medible {#d34}
+
+![Diapositiva 34](diapositivas/s2/034.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 34: Métodos: de lo vago a lo medible"}
+
+La columna del centro responde siempre a la misma pregunta, **¿cuánto?** La tercera columna dice qué dato faltaba. Haga el ejercicio con su texto. Subraye adjetivos y adverbios, como «rápidamente», «suficiente» o «varios», y cámbielos por un número.
+
+### Lista de verificación de Materiales y métodos {#d35}
+
+![Diapositiva 35](diapositivas/s2/035.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 35: Lista de verificación de Materiales y métodos"}
+
+Úsela como lista de control al terminar la sección. La fila de repeticiones merece atención. «3 × 2 = 6 datos» significa tres muestras independientes medidas dos veces, y eso debe quedar escrito así para que nadie crea que n es 6.
+
+### Estructura de Materiales y métodos según el tipo de estudio {#d36}
+
+![Diapositiva 36](diapositivas/s2/036.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 36: Estructura de Materiales y métodos según el tipo de estudio"}
+
+Las subsecciones cambian con el tipo de estudio, pero el final es siempre el mismo, el diseño y el análisis estadístico. En un estudio con consumidores, la «materia prima» son las personas, y por eso se describe cómo se reclutaron y en qué condiciones respondieron.
+
+### Las tres partes de Materiales y métodos en el artículo base {#d37}
+
+![Diapositiva 37](diapositivas/s2/037.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 37: Las tres partes de Materiales y métodos en el artículo base"}
+
+El índice de Métodos del artículo base, agrupado en tres bloques. Primero cómo se obtuvo el producto, luego cómo se midió y al final cómo se analizó. Compruebe que su sección tiene los tres. El que suele faltar o quedar en una línea es el tercero.
+
+### Describa todos los pasos de preparación de la muestra {#d38}
+
+![Diapositiva 38](diapositivas/s2/038.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 38: Describa todos los pasos de preparación de la muestra"}
+
+Sigue la muestra desde la industria de pulpas hasta la hamburguesa. La idea es que el lector pueda **reconstruir su historia**. Dos lotes de cáscara tratados de forma distinta antes de llegar al laboratorio ya no son el mismo material, aunque el análisis sea idéntico.
+
+### Subsecciones de Métodos y de Resultados: correspondencia {#d39}
+
+![Diapositiva 39](diapositivas/s2/039.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 39: Subsecciones de Métodos y de Resultados: correspondencia"}
+
+La subsección 2.5 tiene su par en la 3.1, la 2.6 en la 3.2 y la 2.7 en la 3.3. Las cuatro primeras describen el producto y no generan resultados propios. Haga el mismo emparejamiento en su manuscrito. Un análisis de Métodos que se queda sin pareja señala un resultado olvidado.
+
+### Diagrama de flujo del proceso {#d40}
+
+![Diapositiva 40](diapositivas/s2/040.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 40: Diagrama de flujo del proceso"}
+
+El mismo proceso que ocuparía media página cabe en seis pasos con sus condiciones. Un diagrama funciona cuando cada paso trae su número, como el disco de 0,8 cm, los 5 min de mezcla o los 75 °C en el centro. Sin condiciones, es solo un adorno.
+
+### Preparación del subproducto de piña: lo que se hizo {#d41}
+
+![Diapositiva 41](diapositivas/s2/041.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 41: Preparación del subproducto de piña: lo que se hizo"}
+
+![Diapositiva 42. Preparación del subproducto de piña: lo que se escribe](diapositivas/s2/042.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 42: Preparación del subproducto de piña: lo que se escribe"}
+
+Lea las dos láminas juntas, porque son un antes y un después. La primera muestra ocho pasos de laboratorio y la segunda, las oraciones que se publicaron, con los mismos números y colores.
+
+**Interpretación.** Nada se perdió en el camino y nada se agregó. Fíjese en el último paso. Además de la temperatura y el tiempo, los autores dicen **para qué** se hizo, que fue inactivar la bromelina. Cuando una operación no es obvia, explique su propósito.
+
+### Elaboración de las hamburguesas: lo que se hizo {#d43}
+
+![Diapositiva 43](diapositivas/s2/043.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 43: Elaboración de las hamburguesas: lo que se hizo"}
+
+![Diapositiva 44. Elaboración de las hamburguesas: lo que se escribe (1 de 2)](diapositivas/s2/044.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 44: Elaboración de las hamburguesas: lo que se escribe (1 de 2)"}
+
+![Diapositiva 45. Elaboración de las hamburguesas: lo que se escribe (2 de 2)](diapositivas/s2/045.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 45: Elaboración de las hamburguesas: lo que se escribe (2 de 2)"}
+
+Es el mismo ejercicio con la elaboración de las hamburguesas. Las diez fotos cuentan lo que se hizo; el texto resaltado, cómo se escribió. Busque en el párrafo el dato de cada foto. Encontrará el equipo, la abertura del disco, el tiempo de amasado, la masa y el diámetro. La formulación no va en el párrafo, sino en una tabla, porque son muchos números que otros querrán copiar.
+
+Un hábito útil sale de aquí. **Fotografíe sus procesos.** Le ayudará a escribir y, más adelante, a responder a un revisor.
+
+### Análisis de las hamburguesas: lo que se hizo {#d46}
+
+![Diapositiva 46](diapositivas/s2/046.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 46: Análisis de las hamburguesas: lo que se hizo"}
+
+Muestra todo lo que se midió en el proyecto. No todo fue a este artículo. Una parte se publicó en el segundo. Decidir qué análisis responden a la pregunta del artículo es parte de escribirlo.
+
+### Indique cuándo se realizó cada análisis {#d47}
+
+![Diapositiva 47](diapositivas/s2/047.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 47: Indique cuándo se realizó cada análisis"}
+
+El texto resaltado dice **cuándo** se midió cada cosa. En un alimento almacenado, el momento cambia el resultado, así que un análisis sin fecha no se puede interpretar. Indique también cuánto se enfrió la muestra antes de medir.
+
+### Separe la extracción de la medición: colesterol {#d48}
+
+![Diapositiva 48](diapositivas/s2/048.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 48: Separe la extracción de la medición: colesterol"}
+
+Separa dos operaciones que suelen mezclarse. Una es sacar el compuesto de la muestra, la **extracción**, y otra es medirlo, con su equipo, columna, detector y patrón. Cada una tiene su propio error y su propia cita.
+
+### Perfil de ácidos grasos: lo que se escribe {#d49}
+
+![Diapositiva 49](diapositivas/s2/049.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 49: Perfil de ácidos grasos: lo que se escribe"}
+
+En ácidos grasos se agrega una pieza, los **índices** calculados a partir de los resultados. Si usted informa un índice, diga con qué fórmula y de quién es.
+
+### Estabilidad oxidativa: lo que se escribe {#d50}
+
+![Diapositiva 50](diapositivas/s2/050.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 50: Estabilidad oxidativa: lo que se escribe"}
+
+En la oxidación lipídica importan la reacción, la curva estándar y los tiempos de evaluación. Con esos tres datos, otro laboratorio puede comparar sus valores con los del artículo.
+
+### Reactivos: proveedor, ciudad, país y pureza {#d51}
+
+![Diapositiva 51](diapositivas/s2/051.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 51: Reactivos: proveedor, ciudad, país y pureza"}
+
+«NaOH, Sigma» no dice qué se compró. La versión completa informa pureza, proveedor, ciudad y país. La pureza no es un formalismo, porque una impureza del reactivo puede alterar la medición.
+
+### Diseño experimental y análisis estadístico: lo que se escribe {#d52}
+
+![Diapositiva 52](diapositivas/s2/052.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 52: Diseño experimental y análisis estadístico: lo que se escribe"}
+
+En un párrafo breve caben los tres datos que pide todo revisor. Qué es un bloque (un procesamiento independiente), cómo se combinaron los factores (cinco tratamientos por cinco tiempos) y cómo se analizó (ANOVA y Tukey, con nivel y programa).
+
+### Use figuras para sintetizar procesos y protocolos {#d53}
+
+![Diapositiva 53](diapositivas/s2/053.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 53: Use figuras para sintetizar procesos y protocolos"}
+
+![Diapositiva 54. Una figura resume todo el protocolo](diapositivas/s2/054.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 54: Una figura resume todo el protocolo"}
+
+![Diapositiva 55. El artículo de donde proviene la figura](diapositivas/s2/055.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 55: El artículo de donde proviene la figura"}
+
+Una figura puede reemplazar varios párrafos. En el ejemplo de Miano et al. (2017) se ve la muestra, los dos tratamientos y el ensayo mecánico, en el orden en que se hicieron. La tercera lámina explica de qué trataba ese estudio. Piense si su protocolo se entendería mejor dibujado. Suele ocurrir cuando hay ramas, tiempos o comparaciones en paralelo.
+
+### Recomendaciones para la parte experimental {#d56}
+
+![Diapositiva 56](diapositivas/s2/056.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 56: Recomendaciones para la parte experimental"}
+
+Siete costumbres de laboratorio que terminan notándose en el texto. «No haga *cook and look*» significa no experimentar a ver qué sale. «Anote todo» incluye lo inesperado, que muchas veces explica después un dato raro.
+
+### Del laboratorio al texto: cinco pasos y tres registros {#d57}
+
+![Diapositiva 57](diapositivas/s2/057.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 57: Del laboratorio al texto: cinco pasos y tres registros"}
+
+Une el laboratorio con la sección escrita. Los tres registros del recuadro inferior son su materia prima. Si el procedimiento operativo y el cuaderno están completos, Métodos se redacta casi pasando las notas a oraciones en pasado.
+
+### Puntos de control antes de redactar los resultados {#d58}
+
+![Diapositiva 58](diapositivas/s2/058.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 58: Puntos de control antes de redactar los resultados"}
+
+Cuatro preguntas para hacerse **antes** de redactar resultados. El ejemplo de los geles es claro. La dureza variaba mucho y la causa eran burbujas de aire. Detectarlo en los ensayos preliminares costó unos días; detectarlo al final habría costado el experimento.
+
+### Modelo del docente: Del cuaderno de laboratorio al manuscrito {#d59}
+
+![Diapositiva 59](diapositivas/s2/059.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 59: Modelo del docente: Del cuaderno de laboratorio al manuscrito"}
+
+![Diapositiva 60. Actividad 2.2: Del cuaderno de laboratorio al manuscrito](diapositivas/s2/060.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 60: Actividad 2.2: Del cuaderno de laboratorio al manuscrito"}
+
+El modelo convierte una nota de laboratorio en cinco fragmentos publicados. Siga la misma secuencia con sus notas, que es acción en pasado, equipo con fabricante, punto final y qué pasó antes de analizar. El criterio de logro se comprueba fácil. Dé su párrafo a un compañero y pregúntele si podría repetirlo.
+
+### Ejercicio 2: ordene las subsecciones de Materiales y métodos {#d61}
+
+![Diapositiva 61](diapositivas/s2/061.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 61: Ejercicio 2: ordene las subsecciones de Materiales y métodos"}
+
+![Diapositiva 62. Solución: secuencia de Materiales y métodos](diapositivas/s2/062.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 62: Solución: secuencia de Materiales y métodos"}
+
+Son las piezas desordenadas de una sección de Métodos y su orden. La solución está difuminada. Para resolverlo, siga a la **muestra** desde que se compra el grano hasta que se analizan los datos, y cada pieza encontrará su sitio.
+
+### Ejercicio 3: evaluación de frases de Métodos {#d63}
+
+![Diapositiva 63](diapositivas/s2/063.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 63: Ejercicio 3: evaluación de frases de Métodos"}
+
+Busque tres errores conocidos, que son la primera persona, la lista de materiales y el exceso de detalle. Una de las frases está bien escrita.
+
+### Taller de redacción 2: Materiales y métodos de su manuscrito {#d64}
+
+![Diapositiva 64](diapositivas/s2/064.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 64: Taller de redacción 2: Materiales y métodos de su manuscrito"}
+
+![Diapositiva 65. Modelo del docente: Redacción de Materiales y métodos](diapositivas/s2/065.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 65: Modelo del docente: Redacción de Materiales y métodos"}
+
+![Diapositiva 66. Actividad 2.3: Redacción de Materiales y métodos](diapositivas/s2/066.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 66: Actividad 2.3: Redacción de Materiales y métodos"}
+
+El taller divide la sección en tres partes, el modelo las muestra resueltas y la actividad le pide las suyas. Si no le alcanza el tiempo, termine primero **diseño y estadística**. Es la parte más corta, la que más revisan y la que más se posterga.
+
+### ¿Qué aprendimos? Materiales y métodos {#d67}
+
+![Diapositiva 67](diapositivas/s2/067.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 67: ¿Qué aprendimos? Materiales y métodos"}
+
+![Diapositiva 68. Entrega de la sección: Materiales y métodos](diapositivas/s2/068.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 68: Entrega de la sección: Materiales y métodos"}
+
+![Diapositiva 69. Rúbrica: Materiales y métodos](diapositivas/s2/069.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 69: Rúbrica: Materiales y métodos"}
+
+Resumen, entrega y rúbrica de la sección. Los procedimientos pesan 30 % y la redacción, 10 %. Eso indica dónde poner el esfuerzo. Vale más un dato completo que una frase elegante.
+
+
+## 3. Resultados
+
+
+### Ordene los resultados por relevancia, no por cronología {#d71}
+
+![Diapositiva 71](diapositivas/s2/071.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 71: Ordene los resultados por relevancia, no por cronología"}
+
+A la izquierda está el orden del laboratorio. Primero se midió la composición, luego el color, la textura y, en la última semana, la percepción. A la derecha está el orden del artículo, y aparece invertido. La **percepción al masticar** sube al primer lugar porque es la que responde a la pregunta del estudio. La textura va después porque la explica. El color cabe en una frase y la composición pasa al material suplementario.
+
+**Interpretación.** El orden de los resultados lo decide la pregunta, no el calendario. Whitesides (2004) da el mismo consejo a su grupo de investigación, que es organizar por importancia y no en orden cronológico. La regla tiene una condición. Si la composición *explica* el resultado principal, también sube. El desarrollo completo, con un ejemplo redactado, está en la [lección](sesion-2.qmd#ordene-los-resultados-por-relevancia).
+
+### Reglas para redactar Resultados {#d72}
+
+![Diapositiva 72](diapositivas/s2/072.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 72: Reglas para redactar Resultados"}
+
+Las tres reglas de la sección. Decir primero lo que se encontró, usar la estadística como respaldo y preparar figuras que se entiendan solas.
+
+### Resultados: redacción directa {#d73}
+
+![Diapositiva 73](diapositivas/s2/073.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 73: Resultados: redacción directa"}
+
+Las dos frases dicen lo mismo. La primera obliga a leer 25 palabras para llegar al hallazgo; la segunda empieza por él. Revise sus párrafos y busque comienzos como «como resultado se obtuvo que» o «se puede observar que». Casi siempre se pueden borrar.
+
+### Resultados: uso prudente de la estadística {#d74}
+
+![Diapositiva 74](diapositivas/s2/074.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 74: Resultados: uso prudente de la estadística"}
+
+La versión deficiente explica cómo funciona un ANOVA. El lector ya lo sabe. En Resultados basta el efecto y su valor p, y la descripción de la prueba va en Métodos.
+
+### Las figuras se planifican antes de redactar Resultados {#d75}
+
+![Diapositiva 75](diapositivas/s2/075.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 75: Las figuras se planifican antes de redactar Resultados"}
+
+Ordena el trabajo con figuras. El boceto aparece **antes** del experimento y el texto, al final. Si primero escribe el texto y luego busca una figura que lo acompañe, lo más probable es que ambos repitan lo mismo.
+
+### Una figura que une microestructura, modelo y mecanismo {#d76}
+
+![Diapositiva 76](diapositivas/s2/076.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 76: Una figura que une microestructura, modelo y mecanismo"}
+
+Una sola figura reúne modelo matemático, micrografías y esquemas de lo que cambia en la célula. Cada panel responde a una pregunta distinta, que es cuánto cambió, qué se ve y por qué ocurrió. Si solo se publicara la tabla de parámetros, se perdería el porqué.
+
+### Cada parte del modelo representa una estructura real {#d77}
+
+![Diapositiva 77](diapositivas/s2/077.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 77: Cada parte del modelo representa una estructura real"}
+
+Es el diccionario del modelo. Cada resorte y cada amortiguador se asocia con una parte real del melón. Sin esta tabla, E₁ es un número; con ella, E₁ habla de los espacios entre las células.
+
+**Para su trabajo.** Antes de discutir un parámetro, escriba qué representa físicamente. Si no puede, todavía no está listo para interpretarlo.
+
+### Los datos del modelo, leídos con la estructura {#d78}
+
+![Diapositiva 78](diapositivas/s2/078.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 78: Los datos del modelo, leídos con la estructura"}
+
+Lea una fila completa. E₁ vale 131 kPa en el melón fresco, sube a 184 con la acidificación convencional y baja a 64 con ultrasonido. La última columna da la razón. Primero el líquido reemplaza al aire y da rigidez; después la cavitación rompe esos espacios. El número y la estructura se explican entre sí.
+
+### Cómo se redacta: dato, mecanismo y evidencia {#d79}
+
+![Diapositiva 79](diapositivas/s2/079.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 79: Cómo se redacta: dato, mecanismo y evidencia"}
+
+Es el párrafo publicado con sus cinco piezas marcadas. Tendencia, valor de partida, mecanismo de cada proceso y evidencia independiente. Lo que lo hace convincente es la última pieza. Las micrografías muestran con otro método lo mismo que sugería el modelo.
+
+### Plantilla para su Discusión {#d80}
+
+![Diapositiva 80](diapositivas/s2/080.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 80: Plantilla para su Discusión"}
+
+Plantilla lista para usar. Llene los corchetes con un resultado suyo. El que más cuesta es «evidencia independiente», y es normal. Si no la tiene, no invente certeza. Escriba «podría deberse a» y cite un trabajo que lo sostenga.
+
+### ¿Qué nivel de explicación alcanza su Discusión? {#d81}
+
+![Diapositiva 81](diapositivas/s2/081.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 81: ¿Qué nivel de explicación alcanza su Discusión?"}
+
+Retoma los cuatro enfoques de la Sesión 1, aplicados a la Discusión. Pregúntese en qué fila está cada uno de sus párrafos. Si todos dicen «aumentó» y ninguno dice por qué, siguen en la caja negra.
+
+### Tabla o figura, sin duplicar información {#d82}
+
+![Diapositiva 82](diapositivas/s2/082.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 82: Tabla o figura, sin duplicar información"}
+
+Los mismos tres datos en tabla y en gráfico. El libro da el criterio. La tabla sirve si alguien va a **copiar** los valores o si hay demasiados tratamientos para un gráfico. El gráfico sirve si usted quiere que se **compare** de un vistazo. En el artículo elija uno. Si cree que ambos ayudan, deje el gráfico en el texto y la tabla en el material suplementario.
+
+### Las figuras explican desde la Introducción {#d83}
+
+![Diapositiva 83](diapositivas/s2/083.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 83: Las figuras explican desde la Introducción"}
+
+![Diapositiva 84. Cómo se introduce una figura en la Introducción](diapositivas/s2/084.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 84: Cómo se introduce una figura en la Introducción"}
+
+![Diapositiva 85. Figura 1: un esquema que orienta toda la lectura](diapositivas/s2/085.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 85: Figura 1: un esquema que orienta toda la lectura"}
+
+Las figuras también trabajan en la Introducción. Castanha et al. (2017) usan un esquema del gránulo de almidón para ubicar al lector dentro de la molécula antes de mostrar datos. Observe cómo lo presentan en el texto, con contexto, remisión a la figura, origen del esquema y utilidad. Más adelante la Discusión vuelve a cada panel, así que la figura se aprovecha dos veces.
+
+### Elementos de una tabla: Tabla 2 del artículo base {#d86}
+
+![Diapositiva 86](diapositivas/s2/086.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 86: Elementos de una tabla: Tabla 2 del artículo base"}
+
+Señala los cinco elementos de una tabla bien hecha. El título dice qué se midió, en qué unidad y con qué estadístico. Las notas explican letras y siglas. El quinto elemento son las **líneas**. Una abre, otra cierra y una o dos separan el encabezado. No hay ninguna vertical.
+
+**Interpretación.** Pregunte a cada línea si ayuda a leer el dato. Si no ayuda, distrae. Schwabish (2020) recomienda lo mismo, quitar las cuadrículas pesadas y dejar que el espacio en blanco separe las filas.
+
+### La leyenda de una figura se entiende sola {#d87}
+
+![Diapositiva 87](diapositivas/s2/087.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 87: La leyenda de una figura se entiende sola"}
+
+Desarma una leyenda en cuatro piezas, que son qué se muestra, qué es cada punto, qué es cada barra y qué significan las letras. Haga la prueba de tapar el texto y explicar la figura solo con la leyenda. Lo que no pueda explicar es lo que falta.
+
+### El tipo de gráfico depende de la naturaleza de los datos {#d88}
+
+![Diapositiva 88](diapositivas/s2/088.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 88: El tipo de gráfico depende de la naturaleza de los datos"}
+
+Sigue el criterio de Renard (2021). Un gráfico de barras supone que las muestras son **independientes**, como cuatro variedades de quinua que podrían ir en cualquier orden. El tiempo de germinación es continuo y va en un eje x–y con su modelo. Usar barras para el tiempo borra la información más valiosa, que es la forma del cambio.
+
+### La correlación no es solo el coeficiente {#d89}
+
+![Diapositiva 89](diapositivas/s2/089.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 89: La correlación no es solo el coeficiente"}
+
+Recrea con datos simulados la advertencia de Renard (2021). Los tres paneles tienen un r altísimo, pero solo el B es una relación lineal. En el A hay dos grupos de puntos y nada en el medio; cualquier par de grupos se puede unir con una recta. En el C los puntos siguen una curva. El coeficiente no distingue los tres casos; el gráfico, sí. En la Sesión 4 se ve cómo los residuos confirman cuál es cuál.
+
+### Estructura de cada subsección de Resultados y discusión {#d90}
+
+![Diapositiva 90](diapositivas/s2/090.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 90: Estructura de cada subsección de Resultados y discusión"}
+
+Da la secuencia de una subsección completa. Propósito, enfoque, datos, interpretación y relevancia. El paso 4 es el que separa un buen artículo de un informe de laboratorio.
+
+### Cinco cuidados al redactar Resultados y discusión {#d91}
+
+![Diapositiva 91](diapositivas/s2/091.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 91: Cinco cuidados al redactar Resultados y discusión"}
+
+Cinco descuidos que se corrigen en una última lectura. El más común es el primero. *Hardness increased* va en pasado, pero *Figure 1 shows* va en presente, porque la figura sigue ahí cada vez que alguien la mira.
+
+### Ejercicio 4: ordene una subsección de Resultados y discusión {#d92}
+
+![Diapositiva 92](diapositivas/s2/092.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 92: Ejercicio 4: ordene una subsección de Resultados y discusión"}
+
+![Diapositiva 93. Solución: los cinco pasos en orden](diapositivas/s2/093.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 93: Solución: los cinco pasos en orden"}
+
+Cinco oraciones desordenadas que forman una subsección. Ordénelas con los pasos de la lámina 90. La solución está difuminada y se comenta en clase.
+
+### Resultados y discusión del artículo base {#d94}
+
+![Diapositiva 94](diapositivas/s2/094.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 94: Resultados y discusión del artículo base"}
+
+Marca cómo el artículo base aplica todo lo anterior. El título coincide con el de Métodos, cada resultado remite a la tabla y **también se informa lo que no fue significativo**. Ocultar un resultado nulo deja al lector con una imagen falsa del estudio.
+
+### Ejercicio 5: evaluación de frases de Resultados {#d95}
+
+![Diapositiva 95](diapositivas/s2/095.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 95: Ejercicio 5: evaluación de frases de Resultados"}
+
+Diagnostique cada frase. Algunas son correctas y otras tienen problemas de estructura o de gramática. Léalas en voz alta; las que obligan a volver atrás son las que hay que corregir.
+
+### ¿Qué aprendimos? Resultados {#d96}
+
+![Diapositiva 96](diapositivas/s2/096.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 96: ¿Qué aprendimos? Resultados"}
+
+![Diapositiva 97. Entrega de la sección: Resultados](diapositivas/s2/097.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 97: Entrega de la sección: Resultados"}
+
+![Diapositiva 98. Rúbrica: Resultados](diapositivas/s2/098.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 98: Rúbrica: Resultados"}
+
+Resumen, entrega y rúbrica. La jerarquía y las figuras suman la mitad del puntaje. Antes de entregar, lea solo la primera oración de cada subsección y compruebe que contiene el hallazgo.
+
+
+## 4. Discusión
+
+
+### La Discusión en cinco movimientos {#d100}
+
+![Diapositiva 100](diapositivas/s2/100.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 100: La Discusión en cinco movimientos"}
+
+El párrafo del artículo base está coloreado por funciones. Siga los colores y verá el hallazgo, la interpretación, el contraste con otros estudios y la proyección. Son cuatro de los cinco movimientos. **Falta el cuarto**, delimitar, porque el párrafo no dice qué no permite ver su técnica.
+
+**Interpretación.** Declarar el límite protege al autor. Puhan et al. (2012) lo explican bien. Si usted no menciona una limitación, el revisor puede pensar que no la conoce. Cite también los estudios que contradicen el suyo; omitirlos se nota. Tiene un ejemplo escrito con los cinco movimientos en la [lección](sesion-2.qmd#la-discusión-en-cinco-movimientos).
+
+### Ejercicio 6: función de cada frase de la Discusión {#d101}
+
+![Diapositiva 101](diapositivas/s2/101.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 101: Ejercicio 6: función de cada frase de la Discusión"}
+
+Cada frase cumple una función. Pregúntese si explica una causa, si compara con otro trabajo o con un valor de referencia, o si recomienda algo. Las respuestas se ven en clase.
+
+### Modelo del docente: Redacción de una subsección de Resultados y discusión {#d102}
+
+![Diapositiva 102](diapositivas/s2/102.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 102: Modelo del docente: Redacción de una subsección de Resultados y discusión"}
+
+![Diapositiva 103. Actividad 2.4: Redacción de una subsección de Resultados y discusión](diapositivas/s2/103.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 103: Actividad 2.4: Redacción de una subsección de Resultados y discusión"}
+
+El modelo muestra una subsección real con su tabla, su resultado principal, una comparación y una explicación. Note que la explicación usa una fuente externa, las tablas de composición, para comprobar que la reducción observada es la esperada. En la actividad, empiece por su resultado **más sólido**; es más fácil aprender la estructura con un dato que no genera dudas.
+
+### ¿Qué aprendimos? Discusión {#d104}
+
+![Diapositiva 104](diapositivas/s2/104.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 104: ¿Qué aprendimos? Discusión"}
+
+![Diapositiva 105. Entrega de la sección: Discusión](diapositivas/s2/105.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 105: Entrega de la sección: Discusión"}
+
+![Diapositiva 106. Rúbrica: Discusión](diapositivas/s2/106.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 106: Rúbrica: Discusión"}
+
+Resumen, entrega y rúbrica. El mecanismo pesa 30 %, más que cualquier otro criterio. Un párrafo que describe bien, pero no explica, difícilmente pasa de la mitad del puntaje.
+
+
+## 5. Introducción
+
+
+### Funciones de la Introducción {#d108}
+
+![Diapositiva 108](diapositivas/s2/108.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 108: Funciones de la Introducción"}
+
+Cada párrafo hace una de tres cosas, que son dar contexto, declarar el propósito o crear una expectativa. Escriba la función al margen de cada párrafo suyo. Si uno no cumple ninguna, sobra.
+
+### Estructura de la Introducción {#d109}
+
+![Diapositiva 109](diapositivas/s2/109.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 109: Estructura de la Introducción"}
+
+Las cuatro partes van de lo general a lo particular. Primero, la realidad problemática con cifras; al final, el objetivo. Ese último paso debe caer exactamente sobre el vacío que dejó el marco teórico. Si el objetivo habla de algo que no se mencionó antes, falta una parte.
+
+### La Introducción según McClements: siete elementos {#d110}
+
+![Diapositiva 110](diapositivas/s2/110.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 110: La Introducción según McClements: siete elementos"}
+
+Desglosa esas cuatro partes en siete elementos con un ejemplo andino. Sirve como lista de control. El que se olvida con más frecuencia es la **hipótesis**, y el que más se exagera es la novedad.
+
+### Seis tipos de brecha que puede ocupar su estudio {#d111}
+
+![Diapositiva 111](diapositivas/s2/111.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 111: Seis tipos de brecha que puede ocupar su estudio"}
+
+Seis maneras de estar ante un vacío. Casi no se ha estudiado, los estudios se contradicen, hay una explicación sin datos, el método no alcanza, falta una población o la solución actual es limitada. La tercera columna da una frase modelo para cada una.
+
+**Interpretación.** Nombrar el tipo obliga a ser preciso. Las dos advertencias del pie son igual de importantes. «Hay pocos estudios» no dice qué falta. Y «ningún estudio ha…» es arriesgado, porque basta que el revisor encuentre uno. Prefiera *few studies* o *to our knowledge*. En la [lección](sesion-2.qmd#la-brecha) se explica cuándo conviene cada tipo.
+
+### Una brecha local necesita una mirada global {#d112}
+
+![Diapositiva 112](diapositivas/s2/112.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 112: Una brecha local necesita una mirada global"}
+
+A la izquierda está el caso local, la cañihua de Puno. Al centro, la lupa muestra lo que pasa dentro de la masa, donde la fibra y el gluten compiten por el agua. A la derecha, ese **mecanismo** interesa a quien trabaja con quinua, avena o salvado en cualquier país.
+
+**Interpretación.** El lugar hace interesante el caso; el mecanismo lo hace citable. Reescriba su brecha quitando el nombre de la región y vea qué queda. Si no queda nada, falta la pregunta de fondo. El mecanismo dibujado es un ejemplo de redacción, no un resultado demostrado.
+
+### Introducción del artículo base: realidad problemática {#d113}
+
+![Diapositiva 113](diapositivas/s2/113.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 113: Introducción del artículo base: realidad problemática"}
+
+![Diapositiva 114. Introducción del artículo base: marco teórico](diapositivas/s2/114.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 114: Introducción del artículo base: marco teórico"}
+
+![Diapositiva 115. Introducción del artículo base: antecedentes, brecha y objetivo](diapositivas/s2/115.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 115: Introducción del artículo base: antecedentes, brecha y objetivo"}
+
+Recorren la Introducción del artículo base con colores. La primera lámina presenta el problema, la segunda las alternativas conocidas y la tercera la brecha con el objetivo. Siga el ancho del tema. Empieza en las hamburguesas del mundo y termina en la piña y la canola.
+
+La última nota muestra que un artículo muy citado también puede mejorar. No declara una hipótesis. En el suyo, escríbala.
+
+### Recomendaciones para redactar la Introducción {#d116}
+
+![Diapositiva 116](diapositivas/s2/116.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 116: Recomendaciones para redactar la Introducción"}
+
+Cuatro hábitos de redacción. El más visible es poner la cita **al final de la idea**. Una cita en medio corta la frase y obliga a retomarla.
+
+### Ejercicio 7: ordene los párrafos de la Introducción {#d117}
+
+![Diapositiva 117](diapositivas/s2/117.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 117: Ejercicio 7: ordene los párrafos de la Introducción"}
+
+![Diapositiva 118. Solución: secuencia de la Introducción](diapositivas/s2/118.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 118: Solución: secuencia de la Introducción"}
+
+Siete párrafos desordenados y su solución, que está difuminada. Ordénelos de lo más amplio a lo más específico y nombre la parte a la que pertenece cada uno. El objetivo es siempre el último escalón.
+
+### Qué es una cita y qué es una referencia {#d119}
+
+![Diapositiva 119](diapositivas/s2/119.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 119: Qué es una cita y qué es una referencia"}
+
+![Diapositiva 120. Ejemplos de citas bibliográficas](diapositivas/s2/120.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 120: Ejemplos de citas bibliográficas"}
+
+Distinguen dos términos que se usan como si fueran iguales. La **cita** es la marca breve dentro del texto y la **referencia**, la ficha completa al final. En los ejemplos, unas citas van entre paréntesis porque importa la idea, y otra nombra al autor porque forma parte de la frase.
+
+### Ejemplo de referencia bibliográfica {#d121}
+
+![Diapositiva 121](diapositivas/s2/121.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 121: Ejemplo de referencia bibliográfica"}
+
+![Diapositiva 122. Cita y referencia: dos partes de una misma fuente](diapositivas/s2/122.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 122: Cita y referencia: dos partes de una misma fuente"}
+
+Cada color es un dato de la referencia y responde a una pregunta. Quién, cuándo, qué y dónde. Los datos no cambian de un estilo a otro; cambian el orden y la puntuación. La correspondencia es exacta en ambos sentidos. Toda cita tiene su ficha y toda ficha tiene al menos una cita.
+
+### Cómo se escribe una cita en el texto {#d123}
+
+![Diapositiva 123](diapositivas/s2/123.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 123: Cómo se escribe una cita en el texto"}
+
+Casos frecuentes con su regla. Los que más se confunden son «Selani et al. (2016)», cuando el autor es sujeto de la frase, y «(Selani et al., 2016)», cuando la cita solo respalda la idea.
+
+### La misma referencia en tres estilos {#d124}
+
+![Diapositiva 124](diapositivas/s2/124.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 124: La misma referencia en tres estilos"}
+
+La misma referencia escrita en tres estilos. Póngalas una debajo de otra y busque dónde está el año. En APA va después de los autores, en Harvard al final de ellos y en Vancouver después de la revista. No hace falta memorizarlo; el gestor lo aplica.
+
+### No se escriben a mano: gestores de referencias e IA {#d125}
+
+![Diapositiva 125](diapositivas/s2/125.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 125: No se escriben a mano: gestores de referencias e IA"}
+
+Divide el trabajo. El **gestor** inserta citas, arma la lista y cambia de estilo. La **IA** puede comparar las citas del texto con la lista. Lo que nunca debe hacer es proponer referencias. En un estudio, con IA sola hasta el 70 % fueron inexactas (Kacena et al., 2024).
+
+### Qué artículos citar: equilibrio, actualidad y pertinencia {#d126}
+
+![Diapositiva 126](diapositivas/s2/126.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 126: Qué artículos citar: equilibrio, actualidad y pertinencia"}
+
+Cuatro criterios para elegir qué citar. El equilibrio es también una cuestión práctica, porque los autores de la postura contraria pueden ser sus revisores. Los artículos con resultados positivos se citan más que los negativos (Duyx et al., 2017), así que busque a propósito los que no confirman su idea.
+
+### Ejercicio 8: identificación de citas incorrectas {#d127}
+
+![Diapositiva 127](diapositivas/s2/127.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 127: Ejercicio 8: identificación de citas incorrectas"}
+
+Cinco citas numeradas, algunas mal escritas. Para detectarlas, lea la frase sin la cita. Si al quitarla la oración queda sin sujeto, debía ser narrativa; si queda completa, debía ir entre paréntesis.
+
+### Taller de redacción 3: Introducción de su manuscrito {#d128}
+
+![Diapositiva 128](diapositivas/s2/128.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 128: Taller de redacción 3: Introducción de su manuscrito"}
+
+![Diapositiva 129. Modelo del docente: Redacción de la Introducción](diapositivas/s2/129.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 129: Modelo del docente: Redacción de la Introducción"}
+
+![Diapositiva 130. Actividad 2.5: Redacción de la Introducción](diapositivas/s2/130.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 130: Actividad 2.5: Redacción de la Introducción"}
+
+El taller reparte la Introducción en cuatro partes con su extensión, el modelo las muestra en el artículo base y la actividad le pide las suyas. Empiece por la **brecha y el objetivo**. Con esas dos frases escritas, sabrá qué contexto hace falta y qué sobra.
+
+### ¿Qué aprendimos? Introducción {#d131}
+
+![Diapositiva 131](diapositivas/s2/131.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 131: ¿Qué aprendimos? Introducción"}
+
+![Diapositiva 132. Entrega de la sección: Introducción](diapositivas/s2/132.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 132: Entrega de la sección: Introducción"}
+
+![Diapositiva 133. Rúbrica: Introducción](diapositivas/s2/133.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 133: Rúbrica: Introducción"}
+
+Resumen, entrega y rúbrica de la Introducción. Antes de entregar, lea el primer párrafo y salte al último. Si no se entiende cómo se llega de uno a otro, falta una pieza en el medio.
+
+
+## 6. Conclusiones
+
+
+### Cómo se redacta la conclusión: variante con quinua germinada {#d135}
+
+![Diapositiva 135](diapositivas/s2/135.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 135: Cómo se redacta la conclusión: variante con quinua germinada"}
+
+Analiza una conclusión real sobre galletas con quinua germinada. Responde al objetivo, da los hallazgos con sus luces y sombras (más fibra, pero también más dureza y amargor) y cierra con una recomendación condicionada. Una conclusión honesta incluye el costo además del beneficio.
+
+### La conclusión según McClements: cinco elementos {#d136}
+
+![Diapositiva 136](diapositivas/s2/136.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 136: La conclusión según McClements: cinco elementos"}
+
+Los cinco elementos que propone el libro, que son propósito, hallazgos, contexto, investigación futura y relevancia. El segundo incluye algo que casi nadie escribe, **si la hipótesis se sostuvo o no**.
+
+### Conclusión del artículo base {#d137}
+
+![Diapositiva 137](diapositivas/s2/137.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 137: Conclusión del artículo base"}
+
+El mismo análisis con el artículo base. Cada frase responde a una parte del objetivo. Compárela con su Introducción. Objetivo y conclusión deben encajar como pregunta y respuesta.
+
+### Modelo del docente: Redacción de las conclusiones {#d138}
+
+![Diapositiva 138](diapositivas/s2/138.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 138: Modelo del docente: Redacción de las conclusiones"}
+
+![Diapositiva 139. Actividad 2.6: Redacción de las conclusiones](diapositivas/s2/139.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 139: Actividad 2.6: Redacción de las conclusiones"}
+
+Modelo y actividad. Copie su objetivo, escriba debajo una oración que lo responda y agregue para qué sirve. No incluya citas ni repita cifras. Si aparece un dato nuevo, pertenece a Resultados.
+
+### ¿Qué aprendimos? Conclusión {#d140}
+
+![Diapositiva 140](diapositivas/s2/140.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 140: ¿Qué aprendimos? Conclusión"}
+
+![Diapositiva 141. Entrega de la sección: Conclusiones](diapositivas/s2/141.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 141: Entrega de la sección: Conclusiones"}
+
+![Diapositiva 142. Rúbrica: Conclusiones](diapositivas/s2/142.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 142: Rúbrica: Conclusiones"}
+
+Resumen, entrega y rúbrica. Una buena prueba final es leer solo el objetivo y la conclusión. Quien lea esas dos partes debería saber qué se buscó y qué se encontró.
+
+### Trabajo autónomo 2, antes de la Sesión 3 {#d143}
+
+![Diapositiva 143](diapositivas/s2/143.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 143: Trabajo autónomo 2, antes de la Sesión 3"}
+
+![Diapositiva 144. Cierre de la sesión](diapositivas/s2/144.webp){.diapo .lightbox group="s2" loading="lazy" fig-alt="Diapositiva 144: Cierre de la sesión"}
+
+Detallan las cinco entregas de hoy y lo que sigue mañana. En la Sesión 3 se trabaja el inglés sobre estos mismos textos, así que entréguelos aunque todavía no le convenzan. Es más fácil corregir una página imperfecta que una en blanco.
+
+
+## Referencias
+
+Las fuentes citadas en esta guía están completas en las [referencias de la lección 2](sesion-2.qmd#referencias).

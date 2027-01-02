@@ -13,7 +13,7 @@ execute:
 Escribir con precisión, claridad y cohesión en inglés, y revisar el manuscrito con herramientas digitales e IA de forma ética.
 
 ::: {.acciones}
-[Registrar asistencia](../asistencia.qmd){.boton} [Ver materiales](../materiales.qmd#sesion-3){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
+[Registrar asistencia](../asistencia.qmd){.boton} [Diapositivas explicadas](diapositivas-3.qmd){.boton .claro} [Ver materiales](../materiales.qmd#sesion-3){.boton .claro} [Cargar trabajos](../trabajos.qmd){.boton .claro}
 :::
 
 ```{=html}
@@ -77,6 +77,25 @@ Plavén-Sigray et al. (2017) analizaron 709 577 resúmenes de 123 revistas publi
 ### Quién lee su revista
 
 Una revista especializada admite términos técnicos sin definir. Una revista amplia necesita contexto y definiciones. El error habitual es suponer que todos conocen sus siglas y sus métodos.
+
+### La prueba de las cuatro C {#la-prueba-de-las-cuatro-c}
+
+Un texto, una tabla o una figura se pueden revisar con cuatro palabras, que son **completo, conciso, claro y correcto**. El Dr. Condezo las repite en todas sus clases, y se entienden mejor con una figura.
+
+![Los mismos datos, antes y después de aplicar las cuatro C. Datos ilustrativos. Criterio de L. Condezo Hoyos (2026).](figuras/s3_17.webp){.esquema .lightbox fig-alt="A la izquierda, barras en tres dimensiones sin unidad ni error; a la derecha, barras simples con porcentajes, unidad, error y letras"}
+
+| La C | En la figura | En un párrafo | En una tabla |
+|---|---|---|---|
+| **Completo** | Tiene unidad, barra de error y letras | Da el dato, la prueba y la remisión a la figura | Indica n, estadístico y significado de las letras |
+| **Conciso** | Sin 3D, sombras ni líneas de sobra | Sin *it is important to note that* | Sin cuadrícula ni columnas repetidas |
+| **Claro** | Dice «5 %», no «T2» | Define la sigla y mantiene un solo término | Nombres de muestra que se entienden |
+| **Correcto** | 25, no 25,3333 | *May be related*, si el mecanismo no se demostró | Decimales acordes con la desviación |
+
+**La trampa de «conciso».** Conciso no es incompleto. Se quita lo que no explica, nunca un dato. Borrar la barra de error para que la figura se vea más limpia la empeora.
+
+**Por qué «T2» es un problema.** Usted sabe que T2 es la galleta con 5 % de cañihua porque trabajó con ella durante meses. El lector tiene que volver a Métodos, buscar el código y regresar. Cada viaje de esos es una oportunidad de perderlo.
+
+**Pruébelo ahora.** Elija su figura principal, tape la leyenda y pida a un compañero que la explique. Lo que no pueda decir le muestra cuál de las cuatro C está fallando.
 
 ### El párrafo
 
@@ -257,13 +276,25 @@ En Resultados conviven dos tiempos. Lo que usted encontró va en pasado; lo que 
 
 ### El cierre de la Introducción
 
-Swales y Feak (2012) describen tres movimientos:
+Una Introducción no resume un tema. Lo que hace es abrir un espacio para su trabajo dentro de lo que ya se sabe. Por eso el modelo de Swales se llama **CARS**, *Create a Research Space*.
+
+![Modelo CARS como embudo y dos repartos del espacio. Extensiones ilustrativas. Adaptado de Swales y Feak (2012), con la recomendación de L. Condezo Hoyos (2026).](figuras/s3_41.webp){.esquema .lightbox fig-alt="Embudo de tres franjas: territorio, nicho y ocupación; a la derecha, una barra con mucho contexto y otra con más brecha"}
+
+El embudo se estrecha en cada franja. Arriba caben muchos lectores, en el medio quedan los que conocen el problema y abajo está solo su estudio. Swales y Feak (2012) describen así los tres movimientos:
 
 | Movimiento | Ejemplo |
 |---|---|
 | Establecer el territorio | *Cañihua flour is increasingly used in bakery products because of its protein and fibre (Author, 2024).* |
 | Señalar el vacío | *However, how germination time affects the texture of cañihua cookies remains unknown.* |
 | Ocupar el vacío | *This study aimed to evaluate the effect of germination for 0, 24 and 48 h on hardness and consumer liking.* |
+
+**El segundo movimiento no es un catálogo de autores.** «Pérez encontró…, Gómez encontró…, Torres encontró…» obliga al lector a sacar la conclusión por su cuenta. Agrupe los estudios por lo que muestran y termine con lo que entre todos dejan sin responder.
+
+| Catálogo | Resumen crítico |
+|---|---|
+| *Author A (2019) studied 10% flour. Author B (2020) studied 20% flour. Author C (2021) studied bread.* | *Replacing 10–20% of wheat flour increased protein in cookies and bread (A, 2019; B, 2020; C, 2021); however, none of these studies followed perception during chewing.* |
+
+**Ponderar es repartir el espacio.** El desequilibrio más común es dedicar diez líneas al contexto y dos a la brecha. Pinte su Introducción con tres colores, uno por movimiento, y mida. Si el primero ocupa casi todo, recorte ahí y desarrolle el segundo, que es donde el editor decide si el estudio hacía falta.
 
 McClements et al. (2024) lo resumen en tres palabras: **y**, **pero**, **por lo tanto**. La demanda de alimentos nutritivos crece **y** los granos andinos tienen buena proteína; **pero** la germinación endurece las galletas y reduce su aceptación; **por lo tanto**, este estudio busca el nivel que equilibra ambas cosas. Una Introducción que solo acumula antecedentes, sin llegar al «pero», no explica para qué se hizo el estudio.
 
@@ -323,6 +354,16 @@ Note los verbos *may* y *could*: el mecanismo no se demostró de forma directa.
 :::
 
 ## 3.7 Taller 5: corregir el inglés con herramientas e IA
+
+### El modelo de cinco pasos, de un vistazo
+
+1. **Escribir y delimitar.** Usted escribe el párrafo y decide qué parte necesita ayuda.
+2. **Dar contexto.** Reglas de estilo, guía de la revista y un artículo modelo.
+3. **Pedir con precisión.** Una indicación con tarea, límites y formato de respuesta.
+4. **Verificar.** Comparar los dos textos y aceptar o rechazar cada cambio.
+5. **Guardar y declarar.** Conservar las indicaciones y declarar el uso según la política de la revista.
+
+Fíjese en quién hace cada paso. El primero, el cuarto y el quinto son **suyos**. La IA interviene solo entre medio, y siempre sobre un texto que usted ya escribió. El modelo es una propuesta del curso a partir de Lingard et al. (2023), Hwang et al. (2023) y la política de Elsevier (2026). Más abajo se desarrolla cada paso con ejemplos.
 
 ### Conceptos básicos
 
@@ -460,7 +501,9 @@ No hace falta ser hablante nativo para verificar:
 Se conservaron el dato, la cita, el término *germinated* y la atenuación *may*.
 :::
 
-**Paso 5. Declarar.** La declaración dice qué herramienta usó, para qué y quién responde. En Elsevier la revisión básica de gramática y ortografía no se declara; los cambios sustantivos sí. El modelo de su política (2026) es:
+**Paso 5. Guardar y declarar.** Guarde las indicaciones que usó, con la herramienta, la versión y la fecha. Algunas revistas las piden y reconstruirlas meses después es imposible. Un documento de una página por manuscrito es suficiente.
+
+La declaración dice qué herramienta usó, para qué y quién responde. En Elsevier la revisión básica de gramática y ortografía no se declara; los cambios sustantivos sí. El modelo de su política (2026) es:
 
 > *During the preparation of this work, the authors used [herramienta] in order to improve the language and readability of the manuscript. After using this tool, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article.*
 
@@ -534,9 +577,21 @@ Entregue el manuscrito completo en [Cargar trabajos](../trabajos.qmd), con la In
 
 ## 3.9 Referencias
 
+::: {.callout-note collapse="true" title="Qué dice cada trabajo sobre claridad e IA"}
+- **Swales y Feak (2012).** El origen del modelo CARS. Analizaron artículos reales y vieron que las Introducciones eficaces repiten tres movimientos.
+- **Gopen y Swan (1990).** El lector espera encontrar lo conocido al inicio de la oración y lo nuevo al final. Escribir en ese orden reduce el esfuerzo.
+- **Plavén-Sigray et al. (2017).** La legibilidad de los resúmenes científicos baja desde hace más de un siglo, sobre todo por la jerga.
+- **Lingard et al. (2023).** Observaron a investigadores no nativos usando ChatGPT. Cambia de más, explica de menos y deja sin corregir problemas importantes.
+- **Hwang et al. (2023).** Conviene usarla para editar un texto propio, no para generarlo.
+- **Kacena et al. (2024).** Con IA sola, hasta el 70 % de las referencias fueron inexactas.
+- **Liang et al. (2023).** Los detectores de IA suelen marcar como artificial el inglés de quienes no son nativos.
+- **Bik et al. (2016).** Revisaron imágenes de más de 20 000 artículos y el 3,8 % tenía duplicaciones inapropiadas.
+:::
+
 - Alvarez-Jubete, L., et al. (2010). *Food Chemistry, 119*, 770–778. <https://doi.org/10.1016/j.foodchem.2009.07.032>
 - Bik, E. M., Casadevall, A., y Fang, F. C. (2016). *mBio, 7*(3), e00809-16. <https://doi.org/10.1128/mBio.00809-16>
 - Coaguila-Gonza, M., et al. (2027). *Meat Science, 243*, 110244. <https://doi.org/10.1016/j.meatsci.2026.110244>
+- Condezo Hoyos, L. A. (2026). *Redacción de artículos científicos para revistas de alto impacto* [Presentación de curso]. Genially. <https://view.genially.com/6b00793dc095d2dd5b97d403>
 - COPE Council. (2023). *Authorship and AI tools*. <https://publicationethics.org>
 - Elsevier. (2026). *Generative AI policies for journals*.
 - Estalla, A., et al. (2026). *Food Research International, 239*, 119573. <https://doi.org/10.1016/j.foodres.2026.119573>
