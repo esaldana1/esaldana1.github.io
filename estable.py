@@ -23,6 +23,15 @@ for k in range(1, 6):
         (sitio / M).mkdir(parents=True, exist_ok=True)
         (sitio / M / f'Sesion_{k}_material_de_clase.pdf').write_bytes(b''.join(x.read_bytes() for x in partes))
         print('Material de la sesión', k, 'unido')
+    # Imágenes de las diapositivas explicadas: llegan en un zip por sesión, también en partes.
+    partes = sorted((M / 'partes').glob(f'diapositivas-{k}.zip.*'))
+    if partes:
+        import io, zipfile
+        D = sitio / 'cursos/taller-q1-q2/sesiones/diapositivas' / f's{k}'
+        D.mkdir(parents=True, exist_ok=True)
+        with zipfile.ZipFile(io.BytesIO(b''.join(x.read_bytes() for x in partes))) as z:
+            z.extractall(D)
+            print('Diapositivas de la sesión', k, len(z.namelist()))
 
 # Gráfico de publicaciones de la portada: pasa datos/publicaciones.yml a un archivo que lee estilos/obra.js.
 import json

@@ -72,6 +72,18 @@ website:
               href: cursos/taller-q1-q2/sesiones/sesion-4.qmd
             - text: "5. Simulación de envío y trabajos finales"
               href: cursos/taller-q1-q2/sesiones/sesion-5.qmd
+        - section: "Diapositivas explicadas"
+          contents:
+            - text: "Sesión 1"
+              href: cursos/taller-q1-q2/sesiones/diapositivas-1.qmd
+            - text: "Sesión 2"
+              href: cursos/taller-q1-q2/sesiones/diapositivas-2.qmd
+            - text: "Sesión 3"
+              href: cursos/taller-q1-q2/sesiones/diapositivas-3.qmd
+            - text: "Sesión 4"
+              href: cursos/taller-q1-q2/sesiones/diapositivas-4.qmd
+            - text: "Sesión 5"
+              href: cursos/taller-q1-q2/sesiones/diapositivas-5.qmd
         - section: "Participar"
           contents:
             - cursos/taller-q1-q2/inscripcion.qmd
