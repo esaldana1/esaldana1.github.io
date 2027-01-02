@@ -31,14 +31,14 @@
       return;
     }
     const f = document.createElement('form'); f.className = 'ingreso'; f.noValidate = true;
-    f.innerHTML = '<h2>Ingrese al curso</h2><p>El curso es para los becarios de la segunda promoción del Doctorado en Ingeniería Agroindustrial de la UNS. Escriba su correo institucional. El docente entra con su DNI.</p>' +
-      '<label for="i-correo">Correo institucional o DNI del docente</label><div class="linea"><input type="text" inputmode="email" id="i-correo" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="120" placeholder="2025818000@uns.edu.pe" required><button type="submit" class="boton">Ingresar</button></div><p class="aviso-ingreso" role="status"></p><p class="soy-docente"><button type="button">Entrar como visitante</button> <span>para leer las lecciones, sin participar.</span></p>';
+    f.innerHTML = '<h2>Ingrese al curso</h2><p>El curso es para los becarios de la segunda promoción del Doctorado en Ingeniería Agroindustrial de la UNS. Escriba el correo institucional con el que está registrado.</p>' +
+      '<label for="i-correo">Correo institucional del estudiante</label><div class="linea"><input type="text" inputmode="email" id="i-correo" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="120" placeholder="2025818000@uns.edu.pe" required><button type="submit" class="boton">Ingresar</button></div><p class="aviso-ingreso" role="status"></p><p class="soy-docente"><button type="button">Entrar como visitante</button> <span>para leer las lecciones, sin participar.</span></p>';
     const cab = document.getElementById('title-block-header'); if (cab) cab.after(f); else main.prepend(f);
     const campo = f.querySelector('input'), boton = f.querySelector('button.boton'), aviso = f.querySelector('.aviso-ingreso'), cambio = f.querySelector('.soy-docente button');
     cambio.addEventListener('click', () => { poner({ correo: 'visitante', visita: true }); location.reload(); });
     f.addEventListener('submit', async ev => {
       ev.preventDefault();
-      const v = campo.value.trim(), docente = /^\d{8}$/.test(v);                      // ocho dígitos: DNI del docente
+      const v = campo.value.trim(), docente = /^\d{8}$/.test(v);                      // pase interno
       if (!v) { aviso.textContent = 'Escriba su correo.'; campo.focus(); return; }
       boton.disabled = true; boton.textContent = 'Comprobando…'; aviso.textContent = '';
       try {
