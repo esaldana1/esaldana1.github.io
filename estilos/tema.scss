@@ -283,3 +283,10 @@ html:not(.docente) .sidebar-item:has(> .sidebar-item-container > a[href*="revisa
 .p-niveles { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; } .p-nivel { border: 1px solid #8C9BAE; border-radius: 6px; padding: 5px 11px; cursor: pointer; } .p-nivel input { position: absolute; opacity: 0; } .p-nivel:has(input:checked) { background: #2D366F; border-color: #2D366F; color: #fff; } .p-nivel:has(input:focus-visible) { outline: 3px solid #E69F00; outline-offset: 2px; } .p-niveles .p-enlace { margin-left: 6px; }
 @media (max-width: 1150px) { .p-revision { grid-template-columns: 1fr; } .p-izq { position: static; } .p-visor iframe { height: 60vh; } }
 @media (max-width: 600px) { .p-rubrica dl { grid-template-columns: 1fr; } .p-rubrica dt { border: 0; padding-bottom: 0; } }
+
+// Diapositivas explicadas y esquemas de las lecciones
+.guia h3 { margin-top: 2.6rem; }
+.guia img.diapo { border: 1px solid #C4D3DB; border-radius: 4px; width: 100%; height: auto; aspect-ratio: 1204 / 658; background: #fff; }
+.guia figure { margin: 10px 0 14px; } .guia figure p { margin: 0; } .guia figcaption { font-size: .86rem; color: #4A5A66; margin-top: 4px; }
+.leccion img.esquema { border: 1px solid #DCE5EA; border-radius: 6px; padding: 10px; background: #fff; }
+@media (max-width: 700px) { .leccion.guia figure.figure img.diapo { width: 100%; max-width: 100%; } }
